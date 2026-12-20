@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwenwork-sdk-cn-43a20afd6f028992",
+  "agreement_id": "alibaba-qwenwork-sdk-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20260917211653793/20260917211653793.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20260917211653793/20260917211653793.html",
+  "observed_at": "2026-12-20T07:59:45.486110+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "千问办公隐私政策所引 SDK 清单，未单列版本日期。",
+  "raw_sha256": "43a20afd6f02899250feec7955a378073f40d71308419c0b881ad5d146bc99ee",
+  "normalized_sha256": "239563d3bac99b88dd05d8396e938003a5380bd8f9b221af0a78a4758fee9764",
+  "raw_bytes": 87502,
+  "normalized_bytes": 7349,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

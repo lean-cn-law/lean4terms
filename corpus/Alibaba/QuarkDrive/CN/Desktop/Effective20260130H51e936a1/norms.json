@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "三-3-3-2cdf374853",
+    "id": "AKJ01",
+    "article": "三.3.3",
+    "modality": "效果",
+    "actor": "夸克",
+    "when": "严重违反网盘协议或冻结超一个月未按指定方式申请解冻",
+    "effect": "回收容量，相关文件数据损失由用户负担",
+    "start": 2050,
+    "end": 2156,
+    "span_sha256": "2cdf3748537d9cc4731bc5cb54d88f1ecd0857d9c1bbe23b6d1a94dbafb3d7d9"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwenwork-voiceprint-cn-109ec28b850e8c33",
+  "agreement_id": "alibaba-qwenwork-voiceprint-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_simple/20250710191027797/20250710191027797.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_simple/20250710191027797/20250710191027797.html",
+  "observed_at": "2026-12-20T07:59:45.387218+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-08-26",
+  "date_evidence": "千问办公隐私政策所引声纹规则，页首列更新时间。其余日期未单列。",
+  "raw_sha256": "109ec28b850e8c33fc280bbc6debd53419f0215ab8c62c8948212d61c0c40cb7",
+  "normalized_sha256": "6e3c0a9740a733b5b2bdde89522d2c69888f4551d09d5ee4ed3ec39b885e9d8f",
+  "raw_bytes": 25825,
+  "normalized_bytes": 4788,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

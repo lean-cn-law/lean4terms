@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "二-二-dd324d39cd",
+    "id": "AQWNP01",
+    "article": "二.二",
+    "modality": "效果",
+    "actor": "平台",
+    "when": "由QwenNote品牌硬件录入",
+    "effect": "同步范围列转写纪要发言人标注，不含原始录音",
+    "start": 2583,
+    "end": 2985,
+    "span_sha256": "dd324d39cdce7e58780be2ef59b36cf8703eb64a773ade288b5668c032a0bfb5"
+  }
+]

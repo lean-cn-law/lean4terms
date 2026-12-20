@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "签约-f5692c675e",
+    "id": "AXY01",
+    "article": "签约",
+    "modality": "主体",
+    "actor": "服务提供者",
+    "when": "使用闲鱼社区",
+    "effect": "浙江阿里巴巴闲鱼网络科技有限公司",
+    "start": 319,
+    "end": 371,
+    "span_sha256": "f5692c675ee3e60dd3171d0b781d3214e2300b1dc0e980553f380707a6905cc6"
+  },
+  {
+    "clause": "4-2-1-65c8096e7f",
+    "id": "AXY02",
+    "article": "4.2.1",
+    "modality": "优先",
+    "actor": "闲鱼社区",
+    "when": "闲鱼服务中淘宝平台规则与社区协议不一致",
+    "effect": "适用闲鱼相应约定，另列关联账号匹配与绑定权限",
+    "start": 4174,
+    "end": 4430,
+    "span_sha256": "65c8096e7fa0a64372f5a209d43152c95ac37015e378e450a6f663ce8a434589"
+  },
+  {
+    "clause": "4-6-3-4b546a54ab",
+    "id": "AXY03",
+    "article": "4.6.3",
+    "modality": "禁止",
+    "actor": "用户",
+    "when": "未经闲鱼事先书面许可",
+    "effect": "不得商业化使用闲鱼AI或输出，也不得用于约定场景外",
+    "start": 7132,
+    "end": 7190,
+    "span_sha256": "4b546a54abf891c79970dc44ca34c0aa1fbc20b96a50978fd83df611fdbb7420"
+  }
+]

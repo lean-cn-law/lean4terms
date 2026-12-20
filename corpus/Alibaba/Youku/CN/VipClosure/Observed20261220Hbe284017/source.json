@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-youku-vipclosure-cn-be284017f0736892",
+  "agreement_id": "alibaba-youku-vipclosure-cn",
+  "official_url": "https://mapp.youku.com/service/zhanghuzhuxiao",
+  "retrieval_url": "https://mapp.youku.com/service/zhanghuzhuxiao",
+  "observed_at": "2026-12-20T02:11:05.091619+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "会员协议链接的注销条款未列版本日期。",
+  "raw_sha256": "be284017f0736892d4b89873c1a92012fc62ed64d4a9ea54dd4854e1a507c39c",
+  "normalized_sha256": "781baf93f76b620724e7b53ce66308ed15aee6784d8ab7d01f7cec3b21926022",
+  "raw_bytes": 8766,
+  "normalized_bytes": 2900,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

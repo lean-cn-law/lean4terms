@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-desktop-cn-8ec4158dba799158",
+  "agreement_id": "alibaba-quark-desktop-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230727183841535/20230727183841535.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230727183841535/20230727183841535.html",
+  "observed_at": "2026-12-19T21:39:13.443768+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-12-15",
+  "last_updated_on": null,
+  "date_evidence": "页首列明生效日期。其余日期未单列。",
+  "raw_sha256": "8ec4158dba79915852defc59c42cc5f14bbca75dfe77a1ac53665cae58c525a3",
+  "normalized_sha256": "3fbee0cb46d9ca512c62d13f435937a4fc7f985c2871ea5845f9325def059195",
+  "raw_bytes": 120624,
+  "normalized_bytes": 16943,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

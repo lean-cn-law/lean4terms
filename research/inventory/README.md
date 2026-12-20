@@ -1,5 +1,13 @@
 # 协议全文盘点
 
+## 阿里巴巴企业研究
+
+[企业综合报告](alibaba.md)沿交易授权、任务中断、解绑和退款追踪同一项操作的后果。[版本矩阵](alibaba-coverage.md)按产品区分大陆中文、美国英文及其他身份的适用限制。[综合报告逐章证据](../reports/alibaba.json)可回到对应的协议版本。
+
+- 交易与资金 · [淘宝、闲鱼与 1688 的客户端许可](alibaba-channel.md) · [异常认定](alibaba-evidence.md) · [88VIP 续费](vip-renewal.md) · [盒马退款](hema-refund.md) · [速卖通主体](express-identity.md)
+- 协作与数据 · [钉钉组织退出](dingtalk-routes.md) · [阿里云盘](alibaba-drive.md) · [夸克注销](quark-closure.md) · [千问代办](qianwen-order.md) · [千问办公授权](qwenwork-agent.md)
+- 出行与文娱 · [高德退费](amap-refunds.md) · [菜鸟寄件](cainiao-parcel.md) · [大麦退票](damai-show.md) · [优酷退出](youku-exit.md)
+
 ## 百度企业研究
 
 [通知与用户选择](../articles/baidu-notice/report.md) · [智能云改正与维护](../articles/baidu-cloud/report.md) · [候选问题与误报](../articles/baidu-notice/search.md) · [逐项复核](../articles/baidu-notice/review.md) · [复算说明](../articles/README.md) · [通知证据](../reports/baidu-notice.json) · [智能云证据](../reports/baidu-cloud.json)
@@ -14,17 +22,24 @@
 
 ## 字节跳动企业研究
 
-**企业综合报告**　[字节跳动产品协议体系研究——九款产品的授权范围、责任分配与救济条件](combined-remedies.md)
+**企业综合报告**　[字节跳动产品协议体系研究——十款产品的授权范围、责任分配与救济条件](combined-remedies.md)
 
 **企业专项报告**
 
+- [飞书组织退出、交接和缓冲期](feishu-exit.md)
+- [飞书文件与数据处理](feishu-data.md)
+- [美国 Lark 的工作区与订阅责任](lark-roles.md)
 - [火山引擎账号注销与后付费结算研究——计量截止、延迟出账与结清证明](../articles/account-cutoff/report.md)
 - [剪映付费素材的商业使用研究——素材许可、会员权益与书面同意](../articles/commercial-assets/report.md)
 - [火山引擎产品协议与官网条款研究——责任限制的并行适用及例外范围](volcengine-liability.md)
 - [字节跳动内容产品协议研究——作品许可、第三方复用与维权委托](creator-rights.md)
 - [西瓜视频内容治理条款研究——作者纠正、记录保存与传播限制](content-governance.md)
 
-[十份主协议的版本与逐段索引](mainland-agreements.md)列出官方来源、证明覆盖与复算方法。账号收回、软件许可、退款和自动执行的对照论证见综合报告附录。
+[十一份主协议的版本与逐段索引](mainland-agreements.md)列出官方来源、证明覆盖与复算方法。账号收回、软件许可、退款和自动执行的对照论证见综合报告附录。
+
+## 大型证书的核对
+
+跨协议搜索保留原始证书 `discovery.lean`。当前全库另外输出 `discovery-replay.lean`。对于包含多组变更比较的长证明，先用[集合表示的等价证明](CheckChange.lean)把逐项查找改为自然数位集合查询，再由 Lean 内核判定原命题。等价性覆盖空表、重复项和越界索引。未更改检索条件、世界枚举、待证命题或封存样本。切分只发生在实际完成一批公理核对的位置，每批和合并后的证明名集均须完整。
 
 ## 从原文到证明
 

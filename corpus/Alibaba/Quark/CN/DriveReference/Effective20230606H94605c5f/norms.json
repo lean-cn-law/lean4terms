@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "4-6-66fdf6712c",
+    "id": "AKY01",
+    "article": "4.6",
+    "modality": "义务",
+    "actor": "夸克公司",
+    "when": "账号关联理财产品、待处理交易或余额",
+    "effect": "在合理范围协助处理",
+    "start": 2108,
+    "end": 2260,
+    "span_sha256": "66fdf6712c9beebfa3004c5663d7fe6fc059dcd162d30583580c27031a6659c6"
+  }
+]

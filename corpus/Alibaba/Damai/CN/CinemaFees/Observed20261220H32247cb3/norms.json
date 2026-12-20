@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "三-1-830aa535ea",
+    "id": "ADJ01",
+    "article": "三.1",
+    "modality": "义务",
+    "actor": "大麦",
+    "when": "在线选座购票",
+    "effect": "在结算页以打包总额展示服务费",
+    "start": 1089,
+    "end": 1192,
+    "span_sha256": "830aa535ea2e583c0da71e329acc2d41fe8c357fccdef5290a9c29c7c3a60905"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "五-1-b7c0c1bb9e",
+    "id": "AKC01",
+    "article": "五.1",
+    "modality": "义务",
+    "actor": "夸克",
+    "when": "收到合格通知",
+    "effect": "尽快依法作删除或断链等必要处理，周期取决于内容或复杂度",
+    "start": 3357,
+    "end": 3539,
+    "span_sha256": "b7c0c1bb9e358e3efd7f09539d67b5efc5ab40a95913876536018c01501f9f40"
+  }
+]

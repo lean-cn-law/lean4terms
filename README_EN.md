@@ -63,16 +63,16 @@ theorem missingOrder (f : Nat → List Nat → Nat → Bool) :
 
 | Research record | Count |
 | --- | ---: |
-| [Catalog editions](research/studies/catalog.json) | **95** |
-| [Standalone models](research/inventory/agreements.json) | **31** |
-| [Rules in cross-agreement studies](research/studies/README.md) | **529** |
-| [Theorems cited by reports](research/reports/README.md) | **360** |
-| [Current reports](https://lean-cn-law.com/lean4terms/discoveries.html) | **15** |
-| [Report claims](research/reports/) | **69** |
+| [Catalog editions](research/studies/catalog.json) | **338** |
+| [Standalone models](research/inventory/agreements.json) | **278** |
+| [Rules in cross-agreement studies](research/studies/README.md) | **907** |
+| [Theorems cited by reports](research/reports/README.md) | **1853** |
+| [Current reports](https://lean-cn-law.com/lean4terms/discoveries.html) | **143** |
+| [Report claims](research/reports/) | **600** |
 
 A model may cover only part of an agreement. We count each cited theorem once and exclude indexes from the report count.
 
-- **Company review** · [ByteDance Product Agreements: Authority, Responsibility and Redress across Nine Services](https://lean-cn-law.com/lean4terms/studies/bytedance.html)
+- **Company review** · [ByteDance Product Agreements: Authority, Responsibility and Redress across Ten Services](https://lean-cn-law.com/lean4terms/studies/bytedance.html)
 - **Focused company study** · [Baidu Netdisk Membership and Automatic Renewal: Refund Priority and the Effect of Cancellation](https://lean-cn-law.com/lean4terms/studies/baidu-netdisk.html) (Baidu Netdisk · Refunds and cancellation)
 - **Comparative study** · [Platform Notices and the Opportunity to Respond: Microsoft, Taobao and Douyin](https://lean-cn-law.com/lean4terms/studies/notice-opportunity.html) (Microsoft · Taobao · Douyin)
 

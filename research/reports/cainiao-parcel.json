@@ -1,0 +1,73 @@
+{
+  "file": "research/inventory/cainiao-parcel.md",
+  "label": "菜鸟 · 寄件赔付与交接",
+  "service": "Alibaba · Cainiao parcel claims and handover",
+  "claim": "普通未保价整件丢失且无法证明货值时，两种寄件订单的赔付上限最多相差 420 元。实际收款人还受代付安排影响。",
+  "title": "Cainiao Parcel Claims, Caps and Payment Recipients",
+  "summary": "For uninsured full losses without qualifying proof of value, the two freight-based caps differ by up to RMB 420. Third-party payment and custody can change the route of a claim.",
+  "keywords": "菜鸟 千牛 驿站 赔付 证明 运费 倍数 寄件 代付 货值 退货",
+  "review": "核实订单适用文本、运单与交接、签收时点、保价和货值证据、代付指示及实际收款记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "window": {
+      "section": "一、先查订单入口和成交价证据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CainiaoValue.paymentWindow",
+        "Lean4Terms.Analysis.Alibaba.CainiaoValue.priceControls",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPickup.route",
+        "Lean4Terms.Analysis.Alibaba.CainiaoQianniu.evidence"
+      ]
+    },
+    "delay": {
+      "section": "二、运单还在更新，何时能按丢失处理",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CainiaoValue.delayControls",
+        "Lean4Terms.Analysis.Alibaba.CainiaoValue.earlier",
+        "Lean4Terms.Analysis.Alibaba.CainiaoHandover.missingProof",
+        "Lean4Terms.Analysis.Alibaba.CainiaoQianniu.delay"
+      ]
+    },
+    "caps": {
+      "section": "三、金额上限与实收之间差多少",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CainiaoValue.freightGap",
+        "Lean4Terms.Analysis.Alibaba.CainiaoValue.ceilings",
+        "Lean4Terms.Analysis.Alibaba.CainiaoValue.valueOrDamage",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPickup.damage",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPickup.loss",
+        "Lean4Terms.Analysis.Alibaba.CainiaoQianniu.differentLoss"
+      ]
+    },
+    "recipient": {
+      "section": "四、垫付、扣费和领取赔款分别看哪笔账",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CainiaoHandover.bills",
+        "Lean4Terms.Analysis.Alibaba.CainiaoHandover.paymentAddress",
+        "Lean4Terms.Analysis.Alibaba.CainiaoHandover.oneRecipient",
+        "Lean4Terms.Analysis.Alibaba.CainiaoHandover.costOfReview",
+        "Lean4Terms.Analysis.Alibaba.CainiaoHandover.defaultRoute",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPickup.deposit",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPickup.recipient",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPickup.payment",
+        "Lean4Terms.Analysis.Alibaba.CainiaoQianniu.fees",
+        "Lean4Terms.Analysis.Alibaba.CainiaoQianniu.specialNotice"
+      ]
+    },
+    "station": {
+      "section": "五、包裹先交到驿站，谁对交接前的损失负责",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CainiaoHandover.differentResponsibilities",
+        "Lean4Terms.Analysis.Alibaba.CainiaoHandover.identityRecord",
+        "Lean4Terms.Analysis.Alibaba.CainiaoStation.custody",
+        "Lean4Terms.Analysis.Alibaba.CainiaoStation.box",
+        "Lean4Terms.Analysis.Alibaba.CainiaoStation.handover",
+        "Lean4Terms.Analysis.Alibaba.CainiaoStation.identity",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPickup.pickup"
+      ],
+      "seeAlso": [
+        "cainiao-login/records"
+      ]
+    }
+  }
+}

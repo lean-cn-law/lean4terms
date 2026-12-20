@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/dingtalk-routes.md",
+  "label": "钉钉 · 国际互通与离职",
+  "service": "Alibaba · DingTalk interoperability",
+  "claim": "注册路径决定主协议，群的归属决定退出后果。必要互通的共享与一般同意条款有两种读法。",
+  "title": "DingTalk Interoperability and Departure",
+  "summary": "Distinguishes registration routes, organizational and personal groups, the scope of an interoperability transfer and who may share a recording.",
+  "keywords": "钉钉 DingTalk 国际版 互通 离职 组织 普通群 会议",
+  "review": "核对账号创建方式、是否另有个人账号、群类型、互通对象和实际同意界面。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "route": {
+      "section": "一、在美国接入也要先看注册方式",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingRoutes.routes"
+      ]
+    },
+    "leave": {
+      "section": "二、普通群、内外部群和账号分开处理",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingRoutes.leave",
+        "Lean4Terms.Analysis.Alibaba.DingInternationalPrivacy.leaving"
+      ],
+      "seeAlso": [
+        "dingtalk-records/access"
+      ]
+    },
+    "sharing": {
+      "section": "三、必要互通是否仍要先取得同意",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingRoutes.transfer",
+        "Lean4Terms.Analysis.Alibaba.DingInternationalPrivacy.sameInstruction"
+      ]
+    },
+    "record": {
+      "section": "四、保存录制的人和发起会议的人可能不同",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingRoutes.recording",
+        "Lean4Terms.Analysis.Alibaba.DingLinkedPrivacy.recordings"
+      ],
+      "seeAlso": [
+        "office-channels/hosts"
+      ]
+    }
+  }
+}

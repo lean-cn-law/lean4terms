@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "四-1-A-e442e7082c",
+    "id": "ADP01",
+    "article": "四.1.A",
+    "modality": "绑定",
+    "actor": "钉钉公司",
+    "when": "手机号未注册云盘并勾选个人版协议",
+    "effect": "免费创建并绑定，另核事前同意云盘协议和隐私政策",
+    "start": 1230,
+    "end": 1404,
+    "span_sha256": "e442e7082cd3438231b2cab22907f1f3e6c363e4a865d5d2dfcf06a5bd6d3fc9"
+  },
+  {
+    "clause": "四-1-B-32ebf3b2bb",
+    "id": "ADP02",
+    "article": "四.1.B",
+    "modality": "绑定",
+    "actor": "钉钉公司",
+    "when": "手机号已注册云盘并勾选个人版协议",
+    "effect": "绑定对应已有云盘账号",
+    "start": 1404,
+    "end": 1480,
+    "span_sha256": "32ebf3b2bb1117541a99d305b7d4c18ff702aacb773e1247f829b0259d1b27c0"
+  },
+  {
+    "clause": "四-4-f83196ca3f",
+    "id": "ADP03",
+    "article": "四.4",
+    "modality": "权力",
+    "actor": "用户",
+    "when": "随时可解除绑定",
+    "effect": "解绑后失去从钉钉直接访问及读写云盘的路径",
+    "start": 1715,
+    "end": 1816,
+    "span_sha256": "f83196ca3fa5c752b4b03bf7d75e344e3ba50621c1451c4aac02937e19ddf93c"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "file": "research/inventory/uc-renewal.md",
+  "label": "UC 网盘 · 续费与在途扣款",
+  "service": "Alibaba · UC drive",
+  "claim": "用户选择和渠道完成若跨过到期前 24 小时，续订条件可分歧。旧委托、退款和一次性余额分别检查。",
+  "title": "UC Drive Cancellation and Pending Charges",
+  "summary": "Locates the gap between a cancellation request and its completion. Tests receipt-based review, overlapping plans, pricing, storage and closure.",
+  "keywords": "UC 网盘 会员 续费 取消 在途 扣款 容量",
+  "review": "对照选择、渠道签约、先前委托和扣款时间，另查停运与调价的范围。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "charge": {
+      "section": "一、临界的两小时",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCDriveExit.disputed",
+        "Lean4Terms.Analysis.Alibaba.UCDriveExit.crossing",
+        "Lean4Terms.Analysis.Alibaba.UCRenew.two"
+      ]
+    },
+    "choice": {
+      "section": "二、保存哪一种回执",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCDriveExit.receiptTest",
+        "Lean4Terms.Analysis.Alibaba.UCRenew.channels"
+      ]
+    },
+    "reminder": {
+      "section": "三、五日前提示与两种会员余额",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCDriveExit.twoBalances",
+        "Lean4Terms.Analysis.Alibaba.UCRenew.pause",
+        "Lean4Terms.Analysis.Alibaba.UCRenew.trouble"
+      ]
+    },
+    "cost": {
+      "section": "四、调价、在途订单和赔偿上限",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCDriveExit.pricing",
+        "Lean4Terms.Analysis.Alibaba.UCDriveExit.orders",
+        "Lean4Terms.Analysis.Alibaba.UCMember.period",
+        "Lean4Terms.Analysis.Alibaba.UCMember.exit",
+        "Lean4Terms.Analysis.Alibaba.UCBrowser.closure"
+      ]
+    },
+    "capacity": {
+      "section": "五、容量调整的保障能延续到何时",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCDriveExit.severalChanges",
+        "Lean4Terms.Analysis.Alibaba.UCDrive.quota",
+        "Lean4Terms.Analysis.Alibaba.UCBrowser.service"
+      ]
+    }
+  }
+}

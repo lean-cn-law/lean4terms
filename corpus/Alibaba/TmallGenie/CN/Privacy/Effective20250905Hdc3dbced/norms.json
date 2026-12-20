@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "第一部分四-四-1-2bdeb94e63",
+    "id": "ATJP01",
+    "article": "第一部分四.四.1",
+    "modality": "效果",
+    "actor": "天猫精灵",
+    "when": "主动单独注销",
+    "effect": "停供并依规则删除或匿名化个人信息，三日内无法重新注册服务",
+    "start": 18399,
+    "end": 18504,
+    "span_sha256": "2bdeb94e631e5ec7e365fd7f22e3975c83014913fa657bd29c649e66b754fe88"
+  },
+  {
+    "clause": "第一部分四-四-2-8f04f662ed",
+    "id": "ATJP02",
+    "article": "第一部分四.四.2",
+    "modality": "范围",
+    "actor": "用户",
+    "when": "车机版",
+    "effect": "暂不支持直接注销，可退出登录解绑",
+    "start": 18791,
+    "end": 18839,
+    "span_sha256": "8f04f662edd401b9314afa56e110199a9873e2fe98b21075f6f25995be2e02c2"
+  }
+]

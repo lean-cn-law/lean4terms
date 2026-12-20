@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/dingtalk-training.md",
+  "label": "钉钉 · 客服训练与反馈",
+  "service": "Alibaba · DingTalk support samples and feedback",
+  "claim": "算法说明列出去标识化后的问题抽样，基本功能政策另设单独授权门槛。需核实可复原性、样本归属和实际授权。",
+  "title": "When Can a Support Question Become Training Data?",
+  "summary": "A sampling description and a separate authorization promise turn on different facts. Service feedback, model training, content moderation and human review are tested separately.",
+  "keywords": "钉钉 智能客服 去标识化 匿名化 训练 授权 内容审核 QwenNote",
+  "review": "核查客服样本是否仍可还原、授权对象、是否实际入样，区分服务优化与训练。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "sample": {
+      "section": "一、问题抽样前还有哪些条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingTraining.consultation",
+        "Lean4Terms.Analysis.Alibaba.DingAlgorithms.sampling",
+        "Lean4Terms.Analysis.Alibaba.DingCollection.support"
+      ]
+    },
+    "test": {
+      "section": "二、两种数据范围会改变放行结果",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingTraining.proposed"
+      ]
+    },
+    "feedback": {
+      "section": "三、同意优化听记，授权范围仍有边界",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingTraining.separateModels",
+        "Lean4Terms.Analysis.Alibaba.QwenNotePrivacy.purposes"
+      ]
+    },
+    "human": {
+      "section": "四、内容审核的人工环节不等于申诉复查",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingTraining.human",
+        "Lean4Terms.Analysis.Alibaba.DingAlgorithms.review"
+      ]
+    }
+  }
+}

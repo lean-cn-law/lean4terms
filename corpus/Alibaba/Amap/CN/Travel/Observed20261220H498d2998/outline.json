@@ -1,0 +1,20 @@
+{
+  "version": "alibaba-amap-travel-cn-498d2998f8e360d4",
+  "text_sha256": "650e1679d31f9d799ce1473aa9e29c1da580d8b933711d40169012675ff0c27a",
+  "length": 595,
+  "binding": "12ca7cef859f53a42931ac165606b84a18f688591196ab671cb3611ab69c4666",
+  "rows": [
+    [0, 7, "title", "", 0, "f1a004f98b04477ab28b5ef947eea9b36e21453999ae280a117e54652bbe29d5"],
+    [7, 61, "paragraph", "", 0, "b77bb05d2b4cf0d5290fa1f175ef0d8a6f46097f8abae2891d5a62fe201ea1ff"],
+    [61, 176, "paragraph", "", 0, "f9e988f83a825b2a0dcaedf90be8190e13000747017e6a6dd486d5439a93b27b"],
+    [176, 308, "paragraph", "", 0, "aeeba6b0d48e13b2c3a553d91a26c4e097a3b4c3737856fee90bd81b59adb145"],
+    [308, 455, "paragraph", "", 0, "f368d7d81b07e8a2110f9b49be28ab2018b0ff832606993d12ae9b66e9670d07"],
+    [455, 520, "paragraph", "", 0, "57358a1a6325442eb37de601c0c1357720d35aaa15ff990ab701bde09ea841a0"],
+    [520, 586, "paragraph", "", 0, "f3123716269bfb9e2c992b98dc9a9554e8cdcd89451d7120e04d9ba69216c4fb"],
+    [586, 588, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [588, 590, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [590, 592, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [592, 594, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [594, 595, "separator", "", 0, "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5"]
+  ]
+}

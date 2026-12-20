@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "三-3-1d2331ec27",
+    "id": "AVK01",
+    "article": "三.3",
+    "modality": "效果",
+    "actor": "会员",
+    "when": "月卡自动续费",
+    "effect": "从扣费次日起算",
+    "start": 497,
+    "end": 565,
+    "span_sha256": "1d2331ec277130546d1903e1fbe9b2799d9f8b8d1421c5b097d4faabab302638"
+  }
+]

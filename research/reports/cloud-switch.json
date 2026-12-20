@@ -1,0 +1,44 @@
+{
+  "file": "research/inventory/cloud-switch.md",
+  "label": "阿里云国际站 · 迁移与管辖",
+  "service": "Alibaba · Cloud US membership and switching",
+  "claim": "居住地和注册账单地址可分别指向不同签约主体。迁移协助和延后取回须另证荷兰公司签约与合格通知，美国账号不能仅凭产品名称援引。",
+  "title": "Which Alibaba Cloud Accounts Qualify for the Switching Window?",
+  "summary": "The residency and billing tests may overlap. A US-only example fails the Dutch-entity gate. Court and arbitration clauses also require review of scope, formation and timing.",
+  "keywords": "阿里云 美国 国际站 荷兰 数据迁移 过渡期 仲裁 管辖",
+  "review": "复核注册账单地址、居住地、订单主体、工单意向和提交时间，确认注销协议何时成立及生效。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "entity": {
+      "section": "一、居住地与注册账单地址可能同时命中两个主体",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudSwitch.competingLocations",
+        "Lean4Terms.Analysis.Alibaba.CloudMembership.region"
+      ]
+    },
+    "transfer": {
+      "section": "二、过渡期限、取回期限和传输费率分属三个条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudSwitch.transition",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalCancellation.usParty",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalCancellation.eligible"
+      ]
+    },
+    "silence": {
+      "section": "三、默认抹除须放回特定通知流程",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudSwitch.defaultErasure",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalCancellation.silence"
+      ]
+    },
+    "forum": {
+      "section": "四、仲裁和法院约定的先后必须用订约证据判断",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudSwitch.forum",
+        "Lean4Terms.Analysis.Alibaba.CloudSwitch.boundInstrument",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalCancellation.forum"
+      ]
+    }
+  }
+}

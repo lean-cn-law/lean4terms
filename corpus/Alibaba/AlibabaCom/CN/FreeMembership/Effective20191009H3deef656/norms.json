@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "8-8-d47895f98e",
+    "id": "AICF01",
+    "article": "8.8",
+    "modality": "优先",
+    "actor": "双方",
+    "when": "英文与其他语种出现分歧",
+    "effect": "以英文版本为准",
+    "start": 14170,
+    "end": 14207,
+    "span_sha256": "d47895f98e84d10a746c8f4438db5577e490af4cbcc07d354b9a1ad17b730899"
+  }
+]

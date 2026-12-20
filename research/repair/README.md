@@ -57,7 +57,7 @@
 
 从仓库根目录使用锁定环境运行。Git 历史须包含首轮引擎提交 `90caaf1`。普通完整克隆即可离线核对。
 
-首轮 [251 个文件的指纹](../holdout/lock.json)逐项对照该提交的 Git 内容，第二轮仍按[原封存记录](../transfer/engine.json)核对程序与方案。当前工作区的改动单独记在[复算记录](replay.json)。新增企业模型与分析模块必须能从协议登记追溯。修订研究在当前模块上重新编译，结果摘要须与扩展前一致。这里核对的是实验封存材料，两轮实验本身的重放入口见[首轮](../holdout/reproduce.md)与[第二轮](../transfer/reproduce.md)。
+首轮 [251 个文件的指纹](../holdout/lock.json)逐项对照该提交的 Git 内容，第二轮仍按[原封存记录](../transfer/engine.json)核对程序与方案。当前工作区的改动单独记在[复算记录](replay.json)。新增企业模型与分析模块必须能从协议登记追溯。现行词表分为基础表、事实续表与动作续表。两份续表按确切路径与内容摘要单独锁定，基础表及分段器等已有文件仍逐项核对差异。修订研究在当前模块上重新编译，结果摘要须与扩展前一致。这里核对的是实验封存材料，两轮实验本身的重放入口见[首轮](../holdout/reproduce.md)与[第二轮](../transfer/reproduce.md)。
 
 ```sh
 uv run --frozen python research/repair/verify.py

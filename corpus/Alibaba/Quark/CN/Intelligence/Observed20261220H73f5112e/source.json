@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-intelligence-cn-73f5112ec5cf37b7",
+  "agreement_id": "alibaba-quark-intelligence-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20240531115521894/20240531115521894.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20240531115521894/20240531115521894.html",
+  "observed_at": "2026-12-20T03:14:44.604735+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "未找到可确认的发布、生效或更新日期，链接内日期不作版本日期。",
+  "raw_sha256": "73f5112ec5cf37b7800f387c9f396298f8e522ba72233a8be4c16fa489272b2e",
+  "normalized_sha256": "bf5cf8749b0d9542cccf0d84fac506f27d7763a5788ad0fad82449af0e3f7ec3",
+  "raw_bytes": 160382,
+  "normalized_bytes": 37422,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/dingtalk-members.md",
+  "label": "钉钉 · 离职、解散与行权",
+  "service": "Alibaba · DingTalk employee data and dissolution",
+  "claim": "账号管控、组织解散、注销个人账号与清理备份各有条件。平台向管理员提示，成员行权还要经过组织。",
+  "title": "Employee Requests Before a DingTalk Organization Dissolves",
+  "summary": "A request may be recorded before dissolution and remain unanswered when access ends. Administrator warnings and personal closure are independent events.",
+  "keywords": "钉钉 组织 员工 离职 管理员 解散 备份 转告 个人信息",
+  "review": "核对组织是否认证、账号类型、资料控制者、指令、接收人、请求和清除时间。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "join": {
+      "section": "一、同意加入之后还有用途限制",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingMembers.joining",
+        "Lean4Terms.Analysis.Alibaba.DingCertified.invited"
+      ]
+    },
+    "quit": {
+      "section": "二、账号可以停用，个人请求还要有人接",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingMembers.leaving",
+        "Lean4Terms.Analysis.Alibaba.DingEntrustment.requests"
+      ]
+    },
+    "end": {
+      "section": "三、管理员的删除提示不能代替员工收件凭证",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingMembers.dissolution",
+        "Lean4Terms.Analysis.Alibaba.DingCertified.dissolution",
+        "Lean4Terms.Analysis.Alibaba.DingBasicPrivacy.mobile"
+      ]
+    },
+    "pending": {
+      "section": "四、解散前先检查待处理请求",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingMembers.pending"
+      ]
+    }
+  }
+}

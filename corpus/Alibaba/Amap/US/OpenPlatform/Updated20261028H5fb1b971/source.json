@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-amap-openplatform-us-5fb1b971ecad9aa6",
+  "agreement_id": "alibaba-amap-openplatform-us",
+  "official_url": "https://lbs.amap.com/api/policies/terms",
+  "retrieval_url": "https://lbs.amap.com/api/policies/terms",
+  "observed_at": "2026-12-20T00:14:37.543302+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-10-28",
+  "date_evidence": "页面标注最后更新时间，签约另按点击、纳入协议、进入平台、使用等事件判断。仅限美国个人可实际访问并具资格的假设，国家代码表未列美国，不能证明美国服务开放。其余日期未单列。",
+  "raw_sha256": "5fb1b971ecad9aa6da7198ea8d4f30fbd97a44d1a6516d0b721d6308beb4ed7f",
+  "normalized_sha256": "56d8914639c302cf00517b588bd11bc82111c87aba96b1197e375a70ec1b385d",
+  "raw_bytes": 175224,
+  "normalized_bytes": 42810,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

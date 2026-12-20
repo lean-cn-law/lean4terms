@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "范围-183a6448d8",
+    "id": "FLC01",
+    "article": "范围",
+    "modality": "主体",
+    "actor": "服务提供者",
+    "when": "美国客户订阅",
+    "effect": "TikTok_USDS_Joint_Venture_LLC为协议方，另列负责支付与财务义务的服务伙伴及关联方",
+    "start": 400,
+    "end": 1586,
+    "span_sha256": "183a6448d8db8e2396bc22e2cd43a086efc7f28e0671df26c548eb1df9854fdb"
+  },
+  {
+    "clause": "1-43c5b69236",
+    "id": "FLC02",
+    "article": "1",
+    "modality": "身份",
+    "actor": "工作区创建人",
+    "when": "自行建立工作区和组织",
+    "effect": "个人亦可成为客户，原个人或授权身份按本条转变",
+    "start": 3527,
+    "end": 4046,
+    "span_sha256": "43c5b69236fcd1c82f8a826d5cd81f4606346a65e1cea0af5e1323d71e096caf"
+  }
+]

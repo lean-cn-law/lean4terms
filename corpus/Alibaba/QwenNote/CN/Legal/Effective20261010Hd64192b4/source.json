@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwennote-legal-cn-d64192b437fe318d",
+  "agreement_id": "alibaba-qwennote-legal-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20261010112736363/20261010112736363.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20261010112736363/20261010112736363.html",
+  "observed_at": "2026-12-20T08:07:13.252679+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-10-10",
+  "last_updated_on": null,
+  "date_evidence": "官网链接的法律声明，按最新版本生效日登记。其余日期未单列。",
+  "raw_sha256": "d64192b437fe318d805f40514663dd14bc8cb76b7eede81bbd2a7894f0b1caac",
+  "normalized_sha256": "1807623ae71c8db6c76cf3423876d03332aac2c1c7c1c309c7dbaedf31e18729",
+  "raw_bytes": 17074,
+  "normalized_bytes": 2435,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

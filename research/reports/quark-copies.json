@@ -1,0 +1,50 @@
+{
+  "file": "research/inventory/quark-copies.md",
+  "label": "夸克 · 题库保存与课程",
+  "service": "Alibaba · Quark learning materials",
+  "claim": "两项题库的永久使用与三年内保存相连。网盘取回、付费文档和会员课程各有独立条件。",
+  "title": "Quark Question Banks, Documents and Courses",
+  "summary": "Separates storage evidence from continued access and compares personal learning rights, course restrictions and commercial uses.",
+  "keywords": "夸克 题库 课程 文档 版权 下载 网盘 永久使用",
+  "review": "查订单种类、保存渠道、许可对象和版权截止日。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "locations": {
+      "section": "一、三个时间点，两处保存地",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkStudyFiles.locations",
+        "Lean4Terms.Analysis.Alibaba.QuarkAccounting.localCopy",
+        "Lean4Terms.Analysis.Alibaba.QuarkEngineering.localCopy"
+      ]
+    },
+    "access": {
+      "section": "二、使用许可和实际取回",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkStudyFiles.service",
+        "Lean4Terms.Analysis.Alibaba.QuarkAccounting.publication",
+        "Lean4Terms.Analysis.Alibaba.QuarkEngineering.publication"
+      ],
+      "seeAlso": [
+        "quark-drive/access"
+      ]
+    },
+    "materials": {
+      "section": "三、课程和文档能否照搬",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkStudyFiles.courses",
+        "Lean4Terms.Analysis.Alibaba.QuarkDocuments.expiry",
+        "Lean4Terms.Analysis.Alibaba.QuarkCourses.purchase",
+        "Lean4Terms.Analysis.Alibaba.QuarkStudyMember.classroom"
+      ]
+    },
+    "benefit": {
+      "section": "四、优惠、作品和会员成果",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkStudyFiles.separate",
+        "Lean4Terms.Analysis.Alibaba.QuarkStudy.offer",
+        "Lean4Terms.Analysis.Alibaba.QuarkStudyMember.classroom"
+      ]
+    }
+  }
+}

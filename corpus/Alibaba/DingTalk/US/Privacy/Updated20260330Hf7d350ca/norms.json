@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "AnnexII-5-9938ed23b2",
+    "id": "ADPU01",
+    "article": "AnnexII.5",
+    "modality": "义务",
+    "actor": "钉钉",
+    "when": "加州知悉或删除请求",
+    "effect": "十五个工作日内确认收件",
+    "start": 43520,
+    "end": 43689,
+    "span_sha256": "9938ed23b2f376f8129470362473a3cd3bd85ed922c94aa555417ed189503ff5"
+  },
+  {
+    "clause": "AnnexII-5-c2c1970ab7",
+    "id": "ADPU02",
+    "article": "AnnexII.5",
+    "modality": "努力",
+    "actor": "钉钉",
+    "when": "收到可核实消费者请求",
+    "effect": "努力四十五日内实质响应，需延期时书面说明原因和期间，至多延长四十五日",
+    "start": 43689,
+    "end": 43965,
+    "span_sha256": "c2c1970ab7eb2e65fd2a5d83ee400dce61000114f113fd020e61fe1dc9d7389a"
+  }
+]

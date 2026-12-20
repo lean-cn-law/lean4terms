@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-damai-showtickets-cn-ba30193ec54a8ff5",
+  "agreement_id": "alibaba-damai-showtickets-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20240408164732328/20240408164732328.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20240408164732328/20240408164732328.html",
+  "observed_at": "2026-12-20T02:09:39.171599+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2025-08-11",
+  "date_evidence": "页首为最近更新日期。其余日期未单列。",
+  "raw_sha256": "ba30193ec54a8ff58264dbe7846a66d7d848bebcc28c47ddcd2fc641cb13d6de",
+  "normalized_sha256": "bdc0383d1d0fc02aba358ff81174d6182f0cf43cce6e2dc06dd517f477b322a4",
+  "raw_bytes": 85352,
+  "normalized_bytes": 12742,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

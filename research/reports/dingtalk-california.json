@@ -1,0 +1,43 @@
+{
+  "file": "research/inventory/dingtalk-california.md",
+  "label": "钉钉 · 加州数据请求",
+  "service": "Alibaba · DingTalk California",
+  "claim": "收件确认、可核验请求的答复目标和删除措施各有前提。留存例外与控制者决定实际应答范围。",
+  "title": "DingTalk Requests in California",
+  "summary": "Tests residence and location, separate clocks, the conditions of a research exception and enterprise routing. No calendar conversion or legal conclusion is assumed.",
+  "keywords": "钉钉 加州 删除 请求 期限 延期 研究 去标识 企业",
+  "review": "核对居民身份与位置、请求可核验性、完整例外及企业控制者责任。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "territory": {
+      "section": "一、加州居民离州时，先保留两种范围",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingInternationalPrivacy.territory",
+        "Lean4Terms.Analysis.Alibaba.DingInternationalPrivacy.sale"
+      ]
+    },
+    "time": {
+      "section": "二、十五个工作日确认，四十五天看实质答复",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingCalifornia.distinctClocks",
+        "Lean4Terms.Analysis.Alibaba.DingCalifornia.extension",
+        "Lean4Terms.Analysis.Alibaba.DingInternationalPrivacy.acknowledge"
+      ]
+    },
+    "exception": {
+      "section": "三、公益研究不能只靠用途名称留下资料",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingCalifornia.researchException",
+        "Lean4Terms.Analysis.Alibaba.DingInternationalPrivacy.research"
+      ]
+    },
+    "enterprise": {
+      "section": "四、给企业账号的回信应交代转交结果",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingCalifornia.controller",
+        "Lean4Terms.Analysis.Alibaba.DingInternationalPrivacy.enterprise"
+      ]
+    }
+  }
+}

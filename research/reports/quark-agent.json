@@ -1,0 +1,41 @@
+{
+  "file": "research/inventory/quark-agent.md",
+  "label": "夸克 · 网盘助手与调用授权",
+  "service": "Alibaba · Quark drive agents",
+  "claim": "能否省略原问题、第三方程序能否接入和用户允许处理何种文件需要不同证据。",
+  "title": "Quark Drive Agents and Command-line Data",
+  "summary": "Tests prompt omission, remaining diagnostic metadata, written approval, evaluation, user instructions and voice separation.",
+  "keywords": "夸克 网盘 智能体 CLI 提问 录音 授权",
+  "review": "核对调用环境、提问是否传递、许可及评估的主体和具体指令。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "prompt": {
+      "section": "一、不传提问后还会留下什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkAgent.prompt",
+        "Lean4Terms.Analysis.Alibaba.QuarkDrivePrivacy.agent"
+      ]
+    },
+    "approval": {
+      "section": "二、谁在访问，谁拿到许可",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkAgent.approval"
+      ]
+    },
+    "use": {
+      "section": "三、本人提问与持续追踪",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkAgent.directUse",
+        "Lean4Terms.Analysis.Alibaba.QuarkDrivePC.principals"
+      ]
+    },
+    "voice": {
+      "section": "四、区分说话人与识别本人",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkAgent.recording",
+        "Lean4Terms.Analysis.Alibaba.QuarkDrivePrivacy.record"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacloud-cancellation-cn-24e249ea21e56502",
+  "agreement_id": "alibaba-alibabacloud-cancellation-cn",
+  "official_url": "https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud201805211432_31604.html",
+  "retrieval_url": "https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud201805211432_31604.html",
+  "observed_at": "2026-12-20T09:42:55.789802+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "阿里云官方账号注销协议，页面没有单列版本日期。按实际操作流程对照，不由地址推定生效日。",
+  "raw_sha256": "24e249ea21e56502da0078825da707635270e061ceb9ec0351ebeb2760dbd66f",
+  "normalized_sha256": "3cd208b393b7a1384f7c90b8ed4d74a646e02cc7f14ce0ed701e24bee157e409",
+  "raw_bytes": 17153,
+  "normalized_bytes": 4349,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

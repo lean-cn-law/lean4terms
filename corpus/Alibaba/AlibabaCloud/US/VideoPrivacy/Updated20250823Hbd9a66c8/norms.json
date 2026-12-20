@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "Note-7b13c95e04",
+    "id": "ACVP01",
+    "article": "Note",
+    "modality": "优先",
+    "actor": "双方",
+    "when": "版本不一致",
+    "effect": "中文版本优先",
+    "start": 31378,
+    "end": 31631,
+    "span_sha256": "7b13c95e0444c95131e5755820c96fdd4e0ef05eaaac5d9df4757139adc1beb6"
+  },
+  {
+    "clause": "8-5a2731d75f",
+    "id": "ACVP02",
+    "article": "8",
+    "modality": "义务",
+    "actor": "视频服务方",
+    "when": "收到咨询",
+    "effect": "十五个工作日内回复",
+    "start": 30696,
+    "end": 31107,
+    "span_sha256": "5a2731d75f274f153ffccc860954d378483edde9e786f739db56209ee7b89460"
+  }
+]

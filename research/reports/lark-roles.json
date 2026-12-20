@@ -1,0 +1,50 @@
+{
+  "file": "research/inventory/lark-roles.md",
+  "label": "Lark · 美国客户与成员",
+  "service": "Lark · U.S. subscribers and members",
+  "claim": "以个人身份创建工作区和组织也能成为客户。代表订阅或组织邮箱可能另指向组织，身份会影响续订、通知和损失计算。",
+  "title": "U.S. Lark: Workplace Creation, Subscription Liability and Change Notices",
+  "summary": "Individual creation and an organizational subscription can trigger both customer descriptions. The proposed priority preserves personal creation but can exclude a domain-only registrant. The study separates instalments, renewal and termination, and traces notice to the customer without inferring individual receipt. It does not decide enforcement or a filing deadline.",
+  "keywords": "飞书 Lark 美国 组织 个人 客户 订阅 通知 退款 期限 TT Commerce",
+  "review": "核对建队人、代表权限、订单、收款方与实际收件记录，另查强制法。",
+  "form": "focus",
+  "group": "ByteDance",
+  "findings": {
+    "customer": {
+      "section": "一、创建人和组织都有成为客户的文字依据",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.LarkRoles.matchingRoles",
+        "Lean4Terms.Analysis.ByteDance.LarkRoles.possibleOverlap",
+        "Lean4Terms.Analysis.ByteDance.LarkRoles.narrowingCost",
+        "Lean4Terms.Analysis.ByteDance.LarkUsers.individualMeeting",
+        "Lean4Terms.Analysis.ByteDance.LarkUsers.externalControl"
+      ]
+    },
+    "subscription": {
+      "section": "二、分期扣款、续订和终止分别改变什么",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.LarkCustomers.separatePayments",
+        "Lean4Terms.Analysis.ByteDance.LarkCustomers.storeRules",
+        "Lean4Terms.Analysis.ByteDance.LarkCustomers.downgrade",
+        "Lean4Terms.Analysis.ByteDance.LarkCustomers.warranty",
+        "Lean4Terms.Analysis.ByteDance.LarkCustomers.termination"
+      ]
+    },
+    "delivery": {
+      "section": "三、变更通知到达客户后仍有一段距离",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.LarkRoles.noticeRecipient",
+        "Lean4Terms.Analysis.ByteDance.LarkRoles.noticeLayers"
+      ]
+    },
+    "time": {
+      "section": "四、程序等待期不能确定请求仍然及时",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.LarkRoles.sameProcess",
+        "Lean4Terms.Analysis.ByteDance.LarkRoles.earlierTrigger",
+        "Lean4Terms.Analysis.ByteDance.LarkRoles.distinctCeilings",
+        "Lean4Terms.Analysis.ByteDance.LarkCustomers.filing"
+      ]
+    }
+  }
+}

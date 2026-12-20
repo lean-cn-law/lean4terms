@@ -1,0 +1,44 @@
+{
+  "file": "research/inventory/feishu-exit.md",
+  "label": "飞书 · 组织退出与内容交接",
+  "service": "Feishu · Access and handover",
+  "claim": "收回访问和设置缓冲期仍不足以判定是否进入离职交接、飞书能否依指示转移内容。企业设置和优先约定可能改变适用范围。",
+  "title": "Feishu in Mainland China: Access, Handover and Deletion When an Authorized Role Ends",
+  "summary": "For a removed member with an uncancelled account, the duty to revoke access and provide a buffer does not identify either the listed resource procedure or the power to transfer content on instructions. The model varies departure and directions separately. Enterprise settings or an applicable separate agreement could narrow the result. Review flags retain uncertainty and do not prove recovery or actual conduct.",
+  "keywords": "字节跳动 飞书 豆包飞书账号 文档 副本 授权用户 组织 离职 权限 注销 交接 缓冲期 个人账号",
+  "review": "核对授权身份、离职日期、企业设置与指示、适用另约及删除对象。",
+  "form": "focus",
+  "group": "ByteDance",
+  "findings": {
+    "handover": {
+      "section": "一、移出组织与离职分属两项事实",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.FeishuExit.removalProfile",
+        "Lean4Terms.Analysis.ByteDance.FeishuExit.accessAloneCannotRoute",
+        "Lean4Terms.Analysis.ByteDance.FeishuExit.ordinaryDeparture",
+        "Lean4Terms.Analysis.ByteDance.FeishuServices.lossOfRole",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.removalWithoutDisabling",
+        "Lean4Terms.Analysis.ByteDance.FeishuPrivacy.dismissal"
+      ]
+    },
+    "copies": {
+      "section": "二、同一手机号不能确定受影响的资料",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.FeishuExit.sharedPhoneDoesNotMergeRoles",
+        "Lean4Terms.Analysis.ByteDance.FeishuExit.cancelledPersonalAccount",
+        "Lean4Terms.Analysis.ByteDance.FeishuServices.sharingAndCopies",
+        "Lean4Terms.Analysis.ByteDance.FeishuAccount.statutoryRetention",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.distinctRecords"
+      ]
+    },
+    "review": {
+      "section": "三、交接复核应保留未决事项",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.FeishuExit.priorityRequiresEvidence",
+        "Lean4Terms.Analysis.ByteDance.FeishuExit.preservesUnresolvedSignals",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.exportRequests",
+        "Lean4Terms.Analysis.ByteDance.FeishuPrivacy.requestAndRefusal"
+      ]
+    }
+  }
+}

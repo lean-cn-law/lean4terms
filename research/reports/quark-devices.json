@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/quark-devices.md",
+  "label": "夸克 · 换机与许可",
+  "service": "Alibaba · Quark on desktop and mobile",
+  "claim": "第六次换机删除在两种计数下结果不同。软件许可、网盘设备上限及加密空间登录各有条件。",
+  "title": "Quark Device Removal and Software Access",
+  "summary": "Isolates the disputed lookback for a sixth removal and tests the limits of account access, software rights and biometric sign-in.",
+  "keywords": "夸克 网盘 换机 登录 设备 删除 许可 生物识别",
+  "review": "核对端别、计数、换绑和便捷登录记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "scope": {
+      "section": "一、先核对软件许可和服务入口",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkDevices.permissionAndAccess",
+        "Lean4Terms.Analysis.Alibaba.QuarkTransfer.continuity",
+        "Lean4Terms.Analysis.Alibaba.QuarkTerms.limits"
+      ]
+    },
+    "caps": {
+      "section": "二、两套四台上限",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkDevices.platforms",
+        "Lean4Terms.Analysis.Alibaba.QuarkPC.account",
+        "Lean4Terms.Analysis.Alibaba.QuarkDrivePC.computers"
+      ]
+    },
+    "window": {
+      "section": "三、分歧恰在第五次之后的七日内",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkDevices.boundary",
+        "Lean4Terms.Analysis.Alibaba.QuarkDevices.platforms",
+        "Lean4Terms.Analysis.Alibaba.QuarkTerms.turnover"
+      ]
+    },
+    "login": {
+      "section": "四、换绑手机和加密空间",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkDevices.fallback",
+        "Lean4Terms.Analysis.Alibaba.QuarkBiometric.device",
+        "Lean4Terms.Analysis.Alibaba.QuarkBiometric.replacement",
+        "Lean4Terms.Analysis.Alibaba.QuarkDrive.number"
+      ]
+    }
+  }
+}

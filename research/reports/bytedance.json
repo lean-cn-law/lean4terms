@@ -1,12 +1,12 @@
 {
   "file": "research/inventory/combined-remedies.md",
-  "label": "字节跳动 · 九款产品",
-  "service": "ByteDance · Nine products",
-  "claim": "九款产品的十份主协议显示，作品同步、联合付费和行为处分各有适用条件。初始授权与协议选择不足以证明每项后续处理的依据。",
-  "title": "ByteDance Product Agreements: Authority, Responsibility and Redress across Nine Services",
-  "summary": "The study compares ten main agreements across nine services. A grant covering all works may permit selective distribution. Under a causal reading of TRAE’s terms, payment records alone cannot identify the relevant service provider for a dispute. The analysis also separates permission for a specific act from account status and distinguishes participation from the power to impose sanctions. These are conditional findings about the texts, not observations of platform conduct.",
-  "keywords": "抖音 豆包 剪映 火山引擎 西瓜视频 今日头条 扣子 TRAE 红果短剧 许可 参与 争议 账号 退款 自动执行 收回 软件许可",
-  "review": "核对目的端逐篇处理记录、实际服务交付及争议起因，区分适用协议与个别操作结果。",
+  "label": "字节跳动 · 十款产品",
+  "service": "ByteDance · Ten products",
+  "claim": "十款产品的十一份主协议和配套文件显示，初始授权、付费和统一登录各自能证明的范围有限。作品去向、服务责任与跨端数据处理仍须逐项核实。",
+  "title": "ByteDance Product Agreements: Authority, Responsibility and Redress across Ten Services",
+  "summary": "The study compares eleven mainland Chinese agreements across ten services and linked account and privacy terms. Shared web sign-in can coexist with separate handling of product data. A necessary linked feature can displace that default without proving an actual transfer. A grant covering all works may permit selective distribution. Under a causal reading of TRAE’s terms, payment records alone cannot identify the relevant service provider for a dispute. The analysis also separates permission for a specific act from account status and distinguishes participation from the power to impose sanctions. These are conditional findings about the texts, not observations of platform conduct.",
+  "keywords": "抖音 豆包 剪映 火山引擎 西瓜视频 今日头条 扣子 TRAE 红果短剧 许可 参与 争议 账号 退款 自动执行 收回 软件许可 飞书 组织 同步 豆包飞书账号",
+  "review": "核对目的端逐篇处理记录、实际服务交付及争议起因，区分个人与组织身份、登录同步和数据处理。",
   "form": "overview",
   "group": "ByteDance",
   "findings": {
@@ -83,6 +83,26 @@
         "Lean4Terms.Analysis.ByteDance.TraeLiteAgreement.missedOperation",
         "Lean4Terms.Analysis.ByteDance.TraeLiteAgreement.silentTrace",
         "Lean4Terms.Analysis.ByteDance.TraeLiteAgreement.eventAloneInsufficient"
+      ]
+    },
+    "sign-in": {
+      "section": "五、统一登录、跨端数据与独立授权",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.FeishuServices.personalScope",
+        "Lean4Terms.Analysis.ByteDance.FeishuServices.evidenceAtFreeze",
+        "Lean4Terms.Analysis.ByteDance.FeishuAccount.twoIdentities",
+        "Lean4Terms.Analysis.ByteDance.FeishuAccount.webAndData",
+        "Lean4Terms.Analysis.ByteDance.FeishuAccount.companyData",
+        "Lean4Terms.Analysis.ByteDance.FeishuAccount.differentExitPaths",
+        "Lean4Terms.Analysis.ByteDance.FeishuAccount.emergencyReview",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.identifiers",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.featureConditions",
+        "Lean4Terms.Analysis.ByteDance.FeishuPrivacy.dataProcessing"
+      ],
+      "seeAlso": [
+        "feishu-exit/handover",
+        "feishu-data/documents",
+        "lark-roles/customer"
       ]
     }
   }

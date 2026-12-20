@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwenwork-notesfeedback-cn-1418bae09edbc812",
+  "agreement_id": "alibaba-qwenwork-notesfeedback-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20250513152131474/20250513152131474.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20250513152131474/20250513152131474.html",
+  "observed_at": "2026-12-20T07:59:45.200516+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-08-14",
+  "last_updated_on": null,
+  "date_evidence": "千问办公隐私政策两种链接文字指向同一听记反馈规则。正文单列生效日。其余日期未单列。",
+  "raw_sha256": "1418bae09edbc812618fa0180241efe973922e27454648223e6a2bde8c4706d3",
+  "normalized_sha256": "012b16572cbadd6592d5ce265789eb3646f0b4a0da3ba6b3ad04084567d7c226",
+  "raw_bytes": 19548,
+  "normalized_bytes": 3177,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

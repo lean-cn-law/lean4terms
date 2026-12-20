@@ -1,0 +1,39 @@
+{
+  "file": "research/inventory/cloud-costs.md",
+  "label": "阿里云国际站 · 计算账单",
+  "service": "Alibaba · Billing for cloud workloads",
+  "claim": "任务失败可能仍有已发生费用。必需订阅、可选存储、模板创建和暂停后仍能使用的服务各有取证条件。",
+  "title": "What Remains on the Bill When a Cloud Job Fails?",
+  "summary": "A synthetic ledger separates required compute and optional storage. Job suspension, account access and billing evidence are tested independently.",
+  "keywords": "阿里云 国际站 计费 E-MapReduce ROS 自动伸缩 MaxCompute",
+  "review": "核对独立订单、模板版本、实例创建释放、计费量、单价和暂停后访问权，排除跨资源重复计入。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "bundle": {
+      "section": "一、订阅计算服务时，哪一项可以不选",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCosts.bundle",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.tasks"
+      ]
+    },
+    "pause": {
+      "section": "二、停止一项作业不等于暂停全部服务",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCosts.paused"
+      ]
+    },
+    "templates": {
+      "section": "三、编排未完成，模板里列的资源要怎样查",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCosts.resources"
+      ]
+    },
+    "meter": {
+      "section": "四、另付 MaxCompute 的账单需要什么凭据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCosts.compute"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-amap-footprint-cn-47013091e28a4b16",
+  "agreement_id": "alibaba-amap-footprint-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_other/20250313224717409/20250313224717409.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_other/20250313224717409/20250313224717409.html",
+  "observed_at": "2026-12-20T00:15:25.001864+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-09-08",
+  "last_updated_on": "2023-09-01",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "47013091e28a4b16fbcc7ebb6e1085763cfa6ae522d9b9edeb15239313c14a52",
+  "normalized_sha256": "8c9ddd6589decd82da34704d4f48cbdc1e7437c27cd1696dc223597e417ca3c0",
+  "raw_bytes": 24076,
+  "normalized_bytes": 6960,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

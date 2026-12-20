@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "1-3-iv-d2cbbfe9b9",
+    "id": "AIU01",
+    "article": "1.3(iv)",
+    "modality": "范围",
+    "actor": "用户",
+    "when": "声明交易目的",
+    "effect": "并非为个人、工业或专业用途采购的最终用户，平台不作独立核验",
+    "start": 10656,
+    "end": 10848,
+    "span_sha256": "d2cbbfe9b9d3bcfd4f68a516a24f4a8560ea660b02b3b2f978d4592dac445ae2"
+  }
+]

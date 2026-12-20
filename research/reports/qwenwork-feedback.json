@@ -1,0 +1,43 @@
+{
+  "file": "research/inventory/qwenwork-feedback.md",
+  "label": "听记 · 反馈与训练",
+  "service": "Alibaba · Meeting feedback and model training",
+  "claim": "单纯评分和提交样本适用不同规则。若可识别样本属于用户内容，政策例外单独成立仍不足以排除改进禁令。",
+  "title": "Meeting Feedback and Training Across DingTalk and Qwen Work",
+  "summary": "Two readings of a policy exception leave the main agreement’s restriction in place for matching content and purposes. Feedback, inference and training are evaluated separately.",
+  "keywords": "钉钉 千问办公 AI 听记 反馈 训练 炼丹炉 匿名",
+  "review": "核对反馈页所选字段、链接落点、实际处理目的及两份文件的优先依据。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "rating": {
+      "section": "一、单纯评分留下什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NotesOptimization.rating",
+        "Lean4Terms.Analysis.Alibaba.NotesFeedback.rating"
+      ]
+    },
+    "election": {
+      "section": "二、主动选择后出现的文本分歧",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NotesOptimization.elective"
+      ]
+    },
+    "overlap": {
+      "section": "三、只放宽隐私政策仍不足以排除主协议限制",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NotesOptimization.combined",
+        "Lean4Terms.Analysis.Alibaba.QwenWork.training",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPrivacy.separate"
+      ]
+    },
+    "training": {
+      "section": "四、训练数据由谁交给谁",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NotesOptimization.input",
+        "Lean4Terms.Analysis.Alibaba.DingAIPrivacy.inputs",
+        "Lean4Terms.Analysis.Alibaba.DingModels.storage"
+      ]
+    }
+  }
+}

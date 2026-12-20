@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "3-580f58ae3d",
+    "id": "ADUCK01",
+    "article": "§3",
+    "modality": "可能",
+    "actor": "用户",
+    "when": "禁用严格必要标识",
+    "effect": "网站部分功能可能不能正常运行",
+    "start": 2017,
+    "end": 2143,
+    "span_sha256": "580f58ae3d773eb6744c0e238b48b6842e00b429ef27122d4398f2c89f0c14bd"
+  }
+]

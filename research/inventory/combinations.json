@@ -1097,5 +1097,5192 @@
       "BJ.paragraph_2213",
       "BDP.paragraph_17765"
     ]
+  },
+  "Lean4Terms.Analysis.ByteDance.FeishuExit": {
+    "removalProfile": [
+      "DB.paragraph_4045",
+      "DB.paragraph_7158",
+      "DB.paragraph_8760",
+      "FS.paragraph_1414",
+      "FS.paragraph_4769"
+    ],
+    "accessAloneCannotRoute": [
+      "DB.paragraph_4045",
+      "DB.paragraph_7158",
+      "DB.paragraph_8760",
+      "FS.paragraph_1414",
+      "FS.paragraph_4769"
+    ],
+    "preservesUnresolvedSignals": [
+      "DB.paragraph_4045",
+      "DB.paragraph_8760",
+      "FS.paragraph_1414",
+      "FS.paragraph_4769"
+    ],
+    "sharedPhoneDoesNotMergeRoles": [
+      "DB.paragraph_679",
+      "DB.paragraph_4045",
+      "DB.paragraph_8760",
+      "FS.paragraph_1414",
+      "FS.paragraph_4769"
+    ],
+    "ordinaryDeparture": [
+      "DB.paragraph_4045",
+      "DB.paragraph_8760",
+      "FS.paragraph_1414",
+      "FS.paragraph_4769"
+    ],
+    "cancelledPersonalAccount": [
+      "DB.paragraph_8578",
+      "FS.paragraph_4769",
+      "FS.paragraph_11680"
+    ],
+    "priorityRequiresEvidence": [
+      "DB.paragraph_4045",
+      "FS.paragraph_1414",
+      "FS.paragraph_1651"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ChannelAndPurpose": {
+    "exceptionIsLocal": [
+      "ATL.paragraph_666",
+      "AXL.paragraph_1435",
+      "ABL.paragraph_706"
+    ],
+    "sellerProfile": [
+      "AXY.paragraph_3957",
+      "AXL.paragraph_3003",
+      "AXL.paragraph_1435"
+    ],
+    "feeAndFeatureDoNotDetermineBan": [
+      "AXY.paragraph_3957",
+      "AXL.paragraph_3003",
+      "AXL.paragraph_1435"
+    ],
+    "ordinaryResale": [
+      "T.paragraph_5276",
+      "ATL.paragraph_666",
+      "AXY.paragraph_3957",
+      "AXL.paragraph_1435"
+    ],
+    "separateConsents": [
+      "AXY.paragraph_3957",
+      "AXY.paragraph_7132",
+      "AXL.paragraph_1435"
+    ],
+    "clientFilter": [
+      "ABA.paragraph_4866",
+      "ABL.paragraph_706"
+    ],
+    "channelMatters": [
+      "ABA.paragraph_4866",
+      "ABL.paragraph_706",
+      "ABA.paragraph_3834"
+    ],
+    "differentInstructions": [
+      "AXY.paragraph_1260",
+      "AXY.paragraph_13758",
+      "AXL.paragraph_5504"
+    ],
+    "licenseReadings": [
+      "ATL.paragraph_666",
+      "AXL.paragraph_1435",
+      "AXY.paragraph_3957"
+    ],
+    "scopeControls": [
+      "ATL.paragraph_666",
+      "AXL.paragraph_1435"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.EvidenceAndExit": {
+    "sameConsequence": [
+      "T.paragraph_8993",
+      "ASG.paragraph_6547",
+      "AXY.paragraph_10404",
+      "ABA.paragraph_9141"
+    ],
+    "differentForces": [
+      "T.paragraph_8993",
+      "ASG.paragraph_6547"
+    ],
+    "incompleteRecords": [
+      "T.paragraph_8993",
+      "ASG.paragraph_6547"
+    ],
+    "exactReferral": [
+      "T.paragraph_8993",
+      "ASG.paragraph_6547"
+    ],
+    "costAndControls": [
+      "T.paragraph_8993",
+      "ASG.paragraph_6547"
+    ],
+    "rejectionIsNotUnbinding": [
+      "T.paragraph_11609",
+      "ASG.paragraph_7231",
+      "ASB.paragraph_2631",
+      "ASB.paragraph_2558"
+    ],
+    "cancellationAndRetention": [
+      "ASG.paragraph_7189",
+      "ASB.paragraph_2200",
+      "ASB.paragraph_2558",
+      "ASG.paragraph_7665"
+    ],
+    "refundGrounds": [
+      "T.paragraph_4290",
+      "ASG.paragraph_4077",
+      "ASG.paragraph_2900"
+    ],
+    "alternativeConsequence": [
+      "T.paragraph_8993",
+      "ASG.paragraph_6547",
+      "AXY.paragraph_10404",
+      "ABA.paragraph_9141"
+    ],
+    "exactDisagreement": [
+      "T.paragraph_8993",
+      "ASG.paragraph_6547"
+    ],
+    "contestedReply": [
+      "T.paragraph_8993",
+      "ASG.paragraph_6547"
+    ]
+  },
+  "Lean4Terms.Analysis.ByteDance.LarkRoles": {
+    "matchingRoles": [
+      "FLU.paragraph_6635",
+      "FLC.paragraph_3527"
+    ],
+    "possibleOverlap": [
+      "FLU.paragraph_6635",
+      "FLC.paragraph_3527",
+      "FLC.paragraph_2649"
+    ],
+    "narrowingCost": [
+      "FLU.paragraph_6635",
+      "FLC.paragraph_2649"
+    ],
+    "noticeRecipient": [
+      "FLU.paragraph_27877",
+      "FLC.paragraph_42202"
+    ],
+    "noticeLayers": [
+      "FLU.paragraph_27877",
+      "FLC.paragraph_42202",
+      "FLC.paragraph_41388",
+      "FLU.paragraph_27996"
+    ],
+    "sameProcess": [
+      "FLU.paragraph_28888",
+      "FLC.paragraph_42734",
+      "FLU.paragraph_30525",
+      "FLC.paragraph_44371"
+    ],
+    "earlierTrigger": [
+      "FLU.paragraph_28888",
+      "FLC.paragraph_42734",
+      "FLC.paragraph_34731"
+    ],
+    "distinctCeilings": [
+      "FLU.paragraph_25751",
+      "FLC.paragraph_34731"
+    ]
+  },
+  "Lean4Terms.Analysis.ByteDance.FeishuFlows": {
+    "featureConditions": [
+      "DB.paragraph_5450",
+      "DB.paragraph_3784",
+      "FP.paragraph_16071"
+    ],
+    "noAccountShortcut": [
+      "DB.paragraph_5450",
+      "DB.paragraph_3784",
+      "FP.paragraph_16071"
+    ],
+    "personalOffice": [
+      "DB.paragraph_3488",
+      "DB.paragraph_3670",
+      "FP.paragraph_15604"
+    ],
+    "identifiers": [
+      "DB.paragraph_679",
+      "FP.paragraph_1255",
+      "FP.paragraph_16848"
+    ],
+    "removalWithoutDisabling": [
+      "DB.paragraph_4045",
+      "FP.paragraph_16960",
+      "FS.paragraph_1414"
+    ],
+    "exportRequests": [
+      "FS.paragraph_1414",
+      "FP.paragraph_24103",
+      "FP.paragraph_23987",
+      "FP.paragraph_24501"
+    ],
+    "distinctRecords": [
+      "FS.paragraph_4769",
+      "FP.paragraph_20865",
+      "DB.paragraph_8578"
+    ],
+    "feedbackAlignment": [
+      "FS.paragraph_6427",
+      "FP.paragraph_8082"
+    ],
+    "personalFeedback": [
+      "FS.paragraph_6427",
+      "FP.paragraph_8082",
+      "FP.paragraph_17260"
+    ],
+    "separateRoutes": [
+      "FS.paragraph_13846",
+      "FP.paragraph_8082"
+    ],
+    "combinedGate": [
+      "FS.paragraph_13846",
+      "FP.paragraph_8082"
+    ],
+    "sameRestriction": [
+      "FS.paragraph_12730",
+      "DB.paragraph_4343"
+    ],
+    "exactScreen": [
+      "FS.paragraph_12730",
+      "FP.paragraph_16071"
+    ],
+    "contestedTransfer": [
+      "FS.paragraph_12730",
+      "FP.paragraph_16071",
+      "DB.paragraph_5450"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.TaobaoLegs": {
+    "selectors": [
+      "T.paragraph_12460",
+      "ATO.paragraph_2104",
+      "ATC.paragraph_760"
+    ],
+    "boundLater": [
+      "T.paragraph_12460",
+      "ATO.paragraph_2104",
+      "ATC.paragraph_760"
+    ],
+    "realNameControl": [
+      "T.paragraph_2671",
+      "ATO.paragraph_9767",
+      "ATC.paragraph_2639"
+    ],
+    "whenItMatters": [
+      "ATC.paragraph_7516",
+      "ATO.paragraph_28178",
+      "T.paragraph_8993"
+    ],
+    "permissiveReading": [
+      "ATC.paragraph_7516",
+      "ATO.paragraph_28178"
+    ],
+    "noSilentCorrection": [
+      "ATC.paragraph_11074",
+      "ATO.paragraph_41883",
+      "ATC.paragraph_7516",
+      "ATO.paragraph_28178"
+    ],
+    "sameAnswerOnly": [
+      "ATC.paragraph_7516",
+      "ATO.paragraph_28178"
+    ],
+    "holdMixed": [
+      "ATC.paragraph_7516",
+      "ATO.paragraph_28178"
+    ],
+    "sameSurvivingDuty": [
+      "T.paragraph_12110",
+      "ATC.paragraph_10708",
+      "ATO.paragraph_40419"
+    ],
+    "survivalWithoutRenewal": [
+      "ATO.paragraph_40419",
+      "ATB.paragraph_11917",
+      "ATB.paragraph_9618"
+    ],
+    "limitedPriority": [
+      "ATO.paragraph_41381",
+      "ATB.paragraph_1438",
+      "ATB.paragraph_12463"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.DingDrive": {
+    "beforeBinding": [
+      "ADP.paragraph_1230",
+      "ADP.paragraph_1404",
+      "AYP.paragraph_1526",
+      "AYP.paragraph_163"
+    ],
+    "alreadyRegistered": [
+      "ADP.paragraph_1230",
+      "ADP.paragraph_1404",
+      "ADP.paragraph_1480",
+      "AYP.paragraph_903",
+      "ADD.paragraph_3514"
+    ],
+    "routeOnly": [
+      "ADP.paragraph_1715",
+      "ADP.paragraph_1480",
+      "AYP.paragraph_2606"
+    ],
+    "frozenAfterExit": [
+      "ADP.paragraph_1715",
+      "AYP.paragraph_2606",
+      "AYP.paragraph_8739",
+      "ADD.paragraph_15072"
+    ],
+    "accountAndStorage": [
+      "ADD.paragraph_7615",
+      "ADD.paragraph_10168",
+      "ADP.paragraph_1715",
+      "AYP.paragraph_2606"
+    ],
+    "otherGrounds": [
+      "ADP.paragraph_1715",
+      "AYP.paragraph_2317",
+      "AYP.paragraph_2520",
+      "AYP.paragraph_5575",
+      "AYP.paragraph_2606"
+    ],
+    "guardOnly": [
+      "AYP.paragraph_2606",
+      "ADP.paragraph_1715"
+    ],
+    "priceOfGuard": [
+      "AYP.paragraph_2606",
+      "ADP.paragraph_1715"
+    ],
+    "accessFailure": [
+      "ADP.paragraph_1715",
+      "AYP.paragraph_2606"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.DingControls": {
+    "twelfthMonth": [
+      "ADD.paragraph_7615",
+      "ADU.paragraph_22855"
+    ],
+    "notYetDeleted": [
+      "ADD.paragraph_7615",
+      "ADD.paragraph_10168",
+      "ADU.paragraph_22855",
+      "ADU.paragraph_23217"
+    ],
+    "acrossBoundary": [
+      "ADD.paragraph_4931",
+      "ADD.paragraph_5985",
+      "ADU.paragraph_44082",
+      "ADU.paragraph_1569"
+    ],
+    "referenceIsMaterial": [
+      "ADD.paragraph_7514",
+      "ADU.paragraph_20325",
+      "ADU.paragraph_19033"
+    ],
+    "priceAndExit": [
+      "ADD.paragraph_12502",
+      "ADD.paragraph_12620",
+      "ADU.paragraph_37352",
+      "ADU.paragraph_38182",
+      "ADU.paragraph_38429"
+    ],
+    "unopenable": [
+      "ADD.paragraph_15072",
+      "ADU.paragraph_63634",
+      "ADU.paragraph_63869"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.HealthExit": {
+    "separateWallets": [
+      "AAH.paragraph_1593",
+      "AAH.paragraph_1438",
+      "AHR.paragraph_2690",
+      "AHR.paragraph_2912",
+      "AHR.paragraph_2286",
+      "AHR.paragraph_1245"
+    ],
+    "providerExit": [
+      "AAH.paragraph_2508",
+      "AAH.paragraph_6859",
+      "AHC.paragraph_1654",
+      "AHC.paragraph_3567",
+      "AHC.paragraph_3728"
+    ],
+    "bonusTimeline": [
+      "AAH.paragraph_1742",
+      "AHR.paragraph_3529",
+      "AHC.paragraph_1654",
+      "AAH.paragraph_1992",
+      "AHR.paragraph_3573",
+      "AHC.paragraph_1477"
+    ],
+    "orderReversal": [
+      "AHR.paragraph_2455",
+      "AHR.paragraph_3115",
+      "AHC.paragraph_1072",
+      "AHC.paragraph_1580",
+      "AHC.paragraph_2134",
+      "AHC.paragraph_3567"
+    ],
+    "twoEndDates": [
+      "AAH.paragraph_6167",
+      "AHR.paragraph_6047",
+      "AHR.paragraph_8001",
+      "AHR.paragraph_6253"
+    ],
+    "priorityNeedsEvidence": [
+      "AAH.paragraph_6167",
+      "AAH.paragraph_3518",
+      "AHR.paragraph_1763",
+      "AHR.paragraph_6047"
+    ],
+    "ordinaryExpiry": [
+      "AHR.paragraph_8001",
+      "AAH.paragraph_6167",
+      "AHR.paragraph_6047"
+    ],
+    "repairCost": [
+      "AHR.paragraph_8001",
+      "AAH.paragraph_6167",
+      "AHR.paragraph_6047"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.HemaExit": {
+    "sameOrder": [
+      "AHJ.paragraph_2499",
+      "AHD.paragraph_2108"
+    ],
+    "differentRecipients": [
+      "AHJ.paragraph_753",
+      "AHJ.paragraph_2499",
+      "AHD.paragraph_566",
+      "AHD.paragraph_2108"
+    ],
+    "scopeIsNotInterchangeable": [
+      "AHJ.paragraph_1740",
+      "AHS.paragraph_91",
+      "AHS.paragraph_320",
+      "AHD.paragraph_1368"
+    ],
+    "usedButReplaceable": [
+      "AHE.paragraph_2429",
+      "AHE.paragraph_3449",
+      "AHE.paragraph_3948",
+      "AHJ.paragraph_2031",
+      "AHJ.paragraph_2761",
+      "AHJ.paragraph_2874",
+      "AHD.paragraph_2370",
+      "AHD.paragraph_2483"
+    ],
+    "allegationOnly": [
+      "AHG.paragraph_1364",
+      "AHE.paragraph_3449",
+      "AHE.paragraph_2429",
+      "AHP.paragraph_11511"
+    ],
+    "noAutomaticClearance": [
+      "AHE.paragraph_3948",
+      "AHP.paragraph_11421",
+      "AHP.paragraph_11475",
+      "AHP.paragraph_11511",
+      "AHJ.paragraph_2499"
+    ],
+    "twoStages": [
+      "AHE.paragraph_3948",
+      "AHP.paragraph_11511"
+    ],
+    "safeguard": [
+      "AHE.paragraph_3948",
+      "AHJ.paragraph_2499"
+    ],
+    "protectedRefund": [
+      "AHE.paragraph_3948",
+      "AHJ.paragraph_2499",
+      "AHP.paragraph_11511",
+      "AHE.paragraph_8947"
+    ],
+    "expiredPoints": [
+      "AHE.paragraph_1892",
+      "AHG.paragraph_694",
+      "AHX.paragraph_2701",
+      "AHX.paragraph_4028",
+      "AHX.paragraph_2064"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.TmallAccounts": {
+    "siteAndForum": [
+      "ATI.paragraph_128",
+      "ATI.paragraph_766",
+      "ATR.paragraph_6397",
+      "ATR.paragraph_324",
+      "ATX.paragraph_3650",
+      "ATX.paragraph_33056",
+      "T.paragraph_12329"
+    ],
+    "oneSiteIdle": [
+      "ATX.paragraph_8710",
+      "ATX.paragraph_8761",
+      "ATX.paragraph_33875",
+      "T.paragraph_2671"
+    ],
+    "otherDirection": [
+      "ATX.paragraph_8710",
+      "T.paragraph_2671",
+      "T.paragraph_11866",
+      "ATX.paragraph_9028",
+      "T.paragraph_11886"
+    ],
+    "confirmationAndNotice": [
+      "ATX.paragraph_18544",
+      "ATX.paragraph_19521",
+      "AHE.paragraph_8820",
+      "AHE.paragraph_8682"
+    ],
+    "dataLicenses": [
+      "T.paragraph_8391",
+      "ATX.paragraph_20209",
+      "AHE.paragraph_5964"
+    ],
+    "permissionsAfterWithdrawal": [
+      "ATS.paragraph_1541",
+      "ATS.paragraph_964",
+      "ATS.paragraph_1608",
+      "AHE.paragraph_5497",
+      "AHP.paragraph_11197"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.TmallRefund": {
+    "clocksNotSettlement": [
+      "ATR.paragraph_19198",
+      "ATR.paragraph_19541",
+      "ATX.paragraph_24771",
+      "ATR.paragraph_24410"
+    ],
+    "retentionNotProof": [
+      "ATX.paragraph_16328",
+      "ATX.paragraph_30053",
+      "ATX.paragraph_30633",
+      "ATR.paragraph_19198",
+      "ATR.paragraph_19541"
+    ],
+    "heldForAccess": [
+      "ATR.paragraph_19541",
+      "ATR.paragraph_19198",
+      "ATX.paragraph_30053"
+    ],
+    "costOfReview": [
+      "ATR.paragraph_19541",
+      "ATR.paragraph_19198",
+      "ATX.paragraph_30053"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AmapRecovery": {
+    "requestConditions": [
+      "AGD.paragraph_11410",
+      "AGO.paragraph_10880"
+    ],
+    "noGuaranteedRestoration": [
+      "AGD.paragraph_11410",
+      "AGO.paragraph_10880",
+      "AGH.paragraph_2175"
+    ],
+    "recordBeforeSwitch": [
+      "AGO.paragraph_588",
+      "AGO.paragraph_470",
+      "AGD.paragraph_69",
+      "AGO.paragraph_19344"
+    ],
+    "sharedIntake": [
+      "AGD.paragraph_11410",
+      "AGO.paragraph_10880"
+    ],
+    "addedReview": [
+      "AGD.paragraph_11410",
+      "AGO.paragraph_10880"
+    ],
+    "threeLosses": [
+      "AGD.paragraph_12509",
+      "AGX.paragraph_63",
+      "AGX.paragraph_1032",
+      "AGX.paragraph_2077",
+      "AGX.paragraph_1899"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AmapBookings": {
+    "publicationOrder": [
+      "AGI.paragraph_133",
+      "AGT.paragraph_142"
+    ],
+    "publicNotice": [
+      "AGD.paragraph_915",
+      "AGI.paragraph_393",
+      "AGT.paragraph_314",
+      "AGD.paragraph_20246"
+    ],
+    "failedBooking": [
+      "AGI.paragraph_3820",
+      "AGI.paragraph_4012",
+      "AGT.paragraph_2654",
+      "AGT.paragraph_2901",
+      "AGT.paragraph_5251",
+      "AGZ.paragraph_61",
+      "AGZ.paragraph_176"
+    ],
+    "evidenceFrontier": [
+      "AGI.paragraph_4767",
+      "AGI.paragraph_5000",
+      "AGT.paragraph_3135"
+    ],
+    "defectAndDelay": [
+      "AGI.paragraph_4767",
+      "AGI.paragraph_5000",
+      "AGT.paragraph_3135",
+      "AGT.paragraph_3262",
+      "AGI.paragraph_5093"
+    ],
+    "conflictingBases": [
+      "AGI.paragraph_5350",
+      "AGT.paragraph_3419",
+      "AGI.paragraph_5301",
+      "AGT.paragraph_3370"
+    ],
+    "fullReversal": [
+      "AGI.paragraph_5350",
+      "AGT.paragraph_3419"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AmapExit": {
+    "paidRecord": [
+      "AGX.paragraph_301",
+      "AGP.paragraph_13276",
+      "AGV.paragraph_43313"
+    ],
+    "eligibleButDelayed": [
+      "AGX.paragraph_301",
+      "AGP.paragraph_13276",
+      "AGV.paragraph_43313",
+      "AGX.paragraph_1032"
+    ],
+    "noShortcut": [
+      "AGX.paragraph_301",
+      "AGP.paragraph_13276"
+    ],
+    "changedCases": [
+      "AGX.paragraph_301",
+      "AGP.paragraph_13276"
+    ],
+    "lateEarnings": [
+      "AGX.paragraph_2077",
+      "AGX.paragraph_1032",
+      "AGX.paragraph_2036",
+      "AGP.paragraph_13432",
+      "AGP.paragraph_12098"
+    ],
+    "survivingCopies": [
+      "AGX.paragraph_635",
+      "AGP.paragraph_12576",
+      "AGP.paragraph_12654",
+      "AGM.paragraph_2544",
+      "AGM.paragraph_6742"
+    ],
+    "organizationExit": [
+      "AGM.paragraph_2492",
+      "AGM.paragraph_2328",
+      "AGM.paragraph_6181",
+      "AGM.paragraph_8532",
+      "AGX.paragraph_63"
+    ],
+    "venueReadings": [
+      "AGV.paragraph_52075",
+      "AGV.paragraph_52337",
+      "AGO.paragraph_1426",
+      "AGP.paragraph_15688",
+      "AGV.paragraph_51863"
+    ],
+    "responseGap": [
+      "AGP.paragraph_13637",
+      "AGV.paragraph_44261"
+    ],
+    "verifiedOnDayFive": [
+      "AGP.paragraph_13637",
+      "AGV.paragraph_44261",
+      "AGP.paragraph_16955",
+      "AGV.paragraph_56263"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AmapSharing": {
+    "twoSwitches": [
+      "AGF.paragraph_333",
+      "AGF.paragraph_434",
+      "AGQZ.paragraph_1736",
+      "AGQZ.paragraph_1008"
+    ],
+    "independentWork": [
+      "AGF.paragraph_333",
+      "AGF.paragraph_434",
+      "AGF.paragraph_1170",
+      "AGQZ.paragraph_1736",
+      "AGM.paragraph_3701",
+      "AGM.paragraph_5037",
+      "AGP.paragraph_5962"
+    ],
+    "differentAudiences": [
+      "AGQZ.paragraph_1008",
+      "AGQZ.paragraph_792",
+      "AGQZ.paragraph_1519",
+      "AGF.paragraph_135",
+      "AGPZ.paragraph_911",
+      "AGPZ.paragraph_1922"
+    ],
+    "noUpload": [
+      "AGPZ.paragraph_1321",
+      "AGP.paragraph_2697",
+      "AGD.paragraph_14596",
+      "AGD.paragraph_15379"
+    ],
+    "sharedMarker": [
+      "AGD.paragraph_14596",
+      "AGD.paragraph_15379",
+      "AGD.paragraph_15635",
+      "AGQZ.paragraph_2259"
+    ],
+    "separateObjects": [
+      "AGD.paragraph_15379",
+      "AGD.paragraph_19971",
+      "AGP.paragraph_14246",
+      "AGP.paragraph_3148",
+      "AGP.paragraph_3613"
+    ],
+    "optIn": [
+      "AGQZ.paragraph_2259",
+      "AGD.paragraph_15635"
+    ],
+    "optInCost": [
+      "AGQZ.paragraph_2259",
+      "AGD.paragraph_15635"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AmapLicense": {
+    "differentGrants": [
+      "AGD.paragraph_3034",
+      "AGC.paragraph_4802",
+      "AGC.paragraph_5981",
+      "AGB.paragraph_5680",
+      "AGB.paragraph_9114",
+      "AGB.paragraph_9693",
+      "AGB.paragraph_10157"
+    ],
+    "consentOnly": [
+      "AGC.paragraph_17219",
+      "AGC.paragraph_17361",
+      "AGB.paragraph_13031",
+      "AGB.paragraph_13805",
+      "AGB.paragraph_14471"
+    ],
+    "separateDeletion": [
+      "AGC.paragraph_24950",
+      "AGC.paragraph_21051",
+      "AGB.paragraph_25137",
+      "AGB.paragraph_25666",
+      "AGB.paragraph_26442",
+      "AGB.paragraph_18866",
+      "AGB.paragraph_35168"
+    ],
+    "exceptionAndDiscretion": [
+      "AGC.paragraph_21051",
+      "AGC.paragraph_25785",
+      "AGB.paragraph_26577",
+      "AGB.paragraph_32308"
+    ],
+    "twoLedgers": [
+      "AGC.paragraph_22815",
+      "AGB.paragraph_32133",
+      "AGB.paragraph_31902"
+    ],
+    "boundary": [
+      "AGC.paragraph_22815",
+      "AGB.paragraph_32133",
+      "AGB.paragraph_31902"
+    ],
+    "noticeAndForum": [
+      "AGC.paragraph_24252",
+      "AGC.paragraph_25367",
+      "AGB.paragraph_32466",
+      "AGB.paragraph_32762",
+      "AGB.paragraph_34586"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CainiaoLogin": {
+    "differentConnectives": [
+      "ACM.paragraph_4064",
+      "ACE.paragraph_13842"
+    ],
+    "controls": [
+      "ACM.paragraph_4064",
+      "ACE.paragraph_13842"
+    ],
+    "limitedChange": [
+      "ACM.paragraph_4064",
+      "ACE.paragraph_13842"
+    ],
+    "separateSuspension": [
+      "ACM.paragraph_4064",
+      "ACE.paragraph_13842",
+      "ACE.paragraph_27218"
+    ],
+    "displacedReference": [
+      "ACM.paragraph_4064",
+      "ACM.paragraph_4194",
+      "ACM.paragraph_7939",
+      "ACE.paragraph_13842",
+      "ACE.paragraph_28877"
+    ],
+    "decline": [
+      "ACM.paragraph_7623",
+      "ACE.paragraph_26806",
+      "ACE.paragraph_26684",
+      "ACM.paragraph_9558",
+      "ACE.paragraph_39650"
+    ],
+    "pendingTransaction": [
+      "ACE.paragraph_13842",
+      "ACE.paragraph_28877",
+      "ACE.paragraph_29564",
+      "ACE.paragraph_30069",
+      "ACE.paragraph_30679",
+      "ACM.paragraph_8209",
+      "ACM.paragraph_8319"
+    ],
+    "separateGrants": [
+      "ACM.paragraph_6056",
+      "ACM.paragraph_6362",
+      "ACE.paragraph_25378",
+      "ACE.paragraph_15904"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CainiaoRecords": {
+    "linkedLogin": [
+      "ACM.paragraph_3062",
+      "ACH.paragraph_1360",
+      "ACE.paragraph_6411",
+      "ACE.paragraph_9191",
+      "ACUE.paragraph_3395"
+    ],
+    "requestRoutes": [
+      "ACM.paragraph_4194",
+      "ACM.paragraph_8319",
+      "ACH.paragraph_9715",
+      "ACH.paragraph_10291",
+      "ACH.paragraph_10846",
+      "ACH.paragraph_13097"
+    ],
+    "backups": [
+      "ACM.paragraph_8319",
+      "ACH.paragraph_10291",
+      "ACH.paragraph_9785",
+      "ACH.paragraph_9870",
+      "ACE.paragraph_30825",
+      "ACUE.paragraph_10782"
+    ],
+    "geography": [
+      "ACH.paragraph_1154",
+      "ACUE.paragraph_1747",
+      "ACUE.paragraph_2501",
+      "ACUE.paragraph_21882",
+      "ACUE.paragraph_23207",
+      "ACUE.paragraph_24865"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CainiaoValue": {
+    "paymentWindow": [
+      "ACN.paragraph_1719",
+      "ACQ.paragraph_1337"
+    ],
+    "priceControls": [
+      "ACN.paragraph_1719",
+      "ACQ.paragraph_1337"
+    ],
+    "delayControls": [
+      "ACN.paragraph_7855",
+      "ACQ.paragraph_6092"
+    ],
+    "earlier": [
+      "ACN.paragraph_7855",
+      "ACQ.paragraph_6092"
+    ],
+    "freightGap": [
+      "ACN.paragraph_8004",
+      "ACQ.paragraph_6242"
+    ],
+    "ceilings": [
+      "ACN.paragraph_8004",
+      "ACQ.paragraph_6242",
+      "ACN.paragraph_8204",
+      "ACQ.paragraph_6439"
+    ],
+    "valueOrDamage": [
+      "ACN.paragraph_8004",
+      "ACQ.paragraph_6242",
+      "ACN.paragraph_7632",
+      "ACQ.paragraph_5872"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CainiaoHandover": {
+    "differentResponsibilities": [
+      "ACN.paragraph_2841",
+      "ACS.paragraph_900",
+      "ACS.paragraph_1060",
+      "ACS.paragraph_1486",
+      "ACQ.paragraph_2110"
+    ],
+    "missingProof": [
+      "ACS.paragraph_2014",
+      "ACQ.paragraph_5725",
+      "ACN.paragraph_7483",
+      "ACN.paragraph_4727"
+    ],
+    "identityRecord": [
+      "ACN.paragraph_4205",
+      "ACQ.paragraph_2895",
+      "ACS.paragraph_2370",
+      "ACS.paragraph_2558"
+    ],
+    "bills": [
+      "ACN.paragraph_5775",
+      "ACN.paragraph_6820",
+      "ACN.paragraph_7038",
+      "ACN.paragraph_7254",
+      "ACQ.paragraph_4706",
+      "ACQ.paragraph_1583"
+    ],
+    "paymentAddress": [
+      "ACN.paragraph_8428",
+      "ACQ.paragraph_6659",
+      "ACN.paragraph_8550",
+      "ACQ.paragraph_6777",
+      "ACN.paragraph_8764",
+      "ACQ.paragraph_6994"
+    ],
+    "oneRecipient": [
+      "ACN.paragraph_8550",
+      "ACQ.paragraph_6777"
+    ],
+    "costOfReview": [
+      "ACN.paragraph_8550",
+      "ACQ.paragraph_6777"
+    ],
+    "defaultRoute": [
+      "ACN.paragraph_8550",
+      "ACQ.paragraph_6777",
+      "ACN.paragraph_8428",
+      "ACQ.paragraph_6659"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.DebitScope": {
+    "ambiguity": [
+      "T.paragraph_9668",
+      "AXY.paragraph_10966"
+    ],
+    "affiliate": [
+      "T.paragraph_9668",
+      "AXY.paragraph_10966"
+    ],
+    "purposes": [
+      "ABA.paragraph_10098",
+      "ACM.paragraph_8620"
+    ],
+    "differentPurposes": [
+      "ABA.paragraph_10098",
+      "ACM.paragraph_8620",
+      "T.paragraph_9668",
+      "AXY.paragraph_10966"
+    ],
+    "stopAndNotify": [
+      "T.paragraph_9315",
+      "AXY.paragraph_10740",
+      "ABA.paragraph_9541",
+      "AXY.paragraph_13758"
+    ],
+    "shortfall": [
+      "T.paragraph_9668",
+      "AXY.paragraph_10966",
+      "ABA.paragraph_10098",
+      "ACM.paragraph_8620"
+    ],
+    "thirdParty": [
+      "T.paragraph_9593",
+      "ABA.paragraph_10013",
+      "ASG.paragraph_6996",
+      "ACM.paragraph_8620"
+    ],
+    "elsewhere": [
+      "T.paragraph_9816",
+      "AXY.paragraph_11274",
+      "ABA.paragraph_10287",
+      "ACM.paragraph_8620"
+    ],
+    "feeRoutes": [
+      "ACN.paragraph_7305",
+      "ACQ.paragraph_5546",
+      "ACN.paragraph_5775",
+      "ACQ.paragraph_4706",
+      "ACM.paragraph_8620"
+    ],
+    "limitRecovery": [
+      "ACN.paragraph_7305",
+      "ACQ.paragraph_5546",
+      "ACN.paragraph_5775",
+      "ACQ.paragraph_4706"
+    ],
+    "reconciliation": [
+      "ACN.paragraph_7305",
+      "ACQ.paragraph_5546",
+      "ACN.paragraph_5775",
+      "ACQ.paragraph_4706"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.XiangtaoExit": {
+    "singleCredit": [
+      "ATP.paragraph_2256",
+      "ATJZ.paragraph_1474"
+    ],
+    "authorization": [
+      "ATJZ.paragraph_664",
+      "ATJZ.paragraph_710",
+      "ATJZ.paragraph_776",
+      "ATP.paragraph_2256",
+      "ATJZ.paragraph_1474"
+    ],
+    "incorporation": [
+      "ATP.paragraph_26",
+      "ATJZ.paragraph_3636",
+      "ATS.paragraph_321",
+      "ATS.paragraph_724"
+    ],
+    "exactAmount": [
+      "ATP.paragraph_818",
+      "ATJZ.paragraph_923"
+    ],
+    "extension": [
+      "ATP.paragraph_2042",
+      "ATP.paragraph_2130",
+      "ATJZ.paragraph_1241",
+      "ATJZ.paragraph_1303",
+      "ATJZ.paragraph_1369"
+    ],
+    "missingInvoice": [
+      "ATP.paragraph_1354",
+      "ATP.paragraph_2521",
+      "ATJZ.paragraph_1975"
+    ],
+    "differentFilters": [
+      "ATP.paragraph_2414",
+      "ATJZ.paragraph_1929",
+      "ATJZ.paragraph_1809",
+      "ATP.paragraph_2333",
+      "ATJZ.paragraph_1762"
+    ],
+    "usedUp": [
+      "ATP.paragraph_2414",
+      "ATJZ.paragraph_1929",
+      "ATJZ.paragraph_1809",
+      "ATP.paragraph_2333",
+      "ATJZ.paragraph_1762"
+    ],
+    "carriage": [
+      "ATP.paragraph_2723",
+      "ATP.paragraph_2824",
+      "ATJZ.paragraph_2255",
+      "ATP.paragraph_2954",
+      "ATJZ.paragraph_2385"
+    ],
+    "closure": [
+      "ATP.paragraph_3622",
+      "ATP.paragraph_5081",
+      "ATP.paragraph_2954",
+      "AHJ.paragraph_3271",
+      "ATJZ.paragraph_2385"
+    ],
+    "safeCredit": [
+      "ATP.paragraph_2256",
+      "ATJZ.paragraph_1474"
+    ],
+    "reviewCost": [
+      "ATP.paragraph_2256",
+      "ATJZ.paragraph_1474"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.VipClock": {
+    "initial": [
+      "AVM.paragraph_2128",
+      "AVK.paragraph_497",
+      "AVH.paragraph_9100"
+    ],
+    "endpoints": [
+      "AVM.paragraph_2128",
+      "AVK.paragraph_497",
+      "AVH.paragraph_9100"
+    ],
+    "lastDay": [
+      "AVM.paragraph_2128",
+      "AVK.paragraph_497",
+      "AVH.paragraph_9100",
+      "AVM.paragraph_1412",
+      "AVM.paragraph_2298",
+      "AVH.paragraph_9370",
+      "AVR.paragraph_1067"
+    ],
+    "concurrent": [
+      "AVK.paragraph_583",
+      "AVH.paragraph_6724",
+      "AVH.paragraph_5150",
+      "AVH.paragraph_5314",
+      "AVH.paragraph_6026"
+    ],
+    "lastOpportunity": [
+      "AVM.paragraph_2128",
+      "AVK.paragraph_497",
+      "AVH.paragraph_9100",
+      "AVK.paragraph_583",
+      "AVH.paragraph_6724",
+      "AVH.paragraph_5150",
+      "AVH.paragraph_5314",
+      "AVH.paragraph_6026"
+    ],
+    "carriedOver": [
+      "AVM.paragraph_2128",
+      "AVK.paragraph_497",
+      "AVH.paragraph_9100",
+      "AVK.paragraph_583",
+      "AVH.paragraph_6724",
+      "AVH.paragraph_5150",
+      "AVH.paragraph_5314",
+      "AVH.paragraph_6026",
+      "AVH.paragraph_6512"
+    ],
+    "review": [
+      "AVM.paragraph_2128",
+      "AVK.paragraph_497",
+      "AVH.paragraph_9100",
+      "AVK.paragraph_583",
+      "AVH.paragraph_6724",
+      "AVH.paragraph_5150",
+      "AVH.paragraph_5314",
+      "AVH.paragraph_6026"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.VipPayment": {
+    "linkedAcceptance": [
+      "AVO.paragraph_118",
+      "AVO.paragraph_134",
+      "AVO.paragraph_204",
+      "AVO.paragraph_222",
+      "AVY.paragraph_1687",
+      "AVR.paragraph_1682",
+      "AVD.paragraph_585",
+      "AVD.paragraph_300"
+    ],
+    "trialPrice": [
+      "AVR.paragraph_1485",
+      "AVR.paragraph_2206",
+      "AVR.paragraph_2320",
+      "AVH.paragraph_8819"
+    ],
+    "newPrice": [
+      "AVR.paragraph_1485",
+      "AVR.paragraph_2206",
+      "AVR.paragraph_2320",
+      "AVH.paragraph_8819",
+      "AVY.paragraph_1687"
+    ],
+    "refundRequest": [
+      "AVY.paragraph_1985",
+      "AVR.paragraph_1067",
+      "AVR.paragraph_2527",
+      "AVR.paragraph_2748",
+      "AVR.paragraph_448"
+    ],
+    "residual": [
+      "AVR.paragraph_2748",
+      "AVR.paragraph_2206",
+      "AVD.paragraph_1934",
+      "AVD.paragraph_2527",
+      "AVD.paragraph_1808"
+    ],
+    "stop": [
+      "AVR.paragraph_2748",
+      "AVD.paragraph_1934"
+    ],
+    "cost": [
+      "AVR.paragraph_2748",
+      "AVD.paragraph_1934"
+    ],
+    "balances": [
+      "AVR.paragraph_1682",
+      "AVD.paragraph_1105",
+      "AVD.paragraph_1332",
+      "AVD.paragraph_1476",
+      "AVD.paragraph_2304"
+    ],
+    "termination": [
+      "AVY.paragraph_5290",
+      "AVM.paragraph_5183",
+      "AVY.paragraph_5840",
+      "AVM.paragraph_5725",
+      "AVM.paragraph_4552",
+      "AVY.paragraph_4659"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.VipUse": {
+    "packet": [
+      "AVH.paragraph_3387",
+      "AVH.paragraph_2705",
+      "AVH.paragraph_2821",
+      "AVH.paragraph_2528",
+      "AVH.paragraph_2654",
+      "AVP.paragraph_157",
+      "AVP.paragraph_359",
+      "AVP.paragraph_530",
+      "AVP.paragraph_952"
+    ],
+    "expired": [
+      "AVK.paragraph_583",
+      "AVH.paragraph_1488",
+      "AVH.paragraph_2213",
+      "AVH.paragraph_2343"
+    ],
+    "observable": [
+      "AVK.paragraph_583",
+      "AVH.paragraph_2213",
+      "AVH.paragraph_2343"
+    ],
+    "identification": [
+      "AVM.paragraph_4201",
+      "AVM.paragraph_3947",
+      "AVH.paragraph_7419",
+      "AVH.paragraph_7763",
+      "AVH.paragraph_7902",
+      "AVK.paragraph_726",
+      "AVK.paragraph_846",
+      "AVU.paragraph_681",
+      "AVU.paragraph_403",
+      "AVU.paragraph_247"
+    ],
+    "partner": [
+      "AVY.paragraph_2518",
+      "AVY.paragraph_2637",
+      "AVM.paragraph_3114",
+      "AVM.paragraph_3002",
+      "AVH.paragraph_8082",
+      "AVK.paragraph_1070"
+    ],
+    "upgrade": [
+      "AVH.paragraph_699",
+      "AVH.paragraph_6896",
+      "AVG.paragraph_95",
+      "AVG.paragraph_626",
+      "AVG.paragraph_780",
+      "AVH.paragraph_4355",
+      "AVH.paragraph_4416"
+    ],
+    "changeWindow": [
+      "AVG.paragraph_340",
+      "AVH.paragraph_1076"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ShowDates": {
+    "inTransit": [
+      "ADE.paragraph_2774",
+      "ADEE.paragraph_10701"
+    ],
+    "oneDate": [
+      "ADE.paragraph_2774",
+      "ADEE.paragraph_10701"
+    ],
+    "lossWindow": [
+      "ADE.paragraph_2660",
+      "ADEE.paragraph_13174"
+    ],
+    "edges": [
+      "ADE.paragraph_3119",
+      "ADEE.paragraph_12567",
+      "ADEE.paragraph_12922",
+      "ADEE.paragraph_13005",
+      "ADEE.paragraph_13087",
+      "ADEE.paragraph_13188"
+    ],
+    "overrides": [
+      "ADM.paragraph_2279",
+      "ADE.paragraph_3133",
+      "ADE.paragraph_2660",
+      "ADEE.paragraph_13193",
+      "ADEE.paragraph_13174",
+      "ADE.paragraph_3119",
+      "ADEE.paragraph_12579"
+    ],
+    "preserve": [
+      "ADE.paragraph_2660",
+      "ADEE.paragraph_13174"
+    ],
+    "replay": [
+      "ADE.paragraph_2660",
+      "ADEE.paragraph_13174"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.TicketRoutes": {
+    "seller": [
+      "ADM.paragraph_7266",
+      "ADE.paragraph_549",
+      "ATPP.paragraph_3450",
+      "ATPP.paragraph_5221",
+      "ADE.paragraph_1583",
+      "ATPP.paragraph_3684"
+    ],
+    "assistance": [
+      "ADM.paragraph_7136",
+      "ATPP.paragraph_5647",
+      "ADM.paragraph_884",
+      "ATPP.paragraph_5221",
+      "ADMZ.paragraph_5611",
+      "ADME.paragraph_17751"
+    ],
+    "entry": [
+      "ADM.paragraph_582",
+      "ADME.paragraph_2633",
+      "ADE.paragraph_194",
+      "ADEE.paragraph_1268",
+      "ADM.paragraph_8787",
+      "ADMZ.paragraph_6111",
+      "ADME.paragraph_19933"
+    ],
+    "freight": [
+      "ADM.paragraph_2279",
+      "ADE.paragraph_1682",
+      "ADE.paragraph_1841",
+      "ADE.paragraph_2010",
+      "ADE.paragraph_1790",
+      "ADE.paragraph_1959",
+      "ADE.paragraph_2129"
+    ],
+    "transfer": [
+      "ADE.paragraph_3534",
+      "ADE.paragraph_3593",
+      "ADEE.paragraph_15147",
+      "ADE.paragraph_3765",
+      "ADE.paragraph_3417"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.FilmReturn": {
+    "counters": [
+      "ATPR.paragraph_452",
+      "ATPQ.paragraph_3359",
+      "ATPP.paragraph_3450",
+      "ATPP.paragraph_3684",
+      "ATPQ.paragraph_4228",
+      "ATPP.paragraph_4954",
+      "ATPS.paragraph_1094",
+      "ADJ.paragraph_1089",
+      "ADM.paragraph_1983"
+    ],
+    "quota": [
+      "ADF.paragraph_1079",
+      "ATPR.paragraph_1154",
+      "ADF.paragraph_1218",
+      "ATPR.paragraph_1356",
+      "ADF.paragraph_1303",
+      "ATPR.paragraph_1463",
+      "ADW.paragraph_1196"
+    ],
+    "channel": [
+      "ADF.paragraph_2314",
+      "ATPR.paragraph_587",
+      "ATPR.paragraph_2483",
+      "ATPR.paragraph_1154",
+      "ADF.paragraph_2645",
+      "ATPR.paragraph_2804"
+    ],
+    "zeroCredit": [
+      "ADF.paragraph_2129",
+      "ATPR.paragraph_2298"
+    ],
+    "items": [
+      "ADF.paragraph_2129",
+      "ATPR.paragraph_2298",
+      "ATPR.paragraph_2395",
+      "ADF.paragraph_2226",
+      "ADF.paragraph_1601",
+      "ATPR.paragraph_1763",
+      "ATPR.paragraph_2673",
+      "ADF.paragraph_2514"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.TicketTier": {
+    "loss": [
+      "ADM.paragraph_7266",
+      "ATPP.paragraph_3450",
+      "ADW.paragraph_1869",
+      "ADW.paragraph_1196",
+      "ADW.paragraph_3001",
+      "ADW.paragraph_2482"
+    ],
+    "thresholds": [
+      "ADM.paragraph_7266",
+      "ATPP.paragraph_3450",
+      "ADW.paragraph_1869",
+      "ADW.paragraph_1196",
+      "ADW.paragraph_3001",
+      "ADW.paragraph_2482",
+      "ADW.paragraph_3566",
+      "ADW.paragraph_3774"
+    ],
+    "clocks": [
+      "ADW.paragraph_1869",
+      "ADW.paragraph_2214",
+      "ADW.paragraph_2297",
+      "ADW.paragraph_2334",
+      "ADE.paragraph_2632",
+      "ADE.paragraph_2660",
+      "ADE.paragraph_2359"
+    ],
+    "purposes": [
+      "ADW.paragraph_1196",
+      "ADW.paragraph_1481",
+      "ADW.paragraph_3001",
+      "ADW.paragraph_4886",
+      "ATPP.paragraph_767",
+      "ADF.paragraph_1303"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.YoukuExit": {
+    "liveAnnual": [
+      "AYK.paragraph_2294",
+      "AYV.paragraph_6118",
+      "AYV.paragraph_5843"
+    ],
+    "delivery": [
+      "AYK.paragraph_2294",
+      "AYK.paragraph_12046",
+      "AYV.paragraph_10570",
+      "AYV.paragraph_10914"
+    ],
+    "sameComplaint": [
+      "AYK.paragraph_2491",
+      "AYV.paragraph_4352",
+      "AYX.paragraph_619",
+      "AYHX.paragraph_611",
+      "AYX.paragraph_807",
+      "AYHX.paragraph_820"
+    ],
+    "threeStops": [
+      "AYK.paragraph_12632",
+      "AYV.paragraph_6139",
+      "AYV.paragraph_4352",
+      "AYX.paragraph_406",
+      "AYHX.paragraph_399",
+      "AYX.paragraph_807",
+      "AYV.paragraph_11060",
+      "AYK.paragraph_13126"
+    ],
+    "refundNotAmount": [
+      "AYV.paragraph_7094",
+      "AYV.paragraph_7275",
+      "AYV.paragraph_11029",
+      "AYV.paragraph_11113",
+      "AYK.paragraph_13228"
+    ],
+    "singleTitle": [
+      "AYV.paragraph_987",
+      "AYV.paragraph_5004",
+      "AYV.paragraph_7094",
+      "AYV.paragraph_8236",
+      "AYV.paragraph_11029",
+      "AYK.paragraph_13228"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.YoukuAbroad": {
+    "stopFirst": [
+      "AYU.paragraph_4298",
+      "AYU.paragraph_4565",
+      "AYU.paragraph_5679",
+      "AYUV.paragraph_9083",
+      "AYUV.paragraph_16124"
+    ],
+    "waiver": [
+      "AYU.paragraph_4565",
+      "AYU.paragraph_4977",
+      "AYU.paragraph_5395",
+      "AYU.paragraph_5999",
+      "AYUV.paragraph_7888",
+      "AYUV.paragraph_13727"
+    ],
+    "notice": [
+      "AYU.paragraph_19956",
+      "AYU.paragraph_19556",
+      "AYU.paragraph_20354",
+      "AYUV.paragraph_18450",
+      "AYUV.paragraph_1749",
+      "AYUV.paragraph_14393"
+    ],
+    "law": [
+      "AYU.paragraph_21986",
+      "AYU.paragraph_22123",
+      "AYU.paragraph_22290",
+      "AYUV.paragraph_18818",
+      "AYUV.paragraph_1749",
+      "AYUV.paragraph_19300"
+    ],
+    "bound": [
+      "AYU.paragraph_15786",
+      "AYUV.paragraph_13457"
+    ],
+    "capReadings": [
+      "AYU.paragraph_15786",
+      "AYUV.paragraph_13457",
+      "AYU.paragraph_14215",
+      "AYU.paragraph_16097",
+      "AYUV.paragraph_13727"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.YoukuWorks": {
+    "layers": [
+      "AYK.paragraph_8864",
+      "AYC.paragraph_1034",
+      "AYC.paragraph_1129",
+      "AYK.paragraph_5075"
+    ],
+    "rawInput": [
+      "AYC.paragraph_1034",
+      "AYC.paragraph_1129",
+      "AYC.paragraph_3321",
+      "AYK.paragraph_5075"
+    ],
+    "label": [
+      "AYK.paragraph_8110",
+      "AYK.paragraph_8305",
+      "AYK.paragraph_8457",
+      "AYK.paragraph_8541",
+      "AYK.paragraph_8666",
+      "AYK.paragraph_8764",
+      "AYC.paragraph_1841"
+    ],
+    "twoApprovals": [
+      "AYS.paragraph_813",
+      "ATLN.paragraph_450",
+      "AYK.paragraph_7385"
+    ],
+    "complaints": [
+      "AYS.paragraph_660",
+      "ATLN.paragraph_1126",
+      "AYK.paragraph_10078",
+      "AYU.paragraph_12859"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.GenieReceipt": {
+    "twoTests": [
+      "ATJMP.paragraph_11181",
+      "ATJM.paragraph_6785",
+      "ATJM.paragraph_6839",
+      "ATJMP.paragraph_2717"
+    ],
+    "interval": [
+      "ATJMP.paragraph_11181",
+      "ATJM.paragraph_6785",
+      "ATJM.paragraph_6839",
+      "ATJMP.paragraph_2717",
+      "ATJMP.paragraph_11264",
+      "ATJMP.paragraph_11305"
+    ],
+    "boundaries": [
+      "ATJMP.paragraph_11181",
+      "ATJM.paragraph_6785",
+      "ATJM.paragraph_6839",
+      "ATJMP.paragraph_2717",
+      "ATJMP.paragraph_11264",
+      "ATJMP.paragraph_11305",
+      "ATJMP.paragraph_11355",
+      "ATJMP.paragraph_11755",
+      "ATJM.paragraph_7168",
+      "ATJM.paragraph_7027"
+    ],
+    "alternative": [
+      "ATJMP.paragraph_11181",
+      "ATJM.paragraph_6785",
+      "ATJM.paragraph_6839",
+      "ATJMP.paragraph_2717",
+      "ATJMP.paragraph_11264",
+      "ATJMP.paragraph_11305"
+    ],
+    "severalPeople": [
+      "ATJM.paragraph_3353",
+      "ATJM.paragraph_3197",
+      "ATJMP.paragraph_3065",
+      "ATJMP.paragraph_7180",
+      "ATJM.paragraph_4220",
+      "ATJM.paragraph_3900"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.GenieAccounts": {
+    "boundary": [
+      "ATJP.paragraph_7186",
+      "ATJ.paragraph_8027",
+      "ATJM.paragraph_1748",
+      "ATJMP.paragraph_843"
+    ],
+    "importedPhone": [
+      "ATJ.paragraph_4161",
+      "ATJP.paragraph_5681",
+      "ATJ.paragraph_5630",
+      "ATJP.paragraph_18791"
+    ],
+    "deviceAccess": [
+      "ATJP.paragraph_26965",
+      "ATJM.paragraph_1988",
+      "T.paragraph_2273",
+      "ATJ.paragraph_4529",
+      "ATJP.paragraph_12016",
+      "ATJ.paragraph_5286",
+      "ATJP.paragraph_1113"
+    ],
+    "directions": [
+      "T.paragraph_11529",
+      "ATJ.paragraph_4161",
+      "ATJP.paragraph_18624",
+      "ATJP.paragraph_18302",
+      "ATJP.paragraph_18399",
+      "ATJ.paragraph_15567"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.GenieLicense": {
+    "installed": [
+      "ATJM.paragraph_5168",
+      "ATJM.paragraph_5426",
+      "ATJ.paragraph_3178"
+    ],
+    "performance": [
+      "ATJM.paragraph_5168",
+      "ATJM.paragraph_5426",
+      "ATJ.paragraph_3178",
+      "ATJM.paragraph_5520"
+    ],
+    "pairedEdit": [
+      "ATJM.paragraph_5168",
+      "ATJM.paragraph_5426",
+      "ATJ.paragraph_3178",
+      "ATJM.paragraph_5315"
+    ],
+    "copyBeforeExit": [
+      "ATJ.paragraph_11454",
+      "ATJ.paragraph_13491",
+      "ATJ.paragraph_13640",
+      "ATJM.paragraph_7569",
+      "ATJM.paragraph_7722",
+      "ATJM.paragraph_7850"
+    ],
+    "post": [
+      "ATJ.paragraph_16031",
+      "ATJM.paragraph_9282",
+      "ATJ.paragraph_15306",
+      "ATJM.paragraph_8810"
+    ],
+    "venues": [
+      "ATJ.paragraph_16945",
+      "ATJM.paragraph_9632",
+      "ATJMP.paragraph_13190",
+      "ATJP.paragraph_19259",
+      "ATJMP.paragraph_11399"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.GenieVoice": {
+    "switches": [
+      "ATJP.paragraph_23244",
+      "ATJP.paragraph_9277",
+      "ATJP.paragraph_7705",
+      "ATJA.paragraph_934",
+      "ATJA.paragraph_1689"
+    ],
+    "twoHelpdesks": [
+      "ATJP.paragraph_9277",
+      "ATJMP.paragraph_3691",
+      "ATJMP.paragraph_843",
+      "ATJMP.paragraph_6226",
+      "ATJP.paragraph_10093"
+    ],
+    "material": [
+      "ATJ.paragraph_7109",
+      "ATJ.paragraph_7357",
+      "ATJ.paragraph_7321",
+      "ATJ.paragraph_10776",
+      "ATJP.paragraph_23244",
+      "ATJP.paragraph_15614",
+      "ATJP.paragraph_6980"
+    ],
+    "scrutinySteps": [
+      "ATJA.paragraph_1318",
+      "ATJ.paragraph_11255",
+      "ATJ.paragraph_16765",
+      "ATJP.paragraph_18853"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.UCIdle": {
+    "difference": [
+      "AUG.paragraph_2307",
+      "AUN.paragraph_16274"
+    ],
+    "clocks": [
+      "AUG.paragraph_2307",
+      "AUN.paragraph_16274",
+      "AUP.paragraph_11473"
+    ],
+    "receipt": [
+      "AUG.paragraph_2307",
+      "AUN.paragraph_16274"
+    ],
+    "stages": [
+      "AUG.paragraph_2307",
+      "AUN.paragraph_16875",
+      "AUG.paragraph_1756",
+      "AUN.paragraph_17299",
+      "AUP.paragraph_9047",
+      "AUN.paragraph_16569"
+    ],
+    "guestAndShare": [
+      "AUN.paragraph_3251",
+      "AUN.paragraph_10167",
+      "AUG.paragraph_1124",
+      "AUW.paragraph_1591",
+      "AUW.paragraph_1992",
+      "AUP.paragraph_1217",
+      "AUP.paragraph_981"
+    ],
+    "phone": [
+      "AUG.paragraph_1975",
+      "AUW.paragraph_2320",
+      "AUV.paragraph_3357",
+      "AUW.paragraph_2529",
+      "AUG.paragraph_2508",
+      "AUW.paragraph_5935",
+      "AUP.paragraph_10894"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.UCDriveExit": {
+    "disputed": [
+      "AUV.paragraph_1646",
+      "AUR.paragraph_3060",
+      "AUR.paragraph_2983"
+    ],
+    "crossing": [
+      "AUV.paragraph_1646",
+      "AUR.paragraph_3060",
+      "AUR.paragraph_2983",
+      "AUR.paragraph_2290",
+      "AUR.paragraph_2915",
+      "AUR.paragraph_2118"
+    ],
+    "receiptTest": [
+      "AUV.paragraph_1646",
+      "AUR.paragraph_3060",
+      "AUR.paragraph_2983"
+    ],
+    "twoBalances": [
+      "AUR.paragraph_1659",
+      "AUR.paragraph_1809",
+      "AUR.paragraph_1949",
+      "AUR.paragraph_1292",
+      "AUW.paragraph_6099",
+      "AUV.paragraph_5597",
+      "AUV.paragraph_5316"
+    ],
+    "pricing": [
+      "AUR.paragraph_2118",
+      "AUR.paragraph_3547",
+      "AUV.paragraph_1728",
+      "AUR.paragraph_3281"
+    ],
+    "severalChanges": [
+      "AUW.paragraph_1462",
+      "AUW.paragraph_5632",
+      "AUW.paragraph_5737",
+      "AUN.paragraph_9985",
+      "AUN.paragraph_17072",
+      "AUN.paragraph_17194"
+    ],
+    "orders": [
+      "AUN.paragraph_17483",
+      "AUV.paragraph_5438",
+      "AUV.paragraph_5505",
+      "AUV.paragraph_1646"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.UCRewardsExit": {
+    "attribution": [
+      "AUN.paragraph_771",
+      "AUW.paragraph_649",
+      "AUK.paragraph_761",
+      "AUK.paragraph_940",
+      "AUK.paragraph_3426",
+      "AUN.paragraph_15776"
+    ],
+    "sharing": [
+      "AUK.paragraph_1540",
+      "AUN.paragraph_17483"
+    ],
+    "promise": [
+      "AUK.paragraph_573",
+      "AUK.paragraph_1271",
+      "AUK.paragraph_1705",
+      "AUN.paragraph_7852",
+      "AUK.paragraph_3089",
+      "AUN.paragraph_14548"
+    ],
+    "sanction": [
+      "AUL.paragraph_3190",
+      "AUN.paragraph_15776",
+      "AUV.paragraph_5189",
+      "AUN.paragraph_17483"
+    ],
+    "review": [
+      "AUL.paragraph_967",
+      "AUL.paragraph_1376",
+      "AUL.paragraph_2704",
+      "AUP.paragraph_6211"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.UCComplaint": {
+    "incoming": [
+      "AUN.paragraph_9838",
+      "AUN.paragraph_12952",
+      "AUW.paragraph_5093",
+      "AUW.paragraph_5150",
+      "AUI.paragraph_3335",
+      "AUI.paragraph_3522",
+      "AUI.paragraph_3557"
+    ],
+    "twoSides": [
+      "AUI.paragraph_599",
+      "AUI.paragraph_720",
+      "AUI.paragraph_2835",
+      "AUI.paragraph_3716",
+      "AUI.paragraph_3823",
+      "AUW.paragraph_5150"
+    ],
+    "twoEditions": [
+      "AUU.paragraph_16071",
+      "AUU.paragraph_16962",
+      "AUW.paragraph_5150",
+      "AUI.paragraph_3335"
+    ],
+    "triage": [
+      "AUW.paragraph_5093",
+      "AUI.paragraph_3522",
+      "AUI.paragraph_3557"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.UCWebData": {
+    "signedOut": [
+      "AUU.paragraph_22190",
+      "AUPR.paragraph_13768",
+      "AUPR.paragraph_752",
+      "AUPR.paragraph_13444",
+      "AUU.paragraph_2959"
+    ],
+    "avatar": [
+      "AUU.paragraph_4590",
+      "AUU.paragraph_21638",
+      "AUPR.paragraph_752",
+      "AUPR.paragraph_4307",
+      "AUPR.paragraph_8111",
+      "AUPR.paragraph_12370"
+    ],
+    "browserStorage": [
+      "AUP.paragraph_1673",
+      "AUP.paragraph_1850",
+      "AUPR.paragraph_3170",
+      "AUU.paragraph_13057"
+    ],
+    "recording": [
+      "AUP.paragraph_3983",
+      "AUP.paragraph_5440",
+      "AUPR.paragraph_1434",
+      "AUPR.paragraph_10058",
+      "AUPR.paragraph_13109",
+      "AUU.paragraph_11474",
+      "AUN.paragraph_6961",
+      "AUN.paragraph_8097"
+    ],
+    "caps": [
+      "AUU.paragraph_24476",
+      "AUU.paragraph_9249",
+      "AUV.paragraph_5505"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkDevices": {
+    "boundary": [
+      "AKK.paragraph_4090",
+      "AKP.paragraph_2123",
+      "AKJ.paragraph_2756"
+    ],
+    "platforms": [
+      "AKK.paragraph_4090",
+      "AKP.paragraph_2123",
+      "AKJ.paragraph_2756",
+      "AKW.paragraph_2526",
+      "AKP.paragraph_1905"
+    ],
+    "fallback": [
+      "AKBI.paragraph_1011",
+      "AKBI.paragraph_276",
+      "AKBI.paragraph_1268",
+      "AKBI.paragraph_1699",
+      "AKBI.paragraph_1832",
+      "AKW.paragraph_6266",
+      "AKK.paragraph_3709",
+      "AKP.paragraph_1425"
+    ],
+    "permissionAndAccess": [
+      "AKB.paragraph_31",
+      "AKK.paragraph_280",
+      "AKP.paragraph_185",
+      "AKK.paragraph_2432",
+      "AKP.paragraph_1287",
+      "AKK.paragraph_8830",
+      "AKP.paragraph_5664",
+      "AKK.paragraph_4960"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkLapse": {
+    "routes": [
+      "AKK.paragraph_3709",
+      "AKY.paragraph_2108",
+      "AKP.paragraph_1753"
+    ],
+    "assets": [
+      "AKK.paragraph_3709",
+      "AKY.paragraph_2108",
+      "AKP.paragraph_1753",
+      "AKK.paragraph_3364",
+      "AKW.paragraph_1634",
+      "AKJ.paragraph_1864"
+    ],
+    "clocks": [
+      "AKW.paragraph_1556",
+      "AKJ.paragraph_1784",
+      "AKW.paragraph_1634",
+      "AKJ.paragraph_1864",
+      "AKW.paragraph_6432",
+      "AKY.paragraph_2108",
+      "AKK.paragraph_3709",
+      "AKP.paragraph_1753"
+    ],
+    "access": [
+      "AKW.paragraph_1634",
+      "AKJ.paragraph_1864",
+      "AKY.paragraph_2108"
+    ],
+    "protection": [
+      "AKW.paragraph_1820",
+      "AKJ.paragraph_2050"
+    ],
+    "sequence": [
+      "AKW.paragraph_1634",
+      "AKJ.paragraph_1864",
+      "AKY.paragraph_2108",
+      "AKW.paragraph_1820",
+      "AKJ.paragraph_2050",
+      "AKW.paragraph_1272",
+      "AKW.paragraph_1356",
+      "AKJ.paragraph_6843",
+      "AKW.paragraph_6072"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkLocks": {
+    "interval": [
+      "AKZ.paragraph_2355",
+      "AKX.paragraph_2384"
+    ],
+    "results": [
+      "AKZ.paragraph_2355",
+      "AKX.paragraph_2384",
+      "AKZ.paragraph_2544",
+      "AKX.paragraph_2617"
+    ],
+    "precedence": [
+      "AKZ.paragraph_2771",
+      "AKX.paragraph_2835",
+      "AKZ.paragraph_2544",
+      "AKX.paragraph_2617",
+      "AKB.paragraph_31"
+    ],
+    "waiver": [
+      "AKX.paragraph_2248",
+      "AKZ.paragraph_1140",
+      "AKX.paragraph_880"
+    ],
+    "balance": [
+      "AKZ.paragraph_1919",
+      "AKZ.paragraph_2017",
+      "AKX.paragraph_1652",
+      "AKX.paragraph_2317",
+      "AKX.paragraph_880",
+      "AKZ.paragraph_1140",
+      "AKX.paragraph_2248",
+      "AKZ.paragraph_2355"
+    ],
+    "after": [
+      "AKZ.paragraph_885",
+      "AKZ.paragraph_1498",
+      "AKZ.paragraph_1600",
+      "AKX.paragraph_1164",
+      "AKX.paragraph_1333",
+      "AKX.paragraph_2769",
+      "AKZ.paragraph_2700"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkUse": {
+    "twoPhones": [
+      "AKW.paragraph_2526",
+      "AKV.paragraph_3682",
+      "AKV.paragraph_4464",
+      "AKV.paragraph_2985",
+      "AKLV.paragraph_4168"
+    ],
+    "sessions": [
+      "AKV.paragraph_3682",
+      "AKV.paragraph_4464",
+      "AKLV.paragraph_4168",
+      "AKLV.paragraph_1612",
+      "AKSV.paragraph_3469"
+    ],
+    "independence": [
+      "AKV.paragraph_3682",
+      "AKV.paragraph_2985",
+      "AKSV.paragraph_2767"
+    ],
+    "verification": [
+      "AKSV.paragraph_1665",
+      "AKV.paragraph_1876",
+      "AKLV.paragraph_4408",
+      "AKL.paragraph_830",
+      "AKV.paragraph_1791"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkDebit": {
+    "byReceipt": [
+      "AKR.paragraph_2690",
+      "AKRN.paragraph_2354",
+      "AKSR.paragraph_2659",
+      "AKLR.paragraph_2189",
+      "AKNB.paragraph_2221"
+    ],
+    "dateGap": [
+      "AKNB.paragraph_1361",
+      "AKNB.paragraph_2221",
+      "AKR.paragraph_2690"
+    ],
+    "overnight": [
+      "AKNB.paragraph_1361",
+      "AKNB.paragraph_2221",
+      "AKR.paragraph_2690",
+      "AKSR.paragraph_3103",
+      "AKNB.paragraph_2140",
+      "AKR.paragraph_2614",
+      "AKX.paragraph_2317"
+    ],
+    "retry": [
+      "AKR.paragraph_1114",
+      "AKRN.paragraph_1092",
+      "AKLR.paragraph_514",
+      "AKSR.paragraph_3209",
+      "AKR.paragraph_1741",
+      "AKRN.paragraph_1616",
+      "AKNB.paragraph_1176",
+      "AKR.paragraph_1030"
+    ],
+    "pricing": [
+      "AKR.paragraph_1528",
+      "AKR.paragraph_3186",
+      "AKR.paragraph_1842",
+      "AKR.paragraph_3133",
+      "AKV.paragraph_2434",
+      "AKLR.paragraph_1920",
+      "AKLR.paragraph_2354",
+      "AKSR.paragraph_2852",
+      "AKNB.paragraph_2390"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkFunds": {
+    "net": [
+      "AKNV.paragraph_1985",
+      "AKX.paragraph_1652"
+    ],
+    "coin": [
+      "AKNV.paragraph_1985",
+      "AKNV.paragraph_1898",
+      "AKZ.paragraph_1919",
+      "AKZ.paragraph_1140"
+    ],
+    "refund": [
+      "AKN.paragraph_4492",
+      "AKN.paragraph_4509",
+      "AKV.paragraph_2027",
+      "AKV.paragraph_6011",
+      "AKLV.paragraph_6788",
+      "AKLV.paragraph_6803",
+      "AKNV.paragraph_3366"
+    ],
+    "unitOfAccount": [
+      "AKV.paragraph_6078",
+      "AKNV.paragraph_3432",
+      "AKV.paragraph_4789",
+      "AKV.paragraph_4836",
+      "AKSV.paragraph_4489",
+      "AKLV.paragraph_4915",
+      "AKV.paragraph_5705"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkStudyFiles": {
+    "locations": [
+      "AKCF.paragraph_1087",
+      "AKCE.paragraph_1162"
+    ],
+    "service": [
+      "AKCF.paragraph_1087",
+      "AKCE.paragraph_1162",
+      "AKCF.paragraph_1448",
+      "AKCE.paragraph_1532",
+      "AKW.paragraph_1820",
+      "AKJ.paragraph_6843",
+      "AKCF.paragraph_2350",
+      "AKCE.paragraph_2452"
+    ],
+    "courses": [
+      "AKDO.paragraph_1206",
+      "AKLC.paragraph_1272",
+      "AKDO.paragraph_1609",
+      "AKLC.paragraph_1613",
+      "AKL.paragraph_1461",
+      "AKLV.paragraph_5185",
+      "AKLV.paragraph_5666",
+      "AKLV.paragraph_3088"
+    ],
+    "separate": [
+      "AKL.paragraph_948",
+      "AKL.paragraph_1036",
+      "AKLV.paragraph_4533",
+      "AKLC.paragraph_1138",
+      "AKLV.paragraph_4287",
+      "AKLV.paragraph_5666",
+      "AKK.paragraph_7068"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkScannerExit": {
+    "opposed": [
+      "AKSV.paragraph_396",
+      "AKSR.paragraph_245",
+      "AKSR.paragraph_1896",
+      "AKSV.paragraph_1846",
+      "AKSB.paragraph_3438"
+    ],
+    "price": [
+      "AKSB.paragraph_3234",
+      "AKSB.paragraph_3349",
+      "AKSB.paragraph_3438",
+      "AKSV.paragraph_1846",
+      "AKSR.paragraph_2513"
+    ],
+    "residual": [
+      "AKSB.paragraph_4098",
+      "AKSB.paragraph_4275",
+      "AKZ.paragraph_1919"
+    ],
+    "unresolved": [
+      "AKSB.paragraph_3590",
+      "AKSB.paragraph_4098",
+      "AKSB.paragraph_4294",
+      "AKSB.paragraph_4381",
+      "AKSB.paragraph_4859",
+      "AKZ.paragraph_1919",
+      "AKX.paragraph_2248",
+      "AKP.paragraph_5664"
+    ],
+    "files": [
+      "AKSB.paragraph_1433",
+      "AKK.paragraph_2432",
+      "AKSB.paragraph_2865",
+      "AKSB.paragraph_3692",
+      "AKSV.paragraph_2677",
+      "AKK.paragraph_7528",
+      "AKSB.paragraph_3865"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkOptimization": {
+    "consent": [
+      "AKI.paragraph_9471",
+      "AZDP.paragraph_8701",
+      "AZD.paragraph_9077"
+    ],
+    "limit": [
+      "AZD.paragraph_9077",
+      "AKI.paragraph_9471",
+      "AZDP.paragraph_8701"
+    ],
+    "request": [
+      "AKI.paragraph_9471",
+      "AKI.paragraph_12771",
+      "AKAI.paragraph_254",
+      "AKAI.paragraph_1599",
+      "AKD.paragraph_5135",
+      "AKD.paragraph_11265",
+      "AKD.paragraph_11342",
+      "AZDP.paragraph_5651",
+      "AZDP.paragraph_11472",
+      "AZDP.paragraph_11546",
+      "AZDP.paragraph_8701"
+    ],
+    "dataClasses": [
+      "AZDP.paragraph_5651",
+      "AKD.paragraph_5135",
+      "AKAI.paragraph_254",
+      "AKS.paragraph_1431",
+      "AKS.paragraph_3171",
+      "AKK.paragraph_7290",
+      "AKD.paragraph_8372"
+    ],
+    "audience": [
+      "AZDP.paragraph_2013",
+      "AZDP.paragraph_6151",
+      "AZDP.paragraph_2190",
+      "AZD.paragraph_9077",
+      "AZD.paragraph_9400",
+      "AZD.paragraph_9234",
+      "AKK.paragraph_7777"
+    ],
+    "deletion": [
+      "AZDP.paragraph_8012",
+      "AZDP.paragraph_8701",
+      "AZD.paragraph_2720",
+      "AZD.paragraph_11441",
+      "AKD.paragraph_2117",
+      "AKI.paragraph_10783",
+      "AZD.paragraph_8067"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ZaodianMark": {
+    "placements": [
+      "AKI.paragraph_9906",
+      "AZD.paragraph_7199"
+    ],
+    "oneOnly": [
+      "AKI.paragraph_9906",
+      "AZD.paragraph_7199"
+    ],
+    "routes": [
+      "AKI.paragraph_9906",
+      "AZD.paragraph_7199",
+      "AKI.paragraph_1452",
+      "AZD.paragraph_1518",
+      "AKI.paragraph_9855",
+      "AZD.paragraph_7155"
+    ],
+    "asked": [
+      "AKI.paragraph_10322",
+      "AZD.paragraph_7592",
+      "AKI.paragraph_10783",
+      "AZD.paragraph_8067",
+      "AKI.paragraph_10416",
+      "AZD.paragraph_7690",
+      "AKI.paragraph_10228",
+      "AZD.paragraph_7500"
+    ],
+    "repost": [
+      "AKI.paragraph_10487",
+      "AZD.paragraph_7761",
+      "AZD.paragraph_8155",
+      "AKI.paragraph_10867",
+      "AKI.paragraph_1850",
+      "AZDN.paragraph_1087",
+      "AKK.paragraph_6505",
+      "AKK.paragraph_6564"
+    ],
+    "unchanged": [
+      "AKI.paragraph_8713",
+      "AZD.paragraph_7500",
+      "AZDN.paragraph_1087",
+      "AKI.paragraph_8115"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ZaodianReview": {
+    "linked": [
+      "AZD.paragraph_2216",
+      "AZD.paragraph_2720",
+      "AZDP.paragraph_8894",
+      "AZDP.paragraph_8929",
+      "AKX.paragraph_2384",
+      "AKZ.paragraph_2355"
+    ],
+    "intake": [
+      "AKC.paragraph_617",
+      "AKC.paragraph_804",
+      "AZDN.paragraph_10287",
+      "AZDN.paragraph_10184",
+      "AZD.paragraph_13653",
+      "AKI.paragraph_12357",
+      "AKI.paragraph_12460",
+      "AKI.paragraph_12655",
+      "AKI.paragraph_12677"
+    ],
+    "review": [
+      "AKW.paragraph_5462",
+      "AKW.paragraph_5517",
+      "AKJ.paragraph_5407",
+      "AKJ.paragraph_5461",
+      "AKC.paragraph_3357",
+      "AKC.paragraph_3539"
+    ],
+    "notProven": [
+      "AKJ.paragraph_5461",
+      "AKC.paragraph_3357",
+      "AKW.paragraph_5517",
+      "AKW.paragraph_5462"
+    ],
+    "appeal": [
+      "AKC.paragraph_3574",
+      "AKC.paragraph_3733",
+      "AKC.paragraph_3840",
+      "AZD.paragraph_13330",
+      "AZDN.paragraph_3770",
+      "AZDN.paragraph_10073",
+      "AKI.paragraph_12460"
+    ],
+    "masking": [
+      "AZDN.paragraph_1742",
+      "AZDN.paragraph_2148",
+      "AZD.paragraph_3844"
+    ],
+    "continuedRisk": [
+      "AZDN.paragraph_9790",
+      "AZDN.paragraph_9955",
+      "AZD.paragraph_2538",
+      "AZD.paragraph_6403",
+      "AZD.paragraph_11441"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkAIUses": {
+    "rights": [
+      "AKK.paragraph_7068",
+      "AKK.paragraph_2718",
+      "AKK.paragraph_7204",
+      "AKI.paragraph_9242",
+      "AKI.paragraph_4036",
+      "AKI.paragraph_3923",
+      "AKAI.paragraph_1790"
+    ],
+    "commercial": [
+      "AKI.paragraph_5392",
+      "AZD.paragraph_6488",
+      "AZD.paragraph_5772",
+      "AKK.paragraph_7204",
+      "AKK.paragraph_2718",
+      "AZD.paragraph_8656",
+      "AZD.paragraph_1518",
+      "AZD.paragraph_1622"
+    ],
+    "permission": [
+      "AKAI.paragraph_2593",
+      "AKAI.paragraph_3049",
+      "AKK.paragraph_7230",
+      "AKK.paragraph_7261",
+      "AKI.paragraph_7815",
+      "AKI.paragraph_1452",
+      "AZD.paragraph_6562"
+    ],
+    "reference": [
+      "AKI.paragraph_3048",
+      "AKS.paragraph_1776",
+      "AKAI.paragraph_748",
+      "AKK.paragraph_9181",
+      "AKK.paragraph_9420",
+      "AKI.paragraph_11706"
+    ],
+    "notice": [
+      "AKI.paragraph_856",
+      "AKK.paragraph_280",
+      "AZD.paragraph_610",
+      "AZD.paragraph_13759",
+      "AZDN.paragraph_10349",
+      "AZD.paragraph_11276"
+    ],
+    "amounts": [
+      "AZD.paragraph_13502",
+      "AKAI.paragraph_3082",
+      "AZD.paragraph_12789"
+    ],
+    "resume": [
+      "AKS.paragraph_2663",
+      "AKS.paragraph_2766",
+      "AKS.paragraph_2871",
+      "AKI.paragraph_6831",
+      "AKD.paragraph_5672"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkHistory": {
+    "controller": [
+      "AKB.paragraph_31",
+      "AKB.paragraph_323",
+      "AKB.paragraph_541",
+      "AKVP.paragraph_13829",
+      "AKGM.paragraph_1357"
+    ],
+    "localMode": [
+      "AKVP.paragraph_3097",
+      "AKH.paragraph_1989",
+      "AKD.paragraph_1738",
+      "AKH.paragraph_2196",
+      "AKH.paragraph_2303",
+      "AKH.paragraph_2489"
+    ],
+    "residual": [
+      "AKH.paragraph_9755",
+      "AKH.paragraph_9907",
+      "AKH.paragraph_10026",
+      "AKH.paragraph_8694",
+      "AKX.paragraph_543",
+      "AKX.paragraph_1164",
+      "AKD.paragraph_8635",
+      "AKJP.paragraph_9505"
+    ],
+    "forum": [
+      "AKH.paragraph_735",
+      "AKVP.paragraph_16468",
+      "AKH.paragraph_12859",
+      "AKCP.paragraph_9647",
+      "AKD.paragraph_11502",
+      "AKJP.paragraph_12122",
+      "AKSP.paragraph_10424"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkAgent": {
+    "prompt": [
+      "AKJP.paragraph_3073",
+      "AKK.paragraph_5665",
+      "AKW.paragraph_4621"
+    ],
+    "approval": [
+      "AKK.paragraph_5665",
+      "AKW.paragraph_4621",
+      "AUN.paragraph_2550",
+      "AKK.paragraph_791"
+    ],
+    "directUse": [
+      "AKK.paragraph_1135",
+      "AKJ.paragraph_6219",
+      "AKJ.paragraph_6083",
+      "AKJ.paragraph_5644",
+      "AKJP.paragraph_2391",
+      "AKJP.paragraph_2805",
+      "AKD.paragraph_3080"
+    ],
+    "recording": [
+      "AKS.paragraph_928",
+      "AKI.paragraph_5640",
+      "AKJ.paragraph_5782",
+      "AKJP.paragraph_2223"
+    ],
+    "scanAndConvert": [
+      "AKSP.paragraph_1580",
+      "AKSP.paragraph_1438",
+      "AKD.paragraph_2717",
+      "AKVP.paragraph_5356",
+      "AKSP.paragraph_1670",
+      "AKVP.paragraph_5570",
+      "AKSB.paragraph_2865"
+    ],
+    "localFeature": [
+      "AKSP.paragraph_2229",
+      "AKSP.paragraph_1903",
+      "AKSB.paragraph_4381",
+      "AKSP.paragraph_8272",
+      "AKSP.paragraph_8363",
+      "AKSB.paragraph_4098"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkCarbonExit": {
+    "scopeOfLink": [
+      "AKCO.paragraph_386",
+      "AKCO.paragraph_1133",
+      "AKCO.paragraph_2230",
+      "AKCP.paragraph_1612",
+      "AKCP.paragraph_1693",
+      "AKCP.paragraph_2177",
+      "AKCP.paragraph_2402",
+      "AKB.paragraph_646",
+      "AKB.paragraph_765"
+    ],
+    "independent": [
+      "AKCO.paragraph_1844",
+      "AKCP.paragraph_1693",
+      "AKCP.paragraph_6903",
+      "AKCP.paragraph_6989",
+      "AKX.paragraph_880"
+    ],
+    "preview": [
+      "AKCO.paragraph_1844",
+      "AKCP.paragraph_1693"
+    ],
+    "residue": [
+      "AKCO.paragraph_1844",
+      "AKCO.paragraph_6476",
+      "AKCO.paragraph_6855",
+      "AKCO.paragraph_6954",
+      "AKCO.paragraph_7022",
+      "AKCP.paragraph_6989",
+      "AKCP.paragraph_6497",
+      "AKCP.paragraph_7479",
+      "AKX.paragraph_543"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QuarkGameAssets": {
+    "answers": [
+      "AKGM.paragraph_11326",
+      "AKGM.paragraph_12419",
+      "AKGM.paragraph_12077",
+      "AKGM.paragraph_14129",
+      "AXY.paragraph_10404"
+    ],
+    "deadline": [
+      "AKGM.paragraph_4062",
+      "AKGM.paragraph_12611",
+      "AKX.paragraph_880"
+    ],
+    "toll": [
+      "AKGM.paragraph_4062",
+      "AKGM.paragraph_12611",
+      "AKX.paragraph_880"
+    ],
+    "ledger": [
+      "AKGM.paragraph_3065",
+      "AKGM.paragraph_3488",
+      "AKGM.paragraph_3763",
+      "AKGM.paragraph_15436",
+      "AKGM.paragraph_4519",
+      "AKZ.paragraph_1140",
+      "AKZ.paragraph_1919",
+      "AKX.paragraph_880"
+    ],
+    "channel": [
+      "AKGM.paragraph_14674",
+      "AKGM.paragraph_14743",
+      "AKCO.paragraph_5795",
+      "AKCO.paragraph_5925",
+      "AKCO.paragraph_6122",
+      "AKGM.paragraph_14958",
+      "AKGM.paragraph_15615",
+      "AKGM.paragraph_16077"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QianwenOrder": {
+    "approvals": [
+      "AQW.paragraph_5358",
+      "AQP.paragraph_2959",
+      "AQP.paragraph_4351",
+      "AQP.paragraph_3723",
+      "AQP.paragraph_4615"
+    ],
+    "ratification": [
+      "AQP.paragraph_3723",
+      "AQP.paragraph_4615",
+      "AQW.paragraph_2376"
+    ],
+    "interrupted": [
+      "AQP.paragraph_4015",
+      "AQP.paragraph_4146",
+      "AQW.paragraph_4541",
+      "AQP.paragraph_2862"
+    ],
+    "unlinked": [
+      "AQT.paragraph_12596",
+      "AQT.paragraph_12643",
+      "AQP.paragraph_3623",
+      "AQP.paragraph_3723",
+      "AQT.paragraph_10126",
+      "AQT.paragraph_10307",
+      "AQT.paragraph_12759",
+      "AQT.paragraph_7945"
+    ],
+    "channels": [
+      "AQP.paragraph_3234",
+      "AQE.paragraph_784",
+      "AQE.paragraph_1074",
+      "AQE.paragraph_1509",
+      "AQK.paragraph_6096",
+      "AQK.paragraph_3600",
+      "AQT.paragraph_7863"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QianwenHistory": {
+    "background": [
+      "AQW.paragraph_9517",
+      "AQT.paragraph_1891",
+      "AQT.paragraph_2042",
+      "AQM.paragraph_1852",
+      "AQT.paragraph_12333",
+      "AQT.paragraph_12759"
+    ],
+    "resurfacing": [
+      "AQT.paragraph_2042",
+      "AQH.paragraph_545",
+      "AQH.paragraph_657",
+      "AQH.paragraph_1053",
+      "AQH.paragraph_806",
+      "AQT.paragraph_12759"
+    ],
+    "remake": [
+      "AQW.paragraph_2537",
+      "AQG.paragraph_551",
+      "AQT.paragraph_3058",
+      "AQG.paragraph_1081",
+      "AQG.paragraph_1020",
+      "AQG.paragraph_1220",
+      "AQG.paragraph_848",
+      "AQT.paragraph_2787"
+    ],
+    "watermark": [
+      "AQW.paragraph_7324",
+      "AQW.paragraph_8408",
+      "AQW.paragraph_8318",
+      "AQW.paragraph_8006",
+      "AQS.paragraph_544",
+      "AQM.paragraph_2021",
+      "AQG.paragraph_509"
+    ],
+    "sensitive": [
+      "AQS.paragraph_328",
+      "AQT.paragraph_3677",
+      "AQT.paragraph_3827",
+      "AQW.paragraph_1527",
+      "AQT.paragraph_3296",
+      "AQT.paragraph_2462"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenFeedback": {
+    "previous": [
+      "AQV.paragraph_10147",
+      "AQV.paragraph_11705",
+      "AQA.paragraph_8803",
+      "AQA.paragraph_8960",
+      "AQA.paragraph_9648",
+      "AQQ.paragraph_3253",
+      "AQQ.paragraph_7706",
+      "AQQ.paragraph_15052"
+    ],
+    "lineage": [
+      "AQA.paragraph_9648",
+      "AQA.paragraph_944",
+      "AQQ.paragraph_7706",
+      "AQQ.paragraph_29808",
+      "AQB.paragraph_261",
+      "AQB.paragraph_3643",
+      "AQB.paragraph_3884",
+      "AQB.paragraph_9638"
+    ],
+    "excludeUnknown": [
+      "AQQ.paragraph_7706",
+      "AQB.paragraph_3884"
+    ],
+    "repositories": [
+      "AQQ.paragraph_13853",
+      "AQQ.paragraph_16398",
+      "AQQ.paragraph_16644",
+      "AQQ.paragraph_22168",
+      "AQB.paragraph_8558",
+      "AQB.paragraph_8887",
+      "AQB.paragraph_9180",
+      "AQB.paragraph_7224"
+    ],
+    "separateControls": [
+      "AQB.paragraph_4249",
+      "AQB.paragraph_5274",
+      "AQC.paragraph_3476",
+      "AQC.paragraph_5902",
+      "AQC.paragraph_5483",
+      "AQQ.paragraph_17825",
+      "AQQ.paragraph_27057",
+      "AQQ.paragraph_29439"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenSubscription": {
+    "window": [
+      "AQA.paragraph_16481",
+      "AUR.paragraph_3060"
+    ],
+    "exitFirst": [
+      "AQA.paragraph_16098",
+      "AQA.paragraph_16673",
+      "AQA.paragraph_18803",
+      "AQA.paragraph_14936",
+      "AQA.paragraph_22831",
+      "AQQ.paragraph_25625",
+      "AYU.paragraph_4565",
+      "AYU.paragraph_5679"
+    ],
+    "notice": [
+      "AQA.paragraph_16673",
+      "AQA.paragraph_20409",
+      "AQA.paragraph_20680",
+      "AQA.paragraph_20953",
+      "AQA.paragraph_22110",
+      "AQA.paragraph_22406",
+      "AQQ.paragraph_22168"
+    ],
+    "noPayment": [
+      "AQA.paragraph_26268",
+      "AUU.paragraph_24476",
+      "AQA.paragraph_26949"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenRules": {
+    "appeal": [
+      "AQW.paragraph_3019",
+      "AQA.paragraph_36624",
+      "AQS.paragraph_2356",
+      "AQL.paragraph_7424",
+      "AQA.paragraph_23325",
+      "AQA.paragraph_23117"
+    ],
+    "reach": [
+      "AQW.paragraph_4382",
+      "AQW.paragraph_9916",
+      "AQW.paragraph_10356",
+      "AQW.paragraph_11452",
+      "AQT.paragraph_14343",
+      "AQA.paragraph_23231",
+      "AQA.paragraph_23458",
+      "AQV.paragraph_12967"
+    ],
+    "stricter": [
+      "AQA.paragraph_1173",
+      "AQL.paragraph_2168",
+      "AQV.paragraph_1185",
+      "AQA.paragraph_7426",
+      "AQQ.paragraph_2288",
+      "AQL.paragraph_1086",
+      "AQQ.paragraph_14740"
+    ],
+    "rights": [
+      "AQW.paragraph_3351",
+      "AQW.paragraph_11146",
+      "AQT.paragraph_12828",
+      "AQT.paragraph_12928",
+      "AQT.paragraph_12213",
+      "AQW.paragraph_10823",
+      "AQT.paragraph_15149",
+      "AQW.paragraph_11694",
+      "AQT.paragraph_15232"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.WearVisionFlow": {
+    "links": [
+      "AQD.paragraph_9733",
+      "AQDL.paragraph_9894",
+      "AQDL.paragraph_9982",
+      "AQDV.paragraph_1288",
+      "AQDP.paragraph_11741",
+      "AQDP.paragraph_10481",
+      "AQDV.paragraph_1731",
+      "AQDP.paragraph_19093"
+    ],
+    "reopen": [
+      "AQDV.paragraph_286",
+      "AQDV.paragraph_1542",
+      "AQDV.paragraph_1288",
+      "AQDV.paragraph_1424",
+      "AQDL.paragraph_9982",
+      "AQDV.paragraph_734"
+    ],
+    "continuing": [
+      "AQDV.paragraph_384",
+      "AQDV.paragraph_857",
+      "AQDV.paragraph_603",
+      "AQDP.paragraph_12001",
+      "AQDV.paragraph_1051",
+      "AQDL.paragraph_10355",
+      "AQDL.paragraph_10473",
+      "AQDV.paragraph_2484",
+      "AQDV.paragraph_2016"
+    ],
+    "channels": [
+      "AQDL.paragraph_8066",
+      "AQDP.paragraph_7525",
+      "AQDP.paragraph_7746",
+      "AQDM.paragraph_1519",
+      "AQDE.paragraph_7650",
+      "AQDE.paragraph_7720",
+      "AQDV.paragraph_1051"
+    ],
+    "complaint": [
+      "AQDP.paragraph_23667",
+      "AQDC.paragraph_852",
+      "AQDC.paragraph_899",
+      "AQDC.paragraph_1164",
+      "AQDC.paragraph_1240",
+      "AQDL.paragraph_22607",
+      "AQDP.paragraph_20743"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.WearHealthFlow": {
+    "consentRecord": [
+      "AQDL.paragraph_12387",
+      "AQDP.paragraph_551",
+      "AQDP.paragraph_9151",
+      "AQDP.paragraph_10796",
+      "AQDP.paragraph_11013",
+      "AQDS.paragraph_38",
+      "AQDS.paragraph_295",
+      "AQDS.paragraph_808"
+    ],
+    "cached": [
+      "AQDS.paragraph_679",
+      "AQDS.paragraph_1028",
+      "AQDS.paragraph_1292",
+      "AQDP.paragraph_11127",
+      "AQDP.paragraph_11227",
+      "AQDL.paragraph_12610",
+      "AQDL.paragraph_21737"
+    ],
+    "erase": [
+      "AQDS.paragraph_920",
+      "AQDS.paragraph_166",
+      "AQDS.paragraph_1345",
+      "AQDS.paragraph_1496",
+      "AQDP.paragraph_21551",
+      "AQDP.paragraph_21382",
+      "AQDL.paragraph_12488",
+      "AQD.paragraph_11489"
+    ],
+    "responsibility": [
+      "AQDL.paragraph_21595",
+      "AQDL.paragraph_21737",
+      "AQDL.paragraph_21839",
+      "AQDP.paragraph_22569",
+      "AQDS.paragraph_764",
+      "AQDL.paragraph_12610"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.WearAccount": {
+    "pair": [
+      "AQDL.paragraph_2727",
+      "AQDL.paragraph_17633",
+      "AQDP.paragraph_3080",
+      "AQDL.paragraph_3476",
+      "AQD.paragraph_2718",
+      "AQDB.paragraph_757",
+      "AQDP.paragraph_16639"
+    ],
+    "cascade": [
+      "AQDL.paragraph_3476",
+      "AQDL.paragraph_3627",
+      "AQDP.paragraph_20476",
+      "AQDP.paragraph_20535",
+      "AQDL.paragraph_2092",
+      "AQT.paragraph_12828",
+      "AQW.paragraph_11117"
+    ],
+    "missingVersion": [
+      "AQDL.paragraph_3842",
+      "AQD.paragraph_3826",
+      "AKZ.paragraph_2355",
+      "AKX.paragraph_221",
+      "AQT.paragraph_12828"
+    ],
+    "propagation": [
+      "T.paragraph_9186",
+      "T.paragraph_10079",
+      "AQDL.paragraph_22175",
+      "AQDL.paragraph_22255",
+      "AQD.paragraph_20557"
+    ],
+    "timeOrigin": [
+      "AQDP.paragraph_8716",
+      "AQDL.paragraph_9515",
+      "AQDL.paragraph_9610",
+      "AQDP.paragraph_21707",
+      "AQDP.paragraph_21838",
+      "AQT.paragraph_2462"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.WearApps": {
+    "independent": [
+      "AQDL.paragraph_19159",
+      "AQDP.paragraph_16241",
+      "AQDP.paragraph_16295",
+      "AQDX.paragraph_6878",
+      "AQDX.paragraph_7004",
+      "AQDX.paragraph_7281",
+      "AQDX.paragraph_7757",
+      "AQDX.paragraph_12019"
+    ],
+    "notice": [
+      "AQDL.paragraph_19469",
+      "AQDX.paragraph_9864",
+      "AQDX.paragraph_9935",
+      "AQDX.paragraph_7956",
+      "AQDX.paragraph_8130",
+      "AQDL.paragraph_19305"
+    ],
+    "retained": [
+      "AQDX.paragraph_11874",
+      "AQDX.paragraph_11996",
+      "AQDX.paragraph_12019",
+      "AQDX.paragraph_7921",
+      "AQDX.paragraph_5519",
+      "AQDX.paragraph_5352",
+      "AQDL.paragraph_19159"
+    ],
+    "license": [
+      "AQDL.paragraph_10752",
+      "AQDL.paragraph_13536",
+      "AQDL.paragraph_14859",
+      "AQDL.paragraph_17252",
+      "AQDX.paragraph_4112",
+      "AQDX.paragraph_6068",
+      "AQDX.paragraph_5866",
+      "AQDX.paragraph_7530"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.WearMoney": {
+    "bands": [
+      "AQDX.paragraph_15591",
+      "AQDX.paragraph_15605",
+      "AQDX.paragraph_15623",
+      "AQDX.paragraph_15639",
+      "T.paragraph_9929",
+      "AQDX.paragraph_15648"
+    ],
+    "offset": [
+      "AQDX.paragraph_15102",
+      "AQDX.paragraph_11378",
+      "AQDX.paragraph_15729",
+      "AQDX.paragraph_15773",
+      "T.paragraph_9816",
+      "T.paragraph_9929"
+    ],
+    "actualLoss": [
+      "AQDX.paragraph_10748",
+      "AQDX.paragraph_10953",
+      "AQDX.paragraph_10970",
+      "AQDX.paragraph_11114",
+      "AQDL.paragraph_21595"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.WearRoutes": {
+    "navigation": [
+      "AQDL.paragraph_4914",
+      "AQDL.paragraph_5270",
+      "AQDA.paragraph_742",
+      "AGD.paragraph_1366",
+      "AQDP.paragraph_16889",
+      "AQDE.paragraph_5454"
+    ],
+    "pickup": [
+      "AQDL.paragraph_8932",
+      "AQDP.paragraph_8316",
+      "AQDL.paragraph_11337",
+      "AQDP.paragraph_8922",
+      "AQDA.paragraph_473",
+      "AQDP.paragraph_8198"
+    ],
+    "scan": [
+      "AQDP.paragraph_6821",
+      "AQDP.paragraph_6897",
+      "AQDP.paragraph_17294",
+      "AQDL.paragraph_7405",
+      "AQDL.paragraph_7501",
+      "AQDE.paragraph_5644",
+      "AQDE.paragraph_8174",
+      "AQP.paragraph_3723"
+    ],
+    "dial": [
+      "AQDL.paragraph_8383",
+      "AQDB.paragraph_504",
+      "AQDB.paragraph_657",
+      "AQDB.paragraph_215",
+      "AQDB.paragraph_757",
+      "AQDP.paragraph_7875",
+      "AQDB.paragraph_812"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ExpressIdentity": {
+    "counterparts": [
+      "AAE.paragraph_3785",
+      "AAM.paragraph_1947",
+      "AAP.paragraph_1862",
+      "AAP.paragraph_44826",
+      "AAT.paragraph_10549"
+    ],
+    "mainland": [
+      "AEC.paragraph_563",
+      "AEC.paragraph_14157",
+      "AEC.paragraph_14895",
+      "AAM.paragraph_1650",
+      "AACT.paragraph_3653",
+      "AACT.paragraph_16648"
+    ],
+    "entry": [
+      "AAM.paragraph_3467",
+      "AAM.paragraph_3639",
+      "AAM.paragraph_3945",
+      "AAE.paragraph_16468",
+      "AAP.paragraph_917",
+      "AAE.paragraph_29428",
+      "AAE.paragraph_65429"
+    ],
+    "suspectedReturn": [
+      "AAE.paragraph_30726",
+      "AAE.paragraph_29019",
+      "AAT.paragraph_25105",
+      "AAE.paragraph_28236",
+      "AAE.paragraph_32633"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ExpressClock": {
+    "silence": [
+      "AAE.paragraph_57617",
+      "AAE.paragraph_56655",
+      "AAM.paragraph_49449",
+      "AAM.paragraph_50621",
+      "AAM.paragraph_51359",
+      "AAE.paragraph_53888"
+    ],
+    "completion": [
+      "AAM.paragraph_51583",
+      "AAE.paragraph_58917",
+      "AAM.paragraph_52884",
+      "AAE.paragraph_51958"
+    ],
+    "batch": [
+      "AAE.paragraph_59660",
+      "AAM.paragraph_54315",
+      "AAM.paragraph_54466",
+      "AAE.paragraph_57617"
+    ],
+    "carveOut": [
+      "AAE.paragraph_61965",
+      "AAE.paragraph_62581",
+      "AAM.paragraph_56746",
+      "AAM.paragraph_55132",
+      "AAE.paragraph_63024",
+      "AAM.paragraph_57793",
+      "AAM.paragraph_59081"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ExpressSettlement": {
+    "paid": [
+      "AAM.paragraph_25890",
+      "AAT.paragraph_31771",
+      "AAT.paragraph_32982",
+      "AACT.paragraph_10445",
+      "AAT.paragraph_17263",
+      "AAT.paragraph_25105",
+      "AAE.paragraph_38261"
+    ],
+    "plan": [
+      "AACT.paragraph_6976",
+      "AAT.paragraph_22557",
+      "AAT.paragraph_22630",
+      "AACT.paragraph_7269",
+      "AAM.paragraph_27809",
+      "AAM.paragraph_28527"
+    ],
+    "filing": [
+      "AACT.paragraph_16787",
+      "AAT.paragraph_56652"
+    ],
+    "forums": [
+      "AAT.paragraph_23793",
+      "AAT.paragraph_26674",
+      "AAT.paragraph_56652",
+      "AACT.paragraph_17160",
+      "AACT.paragraph_8556",
+      "AAT.paragraph_59666",
+      "AAT.paragraph_59867"
+    ],
+    "addresses": [
+      "AAE.paragraph_48728",
+      "AAE.paragraph_49583",
+      "AAE.paragraph_50126",
+      "AAE.paragraph_50259",
+      "AAT.paragraph_55114",
+      "AAM.paragraph_48756"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ExpressCeilings": {
+    "ceilings": [
+      "AAE.paragraph_44405",
+      "AAM.paragraph_41845",
+      "AAE.paragraph_44743",
+      "AAE.paragraph_44893"
+    ],
+    "lossType": [
+      "AAT.paragraph_52952",
+      "AACT.paragraph_15651",
+      "AAT.paragraph_14851",
+      "AAT.paragraph_53681"
+    ],
+    "priority": [
+      "AAE.paragraph_3078",
+      "AAM.paragraph_43866",
+      "AAT.paragraph_15367",
+      "AAT.paragraph_15837",
+      "AACT.paragraph_5131",
+      "AAT.paragraph_44882",
+      "AACT.paragraph_13463"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ExpressRecords": {
+    "afterExit": [
+      "AAM.paragraph_30033",
+      "AEC.paragraph_9324",
+      "AAM.paragraph_42863",
+      "AAP.paragraph_23025",
+      "AAP.paragraph_47251",
+      "AAP.paragraph_48202"
+    ],
+    "separateCopies": [
+      "AAP.paragraph_44826",
+      "AAP.paragraph_68701",
+      "AAP.paragraph_68982",
+      "AAT.paragraph_50117",
+      "AACT.paragraph_14198",
+      "AAT.paragraph_48983"
+    ],
+    "review": [
+      "AAE.paragraph_11476",
+      "AAE.paragraph_48368",
+      "AAE.paragraph_13394",
+      "AAM.paragraph_35953",
+      "AAP.paragraph_15314",
+      "AAP.paragraph_44826"
+    ],
+    "separateLogin": [
+      "AAM.paragraph_9569",
+      "AAM.paragraph_9988",
+      "AEC.paragraph_3230",
+      "AAM.paragraph_10653",
+      "AEC.paragraph_3719",
+      "AAM.paragraph_10260"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.InternationalEntry": {
+    "ownUse": [
+      "AIC.paragraph_9115",
+      "AIT.paragraph_25496",
+      "AIT.paragraph_24278",
+      "AIU.paragraph_37967",
+      "AIU.paragraph_38146",
+      "AIF.paragraph_7517",
+      "AIF.paragraph_9727"
+    ],
+    "credentials": [
+      "AIT.paragraph_3275",
+      "AIU.paragraph_10206",
+      "AIT.paragraph_17283",
+      "AIU.paragraph_34222",
+      "AIF.paragraph_7517",
+      "AIC.paragraph_9115"
+    ],
+    "channel": [
+      "AIU.paragraph_16437",
+      "AIC.paragraph_4776",
+      "AIT.paragraph_8787",
+      "AIU.paragraph_15827"
+    ],
+    "versions": [
+      "AICF.paragraph_3810",
+      "AIF.paragraph_10599",
+      "AICF.paragraph_14170",
+      "AIC.paragraph_17154",
+      "AIT.paragraph_3917",
+      "AIT.paragraph_11395"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.InternationalForum": {
+    "company": [
+      "AIU.paragraph_12460",
+      "AIU.paragraph_59724",
+      "AIU.paragraph_66817",
+      "AIU.paragraph_72078",
+      "AIU.paragraph_72741",
+      "AIT.paragraph_5529"
+    ],
+    "separatePapers": [
+      "AIU.paragraph_12460",
+      "AIF.paragraph_9294",
+      "AIU.paragraph_66817",
+      "AIF.paragraph_49709",
+      "AIF.paragraph_50229",
+      "AIC.paragraph_16778",
+      "AIC.paragraph_15892",
+      "AIT.paragraph_50998"
+    ],
+    "residual": [
+      "AIF.paragraph_50912",
+      "AIF.paragraph_56027",
+      "AIT.paragraph_63352",
+      "AIT.paragraph_58793",
+      "AIF.paragraph_51890",
+      "AIF.paragraph_53765",
+      "AIF.paragraph_56724"
+    ],
+    "promotion": [
+      "AICF.paragraph_2989",
+      "AIF.paragraph_8943",
+      "AIF.paragraph_51276",
+      "AICF.paragraph_13823",
+      "AIT.paragraph_5313",
+      "AIT.paragraph_63352",
+      "AIF.paragraph_56027"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ModeUse": {
+    "polarity": [
+      "AIM.paragraph_660",
+      "AIO.paragraph_2202",
+      "AIM.paragraph_813",
+      "AIM.paragraph_6875",
+      "AIO.paragraph_24206",
+      "AIM.paragraph_14469",
+      "AIO.paragraph_50790"
+    ],
+    "counterpart": [
+      "AIM.paragraph_1054",
+      "AIM.paragraph_16198",
+      "AIO.paragraph_3535",
+      "AIM.paragraph_1130",
+      "AIO.paragraph_3700",
+      "AIO.paragraph_4525"
+    ],
+    "products": [
+      "AIM.paragraph_2954",
+      "AIO.paragraph_10147",
+      "AIO.paragraph_12344",
+      "AIM.paragraph_3563",
+      "AIO.paragraph_13826",
+      "AIM.paragraph_4176",
+      "AIO.paragraph_44733",
+      "AIO.paragraph_45086"
+    ],
+    "threshold": [
+      "AIM.paragraph_13391",
+      "AIO.paragraph_47266",
+      "AIM.paragraph_11851",
+      "AIO.paragraph_41883",
+      "AIO.paragraph_46908"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ModeBilling": {
+    "priceDifference": [
+      "AIM.paragraph_17114",
+      "AIO.paragraph_60700"
+    ],
+    "net": [
+      "AIM.paragraph_17114",
+      "AIO.paragraph_60700",
+      "AIO.paragraph_59005",
+      "AIM.paragraph_16655",
+      "AIO.paragraph_59354",
+      "AIM.paragraph_16773",
+      "AIO.paragraph_59575",
+      "AIM.paragraph_16708"
+    ],
+    "day": [
+      "AIM.paragraph_15910",
+      "AIO.paragraph_56080",
+      "AIM.paragraph_16530",
+      "AIO.paragraph_58458",
+      "AIO.paragraph_58250",
+      "AIM.paragraph_16850",
+      "AIM.paragraph_16981"
+    ],
+    "plans": [
+      "AIM.paragraph_14990",
+      "AIO.paragraph_53377",
+      "AIO.paragraph_56687",
+      "AIM.paragraph_15177",
+      "AIO.paragraph_53971",
+      "AIO.paragraph_54738",
+      "AIM.paragraph_16074"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.ModeLink": {
+    "independent": [
+      "AIA.paragraph_4274",
+      "AIO.paragraph_58094",
+      "AIM.paragraph_3912",
+      "AIA.paragraph_5143",
+      "AIA.paragraph_5345",
+      "AIA.paragraph_6707"
+    ],
+    "created": [
+      "AIA.paragraph_374",
+      "AIA.paragraph_2276",
+      "AIA.paragraph_3951",
+      "AIM.paragraph_240",
+      "AIO.paragraph_721",
+      "AIO.paragraph_53377",
+      "AIA.paragraph_6002"
+    ],
+    "alternative": [
+      "AIA.paragraph_5345",
+      "AIM.paragraph_16448"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AccioRefund": {
+    "annual": [
+      "ADXT.paragraph_3472",
+      "ADXT.paragraph_3677",
+      "ADXS.paragraph_9534"
+    ],
+    "request": [
+      "ADXT.paragraph_3472",
+      "ADXT.paragraph_3381",
+      "ADXT.paragraph_4061",
+      "ADXT.paragraph_4012",
+      "ADXS.paragraph_3099"
+    ],
+    "channel": [
+      "ADXT.paragraph_1352",
+      "ADXT.paragraph_3899",
+      "ADXT.paragraph_3968",
+      "ADXT.paragraph_4061",
+      "ADXS.paragraph_3099",
+      "ADXS.paragraph_7887"
+    ],
+    "topUp": [
+      "ADXT.paragraph_4838",
+      "ADXT.paragraph_3677",
+      "ADXT.paragraph_4372",
+      "ADXS.paragraph_11597",
+      "ADXS.paragraph_9886",
+      "ADXS.paragraph_11851"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AccioRenewal": {
+    "cutoff": [
+      "ADXT.paragraph_2509",
+      "ADXS.paragraph_7267",
+      "ADXT.paragraph_6525",
+      "ADXT.paragraph_7958",
+      "ADXT.paragraph_6119"
+    ],
+    "mandate": [
+      "ADXT.paragraph_7317",
+      "ADXT.paragraph_6274",
+      "ADXT.paragraph_5849",
+      "ADXT.paragraph_8945",
+      "ADXT.paragraph_9204",
+      "ADXT.paragraph_5139",
+      "ADXS.paragraph_7267"
+    ],
+    "receipt": [
+      "ADXT.paragraph_7317",
+      "ADXT.paragraph_5795",
+      "ADXT.paragraph_5849",
+      "ADXT.paragraph_5933",
+      "ADXT.paragraph_7753",
+      "ADXT.paragraph_8543",
+      "ADXS.paragraph_6540"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AccioCredits": {
+    "loss": [
+      "ADXT.paragraph_1978",
+      "ADXS.paragraph_5271",
+      "ADXT.paragraph_4764",
+      "ADXS.paragraph_11277",
+      "ADXT.paragraph_4685",
+      "ADXS.paragraph_10970"
+    ],
+    "alternative": [
+      "ADXT.paragraph_1978",
+      "ADXS.paragraph_5271",
+      "ADXT.paragraph_4479",
+      "ADXS.paragraph_10231",
+      "ADXT.paragraph_4872",
+      "ADXS.paragraph_11851"
+    ],
+    "links": [
+      "ADXT.paragraph_1590",
+      "ADXS.paragraph_3702",
+      "AIM.paragraph_15177",
+      "AIO.paragraph_53377",
+      "AIA.paragraph_4274",
+      "ADXUQ.paragraph_1351"
+    ],
+    "quote": [
+      "ADXT.paragraph_4940",
+      "ADXT.paragraph_5039",
+      "ADXT.paragraph_5050",
+      "ADXS.paragraph_12175",
+      "ADXS.paragraph_12457",
+      "ADXS.paragraph_12471",
+      "ADXT.paragraph_4606",
+      "ADXS.paragraph_10699"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AccioHubExit": {
+    "accessPaths": [
+      "ADXZ.paragraph_810",
+      "ADXZ.paragraph_9341",
+      "ADXZ.paragraph_1107",
+      "ADXH.paragraph_705",
+      "ADXH.paragraph_1122",
+      "ADXH.paragraph_1438",
+      "ADXH.paragraph_3024",
+      "ADXHP.paragraph_1027"
+    ],
+    "exceptions": [
+      "ADXH.paragraph_2240",
+      "ADXH.paragraph_2270",
+      "ADXH.paragraph_2291",
+      "ADXH.paragraph_2312",
+      "ADXZ.paragraph_3880",
+      "ADXZ.paragraph_1264",
+      "ADXH.paragraph_2873",
+      "ADXH.paragraph_2937"
+    ],
+    "afterClosing": [
+      "ADXH.paragraph_2240",
+      "ADXH.paragraph_5950",
+      "ADXH.paragraph_6020",
+      "ADXH.paragraph_5634",
+      "ADXHP.paragraph_3948",
+      "ADXHP.paragraph_3991",
+      "ADXHP.paragraph_2606",
+      "ADXHP.paragraph_4502"
+    ],
+    "appeal": [
+      "ADXH.paragraph_3698",
+      "ADXH.paragraph_3863",
+      "ADXH.paragraph_5484",
+      "ADXH.paragraph_5695",
+      "ADXHP.paragraph_1341",
+      "ADXH.paragraph_2748"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AccioRoutes": {
+    "providers": [
+      "ADXH.paragraph_82",
+      "ADXH.paragraph_595",
+      "ADXHP.paragraph_86",
+      "ADXHP.paragraph_683",
+      "ADXHP.paragraph_869",
+      "ADXHP.paragraph_4620",
+      "ADXPZ.paragraph_13096"
+    ],
+    "clock": [
+      "ADXHP.paragraph_4139",
+      "ADXHP.paragraph_5757",
+      "ADXHP.paragraph_5862",
+      "ADXHP.paragraph_5948",
+      "ADXHP.paragraph_4344",
+      "ADXPZ.paragraph_10293",
+      "ADXH.paragraph_5577"
+    ],
+    "mailOnly": [
+      "ADX.paragraph_61253",
+      "ADX.paragraph_66253",
+      "ADX.paragraph_60871",
+      "ADX.paragraph_61178",
+      "ADXS.paragraph_8341",
+      "ADXZ.paragraph_16423",
+      "ADXZ.paragraph_17800",
+      "ADXH.paragraph_5812"
+    ],
+    "procedures": [
+      "ADX.paragraph_63795",
+      "ADX.paragraph_64137",
+      "ADX.paragraph_61253",
+      "ADXZ.paragraph_17283",
+      "ADXZ.paragraph_17381",
+      "ADXHP.paragraph_5757"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AccioCaps": {
+    "history": [
+      "ADXH.paragraph_4420",
+      "ADXH.paragraph_4540",
+      "ADXZ.paragraph_15510",
+      "ADX.paragraph_57750",
+      "ADXZ.paragraph_15611",
+      "ADX.paragraph_58078"
+    ],
+    "comparison": [
+      "ADXZ.paragraph_15510",
+      "ADX.paragraph_57750",
+      "ADXZ.paragraph_15665",
+      "ADX.paragraph_58216",
+      "ADXH.paragraph_4718",
+      "ADXH.paragraph_4887"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AccioData": {
+    "split": [
+      "ADXUQ.paragraph_1750",
+      "AIA.paragraph_5143",
+      "ADXUQ.paragraph_1880",
+      "AIA.paragraph_5345",
+      "ADXUQ.paragraph_1274",
+      "AIA.paragraph_3951",
+      "ADXUQ.paragraph_2309",
+      "AIA.paragraph_6707"
+    ],
+    "localAccess": [
+      "ADXZ.paragraph_8298",
+      "ADX.paragraph_28144",
+      "ADXZ.paragraph_5150",
+      "ADX.paragraph_17643",
+      "ADXZ.paragraph_7868",
+      "ADX.paragraph_26687",
+      "ADXPZ.paragraph_2482",
+      "ADXPZ.paragraph_5471",
+      "ADXUQ.paragraph_1880"
+    ],
+    "uploads": [
+      "ADXZ.paragraph_3880",
+      "ADX.paragraph_13035",
+      "ADXZ.paragraph_4542",
+      "ADX.paragraph_15477",
+      "ADXPZ.paragraph_2689",
+      "ADXPZ.paragraph_2894",
+      "ADXPZ.paragraph_3939",
+      "ADXP.paragraph_7673"
+    ],
+    "removal": [
+      "ADXPZ.paragraph_2689",
+      "ADXPZ.paragraph_9064",
+      "ADXPZ.paragraph_9908",
+      "ADXP.paragraph_13184",
+      "ADXP.paragraph_16323",
+      "ADXP.paragraph_44599",
+      "ADXUQ.paragraph_1880"
+    ],
+    "labelling": [
+      "ADXZ.paragraph_12102",
+      "ADXZ.paragraph_12344",
+      "ADXZ.paragraph_12528",
+      "ADXZ.paragraph_12612",
+      "ADXZ.paragraph_12704",
+      "ADXZ.paragraph_12880",
+      "ADXZ.paragraph_3880",
+      "ADXH.paragraph_3496",
+      "ADXH.paragraph_3539"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenWorkAgent": {
+    "omission": [
+      "AQWO.paragraph_2553",
+      "AQWO.paragraph_3394",
+      "AQWOS.paragraph_6176",
+      "AQWOS.paragraph_8889"
+    ],
+    "cutoff": [
+      "AQWO.paragraph_2553",
+      "AQWOS.paragraph_6176"
+    ],
+    "layered": [
+      "AQWO.paragraph_3114",
+      "AQWO.paragraph_9426",
+      "AQWO.paragraph_3004",
+      "AQWO.paragraph_6668",
+      "AQWOP.paragraph_1865",
+      "AQWOS.paragraph_6176",
+      "AQWOS.paragraph_8889"
+    ],
+    "interface": [
+      "AQWOS.paragraph_3805",
+      "AQWOL.paragraph_730",
+      "AQWOL.paragraph_571",
+      "AQWO.paragraph_2330",
+      "AQWO.paragraph_2222"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenWorkExit": {
+    "routes": [
+      "ADPZ.paragraph_1325",
+      "ADPZ.paragraph_1493",
+      "AQWOP.paragraph_1193",
+      "AQWOP.paragraph_1267",
+      "AQWO.paragraph_4746"
+    ],
+    "disconnected": [
+      "AQWO.paragraph_10730",
+      "AQWOP.paragraph_3300",
+      "AQWOP.paragraph_7549",
+      "AQWOP.paragraph_7681",
+      "AQWOP.paragraph_7807",
+      "ADPZ.paragraph_14543"
+    ],
+    "lastDay": [
+      "AQWOP.paragraph_8753",
+      "AQWOP.paragraph_7864",
+      "AQWO.paragraph_14338",
+      "AQWOP.paragraph_7807",
+      "AQWOP.paragraph_6697"
+    ],
+    "leaving": [
+      "AQWO.paragraph_11647",
+      "AQWO.paragraph_14338",
+      "AQWO.paragraph_14467",
+      "AQWOP.paragraph_4128",
+      "AQWO.paragraph_11237",
+      "AQWO.paragraph_11471"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.NotesApproval": {
+    "upload": [
+      "AQWO.paragraph_9297",
+      "AQWOP.paragraph_3214",
+      "AQWO.paragraph_9661"
+    ],
+    "split": [
+      "AQWOP.paragraph_1679",
+      "AQWOP.paragraph_3124",
+      "AQWOP.paragraph_3460",
+      "AQWOV.paragraph_572",
+      "AQWOV.paragraph_769",
+      "AQWOV.paragraph_979",
+      "ADPZ.paragraph_3796"
+    ],
+    "withdrawal": [
+      "AQWO.paragraph_10730",
+      "AQWOV.paragraph_1347",
+      "AQWOV.paragraph_572",
+      "AQWOP.paragraph_7549",
+      "AQWOV.paragraph_979"
+    ],
+    "location": [
+      "AQWOA.paragraph_1277",
+      "AQWOA.paragraph_1814",
+      "AQWOA.paragraph_2503",
+      "AQWOA.paragraph_4051",
+      "AQWOP.paragraph_3757",
+      "AQWOP.paragraph_4581",
+      "AQWOK.paragraph_2804",
+      "AQWOK.paragraph_911",
+      "AQWOK.paragraph_647",
+      "AQWOK.paragraph_1651",
+      "AQWOK.paragraph_1411"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenWorkReview": {
+    "alternative": [
+      "AQWOS.paragraph_9851",
+      "ADXH.paragraph_5695"
+    ],
+    "receipt": [
+      "AQWOS.paragraph_9851",
+      "AQWOS.paragraph_9734",
+      "AQWOS.paragraph_2564",
+      "AQWOS.paragraph_9992",
+      "ADXH.paragraph_5695"
+    ],
+    "copies": [
+      "AQWOS.paragraph_3233",
+      "AQWOS.paragraph_7274",
+      "AQWOS.paragraph_11543",
+      "AQWOS.paragraph_11665",
+      "AQWOS.paragraph_11424",
+      "AQWO.paragraph_14338",
+      "AQWOS.paragraph_436",
+      "AQWOS.paragraph_1904"
+    ],
+    "allegation": [
+      "AQWO.paragraph_13415",
+      "ADAI.paragraph_4803",
+      "ADLA.paragraph_8035",
+      "ADLA.paragraph_4775",
+      "AQWOL.paragraph_1598",
+      "AQWO.paragraph_14117"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenWorkCosts": {
+    "refund": [
+      "AQWO.paragraph_3776",
+      "AQWO.paragraph_5745",
+      "AQWO.paragraph_5912",
+      "AQWO.paragraph_13972",
+      "ADAI.paragraph_2023",
+      "ADAI.paragraph_1773"
+    ],
+    "seller": [
+      "AQWOS.paragraph_11737",
+      "AQWOS.paragraph_12043",
+      "AQWO.paragraph_7975",
+      "AQWO.paragraph_5606"
+    ],
+    "ceiling": [
+      "AQWOS.paragraph_10664",
+      "AQWO.paragraph_13060",
+      "AQWOS.paragraph_10474",
+      "AQWO.paragraph_10451",
+      "AQWO.paragraph_13203"
+    ],
+    "marks": [
+      "AQWO.paragraph_11874",
+      "AQWO.paragraph_11966",
+      "AQWO.paragraph_7066",
+      "ADLA.paragraph_4243",
+      "ADLA.paragraph_7078",
+      "ADAI.paragraph_3685",
+      "ADAI.paragraph_4181",
+      "ADAI.paragraph_4480"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.DingRecords": {
+    "departed": [
+      "ADD.paragraph_4931",
+      "ADPZ.paragraph_12491",
+      "ADPZ.paragraph_12641",
+      "ADPZ.paragraph_12141",
+      "ADDP.paragraph_5921",
+      "ADD.paragraph_10168"
+    ],
+    "handoff": [
+      "ADPZ.paragraph_12767",
+      "ADPZ.paragraph_13195",
+      "ADPZ.paragraph_14700",
+      "ADPZ.paragraph_14791",
+      "ADDP.paragraph_5306",
+      "ADDP.paragraph_7064",
+      "ADDP.paragraph_4672"
+    ],
+    "windup": [
+      "ADPZ.paragraph_14397",
+      "ADPZ.paragraph_14543",
+      "ADD.paragraph_10248",
+      "ADDP.paragraph_5921",
+      "ADDP.paragraph_7867",
+      "ADPZ.paragraph_11098"
+    ],
+    "limited": [
+      "ADD.paragraph_5985",
+      "ADDP.paragraph_4828",
+      "ADDP.paragraph_8540",
+      "ADDP.paragraph_2996",
+      "ADPZ.paragraph_12912",
+      "ADPZ.paragraph_13035",
+      "ADAI.paragraph_2489",
+      "ADAIP.paragraph_1328"
+    ]
+  },
+  "Lean4Terms.Analysis.Office.Channels": {
+    "distinct": [
+      "AQWOP.paragraph_2500",
+      "FP.paragraph_18552",
+      "FS.paragraph_10230",
+      "FS.paragraph_10670",
+      "FP.paragraph_9244"
+    ],
+    "receipts": [
+      "FP.paragraph_22901",
+      "AQWOP.paragraph_2500",
+      "FP.paragraph_22616",
+      "FS.paragraph_11442",
+      "AQWOP.paragraph_4581"
+    ],
+    "roles": [
+      "FP.paragraph_4875",
+      "FP.paragraph_6116",
+      "FP.paragraph_4805",
+      "ADPZ.paragraph_2838",
+      "ADPZ.paragraph_3053",
+      "ADPZ.paragraph_3843",
+      "AQWOP.paragraph_3214"
+    ],
+    "labels": [
+      "FP.paragraph_4174",
+      "FP.paragraph_4608",
+      "FP.paragraph_4695",
+      "FP.paragraph_5324",
+      "FP.paragraph_5732",
+      "FP.paragraph_5789",
+      "AQWOV.paragraph_1347",
+      "AQWOV.paragraph_979",
+      "AQWOP.paragraph_3300"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.NotesOptimization": {
+    "rating": [
+      "ADPZ.paragraph_3459",
+      "AQWOR.paragraph_654",
+      "AQWOR.paragraph_754",
+      "AQWO.paragraph_7508",
+      "AQWOP.paragraph_2765"
+    ],
+    "combined": [
+      "AQWO.paragraph_7508",
+      "AQWOP.paragraph_4749",
+      "AQWO.paragraph_6509"
+    ],
+    "elective": [
+      "ADPZ.paragraph_3530",
+      "AQWOR.paragraph_603",
+      "AQWOR.paragraph_754",
+      "AQWOP.paragraph_2658",
+      "AQWO.paragraph_1525",
+      "AQWO.paragraph_7508"
+    ],
+    "input": [
+      "ADPZ.paragraph_3208",
+      "ADPZ.paragraph_8851",
+      "ADPZ.paragraph_9055",
+      "ADAIP.paragraph_1215",
+      "ADAIP.paragraph_662",
+      "ADLA.paragraph_3756",
+      "ADLA.paragraph_3857",
+      "ADLA.paragraph_5511",
+      "ADAI.paragraph_2230"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.DingRoutes": {
+    "routes": [
+      "ADU.paragraph_1569",
+      "ADU.paragraph_46313",
+      "ADU.paragraph_44082",
+      "ADPU.paragraph_13869",
+      "ADPZ.paragraph_15512",
+      "ADPC.paragraph_1485"
+    ],
+    "leave": [
+      "ADPU.paragraph_3337",
+      "ADPU.paragraph_7610",
+      "ADPU.paragraph_16335",
+      "ADPU.paragraph_17281",
+      "ADU.paragraph_23217",
+      "ADD.paragraph_10168"
+    ],
+    "transfer": [
+      "ADU.paragraph_44082",
+      "ADPU.paragraph_12000",
+      "ADPU.paragraph_13869"
+    ],
+    "recording": [
+      "ADPU.paragraph_2468",
+      "ADPC.paragraph_10634",
+      "ADPZ.paragraph_2838",
+      "ADPZ.paragraph_3053"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.DingCalifornia": {
+    "researchException": [
+      "ADPU.paragraph_41551",
+      "ADPU.paragraph_40453",
+      "ADPU.paragraph_42029",
+      "ADPU.paragraph_26027",
+      "ADPU.paragraph_28390",
+      "ADU.paragraph_23217"
+    ],
+    "distinctClocks": [
+      "ADPU.paragraph_43520",
+      "ADPU.paragraph_43689",
+      "ADPU.paragraph_23423",
+      "ADPC.paragraph_54374",
+      "ADPC.paragraph_65337",
+      "ADPZ.paragraph_14700"
+    ],
+    "extension": [
+      "ADPU.paragraph_43689",
+      "ADPU.paragraph_43520",
+      "ADPC.paragraph_54374"
+    ],
+    "controller": [
+      "ADPU.paragraph_28630",
+      "ADPU.paragraph_24106",
+      "ADPU.paragraph_15967",
+      "ADPU.paragraph_26412",
+      "ADPU.paragraph_21634",
+      "ADU.paragraph_46313"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.SellerCopies": {
+    "channels": [
+      "ADXCZ.paragraph_8638",
+      "ADXCZ.paragraph_8789",
+      "ADXC.paragraph_21840",
+      "ADXC.paragraph_30622",
+      "ADXP.paragraph_6188",
+      "ADXP.paragraph_6443"
+    ],
+    "independentExit": [
+      "ADXCZ.paragraph_14187",
+      "ADXCZ.paragraph_13548",
+      "ADXCZ.paragraph_13626",
+      "ADXCZ.paragraph_15337",
+      "ADD.paragraph_10168",
+      "ADD.paragraph_6194",
+      "ADPC.paragraph_47054"
+    ],
+    "receipts": [
+      "ADXCZ.paragraph_14187",
+      "ADD.paragraph_10168"
+    ],
+    "minutes": [
+      "ADXC.paragraph_21840",
+      "ADXP.paragraph_6443",
+      "ADPC.paragraph_12114",
+      "ADFR.paragraph_1889",
+      "ADFR.paragraph_2518",
+      "ADFR.paragraph_2900",
+      "ADVR.paragraph_4096",
+      "ADPZ.paragraph_8851"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.InternationalDecision": {
+    "twoStages": [
+      "ADXC.paragraph_23105",
+      "ADXC.paragraph_24154",
+      "ADXC.paragraph_43559",
+      "ADXC.paragraph_41256",
+      "AIUS.paragraph_13252"
+    ],
+    "silence": [
+      "ADXC.paragraph_33260",
+      "ADXC.paragraph_33640",
+      "AIUS.paragraph_13252",
+      "ADXP.paragraph_25381",
+      "ADXP.paragraph_16771"
+    ],
+    "entity": [
+      "ADXC.paragraph_55709",
+      "AIU.paragraph_12460",
+      "ADXC.paragraph_43215",
+      "ADXC.paragraph_42863",
+      "AIUS.paragraph_7046"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.AccioSignals": {
+    "affirmative": [
+      "ADXP.paragraph_19099",
+      "ADXP.paragraph_20540",
+      "ADXP.paragraph_20866",
+      "AIUS.paragraph_8462",
+      "AIUS.paragraph_9074",
+      "ADXP.paragraph_21712",
+      "AIUS.paragraph_10315"
+    ],
+    "signals": [
+      "ADXP.paragraph_25699",
+      "ADXP.paragraph_26145",
+      "AIUS.paragraph_14569",
+      "AIUS.paragraph_15015",
+      "AIUS.paragraph_11367",
+      "ADXP.paragraph_23887"
+    ],
+    "settings": [
+      "ADXC.paragraph_13551",
+      "ADXC.paragraph_24872",
+      "AIUS.paragraph_11367",
+      "AICK.paragraph_14397",
+      "ADXPCK.paragraph_6006",
+      "ADXPCK.paragraph_3653",
+      "ADUCK.paragraph_519",
+      "ADUCK.paragraph_1702",
+      "ADUCK.paragraph_2017"
+    ],
+    "thirdPartyMarketing": [
+      "AIUS.paragraph_15481",
+      "ADXP.paragraph_26572",
+      "ADPU.paragraph_45995"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudVideo": {
+    "copy": [
+      "ACVP.paragraph_22878",
+      "ACVZ.paragraph_7365",
+      "ACVP.paragraph_23210",
+      "ACVZ.paragraph_7456",
+      "ACVP.paragraph_24307",
+      "ACVZ.paragraph_7750",
+      "ACVP.paragraph_31378"
+    ],
+    "feedback": [
+      "ACVP.paragraph_24745",
+      "ACVZ.paragraph_7865",
+      "ACVZ.paragraph_7196",
+      "ACVP.paragraph_30696",
+      "ACVZ.paragraph_9520",
+      "ACVZ.paragraph_8342"
+    ],
+    "purpose": [
+      "ACVZ.paragraph_5094",
+      "ACVP.paragraph_14803",
+      "ACVZ.paragraph_5322",
+      "ACVP.paragraph_15645",
+      "ACVZ.paragraph_5506",
+      "ACVZ.paragraph_5654",
+      "ACVP.paragraph_15828"
+    ],
+    "complaint": [
+      "ACVZ.paragraph_5222",
+      "ACVP.paragraph_15277",
+      "ACVP.paragraph_31378",
+      "ADXC.paragraph_30622"
+    ],
+    "integration": [
+      "ACVZ.paragraph_4072",
+      "ACVP.paragraph_11167",
+      "ACVZ.paragraph_4999",
+      "ACVP.paragraph_14471",
+      "ACVZ.paragraph_8694",
+      "ACVP.paragraph_27702",
+      "ADXC.paragraph_42863"
+    ],
+    "versions": [
+      "ACVZ.paragraph_1610",
+      "ACVP.paragraph_4965",
+      "ACVZ.paragraph_2020",
+      "ACVZ.paragraph_2078",
+      "ACVP.paragraph_5781",
+      "ACVP.paragraph_5820",
+      "ACVZ.paragraph_2151"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenNoteSync": {
+    "account": [
+      "AQWN.paragraph_1418",
+      "AQWNP.paragraph_1207",
+      "AQWNP.paragraph_1559",
+      "AQWN.paragraph_1733",
+      "AQWNP.paragraph_7732"
+    ],
+    "directions": [
+      "AQWN.paragraph_858",
+      "AQWN.paragraph_1418",
+      "AQWN.paragraph_1816",
+      "AQWNP.paragraph_2583",
+      "AQWN.paragraph_1604",
+      "AQWN.paragraph_1925",
+      "AQWOP.paragraph_3300"
+    ],
+    "labels": [
+      "AQWN.paragraph_3628",
+      "AQWNP.paragraph_1964",
+      "AQWNP.paragraph_2119",
+      "AQWNP.paragraph_1758",
+      "AQWOV.paragraph_1347",
+      "AQWNP.paragraph_7547"
+    ],
+    "layers": [
+      "AQWN.paragraph_3830",
+      "AQWN.paragraph_3900",
+      "AQWN.paragraph_3415",
+      "AQWNP.paragraph_7336",
+      "AQWNP.paragraph_7471",
+      "AQWNP.paragraph_7572",
+      "AQWNP.paragraph_7732"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenNoteRaw": {
+    "stages": [
+      "AQWN.paragraph_2187",
+      "AQWNP.paragraph_1758",
+      "AQWNI.paragraph_2983",
+      "AQWNU.paragraph_3336",
+      "AQWNT.paragraph_2785"
+    ],
+    "sameObject": [
+      "AQWNP.paragraph_1758",
+      "AQWNI.paragraph_2983",
+      "AQWN.paragraph_1373"
+    ],
+    "verification": [
+      "AQWN.paragraph_4213",
+      "AQWN.paragraph_6480",
+      "AQWNU.paragraph_3064",
+      "AQWNP.paragraph_1758",
+      "AQWNT.paragraph_2394"
+    ],
+    "processing": [
+      "AQWNP.paragraph_1758",
+      "AQWNP.paragraph_6072",
+      "AQWN.paragraph_1352",
+      "AQWN.paragraph_2040",
+      "AQWNP.paragraph_2583"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenNoteMoney": {
+    "order": [
+      "AQWN.paragraph_5361",
+      "AQWNI.paragraph_218",
+      "AQWNI.paragraph_1066",
+      "AQWNI.paragraph_2760",
+      "AQWNI.paragraph_2783",
+      "AQWNU.paragraph_1689"
+    ],
+    "thresholds": [
+      "AQWNI.paragraph_2783",
+      "AQWNI.paragraph_2850",
+      "AQWNU.paragraph_1689",
+      "AQWNU.paragraph_2695",
+      "AQWNI.paragraph_1066"
+    ],
+    "caps": [
+      "AQWNI.paragraph_3062",
+      "AQWN.paragraph_6519",
+      "AQWNI.paragraph_2911"
+    ],
+    "channels": [
+      "AQWNI.paragraph_658",
+      "AQWNM.paragraph_7723",
+      "AQWNM.paragraph_7905",
+      "AQWNM.paragraph_7981",
+      "AQWNM.paragraph_8058",
+      "AQWNM.paragraph_8098",
+      "AQWNU.paragraph_2695",
+      "AQWNU.paragraph_3654"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenNoteNotice": {
+    "entry": [
+      "AQWNI.paragraph_218",
+      "AQWNE.paragraph_6935",
+      "AQWNE.paragraph_7014",
+      "ADD.paragraph_6928",
+      "ADD.paragraph_7090",
+      "AQWNE.paragraph_12381",
+      "AQWNI.paragraph_981"
+    ],
+    "amendment": [
+      "AQWN.paragraph_6759",
+      "AQWN.paragraph_7001",
+      "AQWNI.paragraph_3319",
+      "ADCT.paragraph_2372"
+    ],
+    "urgent": [
+      "AQWNI.paragraph_2609",
+      "AQWNI.paragraph_1707",
+      "AQWNU.paragraph_2930",
+      "AQWNU.paragraph_3218",
+      "AQWNU.paragraph_3654",
+      "AQWN.paragraph_7272"
+    ],
+    "lastObjection": [
+      "AQWNI.paragraph_2609",
+      "AQWNI.paragraph_1707",
+      "AQWNU.paragraph_3218"
+    ],
+    "suspension": [
+      "AQWNI.paragraph_2576",
+      "AQWNI.paragraph_2850",
+      "AQWNI.paragraph_2783",
+      "AQWNU.paragraph_1756",
+      "AQWNM.paragraph_7981"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.QwenNoteQuota": {
+    "reset": [
+      "AQWNM.paragraph_2596",
+      "AQWNM.paragraph_3687",
+      "AQWNM.paragraph_6862",
+      "AQWNU.paragraph_2118",
+      "AQWNU.paragraph_2319",
+      "AQWNM.paragraph_7496",
+      "AQWNM.paragraph_6913"
+    ],
+    "exhaustion": [
+      "AQWNM.paragraph_6783",
+      "AQWNM.paragraph_7047",
+      "AQWNM.paragraph_4035",
+      "AQWNM.paragraph_7261",
+      "AQWNU.paragraph_2395",
+      "AQWNU.paragraph_2523",
+      "AQWNU.paragraph_2624",
+      "AQWNI.paragraph_2534"
+    ],
+    "separateSeats": [
+      "AQWNI.paragraph_797",
+      "AQWNI.paragraph_822",
+      "AQWNM.paragraph_7421",
+      "AQWNM.paragraph_7444",
+      "AQWNU.paragraph_1885",
+      "AQWNU.paragraph_2118",
+      "AQWN.paragraph_3171",
+      "AQWNI.paragraph_2014"
+    ],
+    "manual": [
+      "AQWNI.paragraph_2174",
+      "AQWNU.paragraph_1057",
+      "AQWNP.paragraph_1964",
+      "AQWNI.paragraph_1939",
+      "AQWN.paragraph_5003",
+      "AQWNL.paragraph_336",
+      "AQWNL.paragraph_522"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.NoteHardware": {
+    "noFault": [
+      "AQWNT.paragraph_189",
+      "AQWNT.paragraph_395",
+      "AQWNT.paragraph_2484",
+      "AQWNT.paragraph_2589",
+      "AQWNM.paragraph_7421",
+      "AQWNM.paragraph_7981"
+    ],
+    "windows": [
+      "AQWNT.paragraph_395",
+      "AQWNT.paragraph_774",
+      "AQWNT.paragraph_1145",
+      "AQWNT.paragraph_2394",
+      "AQWN.paragraph_6480"
+    ],
+    "returnDevice": [
+      "AQWNT.paragraph_1657",
+      "AQWNT.paragraph_1774",
+      "AQWNT.paragraph_1900",
+      "AQWNP.paragraph_7547",
+      "AQWNP.paragraph_7732",
+      "AQWNM.paragraph_7496",
+      "AQWNI.paragraph_822"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.DingTraining": {
+    "consultation": [
+      "ADPF.paragraph_900",
+      "ADPF.paragraph_927",
+      "AQWNB.paragraph_2306",
+      "ADPZ.paragraph_7660",
+      "ADPZ.paragraph_8851",
+      "ADPZ.paragraph_18934"
+    ],
+    "proposed": [
+      "ADPZ.paragraph_8851",
+      "AQWNB.paragraph_2306",
+      "AQWNP.paragraph_5141",
+      "AQWNP.paragraph_4937"
+    ],
+    "separateModels": [
+      "AQWN.paragraph_4336",
+      "AQWNP.paragraph_2418",
+      "AQWNP.paragraph_4576",
+      "AQWNP.paragraph_6072",
+      "AQWOR.paragraph_603",
+      "AQWOR.paragraph_754",
+      "ADAIP.paragraph_1215"
+    ],
+    "human": [
+      "AQWNB.paragraph_1932",
+      "ADPZ.paragraph_14627",
+      "ADPZ.paragraph_14700",
+      "ADCT.paragraph_10906",
+      "ADCT.paragraph_10820"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.DingAccess": {
+    "binding": [
+      "AQWNP.paragraph_1559",
+      "AQWNA.paragraph_375",
+      "AQWNA.paragraph_1247",
+      "AQWNA.paragraph_1313",
+      "AQWNP.paragraph_1725",
+      "AQWNA.paragraph_1377",
+      "AQWNA.paragraph_1426",
+      "AQWNF.paragraph_233",
+      "AQWNF.paragraph_308"
+    ],
+    "position": [
+      "AQWNK.paragraph_170",
+      "AQWNK.paragraph_2824",
+      "AQWNK.paragraph_926",
+      "AQWNK.paragraph_662",
+      "AQWNP.paragraph_4056",
+      "AQWNP.paragraph_6549",
+      "ADPZ.paragraph_8202"
+    ],
+    "watch": [
+      "ADPA.paragraph_5308",
+      "ADPA.paragraph_5391",
+      "ADPA.paragraph_5481",
+      "ADPA.paragraph_5568",
+      "ADPZ.paragraph_8202",
+      "ADPZ.paragraph_8393",
+      "ADPA.paragraph_2448"
+    ],
+    "distinctTools": [
+      "ADPK.paragraph_1949",
+      "ADPK.paragraph_8757",
+      "ADPK.paragraph_9962",
+      "ADPK.paragraph_10896",
+      "ADPF.paragraph_312",
+      "ADPS.paragraph_353",
+      "ADPZ.paragraph_10810"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.DingMembers": {
+    "joining": [
+      "ADCT.paragraph_1344",
+      "ADDP.paragraph_2062",
+      "ADCT.paragraph_14968",
+      "ADCT.paragraph_15401",
+      "ADCT.paragraph_15671",
+      "ADPZ.paragraph_12491",
+      "ADD.paragraph_4931"
+    ],
+    "leaving": [
+      "ADCT.paragraph_9141",
+      "ADCT.paragraph_7663",
+      "ADCT.paragraph_7834",
+      "ADD.paragraph_9732",
+      "ADCT.paragraph_14689",
+      "ADCT.paragraph_15629",
+      "ADPZ.paragraph_12767",
+      "ADDP.paragraph_5306"
+    ],
+    "dissolution": [
+      "ADD.paragraph_10248",
+      "ADCT.paragraph_10161",
+      "ADCT.paragraph_12303",
+      "ADPZ.paragraph_14397",
+      "ADPZ.paragraph_14543",
+      "ADDP.paragraph_5921",
+      "ADCT.paragraph_11436"
+    ],
+    "pending": [
+      "ADDP.paragraph_5306",
+      "ADCT.paragraph_15629",
+      "ADCT.paragraph_10161"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.DingDelegation": {
+    "consent": [
+      "ADD.paragraph_5985",
+      "ADCT.paragraph_5842",
+      "ADCT.paragraph_11897",
+      "ADDP.paragraph_2996",
+      "ADDP.paragraph_4828",
+      "ADPS.paragraph_690"
+    ],
+    "priority": [
+      "ADDP.paragraph_8540",
+      "ADCT.paragraph_16670",
+      "ADCT.paragraph_11897",
+      "ADDP.paragraph_4828",
+      "ADDP.paragraph_2996"
+    ],
+    "recipients": [
+      "ADPS.paragraph_91",
+      "ADPS.paragraph_433",
+      "ADPS.paragraph_504",
+      "ADPS.paragraph_833",
+      "ADDP.paragraph_4828",
+      "ADCT.paragraph_6382"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudIdle": {
+    "frozenTime": [
+      "ACL.paragraph_3331",
+      "ACL.paragraph_3970",
+      "ACLC.paragraph_1096"
+    ],
+    "exercise": [
+      "ACL.paragraph_3155",
+      "ACL.paragraph_3331",
+      "ACL.paragraph_3808",
+      "ACL.paragraph_3849",
+      "ACL.paragraph_3512",
+      "ACLC.paragraph_430"
+    ],
+    "hold": [
+      "ACL.paragraph_3331",
+      "ACL.paragraph_3246",
+      "ACL.paragraph_7924",
+      "ACLP.paragraph_11947",
+      "ACLP.paragraph_12006"
+    ],
+    "survival": [
+      "ACL.paragraph_8258",
+      "ACL.paragraph_8688",
+      "ACL.paragraph_3808",
+      "ACL.paragraph_3550",
+      "ACLC.paragraph_731",
+      "ACLC.paragraph_1096",
+      "ACLP.paragraph_12058"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudExit": {
+    "failedThenRetried": [
+      "ACLC.paragraph_221",
+      "ACLC.paragraph_430",
+      "ACLC.paragraph_493",
+      "ACUC.paragraph_1955",
+      "ACUC.paragraph_2794",
+      "ACUC.paragraph_3148"
+    ],
+    "complaint": [
+      "ACL.paragraph_2993",
+      "ACLC.paragraph_642",
+      "ACUC.paragraph_3766",
+      "ACLC.paragraph_493"
+    ],
+    "secondAccount": [
+      "ACUC.paragraph_6199",
+      "ACU.paragraph_26683",
+      "ACL.paragraph_4077",
+      "ACLC.paragraph_1204",
+      "ACUC.paragraph_8595"
+    ],
+    "oldAndNew": [
+      "ACLC.paragraph_1204",
+      "ACLC.paragraph_902",
+      "ACUC.paragraph_8595",
+      "ACUC.paragraph_6898",
+      "ACL.paragraph_3512",
+      "ACUC.paragraph_6470"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudSwitch": {
+    "competingLocations": [
+      "ACU.paragraph_500",
+      "ACW.paragraph_496",
+      "ACUP.paragraph_8203"
+    ],
+    "transition": [
+      "ACU.paragraph_500",
+      "ACUC.paragraph_4095",
+      "ACUC.paragraph_8159",
+      "ACUC.paragraph_6470",
+      "ACUC.paragraph_5438"
+    ],
+    "defaultErasure": [
+      "ACUC.paragraph_4095",
+      "ACUC.paragraph_8159",
+      "ACU.paragraph_16076",
+      "ACU.paragraph_28454"
+    ],
+    "forum": [
+      "ACW.paragraph_25692",
+      "ACU.paragraph_36771",
+      "ACUC.paragraph_8925",
+      "ACUC.paragraph_9134",
+      "ACUC.paragraph_1955",
+      "ACU.paragraph_26683"
+    ],
+    "boundInstrument": [
+      "ACUC.paragraph_9134",
+      "ACU.paragraph_36771"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudFiles": {
+    "retention": [
+      "ACL.paragraph_3612",
+      "ACL.paragraph_3678",
+      "ACLC.paragraph_964",
+      "ACLC.paragraph_1032",
+      "ACLP.paragraph_12058"
+    ],
+    "backup": [
+      "ACLP.paragraph_11146",
+      "ACLP.paragraph_11183",
+      "ACLP.paragraph_11259",
+      "ACLP.paragraph_11470",
+      "ACLP.paragraph_12058",
+      "ACLC.paragraph_863",
+      "ACLC.paragraph_1096"
+    ],
+    "business": [
+      "ACL.paragraph_6012",
+      "ACL.paragraph_6183",
+      "ACLP.paragraph_10048",
+      "ACLP.paragraph_10299",
+      "ACLP.paragraph_10389"
+    ],
+    "offshore": [
+      "ACL.paragraph_4919",
+      "ACLP.paragraph_14068",
+      "ACLP.paragraph_14375",
+      "ACLP.paragraph_15388"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudReturn": {
+    "gate": [
+      "ACU.paragraph_38060",
+      "ACU.paragraph_39680",
+      "ACUD.paragraph_276",
+      "ACUP.paragraph_30440"
+    ],
+    "separateChannel": [
+      "ACUD.paragraph_8544",
+      "ACUD.paragraph_569",
+      "ACU.paragraph_40186",
+      "ACU.paragraph_28454",
+      "ACUC.paragraph_7690",
+      "ACUC.paragraph_7418"
+    ],
+    "handoff": [
+      "ACUD.paragraph_8544",
+      "ACU.paragraph_28454",
+      "ACUC.paragraph_6470"
+    ],
+    "continuingLicense": [
+      "ACU.paragraph_19468",
+      "ACU.paragraph_22094",
+      "ACU.paragraph_28013",
+      "ACU.paragraph_28638",
+      "ACU.paragraph_28792",
+      "ACUD.paragraph_4107"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudMoney": {
+    "accessOrRight": [
+      "ACU.paragraph_27595",
+      "ACU.paragraph_24882",
+      "ACW.paragraph_16371",
+      "ACU.paragraph_25711",
+      "ACU.paragraph_27326"
+    ],
+    "highest": [
+      "ACU.paragraph_32698",
+      "ACU.paragraph_33380",
+      "ACU.paragraph_33487",
+      "ACU.paragraph_33501",
+      "ACU.paragraph_74133",
+      "ACUD.paragraph_18840"
+    ],
+    "unresolvedReference": [
+      "ACUD.paragraph_18840",
+      "ACU.paragraph_33869",
+      "ACU.paragraph_33501",
+      "ACU.paragraph_46489"
+    ],
+    "market": [
+      "ACU.paragraph_50511",
+      "ACU.paragraph_52912",
+      "ACU.paragraph_58012",
+      "ACU.paragraph_67706",
+      "ACW.paragraph_2723",
+      "ACUP.paragraph_12125",
+      "ACU.paragraph_52604"
+    ],
+    "creditRoute": [
+      "ACU.paragraph_10371",
+      "ACU.paragraph_27595",
+      "ACU.paragraph_33501",
+      "ACW.paragraph_25136"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudNotice": {
+    "assent": [
+      "ACW.paragraph_1891",
+      "ACU.paragraph_3040",
+      "ACU.paragraph_33869",
+      "ACU.paragraph_8772",
+      "ACUD.paragraph_19293"
+    ],
+    "differentClocks": [
+      "ACW.paragraph_1891",
+      "ACU.paragraph_3040",
+      "ACU.paragraph_23266",
+      "ACU.paragraph_8772",
+      "ACUD.paragraph_19293",
+      "ACUP.paragraph_28223",
+      "ACUP.paragraph_28580"
+    ],
+    "earliest": [
+      "ACUP.paragraph_28223",
+      "ACUP.paragraph_28580",
+      "ACU.paragraph_33869",
+      "ACU.paragraph_3040"
+    ],
+    "returningMail": [
+      "ACU.paragraph_34134",
+      "ACU.paragraph_34344",
+      "ACW.paragraph_20814",
+      "ACW.paragraph_21169",
+      "ACW.paragraph_21370",
+      "ACUP.paragraph_23509"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudPrivacy": {
+    "clients": [
+      "ACUP.paragraph_30440",
+      "ACUP.paragraph_24506",
+      "ACUP.paragraph_31400",
+      "ACUP.paragraph_42849",
+      "ACUD.paragraph_7255",
+      "ACUD.paragraph_13135"
+    ],
+    "implicit": [
+      "ACUP.paragraph_31292",
+      "ACUP.paragraph_31400",
+      "ACUP.paragraph_29051",
+      "ACUP.paragraph_10917",
+      "ACW.paragraph_10588",
+      "ACU.paragraph_14658"
+    ],
+    "workAddress": [
+      "ACUP.paragraph_1754",
+      "ACW.paragraph_14397",
+      "ACW.paragraph_14759",
+      "ACW.paragraph_15585",
+      "ACU.paragraph_16183"
+    ],
+    "noticeAndAccess": [
+      "ACUD.paragraph_6068",
+      "ACUD.paragraph_6318",
+      "ACUD.paragraph_9094",
+      "ACW.paragraph_16371"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudRetention": {
+    "frozenMessages": [
+      "ACLP.paragraph_10048",
+      "ACP.paragraph_10101",
+      "ACP.paragraph_18838",
+      "ACP.paragraph_18909",
+      "ACP.paragraph_7374",
+      "ACLC.paragraph_493"
+    ],
+    "beforeTermination": [
+      "ACP.paragraph_5517",
+      "ACP.paragraph_5566",
+      "ACP.paragraph_6012",
+      "ACP.paragraph_10418",
+      "ACL.paragraph_2663"
+    ],
+    "sevenDays": [
+      "ACP.paragraph_17080",
+      "ACP.paragraph_17180",
+      "ACP.paragraph_17769",
+      "ACP.paragraph_20441",
+      "ACP.paragraph_33286",
+      "ACP.paragraph_33374",
+      "ACLC.paragraph_863"
+    ],
+    "conservative": [
+      "ACP.paragraph_104767",
+      "ACLC.paragraph_1032",
+      "ACP.paragraph_104661",
+      "ACP.paragraph_6181"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudOrders": {
+    "hierarchy": [
+      "ACL.paragraph_505",
+      "ACL.paragraph_8301",
+      "ACP.paragraph_14948",
+      "ACP.paragraph_15040",
+      "ACP.paragraph_15060",
+      "ACP.paragraph_15071",
+      "ACP.paragraph_19096",
+      "ACP.paragraph_3688"
+    ],
+    "resources": [
+      "ACP.paragraph_2438",
+      "ACP.paragraph_102700",
+      "ACP.paragraph_30377",
+      "ACP.paragraph_26997",
+      "ACP.paragraph_104888",
+      "ACP.paragraph_106149",
+      "ACL.paragraph_328"
+    ],
+    "otherAccount": [
+      "ACP.paragraph_5695",
+      "ACP.paragraph_5813",
+      "ACL.paragraph_1512",
+      "ACL.paragraph_4077"
+    ],
+    "wallet": [
+      "ACP.paragraph_65426",
+      "ACP.paragraph_65339",
+      "ACP.paragraph_5020",
+      "ACL.paragraph_1512"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudAgentChecks": {
+    "direct": [
+      "ACP.paragraph_91883",
+      "ACP.paragraph_92098",
+      "ACP.paragraph_92269",
+      "ACP.paragraph_92362",
+      "ACP.paragraph_92624",
+      "ACL.paragraph_2267"
+    ],
+    "stepReceipt": [
+      "ACP.paragraph_92624",
+      "ACP.paragraph_92269",
+      "ACL.paragraph_2267"
+    ],
+    "human": [
+      "ACP.paragraph_44903",
+      "ACP.paragraph_45022",
+      "ACP.paragraph_83056",
+      "ACP.paragraph_92269",
+      "ACP.paragraph_92714",
+      "ACL.paragraph_2397"
+    ],
+    "outside": [
+      "ACP.paragraph_91765",
+      "ACP.paragraph_93213",
+      "ACP.paragraph_93487",
+      "ACP.paragraph_93654",
+      "ACLP.paragraph_969"
+    ],
+    "publicCopy": [
+      "ACP.paragraph_85132",
+      "ACP.paragraph_85305",
+      "ACP.paragraph_88701",
+      "ACP.paragraph_88875",
+      "ACP.paragraph_88977",
+      "ACL.paragraph_6910"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudOffboarding": {
+    "support": [
+      "ACL.paragraph_1512",
+      "ACP.paragraph_55830",
+      "ACP.paragraph_56214",
+      "ACP.paragraph_56300",
+      "ACP.paragraph_56508",
+      "ACP.paragraph_56613"
+    ],
+    "advisor": [
+      "ACP.paragraph_56717",
+      "ACP.paragraph_57359",
+      "ACP.paragraph_41555",
+      "ACP.paragraph_47787",
+      "ACLP.paragraph_11590",
+      "ACLP.paragraph_11869"
+    ],
+    "formerMember": [
+      "ACP.paragraph_94427",
+      "ACP.paragraph_94767",
+      "ACP.paragraph_94956",
+      "ACP.paragraph_95278",
+      "ACP.paragraph_95610",
+      "ACL.paragraph_4077"
+    ],
+    "closeMailbox": [
+      "ACP.paragraph_68773",
+      "ACP.paragraph_69518",
+      "ACP.paragraph_105146",
+      "ACLC.paragraph_221",
+      "ACLC.paragraph_780"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudDataUse": {
+    "instruction": [
+      "ACP.paragraph_38473",
+      "ACP.paragraph_44268",
+      "ACP.paragraph_79712",
+      "ACP.paragraph_86176",
+      "ACP.paragraph_105307",
+      "ACLP.paragraph_10048"
+    ],
+    "secondaryPurpose": [
+      "ACP.paragraph_90570",
+      "ACP.paragraph_100952",
+      "ACP.paragraph_9257",
+      "ACP.paragraph_49301",
+      "ACLP.paragraph_3607"
+    ],
+    "location": [
+      "ACP.paragraph_87153",
+      "ACP.paragraph_98903",
+      "ACP.paragraph_101828",
+      "ACP.paragraph_74370",
+      "ACP.paragraph_10693",
+      "ACLP.paragraph_14375"
+    ],
+    "deletion": [
+      "ACP.paragraph_101082",
+      "ACP.paragraph_101750",
+      "ACP.paragraph_98785",
+      "ACP.paragraph_105307",
+      "ACLP.paragraph_11470",
+      "ACLC.paragraph_964"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudRenewal": {
+    "calendar": [
+      "ACP.paragraph_3788",
+      "ACP.paragraph_20741",
+      "ACP.paragraph_4651",
+      "ACP.paragraph_5020",
+      "ACP.paragraph_16228",
+      "ACL.paragraph_1722"
+    ],
+    "oneService": [
+      "ACL.paragraph_8301",
+      "ACP.paragraph_34735",
+      "ACP.paragraph_34277",
+      "ACP.paragraph_34931",
+      "ACP.paragraph_35202",
+      "ACP.paragraph_36421",
+      "ACP.paragraph_36526",
+      "ACP.paragraph_36673"
+    ],
+    "change": [
+      "ACL.paragraph_8141",
+      "ACL.paragraph_2663",
+      "ACL.paragraph_7924",
+      "ACP.paragraph_15090",
+      "ACP.paragraph_66120",
+      "ACP.paragraph_65817",
+      "ACP.paragraph_65956",
+      "ACP.paragraph_66028"
+    ],
+    "disagreement": [
+      "ACL.paragraph_7924",
+      "ACP.paragraph_13896",
+      "ACP.paragraph_4844",
+      "ACP.paragraph_55409",
+      "ACP.paragraph_16228"
+    ],
+    "restoration": [
+      "ACP.paragraph_24481",
+      "ACL.paragraph_1722",
+      "ACP.paragraph_15090"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudProductForum": {
+    "geographicalLimit": [
+      "ACU.paragraph_500",
+      "ACUT.paragraph_3469",
+      "ACUT.paragraph_227943",
+      "ACUT.paragraph_234028",
+      "ACUT.paragraph_236745",
+      "ACUT.paragraph_229136",
+      "ACUT.paragraph_230015"
+    ],
+    "sameMerits": [
+      "ACU.paragraph_2838",
+      "ACU.paragraph_34561",
+      "ACU.paragraph_36771",
+      "ACUT.paragraph_1268",
+      "ACUT.paragraph_225446",
+      "ACUT.paragraph_227684"
+    ],
+    "noTransitiveShortcut": [
+      "ACW.paragraph_2723",
+      "ACW.paragraph_25692",
+      "ACUT.paragraph_227684",
+      "ACUT.paragraph_1268"
+    ],
+    "vendor": [
+      "ACUT.paragraph_142301",
+      "ACUT.paragraph_142711",
+      "ACU.paragraph_49783",
+      "ACU.paragraph_52912",
+      "ACU.paragraph_36771"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudDistribution": {
+    "numbered": [
+      "ACUT.paragraph_1032",
+      "ACUT.paragraph_2410",
+      "ACUT.paragraph_7365",
+      "ACUT.paragraph_8908",
+      "ACUT.paragraph_9719",
+      "ACU.paragraph_9620"
+    ],
+    "guarantees": [
+      "ACUT.paragraph_2912",
+      "ACUT.paragraph_9933",
+      "ACUT.paragraph_226188",
+      "ACU.paragraph_10371",
+      "ACU.paragraph_27595"
+    ],
+    "revised": [
+      "ACUT.paragraph_2077",
+      "ACU.paragraph_3040",
+      "ACW.paragraph_1891",
+      "ACU.paragraph_33869"
+    ],
+    "operational": [
+      "ACUT.paragraph_4803",
+      "ACUT.paragraph_8524",
+      "ACUT.paragraph_153941",
+      "ACU.paragraph_8055",
+      "ACU.paragraph_8772"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudComponents": {
+    "additional": [
+      "ACU.paragraph_3801",
+      "ACU.paragraph_9181",
+      "ACUT.paragraph_22246",
+      "ACUT.paragraph_22711",
+      "ACUT.paragraph_122693"
+    ],
+    "productBound": [
+      "ACUT.paragraph_13544",
+      "ACUT.paragraph_24584",
+      "ACUT.paragraph_152482",
+      "ACUT.paragraph_14539",
+      "ACP.paragraph_43521",
+      "ACP.paragraph_51436",
+      "ACP.paragraph_103327",
+      "ACP.paragraph_43989"
+    ],
+    "carryover": [
+      "ACP.paragraph_9696",
+      "ACP.paragraph_9826",
+      "ACP.paragraph_68188",
+      "ACP.paragraph_68251",
+      "ACP.paragraph_74014",
+      "ACUT.paragraph_171398",
+      "ACUT.paragraph_211204",
+      "ACUT.paragraph_211594"
+    ],
+    "cached": [
+      "ACUT.paragraph_123742",
+      "ACUT.paragraph_122986",
+      "ACUT.paragraph_124046",
+      "ACU.paragraph_10732"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudExpiry": {
+    "dns": [
+      "ACUT.paragraph_54082",
+      "ACP.paragraph_20441"
+    ],
+    "mailbox": [
+      "ACUT.paragraph_146528",
+      "ACP.paragraph_69518",
+      "ACUT.paragraph_145814",
+      "ACP.paragraph_69226"
+    ],
+    "instanceHold": [
+      "ACUT.paragraph_117312",
+      "ACUT.paragraph_118191",
+      "ACUT.paragraph_90400",
+      "ACU.paragraph_27595",
+      "ACU.paragraph_16076"
+    ],
+    "messages": [
+      "ACUT.paragraph_26848",
+      "ACUT.paragraph_59400",
+      "ACU.paragraph_28454",
+      "ACU.paragraph_16076"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudModelRoles": {
+    "roles": [
+      "ACUT.paragraph_128665",
+      "ACUT.paragraph_142301",
+      "ACUT.paragraph_143168",
+      "ACU.paragraph_52604",
+      "ACU.paragraph_39680",
+      "ACUD.paragraph_276",
+      "ACUP.paragraph_24506"
+    ],
+    "usage": [
+      "ACUT.paragraph_128665",
+      "ACUT.paragraph_142711",
+      "ACUT.paragraph_132579",
+      "ACU.paragraph_50920",
+      "ACU.paragraph_19468"
+    ],
+    "improvement": [
+      "ACUT.paragraph_131695",
+      "ACUT.paragraph_177225",
+      "ACUT.paragraph_180059",
+      "ACUT.paragraph_158279",
+      "ACU.paragraph_19468",
+      "ACUD.paragraph_3682",
+      "ACUD.paragraph_4107"
+    ],
+    "destination": [
+      "ACUT.paragraph_161960",
+      "ACUT.paragraph_162221",
+      "ACUT.paragraph_139641",
+      "ACUT.paragraph_201214",
+      "ACUD.paragraph_13337"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudCreation": {
+    "workbook": [
+      "ACUT.paragraph_56640",
+      "ACUT.paragraph_57046",
+      "ACUT.paragraph_57832",
+      "ACUT.paragraph_59249",
+      "ACU.paragraph_19468",
+      "ACU.paragraph_10732"
+    ],
+    "assignment": [
+      "ACUT.paragraph_131695",
+      "ACUT.paragraph_137087",
+      "ACUT.paragraph_179690",
+      "ACUT.paragraph_183893",
+      "ACUT.paragraph_198567",
+      "ACUT.paragraph_200654",
+      "ACU.paragraph_19468"
+    ],
+    "integrate": [
+      "ACUT.paragraph_171894",
+      "ACUT.paragraph_172756",
+      "ACUT.paragraph_173931",
+      "ACUT.paragraph_177225",
+      "ACUT.paragraph_176925",
+      "ACUT.paragraph_184335",
+      "ACU.paragraph_16183"
+    ],
+    "productName": [
+      "ACUT.paragraph_165381",
+      "ACUT.paragraph_169959",
+      "ACUT.paragraph_168508",
+      "ACU.paragraph_9181"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudMessageFees": {
+    "undelivered": [
+      "ACUT.paragraph_51400",
+      "ACUT.paragraph_49608",
+      "ACUT.paragraph_51826",
+      "ACU.paragraph_12657",
+      "ACU.paragraph_22738"
+    ],
+    "trigger": [
+      "ACUT.paragraph_110094",
+      "ACUT.paragraph_110143",
+      "ACUT.paragraph_112947",
+      "ACU.paragraph_12657"
+    ],
+    "counting": [
+      "ACUT.paragraph_112947",
+      "ACUT.paragraph_113684",
+      "ACUT.paragraph_114552",
+      "ACU.paragraph_30139"
+    ],
+    "discovery": [
+      "ACUT.paragraph_100584",
+      "ACUT.paragraph_112383",
+      "ACUT.paragraph_112480",
+      "ACUT.paragraph_112731",
+      "ACUT.paragraph_113684",
+      "ACU.paragraph_27326"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudSite": {
+    "publish": [
+      "ACUT.paragraph_188944",
+      "ACUT.paragraph_189189",
+      "ACUT.paragraph_196407",
+      "ACUT.paragraph_197726",
+      "ACU.paragraph_16183"
+    ],
+    "migration": [
+      "ACUT.paragraph_196407",
+      "ACUT.paragraph_197726",
+      "ACU.paragraph_29594"
+    ],
+    "clients": [
+      "ACUT.paragraph_197362",
+      "ACUT.paragraph_197593",
+      "ACUT.paragraph_199941",
+      "ACUT.paragraph_204052",
+      "ACUD.paragraph_4210",
+      "ACUD.paragraph_5797",
+      "ACUP.paragraph_24506"
+    ],
+    "preserved": [
+      "ACUT.paragraph_202646",
+      "ACUT.paragraph_204963",
+      "ACUT.paragraph_205629",
+      "ACU.paragraph_28454",
+      "ACUD.paragraph_8544"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudExam": {
+    "disqualification": [
+      "ACP.paragraph_49532",
+      "ACUT.paragraph_206450"
+    ],
+    "sanction": [
+      "ACP.paragraph_50033",
+      "ACP.paragraph_50101",
+      "ACUT.paragraph_208910",
+      "ACUT.paragraph_209169",
+      "ACUT.paragraph_209274",
+      "ACUT.paragraph_209071"
+    ],
+    "correctIdentity": [
+      "ACP.paragraph_49659",
+      "ACUT.paragraph_206739",
+      "ACLP.paragraph_11016",
+      "ACUP.paragraph_23509",
+      "ACUP.paragraph_24506"
+    ],
+    "candidate": [
+      "ACP.paragraph_49459",
+      "ACUT.paragraph_205927",
+      "ACUT.paragraph_206201",
+      "ACUT.paragraph_206978",
+      "ACUT.paragraph_207103",
+      "ACUT.paragraph_207346",
+      "ACUT.paragraph_209378"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudCalls": {
+    "record": [
+      "ACUT.paragraph_219093",
+      "ACUT.paragraph_219305",
+      "ACUT.paragraph_219769",
+      "ACUT.paragraph_219864",
+      "ACUT.paragraph_219923",
+      "ACP.paragraph_40240"
+    ],
+    "outbound": [
+      "ACUT.paragraph_216639",
+      "ACUT.paragraph_221657",
+      "ACP.paragraph_78356",
+      "ACP.paragraph_78692"
+    ],
+    "lowQuality": [
+      "ACUT.paragraph_78029",
+      "ACUT.paragraph_79528",
+      "ACP.paragraph_78692"
+    ],
+    "warning": [
+      "ACUT.paragraph_222597",
+      "ACU.paragraph_27326",
+      "ACUT.paragraph_220523"
+    ],
+    "improvement": [
+      "ACUT.paragraph_223415",
+      "ACUD.paragraph_4107",
+      "ACUD.paragraph_11662",
+      "ACU.paragraph_19468"
+    ]
+  },
+  "Lean4Terms.Analysis.Alibaba.CloudCosts": {
+    "bundle": [
+      "ACUT.paragraph_39554",
+      "ACUT.paragraph_39920",
+      "ACU.paragraph_22738"
+    ],
+    "paused": [
+      "ACUT.paragraph_40420",
+      "ACUT.paragraph_39920",
+      "ACU.paragraph_27595"
+    ],
+    "resources": [
+      "ACUT.paragraph_41671",
+      "ACUT.paragraph_42017",
+      "ACUT.paragraph_42131",
+      "ACUT.paragraph_38759",
+      "ACUT.paragraph_38920",
+      "ACU.paragraph_22738"
+    ],
+    "compute": [
+      "ACUT.paragraph_43207",
+      "ACUT.paragraph_42446",
+      "ACUT.paragraph_42868",
+      "ACU.paragraph_22738"
+    ]
   }
 }

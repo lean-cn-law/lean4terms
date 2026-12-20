@@ -1,0 +1,34 @@
+{
+  "file": "research/inventory/express-ceilings.md",
+  "label": "速卖通 · 责任限额",
+  "service": "Alibaba · AliExpress liability",
+  "claim": "两项年度上限只在特定金额下相同，交易服务还要核对美元口径、译差和强行法。",
+  "title": "AliExpress Liability Formulas",
+  "summary": "Compares two annual HKD formulas under explicit assumptions. The separate USD transaction bound and direct versus indirect damage wording do not establish an award.",
+  "keywords": "速卖通 港元 限责 年度 损害 翻译",
+  "review": "核对对应法律比较额、有无附加协议、索赔对象和译本是否一致。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "annual": {
+      "section": "一、两套年度算法何时给出相同数字",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressCeilings.ceilings",
+        "Lean4Terms.Analysis.Alibaba.ExpressMember.retention"
+      ]
+    },
+    "order": {
+      "section": "二、交易服务另按美元比较，损害类型还有译差",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressCeilings.lossType",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersUS.translation"
+      ]
+    },
+    "terms": {
+      "section": "三、并入协议没有给出通用的最低上限",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressCeilings.priority"
+      ]
+    }
+  }
+}

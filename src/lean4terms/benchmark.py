@@ -92,6 +92,23 @@ def leads(docs, out):
     return rows
 
 
+def replay_proof(src):
+    """Keep every generated statement. Rewrite only the proof of dense change batches."""
+    helper = (inventory.HOME / "CheckChange.lean").read_text(encoding="utf-8")
+    prefix = "import Lean4Terms.Domains.Terms.Probe\n"
+    require(helper.startswith(prefix) and src.startswith(prefix), "Probe imports")
+    header, sep, body = src.partition("\ndef slice")
+    require(sep and "set_option maxRecDepth 8192" in header, "Missing certificate header")
+    header = header.replace("set_option maxRecDepth 8192", "set_option maxRecDepth 32768")
+    lines = (sep + body).splitlines(keepends=True)
+    for i, line in enumerate(lines):
+        if line.startswith("theorem GuardBatch") and "change slice" in line and len(line) >= 3000:
+            goal, proof = line.rsplit(" := by ", 1)
+            require(proof == "decide +kernel\n", "Unexpected certificate proof")
+            lines[i] = goal + " := by\n  rewrite [change_eq]\n  decide +kernel\n"
+    return header + "\n" + helper.removeprefix(prefix) + "".join(lines)
+
+
 def certificate_parts(src, workers):
     """Cut only after an actual guard audit, never at a nominal table number."""
     if workers == 1:
@@ -103,7 +120,7 @@ def certificate_parts(src, workers):
     start = first.start()
     header = src[:start]
     # Later batches have many more sample theorems. Balance by source length.
-    target = max(1, (len(src) - start) // (4 * workers))
+    target = min(240_000, max(1, (len(src) - start) // (4 * workers)))
     parts = []
     for end in ends:
         if end - start >= target or end == len(src):
@@ -163,7 +180,10 @@ def transfer(folder, docs, baseline, *, current=False, workers=1):
     log = {}
     args = ["lake", "build", "Lean4Terms.Domains.Terms.Probe", "Lean4Terms.Analysis.Finite"]
     agreements.invoke(args, folder=folder, name="probe-build", log=log)
-    out["axioms"] = check_certificate(src, names, folder, log, workers if current else 1)
+    proof = replay_proof(src) if current else src
+    if current:
+        (folder / "discovery-replay.lean").write_bytes(proof.encode())
+    out["axioms"] = check_certificate(proof, names, folder, log, workers if current else 1)
     extra = {}
     if current:
         # Keep the live post-search controls separate from the fixed transfer cohort.
@@ -185,7 +205,7 @@ def transfer(folder, docs, baseline, *, current=False, workers=1):
     candidates = leads(docs, out)
     (folder / "leads.json").write_bytes(analyzers.encode(candidates).encode())
     return dict(input=digest(payload), engine=engine, results_sha256=digest(result),
-                certificate_sha256=digest(src.encode()), leads=len(candidates),
+                certificate_sha256=digest(src.encode()), replay_sha256=digest(proof.encode()), leads=len(candidates),
                 binding_changes=len(out["binding_changes"]),
                 rules=len(out["rules"]), omitted=sum(s["size"] for s in out["source"]["pending"]),
                 automatic=probes.summarize(out), runs=log, **extra)

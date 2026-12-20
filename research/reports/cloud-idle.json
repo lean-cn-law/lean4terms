@@ -1,0 +1,40 @@
+{
+  "file": "research/inventory/cloud-idle.md",
+  "label": "阿里云 · 冻结与注销",
+  "service": "Alibaba · Alibaba Cloud China account inactivity",
+  "claim": "冻结并不暂停十二个月的未登录计时。无未到期服务时，账号可能在申诉尚未完成时达到注销门槛，是否行使权力仍需记录。",
+  "title": "Frozen Months and Inactivity on Alibaba Cloud China",
+  "summary": "A no-login interval can mature during a freeze. The model separates eligibility from execution and tests a narrow hold that preserves independent closure grounds.",
+  "keywords": "阿里云 冻结 闲置 未登录 申诉 账号 注销",
+  "review": "核对登录、冻结和服务到期记录，查有无申诉挂起标志、保留期限及独立注销事由。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "clock": {
+      "section": "一、按最后一次登录计时，核对到期的是哪项服务",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudIdle.frozenTime",
+        "Lean4Terms.Analysis.Alibaba.CloudWebsite.duration"
+      ]
+    },
+    "decision": {
+      "section": "二、条首结果与分项裁量之间还差一次决定",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudIdle.exercise"
+      ]
+    },
+    "hold": {
+      "section": "三、限定申诉保护的事由，保留独立注销路径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudIdle.hold"
+      ]
+    },
+    "after": {
+      "section": "四、可以提交申诉，仍须另证数据恢复义务",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudIdle.survival",
+        "Lean4Terms.Analysis.Alibaba.CloudWebsite.afterExit"
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-cainiao-privacy-us-6a2f7b0d17abfad8",
+  "agreement_id": "alibaba-cainiao-privacy-us",
+  "official_url": "https://www.cainiao.com/en/privacypolicy.html",
+  "retrieval_url": "https://www.cainiao.com/en/privacypolicy.html",
+  "observed_at": "2026-12-20T01:16:54.960022+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2023-04-03",
+  "last_updated_on": null,
+  "date_evidence": "菜鸟国际隐私政策明示生效日。仅处理美国个人及具备适用条件的加州居民，欧洲等附录按范围另列。其余日期未单列。",
+  "raw_sha256": "ad2c9ae4d8702513806e6d780952126b7528b876bfc5cf6900ae9220bc314566",
+  "normalized_sha256": "49b9fa7906d9b23cc916f8b59e83f6ef299fefb8de466e8f9cbe7b80bf1b419f",
+  "raw_bytes": 32053,
+  "normalized_bytes": 27946,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "6a2f7b0d17abfad83f5f6d826f50b65f10f8458a23e14f463698957be18c878f",
+  "rendered_bytes": 1849590,
+  "capture_note": "独立无登录浏览器读取同一地址的英文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T01:18:19.482364+08:00。"
+}

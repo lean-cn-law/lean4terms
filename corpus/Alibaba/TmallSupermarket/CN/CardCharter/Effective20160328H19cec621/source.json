@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-tmallsupermarket-cardcharter-cn-19cec6219bfdbd72",
+  "agreement_id": "alibaba-tmallsupermarket-cardcharter-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/product/20220628143759123/20220628143759123.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/product/20220628143759123/20220628143759123.html",
+  "observed_at": "2026-12-20T00:14:36.397515+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2016-03-28",
+  "last_updated_on": null,
+  "date_evidence": "第9.3条明确实施日期，第9.2条另以公布或出示确定修改生效时间。其余日期未单列。",
+  "raw_sha256": "19cec6219bfdbd72f9d58e090ed24e28f65a2e118848c67388dd76e71b7e565b",
+  "normalized_sha256": "11de202b0ca102c924dc205b58d9499aa3cf04f7a1f72ed17b02d0740afae0c8",
+  "raw_bytes": 39824,
+  "normalized_bytes": 10290,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

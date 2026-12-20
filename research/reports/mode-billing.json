@@ -1,0 +1,44 @@
+{
+  "file": "research/inventory/mode-billing.md",
+  "label": "AI Mode · 升档与停扣",
+  "service": "Alibaba · AI Mode subscriptions",
+  "claim": "同周期升档若收费和抵扣分别取整，两版净额可向任一方向相差一分。末日和取消渠道又有独立分歧。",
+  "title": "Rounding Charges and Cancelling AI Mode",
+  "summary": "Proves an exact remainder test, a two-sided bound on upgrade charges and a 24-hour window of interpretive disagreement.",
+  "keywords": "AI Mode 升级 取消 取整 续费 经销商",
+  "review": "复算比例价、取整顺序、时区、订阅来源与变更回执。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "price": {
+      "section": "一、单项按比例计价何时相差一分",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeBilling.priceDifference",
+        "Lean4Terms.Analysis.Alibaba.InternationalModeCN.prorated",
+        "Lean4Terms.Analysis.Alibaba.InternationalMode.prorated"
+      ]
+    },
+    "net": {
+      "section": "二、收费和抵扣一起取整，差额可能反向",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeBilling.net"
+      ]
+    },
+    "day": {
+      "section": "三、到期还剩三十六个小时",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeBilling.day",
+        "Lean4Terms.Analysis.Alibaba.InternationalMode.renewal",
+        "Lean4Terms.Analysis.Alibaba.InternationalMode.legacy"
+      ]
+    },
+    "route": {
+      "section": "四、网站和应用商店给出两个入口",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeBilling.plans",
+        "Lean4Terms.Analysis.Alibaba.InternationalModeCN.reseller",
+        "Lean4Terms.Analysis.Alibaba.InternationalMode.reseller"
+      ]
+    }
+  }
+}

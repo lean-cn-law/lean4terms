@@ -1,0 +1,24 @@
+{
+  "version": "alibaba-youku-vipclosure-cn-be284017f0736892",
+  "text_sha256": "781baf93f76b620724e7b53ce66308ed15aee6784d8ab7d01f7cec3b21926022",
+  "length": 1008,
+  "binding": "97ca2ec199c350e6e697988430929a769f256820dc3dc89ff5b9315de9021e93",
+  "rows": [
+    [0, 9, "chrome", "", 0, "8eabeb6ac3b6941abc01051e7866748c4d66a280d8b93cff9d53cc421c8bd29a"],
+    [9, 18, "title", "", 0, "8eabeb6ac3b6941abc01051e7866748c4d66a280d8b93cff9d53cc421c8bd29a"],
+    [18, 49, "paragraph", "", 0, "9db7c61cc118f847b8a789b401fe15d64c78052a336e9e8a13e947deaf7cebf1"],
+    [49, 119, "number", "1.", 0, "4f998d14e57059e2c074ff3f7e442259661a62a37ef92d3d73d4a87b55ea50d7"],
+    [119, 253, "number", "2.", 0, "77b7f4138a149fc39defc97df8fe20fc60dd0838738022872e83ab730de4b1a3"],
+    [253, 350, "number", "3.", 0, "84f257d6890b3ee33d7150e11941ca3321a5d2de06cf9936e79562de241a1466"],
+    [350, 376, "item", "A.", 0, "3f49b759159696c62aabbfc10c09b0c9266398401159ce94e99369475fbc5d00"],
+    [376, 399, "item", "B.", 0, "6ebcbe7c7886c7abed6384c30a4f73312040e158a57fc9dbaee780bc6eda0eb6"],
+    [399, 435, "item", "C.", 0, "cd8bda7be7f97d16cc8d5f13facd19512e2301315eaca5c45f6ccb1d3b4ee1ad"],
+    [435, 465, "item", "D.", 0, "69c155f4e19fd704aa2dbf5da2452b9a3cc73cfcebbca96e1fa715030b907093"],
+    [465, 497, "item", "E.", 0, "0d38c2f4c1b46dc02ff97859e2d2ec6cd64bb2c7b9b78fe93d9084994aaf9730"],
+    [497, 534, "item", "F.", 0, "9eb6a0bd1ddc4322084e65906bab1d7104984e908698c6554492b22c930f3314"],
+    [534, 611, "item", "G.", 0, "bd67350b20932e7ef991a3b7bb20b1e4614547689206ae902bd918e38a1d149d"],
+    [611, 820, "number", "4.", 0, "5a4dfdaee0234c4975c155c9a4c543f1360e585ee58bb429c6cc49b905dd8aed"],
+    [820, 957, "number", "5.", 0, "b636bcaac1dea944227e82b3a1fecf09ed0ecf28b581a93ddc7a9092df79af8c"],
+    [957, 1008, "number", "6.", 0, "7f795735f6f83f9983fd87a6fc533c9d47652c7441bec661003afd53bc45c07f"]
+  ]
+}

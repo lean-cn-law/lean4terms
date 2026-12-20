@@ -1,0 +1,46 @@
+{
+  "file": "research/inventory/express-clock.md",
+  "label": "速卖通 · 仲裁前置期限",
+  "service": "Alibaba · AliExpress notice periods",
+  "claim": "静默视为完整的范围、确认起点与催告时间共同决定申请人可否继续。",
+  "title": "AliExpress Dispute Notice and Pre-Arbitration Timing",
+  "summary": "Compares two clock readings, proves the demand window under continued silence, and separates discretionary batch review from small claims. No case deadline is calculated.",
+  "keywords": "速卖通 仲裁 通知 补正 期限 小额",
+  "review": "核实完整性、实质符合、确认及催告收件时刻、集中决定及强制法限制。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "silence": {
+      "section": "一、静默只在确认环节补足完整性",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressClock.silence",
+        "Lean4Terms.Analysis.Alibaba.ExpressTerms.silence",
+        "Lean4Terms.Analysis.Alibaba.ExpressMember.silence"
+      ]
+    },
+    "demand": {
+      "section": "二、确认后还可能需要两次等待",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressClock.completion",
+        "Lean4Terms.Analysis.Alibaba.ExpressTerms.completion",
+        "Lean4Terms.Analysis.Alibaba.ExpressMember.completion"
+      ]
+    },
+    "batch": {
+      "section": "三、第二十五件请求与集中审查",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressClock.batch",
+        "Lean4Terms.Analysis.Alibaba.ExpressTerms.collective",
+        "Lean4Terms.Analysis.Alibaba.ExpressMember.collective"
+      ]
+    },
+    "court": {
+      "section": "四、小额法院与保留权利",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressClock.carveOut",
+        "Lean4Terms.Analysis.Alibaba.ExpressTerms.individual",
+        "Lean4Terms.Analysis.Alibaba.ExpressMember.individual"
+      ]
+    }
+  }
+}

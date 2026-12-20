@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-taopiaopiao-cinemafees-cn-c279959806bc9d07",
+  "agreement_id": "alibaba-taopiaopiao-cinemafees-cn",
+  "official_url": "https://t.taopiaopiao.com/yep/page/m/usrj304d32",
+  "retrieval_url": "https://t.taopiaopiao.com/yep/page/m/usrj304d32",
+  "observed_at": "2026-12-20T02:13:44.266371+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "主协议链接说明，未列独立三项日期。",
+  "raw_sha256": "f6edbf8b541bbf39aa8df8c2f72457f5bec547f14b398713e8abd59dcb860499",
+  "normalized_sha256": "27b2077c5ddaded5f1ef837a31df1c269b8d514163ec5b6b6b5a7c9fe78b7ad0",
+  "raw_bytes": 16983,
+  "normalized_bytes": 5169,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract",
+  "rendered_sha256": "c279959806bc9d07987a4cc576d66f93ce8efb672938f12bfd7d1a2c36d3e13a",
+  "rendered_bytes": 151209,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T02:13:51.729135+08:00。"
+}

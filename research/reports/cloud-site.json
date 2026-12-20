@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/cloud-site.md",
+  "label": "阿里云国际站 · 万小智建站",
+  "service": "Alibaba · Wanxiaozhi website publishing",
+  "claim": "合法个人订阅可以用于建站。使用平台子域名时须在公开前迁移，服务终止后的书面留存约定还要与删除条款联读。",
+  "title": "Publishing and Closing a Personal Site with Wanxiaozhi",
+  "summary": "A personal licence coexists with review and domain migration requirements. Separate clauses address the operator’s users, provider confidentiality and deletion on termination.",
+  "keywords": "阿里云 万小智 个人网站 域名 迁移 备份 删除",
+  "review": "检查域名权属、发布前审查、终端用户政策、分包条件、保留承诺和实际终止范围。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "publish": {
+      "section": "一、提供公开网站与转授建站服务分别判断",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudSite.publish",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.personal"
+      ]
+    },
+    "ready": {
+      "section": "二、一次发布核对怎样避免误拦自有域名",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudSite.migration"
+      ]
+    },
+    "clients": {
+      "section": "三、用户来信要求更正时，由谁先接手",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudSite.clients",
+        "Lean4Terms.Analysis.Alibaba.CloudProcessor.objection"
+      ]
+    },
+    "exit": {
+      "section": "四、书面保留承诺能否挡住另一条删除权",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudSite.preserved",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.hosting",
+        "Lean4Terms.Analysis.Alibaba.CloudProcessor.returnData"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "3-7-6a356bd79a",
+    "id": "ACW01",
+    "article": "3.7",
+    "modality": "权力",
+    "actor": "平台",
+    "when": "自行认定符合分项且通知",
+    "effect": "可即时停限或终止账号",
+    "start": 16186,
+    "end": 16371,
+    "span_sha256": "6a356bd79afac6c8c1f45263cd79211dd1ec28c6d9aee7a18a5946700e4ef597"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "id": "bytedance-lark-customerservices-us-f903186f889344ee",
+  "agreement_id": "bytedance-lark-customerservices-us",
+  "official_url": "https://www.larksuite.com/en_us/customer-terms-of-service-us",
+  "retrieval_url": "https://www.larksuite.com/en_us/customer-terms-of-service-us",
+  "observed_at": "2026-12-19T22:26:12.077935+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-01-22",
+  "last_updated_on": "2026-01-22",
+  "date_evidence": "第 16.1 条明定页首更新日反映版本生效日。自行创建工作区及组织的自然人可能成为客户，签约人为 TikTok USDS Joint Venture LLC。其余日期未单列。",
+  "raw_sha256": "9affc4e14f859af18f2ae1e8b3b685865660e5c8295b7a8c473c6c34ba24d13b",
+  "normalized_sha256": "f4ae3b24f940b4ce5ac628960c923b86489f3c0dae8701c0f22fa2cf4efdf56f",
+  "raw_bytes": 233103,
+  "normalized_bytes": 50052,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement",
+  "rendered_sha256": "f903186f889344eeb59c8c5b46ffd73d48923e884b4e0a8dc62fe907d9277546",
+  "rendered_bytes": 351515,
+  "capture_note": "独立无登录浏览器读取同一地址的英文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-19T22:28:46.900946+08:00。"
+}

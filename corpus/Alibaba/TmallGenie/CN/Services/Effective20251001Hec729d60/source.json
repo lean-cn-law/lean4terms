@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-tmallgenie-services-cn-ec729d60c215fc43",
+  "agreement_id": "alibaba-tmallgenie-services-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201801311205_58812.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201801311205_58812.html",
+  "observed_at": "2026-12-19T21:38:40.185304+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-10-01",
+  "last_updated_on": "2025-09-26",
+  "date_evidence": "更新提示下方协议标题处分别列明更新及生效日期。其余日期未单列。",
+  "raw_sha256": "ec729d60c215fc43a6d74844aa56a7d8e36247bee86ebea3f42605869dda6f73",
+  "normalized_sha256": "0be9d5a8113dcddd93c2d0b8c6924ff94fbf7b8c4c96024209f463c6ee8d3e95",
+  "raw_bytes": 904786,
+  "normalized_bytes": 49007,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

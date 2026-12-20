@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwen-privacy-cn-c0129787c02b9bba",
+  "agreement_id": "alibaba-qwen-privacy-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20231011201849846/20231011201849846.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20231011201849846/20231011201849846.html",
+  "observed_at": "2026-12-20T03:14:45.527589+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-12-17",
+  "last_updated_on": "2026-12-10",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "c0129787c02b9bba51dbd3544909fbb2479c883e2b9aec8a9cc564eb8a5f0d9d",
+  "normalized_sha256": "2efb3e8833d93d915267dfd4f4946d5ec5b6eb3a5690bffcbabf0c7ffdfc8c1a",
+  "raw_bytes": 240036,
+  "normalized_bytes": 45888,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

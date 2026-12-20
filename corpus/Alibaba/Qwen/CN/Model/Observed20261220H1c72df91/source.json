@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwen-model-cn-1c72df913bfdea0a",
+  "agreement_id": "alibaba-qwen-model-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20250219162535398/20250219162535398.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20250219162535398/20250219162535398.html",
+  "observed_at": "2026-12-20T03:14:45.406821+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "文中备案日期指具体模型或算法，不据此补录本文版本日期。",
+  "raw_sha256": "1c72df913bfdea0ae80df6ecce444d3e27f10d5fd7d784fdc6b6dc2771a3140b",
+  "normalized_sha256": "7fc02f1810937b021b85c4f97c22968c353ce81f09313556103512879b3102d0",
+  "raw_bytes": 55881,
+  "normalized_bytes": 6096,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

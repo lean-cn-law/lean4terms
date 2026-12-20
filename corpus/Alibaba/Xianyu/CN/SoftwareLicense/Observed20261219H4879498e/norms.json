@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "提示-4fe01256e6",
+    "id": "AXL01",
+    "article": "提示",
+    "modality": "主体",
+    "actor": "软件许可方",
+    "when": "签署闲鱼软件许可",
+    "effect": "杭州闲鱼信息技术有限公司",
+    "start": 56,
+    "end": 115,
+    "span_sha256": "4fe01256e6df08c51569e44314858b6bdf80fb2ed0f9f99ddf2f45e2f36482cb"
+  },
+  {
+    "clause": "三-2-f8bb59d343",
+    "id": "AXL02",
+    "article": "三.2",
+    "modality": "限制",
+    "actor": "用户",
+    "when": "商业运营且无许可",
+    "effect": "不得安装、使用或运行客户端",
+    "start": 1435,
+    "end": 1492,
+    "span_sha256": "f8bb59d343ac1290507d6734efe73d071d5428d7d0290d7a12c07d6efc16bfbd"
+  }
+]

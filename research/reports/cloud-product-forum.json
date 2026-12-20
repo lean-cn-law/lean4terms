@@ -1,0 +1,44 @@
+{
+  "file": "research/inventory/cloud-product-forum.md",
+  "label": "阿里云国际站 · 产品争议",
+  "service": "Alibaba · Disputes over cloud products",
+  "claim": "同一产品争议若同时落入会员仲裁和产品法院约定，须先查附加协议及管辖范围。第三方厂商争议另有平台决定程序。",
+  "title": "Which Forum Hears an Alibaba Cloud Product Dispute?",
+  "summary": "A US account can encounter both the membership arbitration clause and the product court clause. Priority depends on the agreement and the portion it governs. Vendor disputes have a separate route.",
+  "keywords": "阿里云 国际站 争议 管辖 仲裁 法院 新加坡 市场",
+  "review": "核对订约主体、争议当事人、实体请求或司法协助、各版本纳入方式与附加协议指向。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "geography": {
+      "section": "一、约定新加坡法院，仍可能不能用新加坡附录",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudProductForum.geographicalLimit",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.addenda"
+      ]
+    },
+    "merits": {
+      "section": "二、同一笔订阅费同时落入两份文件时",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudProductForum.sameMerits",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.scope"
+      ]
+    },
+    "website": {
+      "section": "三、网站条款的让位不能替会员协议作选择",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudProductForum.noTransitiveShortcut"
+      ],
+      "seeAlso": [
+        "cloud-switch/forum"
+      ]
+    },
+    "vendor": {
+      "section": "四、先分清是向开票方还是向模型供应商主张",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudProductForum.vendor",
+        "Lean4Terms.Analysis.Alibaba.CloudMembership.buyer"
+      ]
+    }
+  }
+}

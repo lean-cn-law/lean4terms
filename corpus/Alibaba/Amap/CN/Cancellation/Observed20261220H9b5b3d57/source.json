@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-amap-cancellation-cn-9b5b3d573e775069",
+  "agreement_id": "alibaba-amap-cancellation-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260715183621280/20260715183621280.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260715183621280/20260715183621280.html",
+  "observed_at": "2026-12-20T00:22:26.842212+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "基本功能隐私政策第四部分第五项链接的注销须知，未明确发布、更新或生效日期。",
+  "raw_sha256": "9b5b3d573e775069a7b5a520d6f58a4d5572007000e14959ea72c004c35763fe",
+  "normalized_sha256": "a90938663a119f5267e4d8c899ef4dffac5cbb3ae612cb71951f2aeb23d6f62e",
+  "raw_bytes": 27765,
+  "normalized_bytes": 6424,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-cainiao-account-cn-133877a1ec0b81fa",
+  "agreement_id": "alibaba-cainiao-account-cn",
+  "official_url": "https://page.cainiao.com/cn/docs/#/protocol/sitepolicy_zh",
+  "retrieval_url": "https://page.cainiao.com/cn/docs/#/protocol/sitepolicy_zh",
+  "observed_at": "2026-12-19T21:41:51.849238+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": "2023-11-30",
+  "effective_on": "2023-11-30",
+  "last_updated_on": null,
+  "date_evidence": "页首列明版本发布日期，开篇规定发布之日生效。其余日期未单列。",
+  "raw_sha256": "8ce5aae3b0fb8929b96d4200ed595a553d2bb2e2b4b9e2c632cfafff94b6209b",
+  "normalized_sha256": "43334094962f0bb95683460ca91135bacdfcadde6ada5315186c9f1b0f4c4cc1",
+  "raw_bytes": 2906,
+  "normalized_bytes": 30810,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement",
+  "rendered_sha256": "133877a1ec0b81fae1c014ae3a9d8830164b0859970f0d262c18c8bcb17bf34e",
+  "rendered_bytes": 195526,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-19T21:48:37.539479+08:00。"
+}

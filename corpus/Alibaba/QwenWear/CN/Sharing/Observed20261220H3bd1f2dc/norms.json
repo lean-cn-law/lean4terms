@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "三-dc9a3d3982",
+    "id": "AQDE01",
+    "article": "三",
+    "modality": "范围",
+    "actor": "阿里云计算",
+    "when": "语音转写总结或对话翻译",
+    "effect": "经服务端接口传输去标识化语音数据及对话内容",
+    "start": 7617,
+    "end": 7734,
+    "span_sha256": "dc9a3d39822ad037e7e6ca2e67f73a565b26f8bec6f29cb4e24f89fbb86dabaf"
+  }
+]

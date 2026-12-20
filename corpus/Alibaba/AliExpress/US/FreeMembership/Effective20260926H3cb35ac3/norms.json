@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "1-1-b-c43cf58541",
+    "id": "AAM01",
+    "article": "1.1(b)",
+    "modality": "范围",
+    "actor": "会员",
+    "when": "来自美国的买家或访客",
+    "effect": "与AliExpress-E-Commerce-One签约，卖方另列",
+    "start": 1947,
+    "end": 2213,
+    "span_sha256": "c43cf58541745c1eb3ea4d65b9bbed7407b93e0053d055719974ece25f028691"
+  },
+  {
+    "clause": "8-11-3d3f2bcab4",
+    "id": "AAM02",
+    "article": "8.11",
+    "modality": "范围",
+    "actor": "双方",
+    "when": "争议解决条款",
+    "effect": "不解释为放弃或限制强制法不可限制权利",
+    "start": 59081,
+    "end": 59822,
+    "span_sha256": "3d3f2bcab4b2b328dc3e6a1d05a101941b6804ab9dec93d0daa99bdf32154497"
+  }
+]

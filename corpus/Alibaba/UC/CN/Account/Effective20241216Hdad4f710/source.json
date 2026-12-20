@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-uc-account-cn-dad4f7100f0c15d6",
+  "agreement_id": "alibaba-uc-account-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_other/suit_bu1_other201809031509_96806.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_other/suit_bu1_other201809031509_96806.html",
+  "observed_at": "2026-12-20T03:14:44.271360+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2024-12-16",
+  "last_updated_on": "2024-12-09",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "dad4f7100f0c15d60cd9b1a8781d2746f37f9b550c6345547ded8a96efebf65e",
+  "normalized_sha256": "4ccc4c70606acdc33bcaacf70b08f2ef5bd9699e01d1788aa8f59a91a6d3b455",
+  "raw_bytes": 49402,
+  "normalized_bytes": 8071,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

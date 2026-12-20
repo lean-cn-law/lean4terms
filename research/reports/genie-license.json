@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/genie-license.md",
+  "label": "天猫精灵 · 下载许可与限制",
+  "service": "Alibaba · Tmall Genie licences",
+  "claim": "自有设备上的正常下载可能同时命中许可和禁止。只缩小禁令会留下非必要下载的重叠。",
+  "title": "Conflicting Download Terms in Tmall Genie Store",
+  "summary": "Matches the device, object and action, tests a coordinated edit and keeps separate restrictions on embedded software, backup and service of notice.",
+  "keywords": "天猫精灵 许可 下载 备份 安装 通知 送达",
+  "review": "确认对象、安装必要性、书面许可、通知载体和请求类型。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "download": {
+      "section": "一、同一次下载的两种解释",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieLicense.installed",
+        "Lean4Terms.Analysis.Alibaba.GenieLicense.performance",
+        "Lean4Terms.Analysis.Alibaba.GenieStore.device"
+      ]
+    },
+    "exception": {
+      "section": "二、把许可和例外写在一起",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieLicense.pairedEdit",
+        "Lean4Terms.Analysis.Alibaba.Genie.transfer"
+      ]
+    },
+    "backup": {
+      "section": "三、先备份，能备份什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieLicense.copyBeforeExit"
+      ]
+    },
+    "notice": {
+      "section": "四、一封纸质通知的两个日期",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieLicense.post",
+        "Lean4Terms.Analysis.Alibaba.GenieLicense.venues"
+      ]
+    }
+  }
+}

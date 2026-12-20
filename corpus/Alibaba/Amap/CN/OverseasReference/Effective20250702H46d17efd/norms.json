@@ -1,0 +1,50 @@
+[
+  {
+    "clause": "1-2-7ea598bc2b",
+    "id": "AGO01",
+    "article": "1.2",
+    "modality": "范围",
+    "actor": "用户",
+    "when": "境外版适用",
+    "effect": "按身份与语言区分产品功能，另见系统记录转换",
+    "start": 470,
+    "end": 588,
+    "span_sha256": "7ea598bc2b4c78151eb8099ec898d1d71096c5ddf2c9449e74db88fb701fb92c"
+  },
+  {
+    "clause": "1-2-0d05891c7a",
+    "id": "AGO02",
+    "article": "1.2",
+    "modality": "时间",
+    "actor": "高德",
+    "when": "下载与登录身份不同时",
+    "effect": "自系统记录转换之日生效",
+    "start": 588,
+    "end": 963,
+    "span_sha256": "0d05891c7a9d8461a5001299a2462895334139e73aabd82579b840ef921be650"
+  },
+  {
+    "clause": "8-6-de9235ee22",
+    "id": "AGO03",
+    "article": "8.6",
+    "modality": "申请",
+    "actor": "用户",
+    "when": "因个人原因不能使用且想找回",
+    "effect": "以初始注册资料或使用记录按提示核验身份后可申请",
+    "start": 10880,
+    "end": 11434,
+    "span_sha256": "de9235ee221345a0f8ea66acc9e4690fb14c8ce26642eed5306c17bd6c6dda26"
+  },
+  {
+    "clause": "19-5-70e1ab539d",
+    "id": "AGO04",
+    "article": "19.5",
+    "modality": "优先",
+    "actor": "双方",
+    "when": "中英文冲突",
+    "effect": "英译仅供理解，以中文为准",
+    "start": 19344,
+    "end": 19422,
+    "span_sha256": "70e1ab539db6ad4c665bfbb30f4464e869666b1328cb2e1537dba9260334697d"
+  }
+]

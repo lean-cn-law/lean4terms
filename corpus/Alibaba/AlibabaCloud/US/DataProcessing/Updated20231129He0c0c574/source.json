@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacloud-dataprocessing-us-e0c0c574fe54f1b6",
+  "agreement_id": "alibaba-alibabacloud-dataprocessing-us",
+  "official_url": "https://www.alibabacloud.com/help/en/legal/latest/fe2cxg",
+  "retrieval_url": "https://www.alibabacloud.com/help/en/legal/latest/fe2cxg",
+  "observed_at": "2026-12-20T09:42:56.239912+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2023-11-29",
+  "date_evidence": "与国际站会员协议所引编号对应的英文处理附录，页面注明更新日。限实际处理者关系及适用法覆盖的数据，并非所有注册者当然适用。其余日期未单列。",
+  "raw_sha256": "e0c0c574fe54f1b61675f87bea68bfc162d9343d0baa3b0b77b9a4fe5ef25f67",
+  "normalized_sha256": "025aa369051d99a8221619811007650d1e3701d92fd02d0d8c91e327c2c6162d",
+  "raw_bytes": 44973,
+  "normalized_bytes": 24913,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

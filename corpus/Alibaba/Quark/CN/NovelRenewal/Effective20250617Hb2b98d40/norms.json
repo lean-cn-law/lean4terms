@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "8-7-70e0c8f9de",
+    "id": "AKNB01",
+    "article": "8.7",
+    "modality": "效果",
+    "actor": "夸克小说",
+    "when": "选择终止前已有扣款委托",
+    "effect": "指令有效且据此所扣费用不退，确需退费可联系客服",
+    "start": 2140,
+    "end": 2210,
+    "span_sha256": "70e0c8f9dea3c516a00848ff39c665c65209ed6adba8e096c414ec193a34ba50"
+  }
+]

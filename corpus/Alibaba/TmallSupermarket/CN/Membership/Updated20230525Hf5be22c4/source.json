@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-tmallsupermarket-membership-cn-f5be22c4589b74b3",
+  "agreement_id": "alibaba-tmallsupermarket-membership-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy/20220610171317987/20220610171317987.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy/20220610171317987/20220610171317987.html",
+  "observed_at": "2026-12-19T21:39:13.717691+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2023-05-25",
+  "date_evidence": "开篇提示后的会员协议标题下列明更新时间。其余日期未单列。",
+  "raw_sha256": "f5be22c4589b74b3a90cda0fe673e936ac0a844f652139102b0465e0b5c26bdc",
+  "normalized_sha256": "9ee9900e86d88d26ce4bd75bc034ecfab7055a3aedd8e211938530b364fd0d0c",
+  "raw_bytes": 28872,
+  "normalized_bytes": 5632,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "1-1-e929697dfe",
+    "id": "AGB01",
+    "article": "1.1",
+    "modality": "许可",
+    "actor": "Omnipath",
+    "when": "依约并支付适用费用",
+    "effect": "期限内有限非独占不可转让，另有许可外不得分许可",
+    "start": 5373,
+    "end": 5680,
+    "span_sha256": "e929697dfe0cd59582310a64f8495b00d2c469103d2fa30c072d707aefdf1cb3"
+  },
+  {
+    "clause": "12-1-2-cb15034759",
+    "id": "AGB02",
+    "article": "12.1.2",
+    "modality": "上限",
+    "actor": "双方",
+    "when": "协议项下损害赔偿",
+    "effect": "合计限事发前十二个月已付费用，须与第12.2条例外联读",
+    "start": 31902,
+    "end": 32133,
+    "span_sha256": "cb15034759810da3f1c42c398c668cb09c478f384384f270a7a458b6bf99b6c3"
+  },
+  {
+    "clause": "10-1-i-2db656ae27",
+    "id": "AGB03",
+    "article": "10.1.i",
+    "modality": "保证",
+    "actor": "双方",
+    "when": "订约",
+    "effect": "陈述组织依法成立存续，须与开头自然人表述联读",
+    "start": 27044,
+    "end": 27146,
+    "span_sha256": "2db656ae27924bc7346a520ef8aed336ffb54de42f175827358ec73c1945fc1d"
+  }
+]

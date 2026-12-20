@@ -1,0 +1,34 @@
+{
+  "file": "research/inventory/dingtalk-delegation.md",
+  "label": "钉钉 · 共享和转委托",
+  "service": "Alibaba · DingTalk subprocessors and data sharing",
+  "claim": "必要共享可免另取组织同意，转委托仍有独立限制。两份补充文件各自对主协议优先，彼此顺序未由此确定。",
+  "title": "Sharing Lists and Approval of DingTalk Subprocessors",
+  "summary": "Listed, necessary sharing is distinct from a new subprocessing arrangement. Competing interpretations of a prohibition produce different results even with documented consent.",
+  "keywords": "钉钉 转委托 共享清单 认证企业 组织数据 管理员 授权 优先级",
+  "review": "核查关系类型、实际清单、书面约定、授权入口、适用版本和评估档案。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "consent": {
+      "section": "一、共享、转委托和再次征求同意分开判断",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingDelegation.consent",
+        "Lean4Terms.Analysis.Alibaba.DingCertified.subdelegation"
+      ]
+    },
+    "order": {
+      "section": "二、两份文件都优先于主协议，彼此顺序仍待确认",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingDelegation.priority"
+      ]
+    },
+    "third": {
+      "section": "三、页面许可和外包扩围要分别留证",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingDelegation.recipients",
+        "Lean4Terms.Analysis.Alibaba.DingPartners.consent"
+      ]
+    }
+  }
+}

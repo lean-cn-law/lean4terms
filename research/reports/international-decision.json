@@ -1,0 +1,34 @@
+{
+  "file": "research/inventory/international-decision.md",
+  "label": "国际站 · 自动决定",
+  "service": "Alibaba · Automated decisions",
+  "claim": "重大决定事前告知、结果通知和人工复核分属不同条件。美国补充文件还列出对未采取行动的申诉。",
+  "title": "Reviewing Automated Marketplace Decisions",
+  "summary": "Identifies contracting entities, timing of notices, appeal routes and the independent grounds for staff review.",
+  "keywords": "阿里巴巴国际站 美国 人工复核 自动决定 申诉 卖家",
+  "review": "区分经营账户与个人资料权利，确认决定主体、影响程度、适用州法和可用入口。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "entity": {
+      "section": "一、签约、数据处理和卖家分别识别",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalDecision.entity"
+      ]
+    },
+    "review": {
+      "section": "二、没有按钮时还有联系路径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalDecision.twoStages",
+        "Lean4Terms.Analysis.Alibaba.InternationalPrivacy.humanReview"
+      ]
+    },
+    "silent": {
+      "section": "三、未采取行动与明示拒绝",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalDecision.silence",
+        "Lean4Terms.Analysis.Alibaba.InternationalUSPrivacy.exercise"
+      ]
+    }
+  }
+}

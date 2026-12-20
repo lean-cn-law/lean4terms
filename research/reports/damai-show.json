@@ -1,0 +1,58 @@
+{
+  "file": "research/inventory/damai-show.md",
+  "label": "大麦 · 演出票退换",
+  "service": "Alibaba · Damai ticket returns",
+  "claim": "纸票进入配送后，回寄签收日可能跨过退票分界。转赠与主办方取消还会改变操作主体和凭据。",
+  "title": "Damai Show Tickets, Shipping and the Three-Day Boundary",
+  "summary": "A return receipt may move a paper ticket across the three-day cut-off. Two readings of the English help page differ in transit. The study tests proof retention, ticket transfers, organizer cancellation and event-specific overrides.",
+  "keywords": "大麦 淘票票 演出票 退票 转赠 订票 收费 签收 取消",
+  "review": "核对购票当时的中英文入口、项目页、签收凭证、传递链、异常订购与主办方方案。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "sale": {
+      "section": "一、购票入口、合同成立和协助义务",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TicketRoutes.seller",
+        "Lean4Terms.Analysis.Alibaba.TicketRoutes.assistance",
+        "Lean4Terms.Analysis.Alibaba.Damai.purchase",
+        "Lean4Terms.Analysis.Alibaba.DamaiHelp.dispute",
+        "Lean4Terms.Analysis.Alibaba.DamaiShow.payment",
+        "Lean4Terms.Analysis.Alibaba.TaoTickets.header"
+      ]
+    },
+    "schedule": {
+      "section": "二、申请日改变收费档位的确切范围",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ShowDates.lossWindow",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.edges",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.overrides",
+        "Lean4Terms.Analysis.Alibaba.DamaiBooking.rates"
+      ]
+    },
+    "transit": {
+      "section": "三、英文运输途中存在两种日期读法",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TicketRoutes.entry",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.inTransit",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.oneDate",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.preserve",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.replay",
+        "Lean4Terms.Analysis.Alibaba.DamaiBooking.delivery",
+        "Lean4Terms.Analysis.Alibaba.DamaiEnglish.preconditions"
+      ]
+    },
+    "gift": {
+      "section": "四、活动取消和转赠改变了退款路径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TicketRoutes.transfer",
+        "Lean4Terms.Analysis.Alibaba.TicketRoutes.freight",
+        "Lean4Terms.Analysis.Alibaba.DamaiShow.gift",
+        "Lean4Terms.Analysis.Alibaba.DamaiShow.oneUsed",
+        "Lean4Terms.Analysis.Alibaba.DamaiShow.exchange",
+        "Lean4Terms.Analysis.Alibaba.DamaiShow.advance",
+        "Lean4Terms.Analysis.Alibaba.DamaiBooking.gift"
+      ]
+    }
+  }
+}

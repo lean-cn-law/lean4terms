@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "Notice-821de3d79a",
+    "id": "ADU01",
+    "article": "Notice",
+    "modality": "范围",
+    "actor": "个人用户",
+    "when": "邮箱或非加86手机号注册并使用",
+    "effect": "排除以中国大陆区号手机号注册的钉钉用户",
+    "start": 1569,
+    "end": 2229,
+    "span_sha256": "821de3d79a95c1d259001fccc5449f28245f542e1e29b7619426804520daeb84"
+  },
+  {
+    "clause": "5-11-739b6578b0",
+    "id": "ADU02",
+    "article": "5.11",
+    "modality": "权力",
+    "actor": "境外提供方",
+    "when": "注销、停止使用或因违规被停号等",
+    "effect": "可永久删除账号相关内容数据，另列管理员账号后果",
+    "start": 23217,
+    "end": 23772,
+    "span_sha256": "739b6578b09099a22fe2c4c9e1a007a965c37535cc7438d827a3cc67d9930df6"
+  },
+  {
+    "clause": "18-1-f403a7e582",
+    "id": "ADU03",
+    "article": "18.1",
+    "modality": "主体",
+    "actor": "签约方",
+    "when": "美国用户落在非日本行",
+    "effect": "约定DingTalk（新加坡）主体、新加坡法及第一种争议程序",
+    "start": 64285,
+    "end": 64404,
+    "span_sha256": "f403a7e582bbb63388597be352a593dc2406c3ec86ae3c52d67b709d303b179c"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "提示-367cfcf966",
+    "id": "AHE01",
+    "article": "提示",
+    "modality": "账户",
+    "actor": "用户",
+    "when": "认可的快捷登录",
+    "effect": "对应淘宝账户最终登录或使用，另核淘宝与支付宝条款",
+    "start": 256,
+    "end": 588,
+    "span_sha256": "367cfcf966a51654fcbca3cbc5817566410aa6c0a7f802a440083efa38bca095"
+  },
+  {
+    "clause": "提示-2f88ff1432",
+    "id": "AHE02",
+    "article": "提示",
+    "modality": "主体",
+    "actor": "盒马",
+    "when": "本版会员服务",
+    "effect": "上海盒礼网络技术服务有限公司与用户签约",
+    "start": 588,
+    "end": 640,
+    "span_sha256": "2f88ff1432bc858ada9d7d1dfc67b0eca5ed8809324f37649d896cf042e34e2b"
+  },
+  {
+    "clause": "四-三-1-5aadcd27dd",
+    "id": "AHE03",
+    "article": "四.三.1",
+    "modality": "风险",
+    "actor": "用户",
+    "when": "提交注销前留有未完结订单或资产等权益",
+    "effect": "可能视为放弃，列出余额等清零，具体效果看注销页",
+    "start": 3948,
+    "end": 4064,
+    "span_sha256": "5aadcd27dd9b430f0137ff0af4471c4aeec482325d2cfea4d2b932597249bef3"
+  }
+]

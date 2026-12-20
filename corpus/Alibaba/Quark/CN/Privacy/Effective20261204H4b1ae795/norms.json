@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "四-五-2-2ab225b8c1",
+    "id": "AKD01",
+    "article": "四.五.2",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "无法通过第一项途径注销",
+    "effect": "可联系客服申请",
+    "start": 8635,
+    "end": 8797,
+    "span_sha256": "2ab225b8c15396c008a1962153a7f8b98fa941267878b1f44e0a3efdb1707bb1"
+  }
+]

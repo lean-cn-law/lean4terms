@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "9-3-ae55f3d1dd",
+    "id": "AQWOS01",
+    "article": "9.3",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "投诉人收到声明后十五日内未向主管部门投诉也未起诉",
+    "effect": "及时终止所采取措施",
+    "start": 9851,
+    "end": 9992,
+    "span_sha256": "ae55f3d1dd1f2c3bdb275192b04a399a680959e85692a52c8c5c22fbbc80ceb8"
+  },
+  {
+    "clause": "引言-792b74e70a",
+    "id": "AQWOS02",
+    "article": "引言",
+    "modality": "优先",
+    "actor": "双方",
+    "when": "开放平台事项与通用协议冲突",
+    "effect": "本协议优先",
+    "start": 436,
+    "end": 527,
+    "span_sha256": "792b74e70aea944bd53d294e80f17430f3791c095161b9e53854bd76ba80ec27"
+  }
+]

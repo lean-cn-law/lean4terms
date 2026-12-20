@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "开篇-5fe4be68da",
+    "id": "ATX01",
+    "article": "开篇",
+    "modality": "主体",
+    "actor": "网站经营者",
+    "when": "订立协议",
+    "effect": "英文名称按本页单数Holding保留",
+    "start": 81,
+    "end": 162,
+    "span_sha256": "5fe4be68dab687ce392c3dd84bc9d8f1e0d441c6f393186b556d3a8e33fc93d2"
+  },
+  {
+    "clause": "末段-b0dfc3f18c",
+    "id": "ATX02",
+    "article": "末段",
+    "modality": "优先",
+    "actor": "订约双方",
+    "when": "中英文版有歧义",
+    "effect": "中文为准",
+    "start": 33875,
+    "end": 33898,
+    "span_sha256": "b0dfc3f18c58101c738616b6298130fb25cb3f59741ce3a136e0bb8b2ebfda1c"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "version": "alibaba-tmall-universalcoupons-cn-484620dfb10fe767",
+  "text_sha256": "3e2774e4d0ca40150607c219ab89808260aac2b4ec0df1d56604be2ab8e6871b",
+  "length": 1235,
+  "binding": "4b2ba7a22416f5686b21c82a7aa0858d41c5e2ba45b9c7390207b109360df028",
+  "rows": [
+    [0, 143, "chrome", "", 0, "b16884b3baf83f2023bb78ec76a32f19539db81113582d01afafefe72c35599e"],
+    [143, 152, "title", "", 0, "5afd72e46527f05b13bad87f08ae9ad33e77954151c2f9a13c1fa9d47f5b39a0"],
+    [152, 157, "heading", "一、", 0, "3acb5f7e07b82bf3540dfbaffa196d2f4dc9986b19cab3debef78b111e0b166f"],
+    [157, 223, "paragraph", "", 0, "3dfed0c07f9fd18bc076e7fd06263ac25e9876ca09a742c1f8a5536a81b65a8a"],
+    [223, 230, "heading", "二、", 0, "e2f7e8b2db3b8f8a051c92664a8ee70cc8cdf9c51d9aba269967526e47ee9298"],
+    [230, 326, "number", "1、", 0, "2f2aee4e9c2904109c8c50add27c1b67ac15f90be0bba1e567f80401744fb57d"],
+    [326, 359, "number", "2、", 0, "383792e764b2f25923b9e483d5e092839e03c6e105dbd9d752e7ae11dd61c6d5"],
+    [359, 411, "number", "3、", 0, "2e036ceea20a28caa9bdfe8029745977091edd2e181a281b6c22629464ea3369"],
+    [411, 496, "number", "4、", 0, "385f5df05c4b47bd9a3ef7051a8f13d9dac20173660b9c50bd9b7119655aca20"],
+    [496, 523, "number", "5、", 0, "e4a2f9860bced9aac45715ca3e8f8eaa91cec9a8183e4c24276365981085ec80"],
+    [523, 530, "heading", "三、", 0, "1682f9248a5626b91c0b613f734bcc5ad49fbbc8cae11c44b7517b13e920eed4"],
+    [530, 648, "paragraph", "", 0, "2db95b25847ecf8e80e25d7096c50ad78cb629df68b1656d367cdbf942d390d1"],
+    [648, 674, "heading", "四、", 0, "ecb80b4ea994f8d14f754a0362de3c6b6b993594fe1603b2b198deec04891957"],
+    [674, 781, "number", "1、", 0, "99dcb12839e7b79a81b127933a69d4b14ad75bbd240a958455bc756b5198eb05"],
+    [781, 878, "number", "2、", 0, "0323d782ff616f03c085488341e3ce9cb360196cfe26fa69d707d474885817a9"],
+    [878, 885, "heading", "五、", 0, "219e5292460ad7c8f0fcb7af9bef75213f607529b525af8059b90aff1f231033"],
+    [885, 913, "number", "1、", 0, "55bc094106574e29c93419ec1802ecf8e5c96d307f450410f02211a8f0138a71"],
+    [913, 945, "number", "2、", 0, "23bc87f5596ac70c0fa376ee84a559f67862a977bdb9b66622fcdff55520924c"],
+    [945, 952, "heading", "六、", 0, "ba3c3a044de1177483ae9dbafa9dfbdae517a4bf58f0a7a2f3c4808641263ba7"],
+    [952, 1020, "number", "1、", 0, "dba2ae71b5d7fe8c9886c28e05be290dff7bd2713ee1795b8c6d15fd3544d1ff"],
+    [1020, 1115, "number", "2、", 0, "0712000a5a51426677f124afc1a2dfd09c3326b948a99218ae44a82f87e5b248"],
+    [1115, 1203, "number", "3、", 0, "7efdc19f03030bca172bc70013b62f00768f7f5f2a023b37340a8b6eff27e41b"],
+    [1203, 1235, "number", "4、", 0, "442bef9cf56b5ad36e831644013d0fd269c1fecd36637207f9fbba29adf973c8"]
+  ]
+}

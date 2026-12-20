@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-amap-openplatform-cn-e3fee4ead2378fe4",
+  "agreement_id": "alibaba-amap-openplatform-cn",
+  "official_url": "https://lbs.amap.com/home/terms/",
+  "retrieval_url": "https://lbs.amap.com/pages/terms/",
+  "observed_at": "2026-12-20T00:16:21.007941+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2025-12-03",
+  "date_evidence": "页首标更新时间。仅就大陆成年自然人开发者的个人研究或学习考察，其他角色只作范围检查。其余日期未单列。",
+  "raw_sha256": "e3fee4ead2378fe4731052dd0fd2ff0ea89086fae9866985da33dc1fe5948312",
+  "normalized_sha256": "d29d0cd21e37df48ef13328ca1127c41583fd8fbd32a5dd5e4c892ea9524ecd6",
+  "raw_bytes": 205991,
+  "normalized_bytes": 77628,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

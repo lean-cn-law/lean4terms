@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/qwen-feedback.md",
+  "label": "Qwen · 点赞和连接器数据",
+  "service": "Alibaba · Qwen feedback",
+  "claim": "退出训练后，反馈中保存的会话有解释分歧，谷歌接口及衍生数据另受明确用途限制。",
+  "title": "Qwen Feedback after a Training Opt-Out",
+  "summary": "Contrasts two terms versions with the privacy policy and traces Google-derived data through inference, feedback, disconnection and retention.",
+  "keywords": "Qwen 美国 反馈 训练 Google 连接器 停用",
+  "review": "复核历史适用版本、反馈包内容、数据来源和已执行的删除范围。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "version": {
+      "section": "一、先查接受的是哪个版本",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenFeedback.previous",
+        "Lean4Terms.Analysis.Alibaba.Qwen.consent",
+        "Lean4Terms.Analysis.Alibaba.QwenPrevious.handling"
+      ]
+    },
+    "derived": {
+      "section": "二、来自谷歌连接器的摘要",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenFeedback.lineage",
+        "Lean4Terms.Analysis.Alibaba.QwenFeedback.excludeUnknown",
+        "Lean4Terms.Analysis.Alibaba.QwenGoogle.content",
+        "Lean4Terms.Analysis.Alibaba.QwenPrivacy.limits"
+      ]
+    },
+    "stored": {
+      "section": "三、断开账号会删哪一份",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenFeedback.repositories",
+        "Lean4Terms.Analysis.Alibaba.QwenGoogle.stop",
+        "Lean4Terms.Analysis.Alibaba.QwenPrivacy.twice"
+      ]
+    },
+    "controls": {
+      "section": "四、哪些设置作用在浏览器",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenFeedback.separateControls",
+        "Lean4Terms.Analysis.Alibaba.QwenCookies.choices",
+        "Lean4Terms.Analysis.Alibaba.QwenPrivacy.leave"
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/cloud-expiry.md",
+  "label": "阿里云 · 跨站留存期限",
+  "service": "Alibaba · Cloud expiry across regions",
+  "claim": "同在二十四小时暂停的两种域名解析服务有不同清空时点。邮箱以账号关闭计时，云实例留存和费用又各有自己的条件。",
+  "title": "When Does a Cloud Retention Period Start?",
+  "summary": "Two DNS products pause at the same hour but clear different objects on different days. Mail closure, instance retention and message expiry each have separate triggers.",
+  "keywords": "阿里云 国际站 大陆站 DNS 邮箱 欠费 到期 删除 留存",
+  "review": "核对具体产品、首次欠费和清偿记录、关户时刻、实例状态、实际删除与留存例外。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "dns": {
+      "section": "一、一样在第二十四小时暂停，清空却相差八天",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExpiry.dns",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.dns"
+      ]
+    },
+    "mail": {
+      "section": "二、邮箱的十天从关闭账号算",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExpiry.mailbox",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.mail"
+      ]
+    },
+    "instances": {
+      "section": "三、七天留存可能有两个起点",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExpiry.instanceHold",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.lapse"
+      ]
+    },
+    "messages": {
+      "section": "四、最长存多久和用户何时能读到要分别回答",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExpiry.messages",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.messages"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "二-8-9c301035a7",
+    "id": "ADM01",
+    "article": "二.8",
+    "modality": "范围",
+    "actor": "大麦",
+    "when": "观演观影前因事不能出席或拟换安排",
+    "effect": "退改依相应订单展示",
+    "start": 2279,
+    "end": 2439,
+    "span_sha256": "9c301035a7f53d2652d2026514838c1f221b7a9506c61c0b3868a6af8d39f74a"
+  },
+  {
+    "clause": "三-1-df75f0aee9",
+    "id": "ADM02",
+    "article": "三.1",
+    "modality": "义务",
+    "actor": "大麦",
+    "when": "终止服务",
+    "effect": "至少提前三十日公示",
+    "start": 2930,
+    "end": 3029,
+    "span_sha256": "df75f0aee9c8a43112465c39a99c3bb7a8a4a8c9ee2365577b40cd2ec5237844"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "第3项-24651a48af",
+    "id": "AQWNA01",
+    "article": "第3项",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "产品升级引起权限变化",
+    "effect": "及时调整清单",
+    "start": 190,
+    "end": 260,
+    "span_sha256": "24651a48afbbd753d7c961277633e3834381b088e9f9984e3863c4c62f66f0f5"
+  }
+]

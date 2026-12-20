@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "Introduction-c02c9c0a53",
+    "id": "ADPC01",
+    "article": "Introduction",
+    "modality": "优先",
+    "actor": "双方",
+    "when": "各语种版本不一致或冲突",
+    "effect": "简体中文版本优先",
+    "start": 1485,
+    "end": 1672,
+    "span_sha256": "c02c9c0a53a3565f01b55e439f6d7e41903a0c031785408e4d2db6bbf106ace1"
+  },
+  {
+    "clause": "IV-III-1887e716fb",
+    "id": "ADPC02",
+    "article": "IV.III",
+    "modality": "禁止",
+    "actor": "钉钉",
+    "when": "法定保存期未满或技术上难以删除",
+    "effect": "停止除存储和必要安全保护之外的处理",
+    "start": 51597,
+    "end": 51855,
+    "span_sha256": "1887e716fb40008b1dff101bff1dbeccde233d9a8e6ea05f1f1d31740b6680c6"
+  }
+]

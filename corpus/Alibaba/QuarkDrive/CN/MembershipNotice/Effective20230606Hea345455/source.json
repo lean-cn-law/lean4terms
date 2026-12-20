@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quarkdrive-membershipnotice-cn-ea34545592dea74c",
+  "agreement_id": "alibaba-quarkdrive-membershipnotice-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230516141625195/20230516141625195.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230516141625195/20230516141625195.html",
+  "observed_at": "2026-12-20T03:16:43.572099+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-06-06",
+  "last_updated_on": "2023-05-30",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "ea34545592dea74c152385893314e7ec5df95622e74081f1732e54d30c4487e6",
+  "normalized_sha256": "db3b2a630198b1bed7b0a3d24ebd25474dfb784142f2c66a3997c7dc1a0b5876",
+  "raw_bytes": 44833,
+  "normalized_bytes": 14088,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

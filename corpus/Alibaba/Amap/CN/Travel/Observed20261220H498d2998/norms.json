@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "服务提供-f9e988f83a",
+    "id": "AGZ01",
+    "article": "服务提供",
+    "modality": "范围",
+    "actor": "高德",
+    "when": "选择机票火车票客车票",
+    "effect": "查询及入口服务，订票及退改等咨询第三方",
+    "start": 61,
+    "end": 176,
+    "span_sha256": "f9e988f83a825b2a0dcaedf90be8190e13000747017e6a6dd486d5439a93b27b"
+  }
+]

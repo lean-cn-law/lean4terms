@@ -1,0 +1,41 @@
+{
+  "file": "research/inventory/qwennote-money.md",
+  "label": "QwenNote · 退费计算",
+  "service": "Alibaba · Minutes refunds, renewal and damages",
+  "claim": "违约限停要把已提供、剩余和实际损失分开。剩余基数、比例所用单位与购买渠道都能改变结算。",
+  "title": "Refund Bases, Automatic Renewal and Liability for Minutes",
+  "summary": "Alternative bases for prorating after a deduction produce different refunds. Cancellation of future charges and limits on damages require separate evidence.",
+  "keywords": "QwenNote 钉钉 AI听记 退款 余额 损失 扣款 赔偿",
+  "review": "查成交页、服务记录、归责、损失凭证、扣费渠道、时长及订阅类型。算例为合成金额。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "base": {
+      "section": "一、先确定处理余款的文件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteMoney.order",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteServices.notice"
+      ]
+    },
+    "unit": {
+      "section": "二、时间过半和用掉四分之三可能同时发生",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteMoney.thresholds",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteMinutes.fault"
+      ]
+    },
+    "cap": {
+      "section": "三、退费计算和损害赔偿各留一笔账",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteMoney.caps"
+      ]
+    },
+    "channel": {
+      "section": "四、关闭续费并不结清本期退款",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteMoney.channels",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteMembership.cancel"
+      ]
+    }
+  }
+}

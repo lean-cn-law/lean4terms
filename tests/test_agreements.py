@@ -36,6 +36,22 @@ class CertificateTests(unittest.TestCase):
                 benchmark.check_certificate(self.source.replace("slice4 = 4", "slice4 = 5"),
                                             self.names, folder, {}, 2)
 
+    def test_dense_replay_keeps_statement_and_rejects_wrong_loss(self):
+        prefix = ("import Lean4Terms.Domains.Terms.Probe\nopen Lean4Terms.Agreements.Probe\n"
+                  + self.header + "def slice0 : Slice := ⟨[], [], []⟩\n"
+                  "def hits0 : List (List Nat) := [[0]]\n")
+        check = "change slice0 hits0 [0] [] [0] [] []"
+        goal = "theorem GuardBatch0 : [" + ",".join([check] * 90) + "].all id = true"
+        src = prefix + goal + " := by decide +kernel\n#print axioms GuardBatch0\n"
+        proof = benchmark.replay_proof(src)
+        self.assertIn(goal + " := by\n  rewrite [change_eq]", proof)
+        agreements.invoke(["lake", "build", "Lean4Terms.Domains.Terms.Probe"])
+        command = ["lake", "env", "lean", "--stdin"]
+        self.assertIn("'GuardBatch0'", agreements.invoke(command, proof))
+        with self.assertRaisesRegex(ValueError, "wrong-loss failed"):
+            agreements.invoke(command, proof.replace(check, check.replace("[0] [] []", "[] [] []"), 1),
+                              name="wrong-loss")
+
     def test_incomplete_or_unexpected_audit_fails(self):
         def invoke(cmd, src, folder, key, log):
             return "'GuardBatch1' does not depend on any axioms\n"

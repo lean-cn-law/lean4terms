@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/accio-routes.md",
+  "label": "Accio · 主体与收件",
+  "service": "Alibaba · Accio notices",
+  "claim": "隐私申请、合同争议和内容投诉的收件条件不同。仅邮件收讫能否启动三十天取决于地址条款读法。",
+  "title": "Accio Recipients and Notice Clocks",
+  "summary": "Tests different sender channels, names of providers, email-only service and notice-specific responses.",
+  "keywords": "Accio 收件 邮箱 送达 三十天 十五天 投诉",
+  "review": "检查产品与主体、邮件主题、送达凭证、转交时刻和异议类别。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "parties": {
+      "section": "一、Hub 的两处服务方名称",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRoutes.providers",
+        "Lean4Terms.Analysis.Alibaba.AccioHubPrivacy.identity"
+      ]
+    },
+    "response": {
+      "section": "二、第四部分举例和第八部分名单不同",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRoutes.clock",
+        "Lean4Terms.Analysis.Alibaba.AccioHubPrivacy.request"
+      ]
+    },
+    "service": {
+      "section": "三、仅发电子邮件，三十天是否已经开始",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRoutes.mailOnly",
+        "Lean4Terms.Analysis.Alibaba.AccioGlobal.notice"
+      ]
+    },
+    "content": {
+      "section": "四、非法内容通知有自己的回执",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRoutes.procedures",
+        "Lean4Terms.Analysis.Alibaba.AccioMainland.problem"
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/cloud-notice.md",
+  "label": "阿里云国际站 · 通知",
+  "service": "Alibaba · Cloud international notices",
+  "claim": "对同一次修订，邮件发送、生效、收到书面通知与继续使用可以分开。重大隐私变更要找先于生效的通知，用户反向通知也要分目的。",
+  "title": "Changes and Notice on Alibaba Cloud International",
+  "summary": "Website use after effectiveness and continued service use after written notice have different triggers. A discrete event model tests when advance policy notice can coexist with immediate posting.",
+  "keywords": "阿里云 国际站 修订 通知 生效 送达 隐私 版权",
+  "review": "核定通知版本、载体、送达与使用日志、单项例外和适用地区的收件地址。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "assent": {
+      "section": "一、网站生效后继续使用和收到书面通知后继续使用",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudNotice.assent",
+        "Lean4Terms.Analysis.Alibaba.CloudMembership.fees"
+      ]
+    },
+    "clocks": {
+      "section": "二、十五天可以是等待期，也可以是提前通知期",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudNotice.differentClocks",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalSite.timing"
+      ]
+    },
+    "earliest": {
+      "section": "三、提前通知和发布即生效能否同时做到",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudNotice.earliest",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalPrivacy.notice"
+      ]
+    },
+    "outbound": {
+      "section": "四、用户寄给平台的通知要先选对入口",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudNotice.returningMail",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalSite.copyright"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-damai-cinemafees-cn-32247cb3b64dc6e1",
+  "agreement_id": "alibaba-damai-cinemafees-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20250802231840969/20250802231840969.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20250802231840969/20250802231840969.html",
+  "observed_at": "2026-12-20T02:11:04.467873+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "正文无独立日期，不根据链接编号推定版本日。",
+  "raw_sha256": "32247cb3b64dc6e1a6994f159eea66258e064594d672377fc2fa2947bff61518",
+  "normalized_sha256": "8d81fae65ed8840d2f34d700f542ca7bd58e0c204ead8d6c004ec1ae1331bbf5",
+  "raw_bytes": 26976,
+  "normalized_bytes": 5174,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

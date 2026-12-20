@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-aliexpress-privacy-us-470859ce4f813370",
+  "agreement_id": "alibaba-aliexpress-privacy-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_aliexpress/suit_bu1_aliexpress201909171350_82407.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_aliexpress/suit_bu1_aliexpress201909171350_82407.html",
+  "observed_at": "2026-12-20T06:16:03.718886+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-07-30",
+  "last_updated_on": null,
+  "date_evidence": "题名下只给出生效日期。按美国个人读取，逐项保留地区限定。其余日期未单列。",
+  "raw_sha256": "470859ce4f8133707fa23f0b9e99fb51cf8f4edffe5ccbc402ac30d69069fdd0",
+  "normalized_sha256": "38e42d0a984b6c366e722601bd45ff468a5e2bc7d9f49c39ab7cbf042784382a",
+  "raw_bytes": 356056,
+  "normalized_bytes": 73215,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

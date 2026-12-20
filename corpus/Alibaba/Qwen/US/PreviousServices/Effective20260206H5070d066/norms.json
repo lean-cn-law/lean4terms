@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "ServiceDiscontinuation-4cff87b058",
+    "id": "AQV01",
+    "article": "ServiceDiscontinuation",
+    "modality": "义务",
+    "actor": "Qwen",
+    "when": "决定停止服务",
+    "effect": "提供通知",
+    "start": 12967,
+    "end": 13105,
+    "span_sha256": "4cff87b0583aa4dde1ab75d4b4db66602ef0fb2d96f275af8d9214c75c29c94b"
+  }
+]

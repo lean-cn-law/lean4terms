@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "GPC-59ce3d2458",
+    "id": "AIUS01",
+    "article": "GPC",
+    "modality": "努力",
+    "actor": "平台",
+    "when": "检测到GPC信号",
+    "effect": "按法律要求合理努力尊重GPC或类似控制所示选择",
+    "start": 14569,
+    "end": 15015,
+    "span_sha256": "59ce3d2458342846f351d309682908baa074a71c2a985e9010d97228777b30d9"
+  },
+  {
+    "clause": "Rights-f94b68fdee",
+    "id": "AIUS02",
+    "article": "Rights",
+    "modality": "权利",
+    "actor": "用户",
+    "when": "权利请求被拒或未获处理",
+    "effect": "可依联系方式提出申诉",
+    "start": 13252,
+    "end": 13513,
+    "span_sha256": "f94b68fdeef888ee6437c2e505d8a24c0e687b0da605e499b139911e6b0859a5"
+  }
+]

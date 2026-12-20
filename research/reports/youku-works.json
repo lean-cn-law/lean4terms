@@ -1,0 +1,45 @@
+{
+  "file": "research/inventory/youku-works.md",
+  "label": "优酷 · 生成与发布",
+  "service": "Alibaba · Youku generated works",
+  "claim": "生成、发布与删除分别改变许可对象、用途和期限。申请无显式标识版本仍可能需要在发布时补标。",
+  "title": "Youku Generated Content, Publication and Deletion",
+  "summary": "Separate the original input, the generated result and the later post. Permission to improve the service may survive deletion. The report tests sublicensing consent, labeling, agent restrictions and complaint intake.",
+  "keywords": "优酷 智能生成 许可 删除 标识 作品 淘宝 投诉",
+  "review": "复核上传路径、服务用途、明示同意、显隐标识和权利通知要求。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "layers": {
+      "section": "一、从线稿到发布，再到删除",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuWorks.layers",
+        "Lean4Terms.Analysis.Alibaba.YoukuCreation.input"
+      ]
+    },
+    "consent": {
+      "section": "二、先行征求是否已经取得同意",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuWorks.rawInput",
+        "Lean4Terms.Analysis.Alibaba.Youku.license"
+      ]
+    },
+    "labels": {
+      "section": "三、申请无显式版本后怎样标识",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuWorks.label",
+        "Lean4Terms.Analysis.Alibaba.Youku.label",
+        "Lean4Terms.Analysis.Alibaba.YoukuCreation.notice"
+      ]
+    },
+    "access": {
+      "section": "四、代理权限和维权入口",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuWorks.twoApprovals",
+        "Lean4Terms.Analysis.Alibaba.YoukuWorks.complaints",
+        "Lean4Terms.Analysis.Alibaba.YoukuStatement.agent",
+        "Lean4Terms.Analysis.Alibaba.YoukuStatement.complaint"
+      ]
+    }
+  }
+}

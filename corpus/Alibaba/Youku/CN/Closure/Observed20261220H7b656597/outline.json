@@ -1,0 +1,32 @@
+{
+  "version": "alibaba-youku-closure-cn-7b656597f91672b4",
+  "text_sha256": "a3456f1f4b542878c2b5c1d48803a168f0ccc3386136c47a025715a5bd5f06c7",
+  "length": 977,
+  "binding": "415944ffcbbb0f702c58cfd2bd766d2eb94d5955e0b01d99c477b4a192efe029",
+  "rows": [
+    [0, 7, "chrome", "", 0, "b3f1f65f22aa16e9a029990b1ffd01c953238ee225336804ab99f02f9e606074"],
+    [7, 16, "title", "", 0, "8eabeb6ac3b6941abc01051e7866748c4d66a280d8b93cff9d53cc421c8bd29a"],
+    [16, 47, "paragraph", "", 0, "9db7c61cc118f847b8a789b401fe15d64c78052a336e9e8a13e947deaf7cebf1"],
+    [47, 49, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [49, 120, "number", "1.", 0, "289d6a0e7a811390fb467010d83237308f560c96e138bfc4c73aeb0222c83924"],
+    [120, 122, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [122, 256, "number", "2.", 0, "77b7f4138a149fc39defc97df8fe20fc60dd0838738022872e83ab730de4b1a3"],
+    [256, 258, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [258, 355, "number", "3.", 0, "84f257d6890b3ee33d7150e11941ca3321a5d2de06cf9936e79562de241a1466"],
+    [355, 357, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [357, 383, "item", "A.", 0, "3f49b759159696c62aabbfc10c09b0c9266398401159ce94e99369475fbc5d00"],
+    [383, 406, "item", "B.", 0, "6ebcbe7c7886c7abed6384c30a4f73312040e158a57fc9dbaee780bc6eda0eb6"],
+    [406, 442, "item", "C.", 0, "cd8bda7be7f97d16cc8d5f13facd19512e2301315eaca5c45f6ccb1d3b4ee1ad"],
+    [442, 472, "item", "D.", 0, "69c155f4e19fd704aa2dbf5da2452b9a3cc73cfcebbca96e1fa715030b907093"],
+    [472, 504, "item", "E.", 0, "0d38c2f4c1b46dc02ff97859e2d2ec6cd64bb2c7b9b78fe93d9084994aaf9730"],
+    [504, 541, "item", "F.", 0, "9eb6a0bd1ddc4322084e65906bab1d7104984e908698c6554492b22c930f3314"],
+    [541, 617, "item", "G.", 0, "fafc60ef2e845d5bb90b97f937bb259c9ccf1468c2a24ff9d5eccce30886e411"],
+    [617, 619, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [619, 805, "number", "4.", 0, "5c2e5f1caac7b20720a962d637ad7209ab4d1e53cadbd197130ffa073493eb78"],
+    [805, 807, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [807, 919, "number", "5.", 0, "7a494f0fc24e6fa8e6bf6a8e764d2e8a868f359f95043374bf82aecc4419e54c"],
+    [919, 921, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [921, 973, "number", "6.", 0, "0d50f3ebbc277443ec9867aaab9bff44ff1de9c5d3e05400d32ddf691d84c810"],
+    [973, 977, "chrome", "", 0, "3821cbd53ab49fef6d538cb8df454130ff638a3a1587c619f608a0467d18501b"]
+  ]
+}

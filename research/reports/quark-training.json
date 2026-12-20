@@ -1,0 +1,59 @@
+{
+  "file": "research/inventory/quark-training.md",
+  "label": "夸克 · 模型训练与撤回",
+  "service": "Alibaba · Quark AI and Zaodian",
+  "claim": "上传参考图、社区公开、训练授权与撤回是不同步骤。可复核联系人和回复期限，训练后影响仍缺证据。",
+  "title": "Quark AI and Zaodian Training Consent",
+  "summary": "Follows personal information through entrusted processing, optimization, withdrawal and limited log retention.",
+  "keywords": "夸克 智能 造点 授权 训练 撤回 日志",
+  "review": "核对所选模型、数据是否仍可识别、实际授权和撤回回执。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "audience": {
+      "section": "一、未发布的图经过哪些环节",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkOptimization.audience",
+        "Lean4Terms.Analysis.Alibaba.ZaodianTerms.nonpublic",
+        "Lean4Terms.Analysis.Alibaba.ZaodianPrivacy.upload",
+        "Lean4Terms.Analysis.Alibaba.QuarkTerms.privateFiles"
+      ]
+    },
+    "grant": {
+      "section": "二、提交生成任务时授了哪种权",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkOptimization.consent",
+        "Lean4Terms.Analysis.Alibaba.QuarkAI.request",
+        "Lean4Terms.Analysis.Alibaba.QuarkAI.notice"
+      ]
+    },
+    "contact": {
+      "section": "三、撤回申请怎样落到具体联系人",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkOptimization.request",
+        "Lean4Terms.Analysis.Alibaba.QuarkAlgorithm.withdraw",
+        "Lean4Terms.Analysis.Alibaba.QuarkBasicPrivacy.choice",
+        "Lean4Terms.Analysis.Alibaba.ZaodianPrivacy.withdraw"
+      ]
+    },
+    "purpose": {
+      "section": "四、同一条输入可能有更窄的用途",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkOptimization.dataClasses",
+        "Lean4Terms.Analysis.Alibaba.QuarkAIData.data",
+        "Lean4Terms.Analysis.Alibaba.QuarkTerms.privateFiles"
+      ]
+    },
+    "after": {
+      "section": "五、撤回以后，哪些记录还在",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkOptimization.deletion",
+        "Lean4Terms.Analysis.Alibaba.QuarkOptimization.limit",
+        "Lean4Terms.Analysis.Alibaba.ZaodianTerms.exit"
+      ],
+      "seeAlso": [
+        "quark-closure/effects"
+      ]
+    }
+  }
+}

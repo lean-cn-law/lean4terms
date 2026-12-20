@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "8-1-e5bf8ce227",
+    "id": "ACU01",
+    "article": "8.1",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "按注销程序关闭全部账号",
+    "effect": "可请求终止会员协议",
+    "start": 26683,
+    "end": 27005,
+    "span_sha256": "e5bf8ce227eb94bab6a1f658f5391be25600318d36eb3cef01c8aae186ddfbe6"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-xianyu-community-cn-2907474acefd8118",
+  "agreement_id": "alibaba-xianyu-community-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_other/suit_bu1_other201708081618_51146.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_other/suit_bu1_other201708081618_51146.html",
+  "observed_at": "2026-12-19T21:38:38.371856+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-06-15",
+  "last_updated_on": null,
+  "date_evidence": "页首另标最新版本日期 2026-05-27。未把版本日期当作发布日期或更新日期。其余日期未单列。",
+  "raw_sha256": "2907474acefd8118687a6df8c7fa72ddd7e336d3e3b7d716084f0dbc43358e23",
+  "normalized_sha256": "d40bc3398f9e9ce62349a0ae19d1a45523f038f076785addfd4efbacc357bd13",
+  "raw_bytes": 240050,
+  "normalized_bytes": 40461,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

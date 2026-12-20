@@ -1,0 +1,44 @@
+{
+  "file": "research/inventory/cloud-privacy.md",
+  "label": "阿里云国际站 · 数据请求",
+  "service": "Alibaba · Cloud privacy requests and subcontractors",
+  "claim": "同一人可以同时是站点用户和云客户记录中的数据主体。决定先找谁，要看每份数据由谁决定用途。分包变更另有登录和时限问题。",
+  "title": "Data Requests, Work Accounts and Subcontractor Changes on Alibaba Cloud",
+  "summary": "The applicable route turns on who controls each record. The study separates personal and other data, work address exposure, and the practical opportunity to object to a subcontractor change.",
+  "keywords": "阿里云 国际站 加州 隐私 分包 账号同步 访问权",
+  "review": "核对数据对象、控制者、工作邮箱、同步状态、登录记录、变更清单和提出异议的时点。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "clients": {
+      "section": "一、先按每条记录找决定处理目的的人",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudPrivacy.clients",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalPrivacy.california"
+      ]
+    },
+    "data": {
+      "section": "二、默示同意只检验对应的非个人数据披露路径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudPrivacy.implicit",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalSite.disclosure"
+      ]
+    },
+    "account": {
+      "section": "三、工作邮箱和统一登录各有影响范围",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudPrivacy.workAddress",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalSite.associated",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalPrivacy.organisation"
+      ]
+    },
+    "access": {
+      "section": "四、分包异议要赶在聘任或更换前提出",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudPrivacy.noticeAndAccess",
+        "Lean4Terms.Analysis.Alibaba.CloudProcessor.audit",
+        "Lean4Terms.Analysis.Alibaba.CloudProcessor.objection"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-tmallsupermarket-cardpurchase-cn-6d468b00cd5de681",
+  "agreement_id": "alibaba-tmallsupermarket-cardpurchase-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/product/20220628143254807/20220628143254807.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/product/20220628143254807/20220628143254807.html",
+  "observed_at": "2026-12-20T00:14:11.618055+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "正文未见明确版本日期，不以所链章程日期代替。",
+  "raw_sha256": "6d468b00cd5de681047f021747548810af237ce3fba8faf73f9b08d939eeceb3",
+  "normalized_sha256": "3c8d14e49a80770fb6daca9f1f91a8aca22c2bc007870ff0d1a7a2858b17f322",
+  "raw_bytes": 46376,
+  "normalized_bytes": 14919,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

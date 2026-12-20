@@ -27,6 +27,7 @@
 
 - 在同目录的 `norms.json` 记录选段。每个版本至少有一个研究选段。编号由版本别名和数字组成。起点包含、终点不包含，按规范化文本的 Unicode 字符计数，摘要取该段 UTF-8 字节。条款键由归一化条号或标题、连字符和选段摘要前十位构成。写明主体、条件、规范类型、效果和例外。数据格式参见[真实选段](../corpus/ByteDance/Xigua/CN/UserAgreement/Effective20250215H45e427b5/norms.json)。
 - 在[分段配置](../research/inventory/profiles.json)以别名登记正文范围 `body`，按需标记目录、标题起点与拆分位置。在正文之外保留页眉、导航等结构。首次构建前审查边界。
+- 有些页面把实质条款放在标题标签中，如盒马基本功能隐私政策的注销步骤。核读后将相应起点列入 `substantive`，按正文逐项处理。该标记不得指向目录、空行、正文外或不存在的分段起点。
 - 以下命令中的 `ALIAS` 换成真实别名。第一条只查公开登记，第二条读取指定版本的本地留存件并新建缺失的 `outline.json`，第三条复算比对。已有索引直接从第三条开始。单版核验不读取其他企业的原文，不代表全库来源核验。
 
 ```sh
@@ -38,6 +39,8 @@ uv run --frozen python research/studies/check.py --sources-only --full-source --
 索引有差异时先确认版本、分段配置和解释位置。新文本另建版本。更正同版切分须审查受影响的全部定位，按[全文盘点](../research/inventory/README.md)重建并复查差异，不手改生成物。按每行起点填写 `reading.json`，依次为段摘要前 16 位、角色、适用域、主题、问题和外部线索。保留结构行。正文要交代为何纳入、存疑或排除。
 
 ## 三、翻译协议并提出性质
+
+事实与动作分别使用有限类型。基础词条见 [Vocabulary](../Lean4Terms/Domains/Terms/Vocabulary.lean)，续表见 [Facts](../Lean4Terms/Domains/Terms/VocabularyFacts.lean) 与 [Actions](../Lean4Terms/Domains/Terms/VocabularyActions.lean)。每个 `termBlock` 的数字是第一项的内部编号，按 256 项分块，尾块标记 `finalBlock`。追加时保持既有顺序并更新对应的 `Fin` 上界。Lean 检查块对齐、重复、缺块与总长。查询和证据始终使用名称，内部编号不作条款标识。
 
 以[独立入口](../Lean4Terms/Corporations/ByteDance/Xigua/CN/UserAgreement/Effective20250215H45e427b5/Agreement.lean)和[分析模块](../Lean4Terms/Analysis/ByteDance/XiguaAgreement.lean)核对声明形状。复用结构，重新判断具体语义。
 

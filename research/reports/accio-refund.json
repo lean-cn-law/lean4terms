@@ -1,0 +1,40 @@
+{
+  "file": "research/inventory/accio-refund.md",
+  "label": "Accio · 年费与退款",
+  "service": "Alibaba · Accio subscriptions",
+  "claim": "年付首月用点可改变余月申请资格，最终金额还取决于审核和付款渠道。",
+  "title": "Accio Refunds After Partial Use",
+  "summary": "Separates annual and seven-day eligibility, channel review, refund amounts and top-up exclusions.",
+  "keywords": "Accio 年付 剩余月 七日 审核 手续费 苹果 积分",
+  "review": "对照订单和月份用量，重核适用地域、苹果渠道及第三方费用。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "annual": {
+      "section": "一、同一笔年费的两种读法",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRefund.annual",
+        "Lean4Terms.Analysis.Alibaba.AccioSubscriptionCN.year"
+      ]
+    },
+    "request": {
+      "section": "二、七日内没有耗点还要查什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRefund.request"
+      ]
+    },
+    "channel": {
+      "section": "三、谁审，谁原路退",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRefund.channel"
+      ]
+    },
+    "topup": {
+      "section": "四、误把加油包或试用当成年费",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRefund.topUp",
+        "Lean4Terms.Analysis.Alibaba.AccioSubscriptionUS.trial"
+      ]
+    }
+  }
+}

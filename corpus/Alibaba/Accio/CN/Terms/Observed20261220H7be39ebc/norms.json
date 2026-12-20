@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "一-2-b-960f7219d3",
+    "id": "ADXZ01",
+    "article": "一.2(b)",
+    "modality": "禁止",
+    "actor": "用户",
+    "when": "非业务实体或专业人士身份",
+    "effect": "不得访问使用或接受条款",
+    "start": 810,
+    "end": 953,
+    "span_sha256": "960f7219d315ccb6eabbb48defc50aa6e1a8d99f9727c8e21c9468c832ba3604"
+  }
+]

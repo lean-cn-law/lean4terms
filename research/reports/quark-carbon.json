@@ -1,0 +1,45 @@
+{
+  "file": "research/inventory/quark-carbon.md",
+  "label": "夸克 · 碳积分退出",
+  "service": "Alibaba · Quark carbon account",
+  "claim": "未用积分和未确认余额会在两种解释下触发不同清零结果，解绑与整号注销另有路径。",
+  "title": "Quark Carbon Account Exit",
+  "summary": "Separates third-party disconnection, carbon service closure and account cancellation, with a verified-balance alternative.",
+  "keywords": "夸克 碳账户 减碳 积分 解绑 清零",
+  "review": "核对减碳量、兑换记录、提交前确认、退出对象和备份状态。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "source": {
+      "section": "一、日志从哪里来",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkCarbonExit.scopeOfLink",
+        "Lean4Terms.Analysis.Alibaba.QuarkCarbonPrivacy.collect",
+        "Lean4Terms.Analysis.Alibaba.QuarkCarbon.transfer"
+      ]
+    },
+    "paths": {
+      "section": "二、三处入口的作用不同",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkCarbonExit.independent",
+        "Lean4Terms.Analysis.Alibaba.QuarkCarbonPrivacy.unbind"
+      ],
+      "seeAlso": [
+        "quark-closure/waiver"
+      ]
+    },
+    "balance": {
+      "section": "三、用完积分但没确认",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkCarbonExit.preview",
+        "Lean4Terms.Analysis.Alibaba.QuarkCarbon.zero"
+      ]
+    },
+    "records": {
+      "section": "四、关停后能否取到账单",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkCarbonExit.residue"
+      ]
+    }
+  }
+}

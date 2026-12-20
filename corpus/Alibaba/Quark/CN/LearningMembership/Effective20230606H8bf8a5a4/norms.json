@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "二-4-10-fe89e015f5",
+    "id": "AKLV01",
+    "article": "二.4.10",
+    "modality": "效果",
+    "actor": "夸克学习",
+    "when": "优惠课程购买成功",
+    "effect": "不退款",
+    "start": 4533,
+    "end": 4674,
+    "span_sha256": "fe89e015f5bf1259330481d1d126adb6b17dcef570e6fc5a33b303a225929241"
+  }
+]

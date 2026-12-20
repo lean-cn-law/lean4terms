@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/cloud-orders.md",
+  "label": "阿里云大陆站 · 订单与余额",
+  "service": "Alibaba · Cloud resource billing in China",
+  "claim": "订单能否保留到第七天取决于产品和适用页面。预缴余额可以跨账号抵充，支付宝余额充足也可能不满足 DataV 扣款条件。",
+  "title": "When will a cloud order lapse or incur a new charge?",
+  "summary": "Tests conflicts between checkout and product rules, five resource renewals, distinct set-off powers and two separate balances for DataV.",
+  "keywords": "阿里云 大陆站 全局事务 DataV 资源包 跨账号 扣款 云备份 NAT 网关",
+  "review": "核对下单页是否另约、资源有没有继续使用、可抵充资金及绑定的实际扣款账户。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "hierarchy": {
+      "section": "一、下单满三日，先看产品和订购页",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudOrders.hierarchy",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.specifics"
+      ]
+    },
+    "resource": {
+      "section": "二、到期后没有新操作，快照和网关的结果仍会分开",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudOrders.resources",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.gateways"
+      ]
+    },
+    "account": {
+      "section": "三、一个账号欠费，哪些钱可以用于另一个账号",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudOrders.otherAccount",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.sweep"
+      ]
+    },
+    "balance": {
+      "section": "四、按提示备足支付宝余额，DataV 仍可能续费失败",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudOrders.wallet",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.dataV"
+      ]
+    }
+  }
+}

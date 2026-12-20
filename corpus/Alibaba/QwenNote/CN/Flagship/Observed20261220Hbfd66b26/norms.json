@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "问答7-cad74b3cab",
+    "id": "AQWNU01",
+    "article": "问答7",
+    "modality": "效果",
+    "actor": "用户",
+    "when": "达到当日使用额度",
+    "effect": "属正常用量结果，不表示权益失效或已受处罚",
+    "start": 2523,
+    "end": 2622,
+    "span_sha256": "cad74b3cab78208fbe8fece36db6e18efe35361a81150ad1a2ce1bc65691efbd"
+  },
+  {
+    "clause": "问答10-35ed8d86fb",
+    "id": "AQWNU02",
+    "article": "问答10",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "收到所列异常限制通知",
+    "effect": "七日内可经客服异议",
+    "start": 2930,
+    "end": 3062,
+    "span_sha256": "35ed8d86fb9908f30b5a4d532bae794168e8a44ff1111dccf1ef8776e3d8f514"
+  }
+]

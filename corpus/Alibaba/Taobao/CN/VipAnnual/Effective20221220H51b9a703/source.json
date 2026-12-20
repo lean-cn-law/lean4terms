@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-taobao-vipannual-cn-51b9a703f3955538",
+  "agreement_id": "alibaba-taobao-vipannual-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201903151049_99115.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201903151049_99115.html",
+  "observed_at": "2026-12-20T00:14:11.927242+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2022-12-20",
+  "last_updated_on": null,
+  "date_evidence": "页首列明生效日期。其余日期未单列。",
+  "raw_sha256": "51b9a703f3955538767ba7e11eebb78fe8de44cf58997c1c000c6f129e485d7b",
+  "normalized_sha256": "552f9ea9dff9ea27d32fde9a310f473630ad085b21f6338c5eeed2693733527a",
+  "raw_bytes": 43795,
+  "normalized_bytes": 17265,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

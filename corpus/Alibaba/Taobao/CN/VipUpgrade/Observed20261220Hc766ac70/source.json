@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-taobao-vipupgrade-cn-c766ac70ff07a78c",
+  "agreement_id": "alibaba-taobao-vipupgrade-cn",
+  "official_url": "https://pages.tmall.com/wow/z/member-club/default/KECO5Y5124D",
+  "retrieval_url": "https://pages.tmall.com/wow/z/member-club/default/KECO5Y5124D",
+  "observed_at": "2026-12-20T01:56:49.400789+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "会员权益规则所链接的套餐升级规则，未列统一日期，正文有历史暂停窗口。",
+  "raw_sha256": "c333b659740442639f3a9e12cc8839ba18c591580398e2182a18d00f75424b70",
+  "normalized_sha256": "dc382a9a3f383271f5fd1ef845702c73dfb841d35dba9c0baa9107704f9897f9",
+  "raw_bytes": 69927,
+  "normalized_bytes": 2748,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "c766ac70ff07a78c30d1d882a4166aa85cadb410832b8358c682b0bf88f0d6a4",
+  "rendered_bytes": 259277,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T01:57:04.043896+08:00。"
+}

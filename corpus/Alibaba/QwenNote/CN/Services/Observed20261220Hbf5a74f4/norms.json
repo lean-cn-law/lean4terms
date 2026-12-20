@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "三-6-6e6cbc62dd",
+    "id": "AQWN01",
+    "article": "三.6",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "注销登录用钉钉账号",
+    "effect": "删除相关信息，技术困难时匿名或限制处理，保留法规例外",
+    "start": 3415,
+    "end": 3523,
+    "span_sha256": "6e6cbc62dd52b28d0e9a5f5eb5163aa575ce17734f89ac4c0e54a044249a11a2"
+  },
+  {
+    "clause": "十-3-718ded1a9e",
+    "id": "AQWN02",
+    "article": "十.3",
+    "modality": "限制",
+    "actor": "平台",
+    "when": "非故意或重大过失造成的损失",
+    "effect": "赔偿以相关服务实际付款总额为限",
+    "start": 6519,
+    "end": 6583,
+    "span_sha256": "718ded1a9edca6339de37245943944dc03b391cba7e50948b3e6a83a51f92f08"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "2-5-7e1a4e7fbc",
+    "id": "ADVR01",
+    "article": "§2.5",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "撤回声纹授权",
+    "effect": "删除特征，不影响此前的同意处理",
+    "start": 4096,
+    "end": 4695,
+    "span_sha256": "7e1a4e7fbcb7aa015ccb6ea618f07c5baa80e2006a21a04cd2305e225ac3550f"
+  }
+]

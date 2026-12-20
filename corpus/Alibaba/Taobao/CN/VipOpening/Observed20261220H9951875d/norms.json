@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "开通-2d3d2cc38e",
+    "id": "AVO01",
+    "article": "开通",
+    "modality": "条件",
+    "actor": "会员",
+    "when": "开通年卡或月卡前",
+    "effect": "阅读同意对应协议及规则",
+    "start": 48,
+    "end": 101,
+    "span_sha256": "2d3d2cc38eea209d039be6334d98cddb036071e1ea62b770c0cd23ca5591b862"
+  }
+]

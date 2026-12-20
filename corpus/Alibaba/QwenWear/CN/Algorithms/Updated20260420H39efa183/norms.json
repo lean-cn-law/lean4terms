@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "模型表-34a0dcd438",
+    "id": "AQDM01",
+    "article": "模型表",
+    "modality": "范围",
+    "actor": "通义千问",
+    "when": "设备服务",
+    "effect": "列有意图理解、分类、问答、翻译、纪要与转写",
+    "start": 1519,
+    "end": 1558,
+    "span_sha256": "34a0dcd43876e720cff18a9797ffbfd359cedba61f3d858b449745b16d8fda73"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "file": "research/inventory/genie-voice.md",
+  "label": "天猫精灵 · 语音与客服训练",
+  "service": "Alibaba · Tmall Genie audio and support",
+  "claim": "停止训练不等于停止收音。客服、推荐删除、商城和设备记录分别有条件，两个操作位置仍为占位。",
+  "title": "Tmall Genie Voice and Support Training",
+  "summary": "Separates live voice commands from training choices, deletion, customer service, content moderation and explanations.",
+  "keywords": "天猫精灵 语音 训练 客服 模型 个性推荐 申诉",
+  "review": "核实开关路径、记录对象、所在产品、停止时间及是否存在独立自动决定。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "choices": {
+      "section": "一、三个开关和一次删除请求",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieVoice.switches",
+        "Lean4Terms.Analysis.Alibaba.GeniePrivacy.voice",
+        "Lean4Terms.Analysis.Alibaba.GeniePrivacy.closing",
+        "Lean4Terms.Analysis.Alibaba.GenieAlgorithms.different"
+      ]
+    },
+    "support": {
+      "section": "二、商城客服是否共用这个开关",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieVoice.twoHelpdesks",
+        "Lean4Terms.Analysis.Alibaba.GenieStorePrivacy.purpose",
+        "Lean4Terms.Analysis.Alibaba.GeniePrivacy.help"
+      ]
+    },
+    "rights": {
+      "section": "三、音频、调试日志和生成结果",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieVoice.material",
+        "Lean4Terms.Analysis.Alibaba.Genie.intellectual",
+        "Lean4Terms.Analysis.Alibaba.GeniePrivacy.guards"
+      ]
+    },
+    "review": {
+      "section": "四、收到举报与确认违规之间",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieVoice.scrutinySteps",
+        "Lean4Terms.Analysis.Alibaba.Genie.complaint",
+        "Lean4Terms.Analysis.Alibaba.GenieAlgorithms.confidence",
+        "Lean4Terms.Analysis.Alibaba.GeniePrivacy.review"
+      ]
+    }
+  }
+}

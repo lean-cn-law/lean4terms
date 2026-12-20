@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "5-4-5d30fe1b1d",
+    "id": "AUK01",
+    "article": "5.4",
+    "modality": "效果",
+    "actor": "主办方",
+    "when": "提现申请",
+    "effect": "通常三十分钟内到账，特殊延迟二至七工作日，双休日与法定节假日顺延",
+    "start": 1705,
+    "end": 1778,
+    "span_sha256": "5d30fe1b1d110aa766a3431c51bd7edfb580734a8b0e865abd2dca3da3a64327"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-accio-cookies-us-32ac7a34a63a6b21",
+  "agreement_id": "alibaba-accio-cookies-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_other/20250120105931282/20250120105931282.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_other/20250120105931282/20250120105931282.html",
+  "observed_at": "2026-12-20T07:33:16.157556+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2025-01-27",
+  "last_updated_on": null,
+  "date_evidence": "Accio 隐私政策所引 Cookies 文件，明确列出生效日。其余日期未单列。",
+  "raw_sha256": "32ac7a34a63a6b2147acf821ad2c11cc49510b8b09c3d317b81b4a8ca5146883",
+  "normalized_sha256": "2a23264e372f31799833ecdfc8c9ae21019c0ea4e841f723333cfc2efc98aecf",
+  "raw_bytes": 33625,
+  "normalized_bytes": 7450,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

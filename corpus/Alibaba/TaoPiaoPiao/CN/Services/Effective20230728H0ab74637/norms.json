@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "三-三-10-51e3cbe044",
+    "id": "ATPP01",
+    "article": "三.三.10",
+    "modality": "范围",
+    "actor": "淘票票",
+    "when": "电影或演出退改",
+    "effect": "以对应订单展示为准，提交前核读全部项目信息",
+    "start": 3862,
+    "end": 4083,
+    "span_sha256": "51e3cbe044f50ef8e109488777a455ad3a874cb76c1fbbb3be3d4cd1a1cadceb"
+  },
+  {
+    "clause": "四-5-75d309736a",
+    "id": "ATPP02",
+    "article": "四.5",
+    "modality": "责任",
+    "actor": "大麦及主办方",
+    "when": "淘票票内演出票服务",
+    "effect": "负责信息发布、交易、售后及相关争议，淘票票提供场所及技术等",
+    "start": 5221,
+    "end": 5394,
+    "span_sha256": "75d309736aa803dee5346fc745eeae317b022347bdc1fc3daed1a39e04eef66b"
+  }
+]

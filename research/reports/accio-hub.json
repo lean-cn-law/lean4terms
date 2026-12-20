@@ -1,0 +1,57 @@
+{
+  "file": "research/inventory/accio-hub.md",
+  "label": "Accio Hub · 发布与退出",
+  "service": "Alibaba · Accio Work Agent Hub",
+  "claim": "实名、商用、内容许可、反馈、实名记录和责任上限分别适用。仅在过去付过费时，上限读法出现分歧。",
+  "title": "Publishing and Removing Skills in Accio Hub",
+  "summary": "Checks account eligibility, deletion exceptions, restoration discretion and the two readings of a rolling fee cap.",
+  "keywords": "Accio Hub 技能 开源 注销 许可 反通知 责任上限",
+  "review": "核验书面商用同意、他人引用、删除进度、反馈类型及历史账单。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "access": {
+      "section": "一、个人可以实名，商用仍有条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioHubExit.accessPaths",
+        "Lean4Terms.Analysis.Alibaba.AccioHub.entry",
+        "Lean4Terms.Analysis.Alibaba.AccioMainland.professional"
+      ]
+    },
+    "exceptions": {
+      "section": "二、删内容后还差三项排查",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioHubExit.exceptions"
+      ]
+    },
+    "close": {
+      "section": "三、注销后，反馈和实名资料各走哪条规则",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioHubExit.afterClosing",
+        "Lean4Terms.Analysis.Alibaba.AccioHub.endUse",
+        "Lean4Terms.Analysis.Alibaba.AccioHubPrivacy.storage"
+      ]
+    },
+    "appeal": {
+      "section": "四、审核通过后仍被下架",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioHubExit.appeal",
+        "Lean4Terms.Analysis.Alibaba.AccioHub.skill"
+      ]
+    },
+    "history": {
+      "section": "五、以前付过钱，最近一年没付",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioCaps.history",
+        "Lean4Terms.Analysis.Alibaba.AccioHub.scopeCap"
+      ]
+    },
+    "comparison": {
+      "section": "六、付款记录解释不了全部赔偿问题",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioCaps.comparison",
+        "Lean4Terms.Analysis.Alibaba.AccioGlobal.limits"
+      ]
+    }
+  }
+}

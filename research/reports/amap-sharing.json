@@ -1,0 +1,56 @@
+{
+  "file": "research/inventory/amap-sharing.md",
+  "label": "高德 · 共享与内容许可",
+  "service": "Alibaba · Amap location sharing and content rights",
+  "claim": "家庭和群组各有位置开关，出勤轨迹与既有记录另有条件。群内标记涉及使用许可，向平台提交地点信息还可能触及转让。",
+  "title": "Amap Location Settings, Group Markers and Content Rights",
+  "summary": "Independent controls govern family, group and workplace location flows. Visibility of a profile does not establish visibility of a ranking. Group markers and map corrections can implicate distinct grants, while retention and AI memory require separate evidence.",
+  "keywords": "高德 群组 家人地图 足迹 位置共享 地图小程序 出勤轨迹 许可 转让 记忆",
+  "review": "核实设备和服务开关、实际可见范围、授权导出、群标记的接收对象和记忆管理。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "switches": {
+      "section": "一、家人、群组和工作地图各有开关",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapSharing.twoSwitches",
+        "Lean4Terms.Analysis.Alibaba.AmapSharing.independentWork",
+        "Lean4Terms.Analysis.Alibaba.AmapFamily.background",
+        "Lean4Terms.Analysis.Alibaba.AmapFamily.otherChannels",
+        "Lean4Terms.Analysis.Alibaba.AmapGroups.permissionOnly",
+        "Lean4Terms.Analysis.Alibaba.AmapWork.attendance",
+        "Lean4Terms.Analysis.Alibaba.AmapPrivacy.notAllOrNothing"
+      ],
+      "seeAlso": [
+        "amap-exit/teams"
+      ]
+    },
+    "audience": {
+      "section": "二、排名仅自己可见，昵称和头像仍可能公开",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapSharing.differentAudiences",
+        "Lean4Terms.Analysis.Alibaba.AmapFootprints.publicAndPrivate"
+      ]
+    },
+    "licence": {
+      "section": "三、选照片、标地点和提交纠错的权利有何不同",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapSharing.noUpload",
+        "Lean4Terms.Analysis.Alibaba.AmapSharing.sharedMarker",
+        "Lean4Terms.Analysis.Alibaba.AmapSharing.optIn",
+        "Lean4Terms.Analysis.Alibaba.AmapSharing.optInCost",
+        "Lean4Terms.Analysis.Alibaba.AmapTerms.postAndCorrect",
+        "Lean4Terms.Analysis.Alibaba.AmapFootprints.selection",
+        "Lean4Terms.Analysis.Alibaba.AmapFootprints.album"
+      ]
+    },
+    "memory": {
+      "section": "四、停止使用后还要分别核对内容和个人信息",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapSharing.separateObjects",
+        "Lean4Terms.Analysis.Alibaba.AmapTerms.pauseAndExit",
+        "Lean4Terms.Analysis.Alibaba.AmapPrivacy.video"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "1-7-9ce2575e43",
+    "id": "ACQ01",
+    "article": "1.7",
+    "modality": "条件",
+    "actor": "菜鸟",
+    "when": "无特别约定且有合格线上或线下凭据等",
+    "effect": "符合时差要求并经确认后成交价可作有效货值",
+    "start": 1337,
+    "end": 1570,
+    "span_sha256": "9ce2575e43383669a6062ae1b56b544eb039588cca9b15008d75fb6ecd444dcf"
+  },
+  {
+    "clause": "5-1-2-5fbad604e7",
+    "id": "ACQ02",
+    "article": "5.1.2",
+    "modality": "效果",
+    "actor": "菜鸟或指定物流商",
+    "when": "满足订单面单条件的未保价整件丢失",
+    "effect": "按逆向件及证据分流，另有三百元及运费倍数限制",
+    "start": 6242,
+    "end": 6439,
+    "span_sha256": "5fbad604e7e7615534d7def8f1a289caab23933bd72e49f2b40e210f89ba4b78"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "file": "research/inventory/cloud-retention.md",
+  "label": "阿里云大陆站 · 欠费删档",
+  "service": "Alibaba · Cloud suspension and retention in China",
+  "claim": "七日或十五日可能从欠费、暂停或终止起算。留存期内也可能失去访问。对象存储按两种起点计算会差一个续用窗口。",
+  "title": "Arrears and Recovery Windows on Alibaba Cloud in China",
+  "summary": "The start event and access rights matter as much as the nominal retention period. The OSS readings differ by 24 hours under an uninterrupted unpaid history and a suspension exactly one day after arrears.",
+  "keywords": "阿里云 消息队列 OSS 对象存储 账单 欠费 缓冲期 停服 删除",
+  "review": "核对所购产品、实际欠费与暂停时间戳、清偿记录、导出通道、另约及高顺位说明。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "first": {
+      "section": "一、缓冲期是否已经开始，要先区分欠费和终止",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudRetention.beforeTermination",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.delinquency"
+      ]
+    },
+    "access": {
+      "section": "二、消息还存着，用户可能已经无法读取",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudRetention.frozenMessages",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.messages"
+      ]
+    },
+    "week": {
+      "section": "三、日志服务的第七日和开放搜索的第七日可能相差一天",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudRetention.sevenDays",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.stagedRetention"
+      ]
+    },
+    "oss": {
+      "section": "四、对象存储同一款出现两个十五日起点",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.ossGap",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.ossWitness",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.timebases",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.windows"
+      ]
+    },
+    "repair": {
+      "section": "五、两个期限都到才清空，仍需单独解决导出问题",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudRetention.conservative",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.versions",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.pds"
+      ]
+    }
+  }
+}

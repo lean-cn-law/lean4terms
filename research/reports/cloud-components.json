@@ -1,0 +1,41 @@
+{
+  "file": "research/inventory/cloud-components.md",
+  "label": "阿里云 · 组件许可",
+  "service": "Alibaba · Software components in cloud services",
+  "claim": "同一云服务可以同时含必需组件、便利软件及另有许可的组件。部署限制与组件自身的许可各有对象，显示缓存也可能有两种读法。",
+  "title": "Which Licence Covers a Cloud Component?",
+  "summary": "The ordering of third-party terms depends on the component. Statutory exceptions, open-source conditions and the distinction between a display cache and a copy are tested separately.",
+  "keywords": "阿里云 软件 组件 许可 开源 微软 数据库 缓存",
+  "review": "核准实际版本和清单、必需性、另签许可、使用目的及缓存文件是否也属于会员条款中的资料。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "component": {
+      "section": "一、安装包里的两类软件有相反的检查顺序",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudComponents.additional",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.addons"
+      ]
+    },
+    "exception": {
+      "section": "二、一个明文例外不能传给另一款数据库软件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudComponents.productBound",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.software"
+      ]
+    },
+    "open": {
+      "section": "三、遵守组件开源许可和扩大许可范围是两件事",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudComponents.carryover"
+      ]
+    },
+    "cache": {
+      "section": "四、显示缓存能否算作制作副本",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudComponents.cached",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.node"
+      ]
+    }
+  }
+}

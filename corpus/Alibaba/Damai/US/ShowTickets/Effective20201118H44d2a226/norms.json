@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "IV-2-1-2-ff10ca6191",
+    "id": "ADEE01",
+    "article": "IV.2.1.2",
+    "modality": "条件",
+    "actor": "Damai",
+    "when": "条件退",
+    "effect": "按申请日计算手续费，距离演出三日内不予退",
+    "start": 10270,
+    "end": 10674,
+    "span_sha256": "ff10ca619127623edfa0303ee3d35bab5100cc7025963ebfd696a08d64b43d7d"
+  },
+  {
+    "clause": "IV-2-表-c446c9be93",
+    "id": "ADEE02",
+    "article": "IV.2.表",
+    "modality": "条件",
+    "actor": "Damai",
+    "when": "异常订单",
+    "effect": "不提供退票",
+    "start": 12579,
+    "end": 12636,
+    "span_sha256": "c446c9be93a266d1ef2a2038875be9e503e0a47225ec35038952e7ce78feca72"
+  }
+]

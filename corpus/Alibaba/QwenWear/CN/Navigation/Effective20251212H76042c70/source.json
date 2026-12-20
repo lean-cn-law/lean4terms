@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwenwear-navigation-cn-76042c705df9d513",
+  "agreement_id": "alibaba-qwenwear-navigation-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20250929113909961/20250929113909961.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20250929113909961/20250929113909961.html",
+  "observed_at": "2026-12-20T05:16:37.746822+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-12-12",
+  "last_updated_on": "2026-04-20",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "76042c705df9d513596b159b1c3ee2c75c57ed92f2712cbdd2d2d630c810e9d5",
+  "normalized_sha256": "905332e300fc5da93f424eb1b9467ae1b0b4372f6dcb92962e87cfbc3b362cf9",
+  "raw_bytes": 24200,
+  "normalized_bytes": 3296,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

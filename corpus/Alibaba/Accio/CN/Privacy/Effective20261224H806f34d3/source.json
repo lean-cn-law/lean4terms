@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-accio-privacy-cn-806f34d32af272f1",
+  "agreement_id": "alibaba-accio-privacy-cn",
+  "official_url": "https://cdn.contract.alibaba.com/terms/privacy_policy_full/20260710154044207/20260710154044207.html",
+  "retrieval_url": "https://cdn.contract.alibaba.com/terms/privacy_policy_full/20260710154044207/20260710154044207.html",
+  "observed_at": "2026-12-20T07:04:10.060891+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-12-24",
+  "last_updated_on": "2026-12-17",
+  "date_evidence": "中国境内用户使用条款所指版本，采集日早于页面生效日期。仅供前瞻比对，不用作已生效的依据。其余日期未单列。",
+  "raw_sha256": "806f34d32af272f1262c179fd9735ccc215627fbc700417cc921774eeae842cf",
+  "normalized_sha256": "352fe4b0587d88f7cd5433ad2909b9e98ff6d92907c4e2dd63484da3d3f7e8f0",
+  "raw_bytes": 180060,
+  "normalized_bytes": 39002,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

@@ -1,0 +1,63 @@
+{
+  "file": "research/inventory/alibaba.md",
+  "label": "阿里巴巴 · 交易与退出",
+  "service": "Alibaba · Transactions and account exit",
+  "claim": "停止代办、终止协议和解除绑定各自作用于不同对象。能向商家要求退款时，仍需另查关单依据及实际收款人。",
+  "title": "Alibaba product agreements on authorization, account exit and refund destinations",
+  "summary": "A request to stop a Qwen task can reach the assistant after a merchant has received an order. Rejecting a revision can give users a route to terminate both service agreements while leaving a separate unbinding step outstanding. Even after unbinding, some records may remain. The study distinguishes a claim against the merchant from the conditions for a refund to the original payment method. It compares Chinese agreements with the US AliExpress contracting provisions without assuming a shared seller or a completed transaction.",
+  "keywords": "淘宝 闲鱼 淘宝闪购 千问 速卖通 盒马 退款 商业运营 许可 退出 解绑 AI 订单",
+  "review": "核对不同签约页、当次付款权限、第三方收单与撤回的先后、解绑记录、退款路径及凭证持有人。",
+  "form": "overview",
+  "group": "Alibaba",
+  "findings": {
+    "authority": {
+      "section": "一、先识别这一步由谁许可",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ChannelAndPurpose.ordinaryResale",
+        "Lean4Terms.Analysis.Alibaba.ChannelAndPurpose.feeAndFeatureDoNotDetermineBan",
+        "Lean4Terms.Analysis.Alibaba.ChannelAndPurpose.licenseReadings",
+        "Lean4Terms.Analysis.Alibaba.ExpressIdentity.counterparts"
+      ],
+      "seeAlso": [
+        "alibaba-channel/fees",
+        "express-identity/parties"
+      ]
+    },
+    "stop": {
+      "section": "二、停止定时任务后，哪一步仍可能完成",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenOrder.interrupted",
+        "Lean4Terms.Analysis.Alibaba.QianwenAgent.pending",
+        "Lean4Terms.Analysis.Alibaba.QianwenOrder.approvals"
+      ],
+      "seeAlso": [
+        "qianwen-order/stop",
+        "qianwen-order/payment"
+      ]
+    },
+    "unlink": {
+      "section": "三、拒绝修订、解除绑定和删除资料分别在何时生效",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.rejectionIsNotUnbinding",
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.cancellationAndRetention",
+        "Lean4Terms.Analysis.Alibaba.QianwenOrder.unlinked"
+      ],
+      "seeAlso": [
+        "qianwen-order/binding"
+      ]
+    },
+    "destination": {
+      "section": "四、可以要求退款时，哪笔钱会回到谁手里",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.refundGrounds",
+        "Lean4Terms.Analysis.Alibaba.HemaExit.sameOrder",
+        "Lean4Terms.Analysis.Alibaba.HemaExit.differentRecipients",
+        "Lean4Terms.Analysis.Alibaba.HemaExit.protectedRefund"
+      ],
+      "seeAlso": [
+        "hema-refund/destination",
+        "hema-refund/repair"
+      ]
+    }
+  }
+}

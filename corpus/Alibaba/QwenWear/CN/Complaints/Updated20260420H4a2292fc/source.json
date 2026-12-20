@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwenwear-complaints-cn-4a2292fce229a90b",
+  "agreement_id": "alibaba-qwenwear-complaints-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20250929105445726/20250929105445726.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20250929105445726/20250929105445726.html",
+  "observed_at": "2026-12-20T05:16:38.131439+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-04-20",
+  "date_evidence": "页首列明更新日期。其余日期未单列。",
+  "raw_sha256": "4a2292fce229a90bc0c28a99fd26311f7b8948ba376ec677975cc8ca08d9f4c3",
+  "normalized_sha256": "51f93e28497687ce740910123ca917adc681396433044cf7af4a93bb4eedfab7",
+  "raw_bytes": 31370,
+  "normalized_bytes": 3860,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

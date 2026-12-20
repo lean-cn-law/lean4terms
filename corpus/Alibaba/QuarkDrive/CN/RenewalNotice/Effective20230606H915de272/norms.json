@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "一-4-3-a2fffc704f",
+    "id": "AKRN01",
+    "article": "一.4.3",
+    "modality": "效果",
+    "actor": "夸克网盘",
+    "when": "选择终止前已有扣款委托",
+    "effect": "指令有效且据此所扣费用不退",
+    "start": 2278,
+    "end": 2335,
+    "span_sha256": "a2fffc704f9530f3a41635bb560f1c1ed7478b719fd5a83a897ced8bff92cb3f"
+  }
+]

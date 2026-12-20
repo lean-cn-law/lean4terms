@@ -1,0 +1,71 @@
+{
+  "file": "research/inventory/cainiao-login.md",
+  "label": "菜鸟 · 账号与在途交易",
+  "service": "Alibaba · Cainiao login and outstanding transactions",
+  "claim": "未按约认证可独立触发英文取消条款。账号无法登录后，旧交易仍可能须继续履行，取回记录另需核对隐私政策。",
+  "title": "Cainiao Account Cancellation and Pending Transactions",
+  "summary": "The account clauses combine missing verification and inactivity differently. Pending transactions can survive lost access. Requests for records, deregistration and backup isolation have separate conditions.",
+  "keywords": "菜鸟 回收 登录 注销 终止 交易 凭证 在途 隐私 加州",
+  "review": "核对账号认证要求及过程、在办交易、通知、联系方式、具体政策和留证渠道。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "idle": {
+      "section": "一、同样是六个月，条件的组合有何不同",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CainiaoLogin.differentConnectives",
+        "Lean4Terms.Analysis.Alibaba.CainiaoLogin.controls",
+        "Lean4Terms.Analysis.Alibaba.CainiaoEnglish.verification",
+        "Lean4Terms.Analysis.Alibaba.CainiaoAccount.access",
+        "Lean4Terms.Analysis.Alibaba.CainiaoEnglish.priority"
+      ]
+    },
+    "orders": {
+      "section": "二、账号不能登录，交易还要继续吗",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CainiaoLogin.pendingTransaction",
+        "Lean4Terms.Analysis.Alibaba.CainiaoLogin.displacedReference",
+        "Lean4Terms.Analysis.Alibaba.CainiaoLogin.limitedChange",
+        "Lean4Terms.Analysis.Alibaba.CainiaoLogin.separateSuspension",
+        "Lean4Terms.Analysis.Alibaba.CainiaoAccount.idle",
+        "Lean4Terms.Analysis.Alibaba.CainiaoAccount.earlyExit"
+      ]
+    },
+    "decline": {
+      "section": "三、拒绝修改时，口头表示和书面通知有什么区别",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CainiaoLogin.decline",
+        "Lean4Terms.Analysis.Alibaba.CainiaoAccount.dispute",
+        "Lean4Terms.Analysis.Alibaba.CainiaoAccount.thirdParty",
+        "Lean4Terms.Analysis.Alibaba.CainiaoEnglish.arbitration",
+        "Lean4Terms.Analysis.Alibaba.CainiaoEnglish.businessExit",
+        "Lean4Terms.Analysis.Alibaba.CainiaoEnglish.notification"
+      ]
+    },
+    "information": {
+      "section": "四、账号停用前，还要分清谁许可谁使用内容",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CainiaoLogin.separateGrants",
+        "Lean4Terms.Analysis.Alibaba.CainiaoAccount.separateRights",
+        "Lean4Terms.Analysis.Alibaba.CainiaoEnglish.purpose",
+        "Lean4Terms.Analysis.Alibaba.CainiaoEnglish.useRights"
+      ]
+    },
+    "records": {
+      "section": "五、找不到第十三条，还能向谁索取记录",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CainiaoRecords.linkedLogin",
+        "Lean4Terms.Analysis.Alibaba.CainiaoRecords.requestRoutes",
+        "Lean4Terms.Analysis.Alibaba.CainiaoRecords.backups",
+        "Lean4Terms.Analysis.Alibaba.CainiaoRecords.geography",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPrivacy.priority",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPrivacy.correspondence",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPrivacy.disclosure",
+        "Lean4Terms.Analysis.Alibaba.CainiaoPrivacy.partner",
+        "Lean4Terms.Analysis.Alibaba.CainiaoInternationalData.isolation",
+        "Lean4Terms.Analysis.Alibaba.CainiaoInternationalData.california",
+        "Lean4Terms.Analysis.Alibaba.CainiaoInternationalData.territory"
+      ]
+    }
+  }
+}

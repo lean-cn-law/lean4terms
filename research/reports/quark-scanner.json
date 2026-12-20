@@ -1,0 +1,54 @@
+{
+  "file": "research/inventory/quark-scanner.md",
+  "label": "夸克 · 扫描王",
+  "service": "Alibaba · Quark Scanner",
+  "claim": "普通导入能否落入图片训练授权有两种读法。会员与续费互称优先，注销末项的正反理解也改变结果。",
+  "title": "Quark Scanner Training, Membership and Closure",
+  "summary": "Tests ordinary uploads, reciprocal priority clauses, abnormal prices and an ambiguous residual eligibility condition.",
+  "keywords": "夸克 扫描王 训练 授权 冲突 注销 价格",
+  "review": "核对文件位置、上传场景、订购入口、协商及未结权益。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "files": {
+      "section": "一、普通导入和 AI 图片处理",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkScannerExit.files",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanner.ordinary",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanner.sync",
+        "Lean4Terms.Analysis.Alibaba.QuarkAgent.scanAndConvert",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanPrivacy.localFiles",
+        "Lean4Terms.Analysis.Alibaba.QuarkTransferPrivacy.scan",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanPrivacy.face"
+      ]
+    },
+    "priority": {
+      "section": "二、两份协议都说自己优先",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkScannerExit.opposed",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanMember.refund",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanRenew.steps"
+      ]
+    },
+    "prices": {
+      "section": "三、降价和异常价格走不同路径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkScannerExit.price",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanner.orders",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanRenew.pending"
+      ]
+    },
+    "closure": {
+      "section": "四、注销清单末项缺了什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkScannerExit.residual",
+        "Lean4Terms.Analysis.Alibaba.QuarkScannerExit.unresolved",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanner.closure",
+        "Lean4Terms.Analysis.Alibaba.QuarkAgent.localFeature"
+      ],
+      "seeAlso": [
+        "quark-closure/waiver"
+      ]
+    }
+  }
+}

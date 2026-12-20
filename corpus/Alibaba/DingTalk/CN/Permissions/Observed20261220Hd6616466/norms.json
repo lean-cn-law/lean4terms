@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "第2项-ad77aea81e",
+    "id": "ADPA01",
+    "article": "第2项",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "面对系统权限申请",
+    "effect": "根据实际需要管理",
+    "start": 107,
+    "end": 171,
+    "span_sha256": "ad77aea81ebe71641e6b1055524ecadf0dc51f9640fe264bb06ecf006a6df357"
+  }
+]

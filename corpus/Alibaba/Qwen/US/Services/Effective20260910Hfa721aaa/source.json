@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-qwen-services-us-fa721aaa1c0debe0",
+  "agreement_id": "alibaba-qwen-services-us",
+  "official_url": "https://qwen.ai/termsservice",
+  "retrieval_url": "https://qwen.ai/termsservice",
+  "observed_at": "2026-12-19T21:47:32.657270+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-09-10",
+  "last_updated_on": null,
+  "date_evidence": "页首列明生效日期。其余日期未单列。",
+  "raw_sha256": "dd06670b887585eb8c222d0c40e4701d492a9dd203dabde1f7091c006a759708",
+  "normalized_sha256": "b16843839c94acc90e23595bae3ac5aa2f4ed6fa707b827d0af7a11987b3ebc4",
+  "raw_bytes": 88880,
+  "normalized_bytes": 40650,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement",
+  "rendered_sha256": "fa721aaa1c0debe0a45d5316d3b461f36fc34e19cd59a202d312b0e1438f6458",
+  "rendered_bytes": 333208,
+  "capture_note": "独立无登录浏览器读取同一地址的英文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-19T21:49:27.977151+08:00。"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "四-五-2-b9331c5b10",
+    "id": "AUP01",
+    "article": "四.五.2",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "主动注销后",
+    "effect": "停止提供服务并依法处理个人信息",
+    "start": 9047,
+    "end": 9227,
+    "span_sha256": "b9331c5b101a98fccb50b498f8b433a77a92cf06e7b238c33d9228efecaee416"
+  }
+]

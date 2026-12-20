@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "D-332f72be80",
+    "id": "AAP01",
+    "article": "D",
+    "modality": "义务",
+    "actor": "速卖通",
+    "when": "无持续正当业务需要且暂不能删除或匿名化",
+    "effect": "安全存储隔离至可删除",
+    "start": 23025,
+    "end": 24362,
+    "span_sha256": "332f72be8073fa2d2cbc5d06e7a7ac1cb026e677b74bf3ed3965bb1ad59ae3f1"
+  },
+  {
+    "clause": "K-0206563d5d",
+    "id": "AAP02",
+    "article": "K",
+    "modality": "范围",
+    "actor": "速卖通",
+    "when": "美国居民请求已核实",
+    "effect": "通常四十五日内答复，需更多时间说明原因与预计期限，法律要求更短期限时从其规定",
+    "start": 57887,
+    "end": 58218,
+    "span_sha256": "0206563d5d707583003f347f6e29be6879a7bc9ec34281e9ed365d5284167c95"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-ai-cn-f9cc37da76db97a3",
+  "agreement_id": "alibaba-dingtalk-ai-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20230427145904398/20230427145904398.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20230427145904398/20230427145904398.html",
+  "observed_at": "2026-12-20T07:47:31.727985+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-12-29",
+  "last_updated_on": "2025-12-29",
+  "date_evidence": "服务协议所引 AI 助理规则现题为钉钉 AI 服务使用规则。日期以正文更新、生效栏为准。其余日期未单列。",
+  "raw_sha256": "f9cc37da76db97a399b95293ea52768e70b403875552d869fecf721cc3b2112e",
+  "normalized_sha256": "0dbd8dea620ed48f79603b81c4e3666a364975fec259d7bd7c29101beb26009f",
+  "raw_bytes": 69739,
+  "normalized_bytes": 15535,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

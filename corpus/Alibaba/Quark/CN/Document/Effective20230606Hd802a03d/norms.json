@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "3-5-7e5f97cab4",
+    "id": "AKDO01",
+    "article": "3.5",
+    "modality": "建议",
+    "actor": "用户",
+    "when": "购买付费文档后",
+    "effect": "及时存储到本地或网盘以应对版权到期后无法继续在线打开",
+    "start": 1206,
+    "end": 1325,
+    "span_sha256": "7e5f97cab41ccc39deff3f7cc01fb302e27ccee7ee8b00910a1b6b50876fa05e"
+  }
+]

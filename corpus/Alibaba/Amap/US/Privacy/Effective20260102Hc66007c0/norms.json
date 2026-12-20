@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "IV-E-50054f3b07",
+    "id": "AGV01",
+    "article": "IV.E",
+    "modality": "条件",
+    "actor": "高德",
+    "when": "申请注销",
+    "effect": "境外英文列未完成订单等可能不予处理的示例",
+    "start": 43313,
+    "end": 43647,
+    "span_sha256": "50054f3b074d92737eff56617e3f7794d45f2def2bd5fd6595357dbebe42986d"
+  },
+  {
+    "clause": "IV-E-953e9cf88d",
+    "id": "AGV02",
+    "article": "IV.E",
+    "modality": "效果",
+    "actor": "高德",
+    "when": "注销后",
+    "effect": "停服并删除匿名化或仅存储及安全处理，保留法律例外",
+    "start": 43647,
+    "end": 43894,
+    "span_sha256": "953e9cf88d77abe26f78c5c9e2a390391fc61b41374fb34cbe1f380f7e4c3653"
+  }
+]

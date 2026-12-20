@@ -1,0 +1,75 @@
+{
+  "file": "research/inventory/vip-benefits.md",
+  "label": "88VIP · 月卡周期与退货运费",
+  "service": "Alibaba · 88VIP benefits, deadlines and refunds",
+  "claim": "月卡自动续费后的两种起算方式只在两个端点分歧。自寄补贴同时要求三个月内申请和同一会员周期，最后一日可能改变结果。",
+  "title": "88VIP Membership Days and the Deadline to Claim Return Shipping",
+  "summary": "Two definitions of a renewed monthly term disagree at the endpoints. A same-period condition can cut short a return-shipping claim. A separate comparison distinguishes ledger credits from usable discounts.",
+  "keywords": "88VIP 购物月卡 退货运费 自寄 权益 会员 套餐 淘宝 天猫",
+  "review": "核实开卡版本、起算日、资格、退货及客服时间戳、权益冲突顺位和实际回补流水。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "dates": {
+      "section": "一、同样三十一天，扣费当日归谁",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.VipClock.initial",
+        "Lean4Terms.Analysis.Alibaba.VipClock.endpoints",
+        "Lean4Terms.Analysis.Alibaba.VipClock.lastDay",
+        "Lean4Terms.Analysis.Alibaba.VipMonthly.period",
+        "Lean4Terms.Analysis.Alibaba.VipMonthlyOffer.invite"
+      ]
+    },
+    "contact": {
+      "section": "二、自寄费用来得及申请吗",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.VipClock.concurrent",
+        "Lean4Terms.Analysis.Alibaba.VipClock.lastOpportunity",
+        "Lean4Terms.Analysis.Alibaba.VipClock.carriedOver",
+        "Lean4Terms.Analysis.Alibaba.VipClock.review",
+        "Lean4Terms.Analysis.Alibaba.VipBenefits.shipment"
+      ],
+      "seeAlso": [
+        "cainiao-parcel/window"
+      ]
+    },
+    "upgrade": {
+      "section": "三、升级会不会重新给足一整年额度",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.VipUse.upgrade",
+        "Lean4Terms.Analysis.Alibaba.VipUse.changeWindow",
+        "Lean4Terms.Analysis.Alibaba.VipUpgrade.upgrade",
+        "Lean4Terms.Analysis.Alibaba.VipUpgrade.terms",
+        "Lean4Terms.Analysis.Alibaba.VipBenefits.upgrade"
+      ],
+      "seeAlso": [
+        "vip-renewal/price"
+      ]
+    },
+    "credit": {
+      "section": "四、回补到失效月份和根本没有回补，有什么区别",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.VipUse.expired",
+        "Lean4Terms.Analysis.Alibaba.VipUse.observable",
+        "Lean4Terms.Analysis.Alibaba.VipUse.packet",
+        "Lean4Terms.Analysis.Alibaba.VipBenefits.discount",
+        "Lean4Terms.Analysis.Alibaba.VipBenefits.packet",
+        "Lean4Terms.Analysis.Alibaba.UniversalCoupon.stack",
+        "Lean4Terms.Analysis.Alibaba.UniversalCoupon.types"
+      ]
+    },
+    "identity": {
+      "section": "五、被识别为同一用户，哪些后果还要另查",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.VipUse.identification",
+        "Lean4Terms.Analysis.Alibaba.VipUse.partner",
+        "Lean4Terms.Analysis.Alibaba.VipMonthlyOffer.separate",
+        "Lean4Terms.Analysis.Alibaba.VipBenefits.risk",
+        "Lean4Terms.Analysis.Alibaba.VipAnnual.abuse",
+        "Lean4Terms.Analysis.Alibaba.VipAnnual.thirdParty",
+        "Lean4Terms.Analysis.Alibaba.VipMonthly.partner",
+        "Lean4Terms.Analysis.Alibaba.TmallPromotions.rules"
+      ]
+    }
+  }
+}

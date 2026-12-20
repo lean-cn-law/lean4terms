@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-minutesfeedback-us-509b1db1be50a7bb",
+  "agreement_id": "alibaba-dingtalk-minutesfeedback-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_simple/20250924132911354/20250924132911354.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_simple/20250924132911354/20250924132911354.html",
+  "observed_at": "2026-12-20T08:43:59.522758+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2025-08-21",
+  "last_updated_on": null,
+  "date_evidence": "国际站对话所引钉钉英文政策直接链接的反馈规则。标题下生效日期。其余日期未单列。",
+  "raw_sha256": "509b1db1be50a7bba8d8caaaff91be956a633213abaf4f69f3094367210977e8",
+  "normalized_sha256": "865eb177474a44623c7f23f680f0c77b3315abab9337ef89bcf7d85fd07242c0",
+  "raw_bytes": 21334,
+  "normalized_bytes": 4335,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

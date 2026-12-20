@@ -2,6 +2,18 @@
   "Alibaba/Taobao/CN": [
     {
       "host": "terms.alicdn.com"
+    },
+    {
+      "host": "pages.tmall.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    },
+    {
+      "host": "huodong.taobao.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    },
+    {
+      "host": "render.alipay.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
     }
   ],
   "Apple/MediaServices/US": [
@@ -216,6 +228,309 @@
   "Baidu/DuMate/CN": [
     {
       "host": "cloud.baidu.com"
+    }
+  ],
+  "Alibaba/Ali1688/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/Taobao/US": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/TaobaoInstant/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/Xianyu/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "ByteDance/Lark/US": [
+    {
+      "host": "www.larksuite.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    }
+  ],
+  "Alibaba/DingTalk/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/AliyunDrive/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/DingTalk/US": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/Hema/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/TmallSupermarket/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/TmallGlobal/CN": [
+    {
+      "host": "terms.alicdn.com"
+    },
+    {
+      "entry": "https://rule.tmall.hk/rule/rule_detail.htm?id=2916",
+      "target": "https://rule.tmall.hk/?type=detail&ruleId=2916&cId=628#/rule/detail?ruleId=2916&cId=628",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    }
+  ],
+  "Alibaba/AliHealth/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/Amap/CN": [
+    {
+      "host": "terms.alicdn.com"
+    },
+    {
+      "host": "cache.gaode.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    },
+    {
+      "entry": "https://lbs.amap.com/home/terms/",
+      "target": "https://lbs.amap.com/pages/terms/"
+    }
+  ],
+  "Alibaba/Amap/US": [
+    {
+      "host": "terms.alicdn.com"
+    },
+    {
+      "host": "lbs.amap.com"
+    }
+  ],
+  "Alibaba/Cainiao/CN": [
+    {
+      "host": "page.cainiao.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    },
+    {
+      "host": "page.cainiao.com"
+    }
+  ],
+  "Alibaba/Cainiao/US": [
+    {
+      "host": "page.cainiao.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    },
+    {
+      "host": "www.cainiao.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    }
+  ],
+  "Alibaba/Tmall/CN": [
+    {
+      "host": "pages.tmall.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    }
+  ],
+  "Alibaba/Damai/CN": [
+    {
+      "host": "terms.alicdn.com"
+    },
+    {
+      "host": "help.damai.cn"
+    }
+  ],
+  "Alibaba/TmallGenie/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/Youku/CN": [
+    {
+      "host": "terms.alicdn.com"
+    },
+    {
+      "host": "mapp.youku.com"
+    }
+  ],
+  "Alibaba/Youku/US": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/TaoPiaoPiao/CN": [
+    {
+      "host": "m.taopiaopiao.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    },
+    {
+      "host": "t.taopiaopiao.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    }
+  ],
+  "Alibaba/Damai/US": [
+    {
+      "host": "help.damai.cn"
+    }
+  ],
+  "Alibaba/UC/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/UC/US": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/Quark/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/Qwen/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/Qwen/US": [
+    {
+      "host": "qwen.ai",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    },
+    {
+      "host": "p.qwen.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    }
+  ],
+  "Alibaba/QuarkDrive/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/Zaodian/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/QuarkScan/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/QuarkGames/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/QwenWear/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/AliExpress/US": [
+    {
+      "host": "terms.alicdn.com"
+    },
+    {
+      "entry": "https://rule.alibaba.com/rule/detail/2054.htm",
+      "target": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=2054&cId=1304#/rule/detail?cId=1304&ruleId=2054",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    }
+  ],
+  "Alibaba/AliExpress/CN": [
+    {
+      "host": "terms.alicdn.com"
+    },
+    {
+      "host": "rulechannel.alibaba.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    }
+  ],
+  "Alibaba/AlibabaCom/US": [
+    {
+      "host": "cdn.contract.alibaba.com"
+    },
+    {
+      "entry": "https://rule.alibaba.com/rule/detail/2041.htm",
+      "target": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=2041&cId=1307#/rule/detail?cId=1307&ruleId=2041",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    },
+    {
+      "entry": "https://rule.alibaba.com/rule/detail/2042.htm",
+      "target": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=2042&cId=1303#/rule/detail?cId=1303&ruleId=2042",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    },
+    {
+      "host": "terms.alicdn.com"
+    },
+    {
+      "host": "rulechannel.alibaba.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    }
+  ],
+  "Alibaba/AlibabaCom/CN": [
+    {
+      "host": "rulechannel.alibaba.com",
+      "normalizer": "rendered_htmlparser_text_nfc_v1"
+    },
+    {
+      "host": "cdn.contract.alibaba.com"
+    }
+  ],
+  "Alibaba/Accio/US": [
+    {
+      "host": "cdn.contract.alibaba.com"
+    },
+    {
+      "host": "terms.accio.com"
+    },
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/Accio/CN": [
+    {
+      "host": "cdn.contract.alibaba.com"
+    }
+  ],
+  "Alibaba/AlibabaCloud/US": [
+    {
+      "host": "video.aliyuncs.com"
+    },
+    {
+      "host": "www.alibabacloud.com"
+    }
+  ],
+  "Alibaba/AlibabaCloud/CN": [
+    {
+      "host": "terms.aliyun.com"
+    }
+  ],
+  "Alibaba/QwenWork/CN": [
+    {
+      "host": "terms.alicdn.com"
+    }
+  ],
+  "Alibaba/QwenNote/CN": [
+    {
+      "host": "terms.alicdn.com"
+    },
+    {
+      "host": "docs.qwennote.cn"
+    },
+    {
+      "host": "www.qwennote.cn"
     }
   ]
 }

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "3-1-3ec8a66180",
+    "id": "AHX01",
+    "article": "3.1",
+    "modality": "期限",
+    "actor": "X会员",
+    "when": "有效期终止",
+    "effect": "不论终止原因，既有X会员权益不能继续使用",
+    "start": 4028,
+    "end": 4087,
+    "span_sha256": "3ec8a661807b65989f50be1861525ab9487d2aa0f2415043f7c0e9ad2ab325be"
+  }
+]

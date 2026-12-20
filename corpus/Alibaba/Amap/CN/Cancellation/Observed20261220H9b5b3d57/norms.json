@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "二-段末-dcdcb643a9",
+    "id": "AGX01",
+    "article": "二.段末",
+    "modality": "放弃",
+    "actor": "用户",
+    "when": "注销程序完成前获得的财产性利益",
+    "effect": "视为同意放弃，不可继续提现使用处分",
+    "start": 1032,
+    "end": 1174,
+    "span_sha256": "dcdcb643a922f593212deec141b3c59b2a74c57110ac4414ea5efe9325b78e4f"
+  },
+  {
+    "clause": "四-2-4d06afcad4",
+    "id": "AGX02",
+    "article": "四.2",
+    "modality": "权力",
+    "actor": "高德",
+    "when": "注销处理期间账号涉争议",
+    "effect": "可自行决定是否终止注销",
+    "start": 1899,
+    "end": 1995,
+    "span_sha256": "4d06afcad4730445cb84fc148a92658a0829619f1c2b819435361c45272a9196"
+  },
+  {
+    "clause": "四-4-2fa9044f9a",
+    "id": "AGX03",
+    "article": "四.4",
+    "modality": "顺位",
+    "actor": "双方",
+    "when": "注销处理与信息释放时间",
+    "effect": "依确认注销弹窗显示",
+    "start": 2036,
+    "end": 2071,
+    "span_sha256": "2fa9044f9a2e01be8dc091a1b141e14ec62572591ee78efe7c266e0da0f4459e"
+  }
+]

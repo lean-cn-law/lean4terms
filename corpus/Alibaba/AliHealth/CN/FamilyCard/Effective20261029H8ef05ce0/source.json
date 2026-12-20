@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alihealth-familycard-cn-8ef05ce01cce244e",
+  "agreement_id": "alibaba-alihealth-familycard-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261019212134374/20261019212134374.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261019212134374/20261019212134374.html",
+  "observed_at": "2026-12-19T21:39:37.241794+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-10-29",
+  "last_updated_on": null,
+  "date_evidence": "页首列明生效日期。其余日期未单列。",
+  "raw_sha256": "8ef05ce01cce244e9b6c131133f49db866cef662c9a7bd98c3adf247669c0ef0",
+  "normalized_sha256": "d91f99f036431ceba6e66122eca62b0579bf55e77e1573c077a2db8384376117",
+  "raw_bytes": 178460,
+  "normalized_bytes": 24408,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

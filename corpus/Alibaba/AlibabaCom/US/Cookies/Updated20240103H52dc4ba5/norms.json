@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "EssentialCookies-bb6d36aabf",
+    "id": "AICK01",
+    "article": "EssentialCookies",
+    "modality": "效果",
+    "actor": "平台",
+    "when": "属必要Cookies",
+    "effect": "不能禁用",
+    "start": 11183,
+    "end": 11217,
+    "span_sha256": "bb6d36aabf8ca675fcdf668532620e3481a60e9871feebb8644b269351741c6d"
+  }
+]

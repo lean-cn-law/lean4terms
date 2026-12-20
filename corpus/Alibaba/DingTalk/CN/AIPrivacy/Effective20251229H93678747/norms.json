@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "三-3-0877c831ae",
+    "id": "ADAIP01",
+    "article": "三.3",
+    "modality": "限制",
+    "actor": "钉钉",
+    "when": "处理AI服务的组织控制数据",
+    "effect": "限于组织指令和终端用户主动提供的资料",
+    "start": 1328,
+    "end": 1685,
+    "span_sha256": "0877c831ae15b58f131960966e4e3d5b348bcdbf8a1d30e10d864567fc6a4314"
+  }
+]

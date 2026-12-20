@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwenwear-algorithms-cn-39efa183e41d0e69",
+  "agreement_id": "alibaba-qwenwear-algorithms-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_algorithm_theory_state/20250929112422151/20250929112422151.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_algorithm_theory_state/20250929112422151/20250929112422151.html",
+  "observed_at": "2026-12-20T05:16:38.012496+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-04-20",
+  "date_evidence": "页首列明更新日期。其余日期未单列。",
+  "raw_sha256": "39efa183e41d0e69625155f4ea9f958f2c621eafca28506e9b06a6346bde3829",
+  "normalized_sha256": "7a99efd4c5000d1a856e656534ffc05b914e18ee18516717db41c2b98f0d5fde",
+  "raw_bytes": 49780,
+  "normalized_bytes": 4573,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

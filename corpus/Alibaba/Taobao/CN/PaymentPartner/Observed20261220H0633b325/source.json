@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-taobao-paymentpartner-cn-0633b325936e6b6a",
+  "agreement_id": "alibaba-taobao-paymentpartner-cn",
+  "official_url": "https://render.alipay.com/p/yuyan/180020010001196791/preview.html?agreementId=AG00000051&sourceType=other",
+  "retrieval_url": "https://render.alipay.com/p/yuyan/180020010001196791/preview.html?agreementId=AG00000051&sourceType=other",
+  "observed_at": "2026-12-20T01:56:51.024441+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "开通入口的付款授权页，按协议编号 AG00000051 读取，去除分享和跟踪参数。标注 20260903 版本，未区分发布、生效和更新。相对人是支付宝支付科技有限公司，仅作阿里产品引用的第三方材料。",
+  "raw_sha256": "814ce465d0460f09662a9db422066632dcd9557172a8436ec995ffcc80399530",
+  "normalized_sha256": "b5c9603299ede55cd9d73ad12a30e4d0a4bd343700df0687bff6b4f4c5bee182",
+  "raw_bytes": 12868,
+  "normalized_bytes": 10062,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "0633b325936e6b6ad6ac6528a71c46205c10fa107cb0b5e23d810126242226e4",
+  "rendered_bytes": 30458,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T01:57:13.150387+08:00。"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "二-9-015de56146",
+    "id": "AVD01",
+    "article": "二.9",
+    "modality": "权力",
+    "actor": "付款人",
+    "when": "申请提前终止付款授权",
+    "effect": "可能需符合业务条件，终止前限制账户功能仍可能继续执行指令",
+    "start": 1934,
+    "end": 2137,
+    "span_sha256": "015de56146d4b1596e337bb285359369618bd6a500a2f0cc6ca4fd8022e316ed"
+  },
+  {
+    "clause": "二-8-57fafb9bb2",
+    "id": "AVD02",
+    "article": "二.8",
+    "modality": "免责",
+    "actor": "支付宝",
+    "when": "作为授权指令执行或传递方",
+    "effect": "按指令及授权且无操作传递错误时主张相应免责",
+    "start": 1808,
+    "end": 1934,
+    "span_sha256": "57fafb9bb2329a4107c35010731fc3d429188262d3d2e8f739912daef93abea5"
+  },
+  {
+    "clause": "二-6-3e10d048b7",
+    "id": "AVD03",
+    "article": "二.6",
+    "modality": "范围",
+    "actor": "支付宝或其他渠道",
+    "when": "存在单日一般交易金额限制",
+    "effect": "周期性扣款等不受该项一般限制",
+    "start": 1476,
+    "end": 1660,
+    "span_sha256": "3e10d048b77ebaae75ae05895795d3f9790f2df8d5a9723c89bceac0a3d829f8"
+  }
+]

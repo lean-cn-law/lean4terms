@@ -1,0 +1,50 @@
+[
+  {
+    "clause": "第二条-f756c8b1cd",
+    "id": "AHJ01",
+    "article": "第二条",
+    "modality": "条件",
+    "actor": "使用人",
+    "when": "盒马礼品卡",
+    "effect": "须先激活并绑定App账户，另核36个月及延期机制",
+    "start": 392,
+    "end": 573,
+    "span_sha256": "f756c8b1cda9ac329084b95cfa5bc7e5f3be27c246bd779f78c4a0da59d62647"
+  },
+  {
+    "clause": "第十六条-db0a21f242",
+    "id": "AHJ02",
+    "article": "第十六条",
+    "modality": "退款",
+    "actor": "发卡人",
+    "when": "礼品卡购物退货",
+    "effect": "原卡不在或超限时先看购卡人名下其他卡，再看使用人余额",
+    "start": 2499,
+    "end": 2633,
+    "span_sha256": "db0a21f2428f1f4bca9d274dcc229d78bd449d35e5d6815e40d4921831d14411"
+  },
+  {
+    "clause": "第十八条-3be25dfc89",
+    "id": "AHJ03",
+    "article": "第十八条",
+    "modality": "补卡",
+    "actor": "购卡人或使用人",
+    "when": "账户不能使用等原因致卡不可用",
+    "effect": "持身份证明、购买凭证及问题卡到店办理",
+    "start": 2761,
+    "end": 2861,
+    "span_sha256": "3be25dfc89548b233d71111342566e1e120f06812847c317eed289d970d04400"
+  },
+  {
+    "clause": "第十九条-030a68977d",
+    "id": "AHJ04",
+    "article": "第十九条",
+    "modality": "权力",
+    "actor": "发卡人",
+    "when": "购卡人符合列明情形或终止业务",
+    "effect": "在合法前提下可提供免手续费退卡",
+    "start": 2874,
+    "end": 2931,
+    "span_sha256": "030a68977d5e072d10a041ab7f294e8b36f79211e2a9396a35356a78968eee0a"
+  }
+]

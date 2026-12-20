@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "三-3-2bc769b4bc",
+    "id": "AKZ01",
+    "article": "三.3",
+    "modality": "效果",
+    "actor": "夸克",
+    "when": "确认注销",
+    "effect": "提交后七个自然日锁定，期间登录使用可视为撤销，期满后未收到恢复请求将永久注销",
+    "start": 2355,
+    "end": 2544,
+    "span_sha256": "2bc769b4bcfad509e8b2d0acd6d0c6ed300c838256abd3cb6c61dfaf3e8a457c"
+  }
+]

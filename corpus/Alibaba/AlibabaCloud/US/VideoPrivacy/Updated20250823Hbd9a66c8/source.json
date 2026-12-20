@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacloud-videoprivacy-us-bd9a66c8a28a8fd0",
+  "agreement_id": "alibaba-alibabacloud-videoprivacy-us",
+  "official_url": "https://video.aliyuncs.com/mapp/apsara-media-box/imp-privacy-policy/en.html",
+  "retrieval_url": "https://video.aliyuncs.com/mapp/apsara-media-box/imp-privacy-policy/en.html",
+  "observed_at": "2026-12-20T07:33:16.229821+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2025-08-23",
+  "date_evidence": "国际站海外隐私政策所引英文视频服务政策。正文列更新日，末尾指明中文优先。仅作美国英文合同所引文件分析。其余日期未单列。",
+  "raw_sha256": "bd9a66c8a28a8fd093d1b55098528dd43bafc127d1c6760bfb7334c8804bd119",
+  "normalized_sha256": "fbf5a49cb7379a71b8a644ecbcfbeef416c25233c0b10dcd0a26de8960bd44f5",
+  "raw_bytes": 145419,
+  "normalized_bytes": 31639,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

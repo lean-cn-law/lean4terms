@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "二-1-d55f622c9b",
+    "id": "ATJA01",
+    "article": "二.1",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "管理个性化内容",
+    "effect": "可以在关于天猫精灵的个性化推荐设置关闭",
+    "start": 934,
+    "end": 991,
+    "span_sha256": "d55f622c9bd56ca0134c7ce0f5caab12edee358a8976b2ffc68676c2725d5f97"
+  },
+  {
+    "clause": "二-2-57e0dfbb31",
+    "id": "ATJA02",
+    "article": "二.2",
+    "modality": "效果",
+    "actor": "服务方",
+    "when": "风险分类审核",
+    "effect": "高置信度由算法直接审核，低置信度引入人工",
+    "start": 1318,
+    "end": 1480,
+    "span_sha256": "57e0dfbb315aea932c37b30a6c495f457493b4133f482c66d3548811a93bd11a"
+  }
+]

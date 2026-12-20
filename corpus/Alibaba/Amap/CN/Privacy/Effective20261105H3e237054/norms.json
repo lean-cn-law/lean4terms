@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "二-一-3-bfe8cb0dcc",
+    "id": "AGP01",
+    "article": "二.一.3",
+    "modality": "处理",
+    "actor": "高德",
+    "when": "AI会话",
+    "effect": "退出会话后删除视频画面，记忆开关另行管理",
+    "start": 3148,
+    "end": 3613,
+    "span_sha256": "bfe8cb0dcc87a8e46ef406f9efadf65d16258818b6f6868a913a2c12ecc5f19e"
+  },
+  {
+    "clause": "四-五-5b80aaa576",
+    "id": "AGP02",
+    "article": "四.五",
+    "modality": "条件",
+    "actor": "高德",
+    "when": "申请注销",
+    "effect": "须核验身份及使用情况，部分订单或关联服务阻止即时受理",
+    "start": 13276,
+    "end": 13432,
+    "span_sha256": "5b80aaa576942cd177ef7c33e487693714dba1ac343bba9bb96e8d1f5e2d2ae6"
+  },
+  {
+    "clause": "四-五-4ccec5f67d",
+    "id": "AGP03",
+    "article": "四.五",
+    "modality": "效果",
+    "actor": "高德",
+    "when": "主动注销后",
+    "effect": "停服并删除匿名化或限定处理，保留法律和注销须知例外",
+    "start": 13432,
+    "end": 13536,
+    "span_sha256": "4ccec5f67dfbf9deb70983108b0eba62f710e5ab4fc21652e4c1162742c1950d"
+  }
+]

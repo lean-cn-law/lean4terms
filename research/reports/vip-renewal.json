@@ -1,0 +1,54 @@
+{
+  "file": "research/inventory/vip-renewal.md",
+  "label": "88VIP · 自动续费与扣款",
+  "service": "Alibaba · 88VIP renewal and payment authority",
+  "claim": "体验卡转年卡仍须核对价格和续费版本。取消、撤销付款授权与退款分别作用于不同时间的指令和款项。",
+  "title": "88VIP Renewal, Pending Instructions and Refunds",
+  "summary": "The study separates new authorization, a pending payment instruction and settlement. It compares the price safeguard with trial conversion, early renewal and different refund measures for discontinued service.",
+  "keywords": "会员 88VIP 淘宝 天猫 涨价 体验卡 自动续费 支付宝 扣款 取消 退款",
+  "review": "核对实际签约版本、扣款账户、两期比较价格、指令交付时间、取消确认和退费原因。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "acceptance": {
+      "section": "一、开通会员时订了哪些服务",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.VipPayment.linkedAcceptance",
+        "Lean4Terms.Analysis.Alibaba.VipOpening.annual"
+      ]
+    },
+    "price": {
+      "section": "二、体验首月结束，转年卡会自动扣更多钱吗",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.VipPayment.trialPrice",
+        "Lean4Terms.Analysis.Alibaba.VipPayment.newPrice",
+        "Lean4Terms.Analysis.Alibaba.VipRenewal.price",
+        "Lean4Terms.Analysis.Alibaba.VipRenewal.channels",
+        "Lean4Terms.Analysis.Alibaba.VipRenewal.duration"
+      ]
+    },
+    "mandate": {
+      "section": "三、取消后仍在途的指令如何处理",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.VipPayment.residual",
+        "Lean4Terms.Analysis.Alibaba.VipPayment.stop",
+        "Lean4Terms.Analysis.Alibaba.VipPayment.cost",
+        "Lean4Terms.Analysis.Alibaba.VipPayment.balances",
+        "Lean4Terms.Analysis.Alibaba.VipPaymentPartner.payments",
+        "Lean4Terms.Analysis.Alibaba.VipPaymentPartner.termination",
+        "Lean4Terms.Analysis.Alibaba.VipPaymentPartner.error",
+        "Lean4Terms.Analysis.Alibaba.VipPaymentPartner.channel"
+      ]
+    },
+    "refund": {
+      "section": "四、能申请退款，是否一定能取回会员费",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.VipPayment.refundRequest",
+        "Lean4Terms.Analysis.Alibaba.VipPayment.termination",
+        "Lean4Terms.Analysis.Alibaba.VipAnnual.early",
+        "Lean4Terms.Analysis.Alibaba.VipAnnual.loss",
+        "Lean4Terms.Analysis.Alibaba.VipMonthly.adjustment"
+      ]
+    }
+  }
+}

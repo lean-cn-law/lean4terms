@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "四-五-1-3fd77a353e",
+    "id": "AKSP01",
+    "article": "四.五.1",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "登录扫描王",
+    "effect": "可至头像下账号与安全提交注销申请",
+    "start": 8272,
+    "end": 8329,
+    "span_sha256": "3fd77a353e603725e133588c8fb74677cbb8a89e1091d449f8ba40769a0d8ec4"
+  }
+]

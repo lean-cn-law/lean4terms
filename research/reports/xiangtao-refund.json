@@ -1,0 +1,63 @@
+{
+  "file": "research/inventory/xiangtao-refund.md",
+  "label": "天猫超市 · 享淘卡退款",
+  "service": "Alibaba · Tmall Supermarket prepaid card",
+  "claim": "购卡原账户与卡对应账户可能分离。退货、退卡和续期分别要求核实收款地址、激活记录和购买证据。",
+  "title": "Xiangtao Prepaid Cards and the Destination of Refunds",
+  "summary": "Two texts identify different account roles for a merchandise refund. The study checks when a single credit can satisfy both and how activation, invoices and card closure affect separate claims.",
+  "keywords": "享淘卡 天猫超市 预付卡 退卡 激活 退货 续期 身份证",
+  "review": "核对购卡时的章程与另约、角色授权、两账户的对应关系和可用性、发票及激活证据。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "credit": {
+      "section": "一、退货时，两个目的地能否同时满足",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.singleCredit",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.authorization",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.incorporation",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoCharter.roles",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoCharter.meaning",
+        "Lean4Terms.Analysis.Alibaba.SupermarketMember.cardAndMarketing"
+      ]
+    },
+    "expiry": {
+      "section": "二、续期需要身份证还是购买凭证",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.extension",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.exactAmount",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoPurchase.purchase",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoCharter.time"
+      ]
+    },
+    "activation": {
+      "section": "三、用尽的卡和未激活的卡都可能显示零",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.missingInvoice",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.differentFilters",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.usedUp",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoPurchase.recovery",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoCharter.unused"
+      ]
+    },
+    "cost": {
+      "section": "四、运费是谁先付，最后又由谁承担",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.carriage",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.closure",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoPurchase.refund",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoPurchase.change"
+      ],
+      "seeAlso": [
+        "hema-refund/destination"
+      ]
+    },
+    "review": {
+      "section": "五、两个账户对不上时，怎样保留申请",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.safeCredit",
+        "Lean4Terms.Analysis.Alibaba.XiangtaoExit.reviewCost"
+      ]
+    }
+  }
+}

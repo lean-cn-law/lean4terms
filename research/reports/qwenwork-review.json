@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/qwenwork-review.md",
+  "label": "千问办公 · 反通知与恢复",
+  "service": "Alibaba · Qwen Work platform remedies",
+  "claim": "投诉人收件才启动十五日。只起诉未行政投诉能区分两种读法。终止投诉措施仍不能排除其他下架事由。",
+  "title": "Counter-notices and Existing Installations on Qwen Work",
+  "summary": "The receipt clock and two interpretations of alternative proceedings are tested against independent grounds for removal. A prior lawful copy and access to hosted data have different conditions.",
+  "keywords": "千问办公 Accio Hub 反通知 下架 申诉 安装 导出",
+  "review": "核对转送回执、起诉或投诉日、独立下架理由和既有安装记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "report": {
+      "section": "一、举报、查实和立即限制有不同依据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkReview.allegation",
+        "Lean4Terms.Analysis.Alibaba.DingAI.report",
+        "Lean4Terms.Analysis.Alibaba.DingModels.review",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkLegal.complaint"
+      ]
+    },
+    "reading": {
+      "section": "二、只提起诉讼时，两种解释给出相反结果",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkReview.alternative",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPlatform.complaints"
+      ],
+      "seeAlso": [
+        "accio-hub/appeal"
+      ]
+    },
+    "delivery": {
+      "section": "三、平台收件后的第十五天可能仍早了一天",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkReview.receipt"
+      ]
+    },
+    "copies": {
+      "section": "四、下架后还有副本与数据处理问题",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkReview.copies",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPlatform.licensed",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPlatform.ending"
+      ]
+    }
+  }
+}

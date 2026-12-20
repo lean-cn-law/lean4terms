@@ -1,0 +1,45 @@
+{
+  "file": "research/inventory/qwenwork-exit.md",
+  "label": "千问办公 · 解绑与副本",
+  "service": "Alibaba · Qwen Work account exit",
+  "claim": "钉钉与千问办公开通方向和退出后果不同。副本从核验后计期，按时答复仍可能晚于注销才到交付期限。",
+  "title": "DingTalk and Qwen Work Account Linking, Exit and Copy Deadlines",
+  "summary": "A request can receive a timely answer while its copy deadline is still pending. The safe order depends on verification, the affected account and which service remains accessible.",
+  "keywords": "钉钉 千问办公 听记 退出 解绑 注销 日志 个人信息副本",
+  "review": "核实真实入口、关联状态、离职与停服顺序、核验和交付时间。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "start": {
+      "section": "一、从哪一端开始决定创建哪个账号",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkExit.routes",
+        "Lean4Terms.Analysis.Alibaba.DingBasicPrivacy.consent"
+      ]
+    },
+    "unlink": {
+      "section": "二、解除关联后停止新增同步",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkExit.disconnected",
+        "Lean4Terms.Analysis.Alibaba.QwenWork.notes",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPrivacy.link"
+      ]
+    },
+    "quit": {
+      "section": "三、退组保留请求权，管理权限另有门槛",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkExit.leaving",
+        "Lean4Terms.Analysis.Alibaba.QwenWork.membership"
+      ]
+    },
+    "copy": {
+      "section": "四、十五个工作日的两个起点",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkExit.lastDay",
+        "Lean4Terms.Analysis.Alibaba.QwenWork.control",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPrivacy.data",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPrivacy.sharing"
+      ]
+    }
+  }
+}

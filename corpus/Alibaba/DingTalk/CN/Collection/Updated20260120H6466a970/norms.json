@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "语言-dd956e7162",
+    "id": "ADPF01",
+    "article": "语言",
+    "modality": "优先",
+    "actor": "双方",
+    "when": "多语版本不一致",
+    "effect": "简体中文优先",
+    "start": 141,
+    "end": 180,
+    "span_sha256": "dd956e7162c6fc1dca4e11079e11f1f19c438e51c7d9029804b460055300162e"
+  }
+]

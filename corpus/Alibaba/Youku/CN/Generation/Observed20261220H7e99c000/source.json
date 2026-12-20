@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-youku-generation-cn-7e99c000edbee364",
+  "agreement_id": "alibaba-youku-generation-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230525153205529/20230525153205529.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230525153205529/20230525153205529.html",
+  "observed_at": "2026-12-20T02:11:04.621827+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "页首版号为2024V1.0，不等同于发布日期、更新日期或生效日期。",
+  "raw_sha256": "7e99c000edbee3649fc9d1426560183bc859438280db843e11aee9d558babad8",
+  "normalized_sha256": "fe0cda6cc2d52e11bfcbf935a6fc34d79188ba37022cdec7aaa6360eda51042b",
+  "raw_bytes": 48841,
+  "normalized_bytes": 10034,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

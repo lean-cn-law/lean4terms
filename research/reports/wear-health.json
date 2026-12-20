@@ -1,0 +1,43 @@
+{
+  "file": "research/inventory/wear-health.md",
+  "label": "千问穿戴 · 健康缓存",
+  "service": "Alibaba · Wearable health",
+  "claim": "重连时撤回与离线缓存可能落在两种传输口径之间，关同步、清云与本地副本删除各有条件。",
+  "title": "Wearable Health Sync and Offline Samples",
+  "summary": "Tests separate consent, offline queues, deletion scope and loss allocation.",
+  "keywords": "眼镜 耳机 健康 运动 缓存 云同步 单独同意",
+  "review": "核对撤回传播、缓存时间戳、跨端删除回执和故障原因。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "permission": {
+      "section": "一、开关、授权类别和单独同意",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearHealthFlow.consentRecord",
+        "Lean4Terms.Analysis.Alibaba.WearPrivacy.health"
+      ]
+    },
+    "reconnect": {
+      "section": "二、旧队列在重连时用哪次选择",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearHealthFlow.cached",
+        "Lean4Terms.Analysis.Alibaba.WearHealth.again"
+      ]
+    },
+    "copies": {
+      "section": "三、关闭、清云和请求删除",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearHealthFlow.erase",
+        "Lean4Terms.Analysis.Alibaba.WearPrivacy.delete",
+        "Lean4Terms.Analysis.Alibaba.WearHealth.switchOff"
+      ]
+    },
+    "loss": {
+      "section": "四、设备遗失，谁承担损失",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearHealthFlow.responsibility",
+        "Lean4Terms.Analysis.Alibaba.QwenWear.limits"
+      ]
+    }
+  }
+}

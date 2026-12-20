@@ -1,0 +1,60 @@
+{
+  "file": "research/inventory/cloud-video.md",
+  "label": "阿里云 · 视频服务",
+  "service": "Alibaba Cloud · Video service",
+  "claim": "直接客户与最终用户的副本范围不同。身份核验、申请转送和技术可行性不能互相代替。",
+  "title": "Copies of Personal Data in Cloud Video",
+  "summary": "Compares two linked language editions, forwarding and direct requests, disclosure exceptions and SDK controls at version boundaries.",
+  "keywords": "阿里云 国际站 视频 会议 副本 SDK 权限 保密 投诉",
+  "review": "核对政策的实际版本关系、服务使用地、投诉接收方、核验时点和应用集成方式。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "copy": {
+      "section": "一、本人直请与应用转送可以同时存在",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudVideo.copy",
+        "Lean4Terms.Analysis.Alibaba.CloudVideoCN.copies",
+        "Lean4Terms.Analysis.Alibaba.CloudVideoUS.copies"
+      ],
+      "seeAlso": [
+        "seller-copies/channels"
+      ]
+    },
+    "response": {
+      "section": "二、同样写十五，先查单位和起点",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudVideo.feedback"
+      ]
+    },
+    "purpose": {
+      "section": "三、签过保密协议是否足够",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudVideo.purpose",
+        "Lean4Terms.Analysis.Alibaba.CloudVideoCN.exceptions",
+        "Lean4Terms.Analysis.Alibaba.CloudVideoUS.exceptions"
+      ]
+    },
+    "complaint": {
+      "section": "四、投诉人信息会交给谁",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudVideo.complaint",
+        "Lean4Terms.Analysis.Alibaba.CloudVideoUS.priority"
+      ]
+    },
+    "integration": {
+      "section": "五、集成方和服务方承担不同动作",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudVideo.integration"
+      ]
+    },
+    "versions": {
+      "section": "六、权限表的版本边界",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudVideo.versions",
+        "Lean4Terms.Analysis.Alibaba.CloudVideoCN.permission",
+        "Lean4Terms.Analysis.Alibaba.CloudVideoUS.permission"
+      ]
+    }
+  }
+}

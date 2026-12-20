@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "引言-3ce7348aa5",
+    "id": "ADXCZ01",
+    "article": "引言",
+    "modality": "范围",
+    "actor": "国际站",
+    "when": "作为企业间交易平台",
+    "effect": "仅供企业而非个人使用，附录另将卖家员工代表顾问等使用者列为个人信息主体",
+    "start": 3112,
+    "end": 3207,
+    "span_sha256": "3ce7348aa5b05ee0a21938755026d3c53d9ef572b8d0dbf84f48658f6e0a39c8"
+  },
+  {
+    "clause": "四-四-c34a931c4a",
+    "id": "ADXCZ02",
+    "article": "四.四",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "授权撤回",
+    "effect": "停止相应处理，不影响此前基于授权的处理",
+    "start": 13894,
+    "end": 14018,
+    "span_sha256": "c34a931c4ad3cd48cef0e7289cc2cad78b8f72706416fe0866c83df7404dba59"
+  }
+]

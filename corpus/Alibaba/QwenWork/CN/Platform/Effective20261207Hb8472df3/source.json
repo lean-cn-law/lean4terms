@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwenwork-platform-cn-b8472df3ce3fe951",
+  "agreement_id": "alibaba-qwenwork-platform-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20260920094459914/20260920094459914.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20260920094459914/20260920094459914.html",
+  "observed_at": "2026-12-20T07:59:45.139573+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-12-07",
+  "last_updated_on": null,
+  "date_evidence": "主协议第8.1条以扩展能力广场协议为链接文字，目标页已题为开放平台服务协议。以目标页生效日定位。其余日期未单列。",
+  "raw_sha256": "b8472df3ce3fe951c6a588cc58dcf47d412121ff036684f044dbc53c4f4d42a2",
+  "normalized_sha256": "f4cf5bbd7b2863970700805031777fa0495ce61e6375b92b2d25dfc36048ccc4",
+  "raw_bytes": 129193,
+  "normalized_bytes": 37384,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

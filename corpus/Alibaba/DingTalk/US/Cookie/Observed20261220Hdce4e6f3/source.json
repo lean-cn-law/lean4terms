@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-cookie-us-dce4e6f3995fd4e0",
+  "agreement_id": "alibaba-dingtalk-cookie-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260127105623820/20260127105623820.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260127105623820/20260127105623820.html",
+  "observed_at": "2026-12-20T08:43:59.470837+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "国际版政策链接的 Cookie 政策。未单列日期。",
+  "raw_sha256": "dce4e6f3995fd4e070aed72731f7bcb32cfc9b265a70a8bd74556e654e1a6d1d",
+  "normalized_sha256": "9612a9c27f9339208bf8a4ae3941c500bb070950d817402f78d6ce74604f9e7a",
+  "raw_bytes": 33217,
+  "normalized_bytes": 2698,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

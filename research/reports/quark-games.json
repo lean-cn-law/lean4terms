@@ -1,0 +1,51 @@
+{
+  "file": "research/inventory/quark-games.md",
+  "label": "夸克 · 小游戏封号与未耗权益",
+  "service": "Alibaba · Quark Mini Games",
+  "claim": "解封不能恢复已过期的道具。终止后对未耗费用的决定权、充值扣回与奖励提现有不同条件。",
+  "title": "Quark Mini Game Suspensions and Expiring Assets",
+  "summary": "Proves when a suspension outlasts remaining use and tests a compensating extension, evidence, withdrawals and termination orders.",
+  "keywords": "小游戏 封号 过期 充值 退款 注销 活动奖励",
+  "review": "核对处置依据、道具有效期、可用性、订单及终止原因。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "basis": {
+      "section": "一、先查封号凭什么成立",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkGameAssets.answers",
+        "Lean4Terms.Analysis.Alibaba.QuarkGames.signal",
+        "Lean4Terms.Analysis.Alibaba.QuarkGames.verified"
+      ],
+      "seeAlso": [
+        "alibaba-evidence/readings"
+      ]
+    },
+    "cutoff": {
+      "section": "二、七天剩余期遇上七天停用",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkGameAssets.deadline",
+        "Lean4Terms.Analysis.Alibaba.QuarkGameAssets.toll",
+        "Lean4Terms.Analysis.Alibaba.QuarkGames.expiry"
+      ]
+    },
+    "assets": {
+      "section": "三、把币、奖励、订单和账号分开",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkGameAssets.ledger",
+        "Lean4Terms.Analysis.Alibaba.QuarkGames.pay",
+        "Lean4Terms.Analysis.Alibaba.QuarkGames.attribution"
+      ],
+      "seeAlso": [
+        "quark-closure/waiver"
+      ]
+    },
+    "service": {
+      "section": "四、哪些通知值得留存",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkGameAssets.channel",
+        "Lean4Terms.Analysis.Alibaba.QuarkCarbon.channels"
+      ]
+    }
+  }
+}

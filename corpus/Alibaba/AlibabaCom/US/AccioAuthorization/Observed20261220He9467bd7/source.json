@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacom-accioauthorization-us-e9467bd77af9c244",
+  "agreement_id": "alibaba-alibabacom-accioauthorization-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/user_authorization_agreement/20250307164759754/20250307164759754.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/user_authorization_agreement/20250307164759754/20250307164759754.html",
+  "observed_at": "2026-12-20T06:58:29.639724+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "国际站 AI Mode 中英文条款直接链接的授权书。正文未单列日期，网址中的编号不作日期。",
+  "raw_sha256": "e9467bd77af9c2443c2caf26a44d29b25650c41d2193d48627f20ae1ec73254e",
+  "normalized_sha256": "7418b5f0b90e3866ccfa95b49f172f1073591bc50377a7925b4d59c39477b96a",
+  "raw_bytes": 45648,
+  "normalized_bytes": 7192,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

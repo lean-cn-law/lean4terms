@@ -1,6 +1,6 @@
 # Lean4Terms 研究状态
 
-2026-12-17 · [研究报告与证据](research/reports/README.md) · [资料索引](docs/sources.md) · [提交核验](https://github.com/lean-cn-law/lean4terms/actions/workflows/ci.yml) · [网站部署](https://github.com/lean-cn-law/lean4terms/actions/workflows/pages.yml)
+2026-12-20 · [研究报告与证据](research/reports/README.md) · [资料索引](docs/sources.md) · [提交核验](https://github.com/lean-cn-law/lean4terms/actions/workflows/ci.yml) · [网站部署](https://github.com/lean-cn-law/lean4terms/actions/workflows/pages.yml)
 
 [中文项目首页](README.md) · [English](README_EN.md) · [完整复现指南](docs/README.md) · [公开研究方向](docs/ROADMAP.md) · [参与共建](CONTRIBUTING.md) · [项目技能](.agents/skills/README.md)
 
@@ -12,7 +12,7 @@
 
 ## 本期报告
 
-[报告目录](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html)收录字节跳动与百度的企业综合报告、企业专项报告，以及平台通知与回应机会的跨企业专题。已发布版本为研究稿，仍待独立语义复核。仓库中的后续修订与已发布版本分别核对。[研究概览](README.md#研究概览与代表作)从登记资料和报告依赖生成版本、独立模型、规则、引用定理、报告和论点的统计。早期读本、协议索引和冻结试验单独保留。
+[报告目录](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html)收录字节跳动、阿里巴巴与百度的企业综合报告、企业专项报告，以及平台通知与回应机会的跨企业专题。已发布版本为研究稿，仍待独立语义复核。仓库中的后续修订与已发布版本分别核对。[研究概览](README.md#研究概览与代表作)从登记资料和报告依赖生成版本、独立模型、规则、引用定理、报告和论点的统计。早期读本、协议索引和冻结试验单独保留。
 
 复核现行报告请注明章节与版本。查找[早期公开复核问题](https://github.com/lean-cn-law/lean4terms/issues?q=is%3Aissue%20label%3A%22help%20wanted%22)时请沿用原问题编号，并核实后续研究是否改变了原来的前提。开放的 Issue 仅表示仍可讨论。
 
@@ -27,9 +27,15 @@
 
 [跨协议规则复算](research/inventory/README.md#跨协议规则的独立复算)对照参与方式、许可范围与责任限制。输入文件摘要、检查规模和修订前后的变化随每次研究验证生成。
 
+### 阿里巴巴与协作产品研究
+
+[阿里巴巴综合报告](research/inventory/alibaba.md)沿交易授权、任务中断、账号解绑与退款去向核对责任。[版本矩阵](research/inventory/alibaba-coverage.md)分列主协议、软件许可及相关文本，保留专业用户限制和未核实的地区入口。[企业专项报告](research/inventory/README.md#阿里巴巴企业研究)可按交易、协作或文娱问题进入。
+
+字节跳动研究增补[飞书组织交接](research/inventory/feishu-exit.md)、[飞书数据处理](research/inventory/feishu-data.md)和[美国 Lark 客户身份](research/inventory/lark-roles.md)。另有[飞书与千问办公对照](research/inventory/office-channels.md)。这些研究稿使用合成情形，待独立语义复核，未判断实际平台执行或法律责任。
+
 ### 字节跳动与跨企业通知研究
 
-[字节跳动综合报告](research/inventory/combined-remedies.md)区分作品同步、服务交付、行为许可与处置权。五篇[企业专项报告](research/inventory/README.md#字节跳动企业研究)分别检验内容治理、维权委托、付费素材、后付费结算与责任限制。[跨企业通知研究](research/articles/notice-opportunity/report.md)比较送达、收悉及实际回应机会。
+[字节跳动综合报告](research/inventory/combined-remedies.md)区分作品同步、服务交付、行为许可与处置权。[企业专项报告](research/inventory/README.md#字节跳动企业研究)还检验内容治理、维权委托、付费素材、后付费结算与责任限制。[跨企业通知研究](research/articles/notice-opportunity/report.md)比较送达、收悉及实际回应机会。
 
 ### 百度账号与产品协议
 

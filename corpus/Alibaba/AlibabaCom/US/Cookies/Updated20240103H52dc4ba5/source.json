@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-alibabacom-cookies-us-52dc4ba57544bbaa",
+  "agreement_id": "alibaba-alibabacom-cookies-us",
+  "official_url": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=21000405&cId=1306#/rule/detail?ruleId=21000405&cId=1306",
+  "retrieval_url": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=21000405&cId=1306#/rule/detail?ruleId=21000405&cId=1306",
+  "observed_at": "2026-12-20T07:33:16.243242+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2024-01-03",
+  "date_evidence": "国际站隐私政策及美国居民补充文件所引 Cookies 文件。正文列更新时间，末尾重复侧栏未计入。其余日期未单列。",
+  "raw_sha256": "d02f58e034c86b905a907e79495344193a48caddb71981dbca027a1724c10e0d",
+  "normalized_sha256": "34b2b47e50fc105d019f74973a1da3852ae9339be051e3cf979c3294dbf22750",
+  "raw_bytes": 259202,
+  "normalized_bytes": 19333,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "52dc4ba57544bbaa0a67968e1e85c7fd25b0e461228729b96ace5306ccc604f1",
+  "rendered_bytes": 619626,
+  "capture_note": "独立无登录浏览器读取同一地址的英文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T07:33:25.820234+08:00。"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "AccessRules-121c9b1569",
+    "id": "ATZ01",
+    "article": "AccessRules",
+    "modality": "限制",
+    "actor": "第三方代理或程序",
+    "when": "自动访问渠道",
+    "effect": "核对服务提供者或相应权利人的事先明示书面许可及限定行为",
+    "start": 1585,
+    "end": 3240,
+    "span_sha256": "121c9b1569e2b3ad8b7b9b3eef41dba7d046b4b819be3bdfaa4e0632e26ef3ce"
+  }
+]

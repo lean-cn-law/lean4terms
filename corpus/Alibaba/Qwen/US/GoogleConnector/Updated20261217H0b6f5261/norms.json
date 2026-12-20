@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "引言-35b355f4cd",
+    "id": "AQB01",
+    "article": "引言",
+    "modality": "优先",
+    "actor": "Qwen",
+    "when": "连接器取得的数据遇隐私政策不一致",
+    "effect": "在不一致范围内本须知优先",
+    "start": 261,
+    "end": 424,
+    "span_sha256": "35b355f4cd305f9b93234a83a185288d773dad8ca81b5aba9d10d5258f6370e1"
+  },
+  {
+    "clause": "4-56e76bf53e",
+    "id": "AQB02",
+    "article": "4",
+    "modality": "禁止",
+    "actor": "Qwen",
+    "when": "从谷歌接口获取的数据及由此衍生的数据",
+    "effect": "即使开启一般训练设置也不得用于改进通用模型",
+    "start": 3884,
+    "end": 4249,
+    "span_sha256": "56e76bf53e18fefdd318a3497f441bbf2956ad84df1d608d8c5417fa41c9ecc4"
+  }
+]

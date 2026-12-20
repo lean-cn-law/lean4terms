@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-hema-conduct-cn-3672f1fcccdfbc7a",
+  "agreement_id": "alibaba-hema-conduct-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202106232226_61698.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202106232226_61698.html",
+  "observed_at": "2026-12-19T23:30:44.023180+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": "2021-06-23",
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "正文明确作为会员协议补充且适用注册和X会员，未锁定所补充的会员协议版本。生效要经过法定程序，页面只列发布日期。其余日期未单列。",
+  "raw_sha256": "3672f1fcccdfbc7ada4539d58c70bbc29d087f457dadcb205f745dffe6911fc0",
+  "normalized_sha256": "cd7d15add3351adca0757ea8a3cdce8d6d95d351b705b77f016df336f4ccd96f",
+  "raw_bytes": 22102,
+  "normalized_bytes": 5051,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

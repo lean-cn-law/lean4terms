@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "七-9a9021e2dc",
+    "id": "AQDS01",
+    "article": "七",
+    "modality": "效果",
+    "actor": "平台",
+    "when": "选择清除云端个人数据并经二次确认",
+    "effect": "清除全部运动健康云数据且关闭同步",
+    "start": 1496,
+    "end": 1618,
+    "span_sha256": "9a9021e2dc05f4c543efdf3e3a139f44ecf2cdb8fe4ac5e2cb6c6946d389f440"
+  }
+]

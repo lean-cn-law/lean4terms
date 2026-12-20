@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "四-五-1-fffa210c45",
+    "id": "AHP01",
+    "article": "四.五.1",
+    "modality": "时间",
+    "actor": "用户",
+    "when": "通过盒马应用提交服务注销申请",
+    "effect": "申请成功后即时生效",
+    "start": 11421,
+    "end": 11475,
+    "span_sha256": "fffa210c45eafb91becb02470ff839673c281a51c702587ba832d3d0e7fbbd34"
+  },
+  {
+    "clause": "四-五-2-067deae4b4",
+    "id": "AHP02",
+    "article": "四.五.2",
+    "modality": "时间",
+    "actor": "用户",
+    "when": "联系客服申请服务注销",
+    "effect": "申请成功后十五天内生效",
+    "start": 11475,
+    "end": 11511,
+    "span_sha256": "067deae4b4013ade322708e957b83d26036e97b6ec3d85bc2d1f60ce5ce5f6ed"
+  },
+  {
+    "clause": "四-五-73236ccc68",
+    "id": "AHP03",
+    "article": "四.五",
+    "modality": "后果",
+    "actor": "提供者",
+    "when": "主动注销账号或盒马服务后",
+    "effect": "停止服务并依法删除或匿名化，保留技术困难和法定例外",
+    "start": 11511,
+    "end": 11637,
+    "span_sha256": "73236ccc6875708c9dfebae3d87e1f3608fb76700fce27c2e3eee7b5a198b96a"
+  }
+]

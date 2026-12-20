@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "IV-2-c6188b308a",
+    "id": "AQL01",
+    "article": "IV.2",
+    "modality": "权力",
+    "actor": "Qwen",
+    "when": "接报或主动发现违反使用政策",
+    "effect": "可暂停或拒绝账号继续访问，允许就误处置申诉",
+    "start": 7424,
+    "end": 7738,
+    "span_sha256": "c6188b308a27335164d00d3193b21e78d6d5aa7bc5a48e854deb63bf5f1d2c7f"
+  }
+]

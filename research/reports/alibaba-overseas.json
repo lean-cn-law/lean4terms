@@ -1,0 +1,60 @@
+{
+  "file": "research/inventory/alibaba-overseas.md",
+  "label": "阿里巴巴 · 淘宝境外交易",
+  "service": "Alibaba · Cross-border shopping on Taobao",
+  "claim": "注册和绑定号码不同时，地区线索可分开。中文若要求举证和解释缺一不可，英文二选一会改变部分认定。特定旧订单和退货数据义务可越过协议期满。",
+  "title": "Taobao Across Regions · Version Selection, Responses to Anomalies and Return Data",
+  "summary": "The mobile number at registration may differ from the currently linked number. Assuming an established anomaly, the strict Chinese reading differs from the English alternative precisely when the two response states differ. The outcome converges under a more permissive reading. A counterparty’s request and retention of return information can sustain distinct duties after expiry. Actual classification and enforcement remain unverified.",
+  "keywords": "淘宝 美国 境外购物 地区 实名 申辩 退货 语言 仲裁 删除",
+  "review": "核对订单接受页、实际地区认定与双语变更记录、举证标准、退货完成时点及必要保留期限。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "region": {
+      "section": "一、注册号码与当前绑定号码可以给出不同线索",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.selectors",
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.boundLater",
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.realNameControl",
+        "Lean4Terms.Analysis.Alibaba.TaobaoPlatform.territoryException",
+        "Lean4Terms.Analysis.Alibaba.TaobaoOverseas.loginScope",
+        "Lean4Terms.Analysis.Alibaba.TaobaoOverseasChinese.inactivityAndName"
+      ]
+    },
+    "answer": {
+      "section": "二、只作合理解释时，两种文字可能改变认定",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.whenItMatters",
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.permissiveReading",
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.noSilentCorrection",
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.sameAnswerOnly",
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.holdMixed",
+        "Lean4Terms.Analysis.Alibaba.TaobaoOverseas.eitherAnswer"
+      ],
+      "seeAlso": [
+        "alibaba-evidence/readings"
+      ]
+    },
+    "special": {
+      "section": "三、购物条款的优先范围止于它处理的事项",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.limitedPriority",
+        "Lean4Terms.Analysis.Alibaba.TaobaoShipping.browsing",
+        "Lean4Terms.Analysis.Alibaba.TaobaoShipping.assentAndTerm",
+        "Lean4Terms.Analysis.Alibaba.TaobaoShipping.riskHandover",
+        "Lean4Terms.Analysis.Alibaba.TaobaoOverseas.twoKindsOfDispute"
+      ]
+    },
+    "survival": {
+      "section": "四、停止续约后仍要查订单和收件资料",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.sameSurvivingDuty",
+        "Lean4Terms.Analysis.Alibaba.TaobaoLegs.survivalWithoutRenewal",
+        "Lean4Terms.Analysis.Alibaba.TaobaoShipping.retention",
+        "Lean4Terms.Analysis.Alibaba.TaobaoShipping.earlierLimit",
+        "Lean4Terms.Analysis.Alibaba.TaobaoShipping.noExtraWeek",
+        "Lean4Terms.Analysis.Alibaba.TaobaoOverseasChinese.orderAndDisclosure"
+      ]
+    }
+  }
+}

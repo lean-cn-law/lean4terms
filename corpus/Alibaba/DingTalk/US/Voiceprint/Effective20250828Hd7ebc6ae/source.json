@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-voiceprint-us-d7ebc6ae1fb270f8",
+  "agreement_id": "alibaba-dingtalk-voiceprint-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_simple/20250924111939589/20250924111939589.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_simple/20250924111939589/20250924111939589.html",
+  "observed_at": "2026-12-20T08:43:59.476884+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2025-08-28",
+  "last_updated_on": null,
+  "date_evidence": "国际站对话所引钉钉英文政策直接链接的声纹规则。标题下生效日期。其余日期未单列。",
+  "raw_sha256": "d7ebc6ae1fb270f8baa42b14d5b9275a7bd0a26b7bec6f4d25444447aee89442",
+  "normalized_sha256": "f79ae84ab8dfa66f8a7244cefc0b6e0ada5f15da5c140caa016e9db8502c9227",
+  "raw_bytes": 25215,
+  "normalized_bytes": 5348,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

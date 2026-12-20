@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/accio-signals.md",
+  "label": "Accio · 美国广告选择",
+  "service": "Alibaba · U.S. privacy controls",
+  "claim": "退出定向广告、浏览器信号、卖家查看最近浏览和第三方自营直销各有独立条件。",
+  "title": "Advertising Controls Across Accio and Alibaba.com",
+  "summary": "Tests affirmative consent, the scope of an opt-out, separate device settings and the difference between two California direct marketing clauses.",
+  "keywords": "Accio 国际站 美国 加州 广告 GPC DNT Cookie 敏感信息",
+  "review": "检查跨设备设置和选择生效凭据，确认州法适用、同意目的与数据类别。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "prior": {
+      "section": "一、特定敏感信息仍需检查肯定同意",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioSignals.affirmative",
+        "Lean4Terms.Analysis.Alibaba.InternationalUSPrivacy.signals"
+      ]
+    },
+    "signals": {
+      "section": "二、发送、检测和生效三步分开",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioSignals.signals"
+      ]
+    },
+    "devices": {
+      "section": "三、手机、浏览器和最近浏览分别核对",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioSignals.settings",
+        "Lean4Terms.Analysis.Alibaba.InternationalCookies.separate",
+        "Lean4Terms.Analysis.Alibaba.AccioCookies.browser",
+        "Lean4Terms.Analysis.Alibaba.DingCookie.browser"
+      ]
+    },
+    "marketing": {
+      "section": "四、第三方为自己直销时，两个条款差一项",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioSignals.thirdPartyMarketing"
+      ]
+    }
+  }
+}

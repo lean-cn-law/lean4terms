@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwennote-flagship-cn-bfd66b26f6c83da0",
+  "agreement_id": "alibaba-qwennote-flagship-cn",
+  "official_url": "https://docs.qwennote.cn/unlimited-terms",
+  "retrieval_url": "https://docs.qwennote.cn/unlimited-terms",
+  "observed_at": "2026-12-20T08:07:27.593159+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "官网帮助中心旗舰权益使用规则。未单列日期。排除文档导航与重复目录。",
+  "raw_sha256": "bfd66b26f6c83da016c948d2c5d2a5a23b857999863321cf2f2b013289e6da20",
+  "normalized_sha256": "9f9f0d972960640b24d8cd43142dd775ff86e28579ee1d6f699443c3a08e9100",
+  "raw_bytes": 177689,
+  "normalized_bytes": 11631,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

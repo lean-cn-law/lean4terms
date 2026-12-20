@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "1-2-aa48eddda4",
+    "id": "ACUT01",
+    "article": "1.2",
+    "modality": "优先",
+    "actor": "双方",
+    "when": "产品条款与其他附加协议冲突",
+    "effect": "仅在冲突附加协议所辖产品部分优先适用后者",
+    "start": 1268,
+    "end": 1924,
+    "span_sha256": "aa48eddda4597354d6aa423a71e0728534eef07d5a748584ea494df7946c24f5"
+  }
+]

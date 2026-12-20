@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "二-3-2e036ceea2",
+    "id": "AVP01",
+    "article": "二.3",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "使用通用红包",
+    "effect": "可拆分多次及叠加，通常上限十个",
+    "start": 359,
+    "end": 411,
+    "span_sha256": "2e036ceea20a28caa9bdfe8029745977091edd2e181a281b6c22629464ea3369"
+  },
+  {
+    "clause": "六-1-dba2ae71b5",
+    "id": "AVP02",
+    "article": "六.1",
+    "modality": "顺位",
+    "actor": "双方",
+    "when": "活动特殊规则与通用规则冲突",
+    "effect": "按活动特殊规则",
+    "start": 952,
+    "end": 1020,
+    "span_sha256": "dba2ae71b5d7fe8c9886c28e05be290dff7bd2713ee1795b8c6d15fd3544d1ff"
+  }
+]

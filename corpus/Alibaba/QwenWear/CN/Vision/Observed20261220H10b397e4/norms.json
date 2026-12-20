@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "四-一-a3e7ffc0c1",
+    "id": "AQDV01",
+    "article": "四.一",
+    "modality": "范围",
+    "actor": "平台",
+    "when": "首次开启总开关",
+    "effect": "弹窗说明并要求主动勾选，首次确认后再次开启无需重复确认",
+    "start": 1288,
+    "end": 1424,
+    "span_sha256": "a3e7ffc0c1cab4c361a56d3be214abd3f2b9c7329d33961d111565da3879fc29"
+  }
+]

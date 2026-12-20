@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-hema-redemption-cn-a0c05bf47030d05d",
+  "agreement_id": "alibaba-hema-redemption-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202104302116_24676.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202104302116_24676.html",
+  "observed_at": "2026-12-19T23:46:38.356668+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-02-26",
+  "date_evidence": "礼品卡章程链接的使用范围，页首列最近更新日期。其余日期未单列。",
+  "raw_sha256": "a0c05bf47030d05d0a15421aa936dfe3eb22c5b100e2dcd9e8131506f2ecf242",
+  "normalized_sha256": "63c31e37075df360b0bda5a907a435b040ae36a4ce7942cef36ffea5135319d7",
+  "raw_bytes": 13101,
+  "normalized_bytes": 1739,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

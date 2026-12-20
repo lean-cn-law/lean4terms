@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-zaodian-use-cn-4b7998cd59ea5d7d",
+  "agreement_id": "alibaba-zaodian-use-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20250718142309302/20250718142309302.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20250718142309302/20250718142309302.html",
+  "observed_at": "2026-12-20T04:29:38.587950+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "正文未单列发布、生效、更新日期，不以标题或链接编号推算。",
+  "raw_sha256": "4b7998cd59ea5d7ddf70f22afa94c8c5ab4e41a6ddff7600f886ae2a7c03808d",
+  "normalized_sha256": "e7c01bae7bc9e82b57a782931725fe74f0f9220b580cf3046b583505c12ac86d",
+  "raw_bytes": 264209,
+  "normalized_bytes": 30799,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

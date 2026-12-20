@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/qwenwork-agent.md",
+  "label": "千问办公 · 代理操作",
+  "service": "Alibaba · Qwen Work agent operations",
+  "claim": "未及时制止能否归责取决于干预机会的读法。即使归属成立，仍须独立查终端授权、鉴权及降级义务。",
+  "title": "Attributing Automated Actions in Qwen Work",
+  "summary": "Two readings of inaction separate actual intervention opportunities from attribution. A proposed time test preserves explicit consent cases without relaxing developer duties.",
+  "keywords": "千问办公 代理 操作 授权 干预 降级 接口",
+  "review": "查设备端启用记录、收悉和发出时间、接口许可及其他主动行为。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "instruction": {
+      "section": "一、未制止与明示指令有不同的证明条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkAgent.omission",
+        "Lean4Terms.Analysis.Alibaba.QwenWork.intervene"
+      ]
+    },
+    "window": {
+      "section": "二、干预窗口可以检验，开发者的禁令仍独立",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkAgent.cutoff",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPlatform.auth"
+      ]
+    },
+    "controls": {
+      "section": "三、有授权仍可能需要降级处理",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkAgent.layered",
+        "Lean4Terms.Analysis.Alibaba.QwenWork.control"
+      ]
+    },
+    "interface": {
+      "section": "四、接口许可、外部代理接入和评测分别核实",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkAgent.interface",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkLegal.conditions"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-tmallgenie-algorithms-cn-f107bc4897f9bed5",
+  "agreement_id": "alibaba-tmallgenie-algorithms-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_other/20221110170242481/20221110170242481.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_other/20221110170242481/20221110170242481.html",
+  "observed_at": "2026-12-20T02:50:45.026232+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": "2022-11-11",
+  "effective_on": null,
+  "last_updated_on": "2023-10-20",
+  "date_evidence": "说明标题下分别列明发布、更新日期。其余日期未单列。",
+  "raw_sha256": "f107bc4897f9bed5a2623b96749eda5afc7247cae14c8c598df7c12775b30e7d",
+  "normalized_sha256": "51ab9e0f7ac528cef4569d6a0092a73fd1bf9ddc319a589416da13b7c03cd7d2",
+  "raw_bytes": 41838,
+  "normalized_bytes": 6384,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

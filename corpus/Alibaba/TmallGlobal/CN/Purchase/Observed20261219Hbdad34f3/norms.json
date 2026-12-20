@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "开篇-32d7352aff",
+    "id": "ATI01",
+    "article": "开篇",
+    "modality": "关系",
+    "actor": "用户",
+    "when": "用淘宝账号登录",
+    "effect": "天猫与天猫国际主体不同，规则不当然通用",
+    "start": 128,
+    "end": 346,
+    "span_sha256": "32d7352aff10cebc9ba3b3fb731b7abb921997a760a67e23a573a5c5bdebf41e"
+  },
+  {
+    "clause": "3-312f0306d7",
+    "id": "ATI02",
+    "article": "3",
+    "modality": "限制",
+    "actor": "用户",
+    "when": "购买进口商品",
+    "effect": "承诺限个人自用且不二次销售",
+    "start": 568,
+    "end": 608,
+    "span_sha256": "312f0306d74aa77ec7130f0cac05a524c5f803375c78e91492321f7ac909b1bb"
+  },
+  {
+    "clause": "6-88b0344d45",
+    "id": "ATI03",
+    "article": "6",
+    "modality": "义务",
+    "actor": "用户",
+    "when": "为顺利交易",
+    "effect": "阅读理解并签署用户服务、隐私、服务条款规则和支付宝代理购汇文件",
+    "start": 766,
+    "end": 864,
+    "span_sha256": "88b0344d4547911b887bb5d886c8b2b8d0ab7a473ed2f277cb1d9733d0fec04b"
+  }
+]

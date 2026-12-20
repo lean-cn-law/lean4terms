@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "4-b1639237f9",
+    "id": "AYUV01",
+    "article": "4",
+    "modality": "授权",
+    "actor": "会员",
+    "when": "开启自动续订",
+    "effect": "未另作说明时可委托支付渠道于周期届满当日或紧接其后扣取下期费用",
+    "start": 16124,
+    "end": 16497,
+    "span_sha256": "b1639237f956adb9cf1dce1d13378f2ffc2d910f1ff6f1f97eb40e3f6406073e"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "file": "research/inventory/office-channels.md",
+  "label": "飞书 · 千问办公 · 钉钉",
+  "service": "Feishu · Qwen Work · DingTalk",
+  "claim": "消息频道、开放平台授权和会议文件各有控制者。撤回一个入口不足以确定另外的访问状态和既有标注。",
+  "title": "Revocation Across Feishu and Qwen Work",
+  "summary": "Compares channel configuration with transmission authorization, meeting hosts with initiators, and speaker labels with intermediate voice features. A two-receipt test assumes independent access paths. No actual integration is inferred.",
+  "keywords": "飞书 千问办公 钉钉 消息 频道 会议 录音 声纹 权限",
+  "review": "核查频道接入方式、独立访问路径、文件归属和历史标注处理。",
+  "form": "topic",
+  "group": "Office",
+  "findings": {
+    "channel": {
+      "section": "一、配置频道不能替代飞书侧的授权记录",
+      "proofs": [
+        "Lean4Terms.Analysis.Office.Channels.distinct"
+      ],
+      "seeAlso": [
+        "feishu-data/sharing"
+      ]
+    },
+    "receipts": {
+      "section": "二、关闭一端还需要什么回执",
+      "proofs": [
+        "Lean4Terms.Analysis.Office.Channels.receipts"
+      ]
+    },
+    "hosts": {
+      "section": "三、录制主持人与会议发起人可以分离",
+      "proofs": [
+        "Lean4Terms.Analysis.Office.Channels.roles",
+        "Lean4Terms.Analysis.Alibaba.DingBasicPrivacy.localOnly"
+      ],
+      "seeAlso": [
+        "qwenwork-voice/recording"
+      ]
+    },
+    "labels": {
+      "section": "四、中间特征、长期标注与可见范围分别核查",
+      "proofs": [
+        "Lean4Terms.Analysis.Office.Channels.labels"
+      ],
+      "seeAlso": [
+        "qwenwork-voice/withdraw"
+      ]
+    }
+  }
+}

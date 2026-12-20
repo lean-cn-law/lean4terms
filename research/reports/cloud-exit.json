@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/cloud-exit.md",
+  "label": "阿里云 · 主动注销",
+  "service": "Alibaba · Cloud account cancellation in China and the US",
+  "claim": "两站的自动核查都可能因费用未结而终止。投诉另给平台中止权。对于同一账号能否再次申请注册，两份文件的时间条件不同。",
+  "title": "Cancellation Checks and Registration After Closure on Alibaba Cloud",
+  "summary": "Both sites require a new application after a failed check. A complaint triggers a separate discretion. The two texts differ on when another person may apply for the identifier.",
+  "keywords": "阿里云 注销 未结费用 投诉 举证 自动核查 保护期 重新注册",
+  "review": "逐个账号查核查结果、重提记录、其他服务终止与保护期。查平台能否把投诉和欠费分开出示。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "retry": {
+      "section": "一、无法强行停止核查与系统自行终止可以同时发生",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExit.failedThenRetried",
+        "Lean4Terms.Analysis.Alibaba.CloudCancellation.verification",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalCancellation.standard"
+      ]
+    },
+    "complaint": {
+      "section": "二、投诉影响注销和冻结的证据门槛不同",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExit.complaint",
+        "Lean4Terms.Analysis.Alibaba.CloudWebsite.counterEvidence"
+      ]
+    },
+    "account": {
+      "section": "三、一个账号退出不足以回答全部会员关系",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExit.secondAccount"
+      ]
+    },
+    "reuse": {
+      "section": "四、再次注册的时间与旧责任归属须分查",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExit.oldAndNew",
+        "Lean4Terms.Analysis.Alibaba.CloudCancellation.waiver"
+      ]
+    }
+  }
+}

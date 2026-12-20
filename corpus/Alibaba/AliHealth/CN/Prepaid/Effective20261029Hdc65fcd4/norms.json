@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "四-2-4c61e45de9",
+    "id": "AHC01",
+    "article": "四.2",
+    "modality": "计算",
+    "actor": "退卡人",
+    "when": "申请退卡",
+    "effect": "剩余本金扣已用充值赠金，小于或等于零无现金",
+    "start": 3567,
+    "end": 3657,
+    "span_sha256": "4c61e45de97d22b0ae40d67cdcee054e6af7d5e992e34bdd8adc38b169fa6121"
+  },
+  {
+    "clause": "四-4-b25d68f9fb",
+    "id": "AHC02",
+    "article": "四.4",
+    "modality": "期限",
+    "actor": "服务商",
+    "when": "退卡申请资料经核查无误",
+    "effect": "30个工作日内退至购卡支付账户",
+    "start": 3728,
+    "end": 3777,
+    "span_sha256": "b25d68f9fb88cacc5b331a59a674939e7d9621237ff211240cd1abc33285cad6"
+  }
+]

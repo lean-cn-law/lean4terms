@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "4-5-1-277a6cdab8",
+    "id": "AKCO01",
+    "article": "4.5.1",
+    "modality": "效果",
+    "actor": "夸克",
+    "when": "关闭碳账户服务",
+    "effect": "账号同步注销并停收停用清空相关信息，申请前仍有未用积分涉及清零",
+    "start": 1844,
+    "end": 1975,
+    "span_sha256": "277a6cdab893c50dc6a03e05cfdd87243806a3de673cdb917f9f7e7cb42b96ac"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "file": "research/inventory/tmall-refund.md",
+  "label": "天猫国际 · 退货计时与退款通知",
+  "service": "Alibaba · Tmall Global return and refund timing",
+  "claim": "天猫国际退货须查谁确认收货、何时填单。商家拒绝后修改期可能先到，通知支付机构还不能证明到账。",
+  "title": "Tmall Global Returns, Receipt Confirmation and Refund Deadlines",
+  "summary": "The Chinese text looks for the seller’s confirmation and the English text names the buyer. Chinese prevails within the linked edition. A refusal can start a shorter modification period. A proposed review step protects access to decisions but can delay closure. Order logs, actual payment and version applicability remain open.",
+  "keywords": "天猫国际 进口 退货 上门取件 退款 240小时 支付宝 仲裁 Tmall Global",
+  "review": "查订单签约页与版本、取件回传时间、退款拒绝是否以确认为前置、两段期限的先后处理、实际付款及争议处理规范。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "site": {
+      "section": "一、淘宝账号进入的网站有自己的协议和处理程序",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TmallAccounts.siteAndForum",
+        "Lean4Terms.Analysis.Alibaba.TmallImport.logIn",
+        "Lean4Terms.Analysis.Alibaba.TmallImport.prerequisites",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.merchantScope"
+      ]
+    },
+    "alternatives": {
+      "section": "二、退款申请、同意退货与通知付款分别发生",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.afterHour",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.sellerResponse",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.noScan",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.refundOnly"
+      ]
+    },
+    "pickup": {
+      "section": "三、取件取消重启一百六十八小时，回传物流还要查起算点",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.pickup",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.restarted",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.restartExample"
+      ]
+    },
+    "language": {
+      "section": "四、买家与商家确认相反时，两个版本指向不同结果",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.actorSwitch",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.triggerPreservation",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.reverseAndUnknown"
+      ]
+    },
+    "refusal": {
+      "section": "五、拒绝后的一百二十小时可能先到",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.separateRefusal",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.earlierClosure",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalRules.relativeDates",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalUser.dispute",
+        "Lean4Terms.Analysis.Alibaba.TmallGlobalUser.accountNotContract",
+        "Lean4Terms.Analysis.Alibaba.TmallRefund.clocksNotSettlement",
+        "Lean4Terms.Analysis.Alibaba.TmallRefund.retentionNotProof",
+        "Lean4Terms.Analysis.Alibaba.TmallRefund.heldForAccess",
+        "Lean4Terms.Analysis.Alibaba.TmallRefund.costOfReview"
+      ]
+    }
+  }
+}

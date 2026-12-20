@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacloud-videoprivacy-cn-410f640257a90799",
+  "agreement_id": "alibaba-alibabacloud-videoprivacy-cn",
+  "official_url": "https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud202112151438_20307.html",
+  "retrieval_url": "https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud202112151438_20307.html",
+  "observed_at": "2026-12-20T07:46:43.889678+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-08-05",
+  "date_evidence": "英文视频政策给出的中文链接。中文正文更新日晚于英语文本，未把不同日期视为同次修订。其余日期未单列。",
+  "raw_sha256": "410f640257a907990be11e115951d9ce209f77121af6e4064289ca6f900bb8a0",
+  "normalized_sha256": "e7309652a20bebed419b7ce0015b0ab6ad1ddd67057b7f5421f2e5bbebfd306f",
+  "raw_bytes": 111914,
+  "normalized_bytes": 26389,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

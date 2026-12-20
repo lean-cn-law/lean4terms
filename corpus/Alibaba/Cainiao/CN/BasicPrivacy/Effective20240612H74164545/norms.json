@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "8-3-1-4-cd970097f0",
+    "id": "ACH01",
+    "article": "8.3.1.4",
+    "modality": "请求",
+    "actor": "用户",
+    "when": "停用服务或已按流程注销",
+    "effect": "可提出删除请求，所引第十三条联系路径须与第十二条对照",
+    "start": 9715,
+    "end": 9758,
+    "span_sha256": "cd970097f0e5e67c57728b5a26e744716c34c698eaf2fe9d18c11cf991503194"
+  },
+  {
+    "clause": "8-5-1-bf3e9c785a",
+    "id": "ACH02",
+    "article": "8.5.1",
+    "modality": "义务",
+    "actor": "菜鸟",
+    "when": "账号注销后",
+    "effect": "停止产品服务并依法删除或匿名化",
+    "start": 10291,
+    "end": 10478,
+    "span_sha256": "bf3e9c785a496fc6c25957ee72af7e6524cf2598fb29f6a3da63cb6c8ac9c20f"
+  },
+  {
+    "clause": "12-1-82174c9f4a",
+    "id": "ACH03",
+    "article": "12.1",
+    "modality": "义务",
+    "actor": "菜鸟",
+    "when": "通过所列方式提出请求",
+    "effect": "十五个工作日内回复，还要核对可不答复情形",
+    "start": 13097,
+    "end": 13135,
+    "span_sha256": "82174c9f4a602612943e4a540ec5966883cfe7a93110d4e0a27b8c9cdc09fe2b"
+  }
+]

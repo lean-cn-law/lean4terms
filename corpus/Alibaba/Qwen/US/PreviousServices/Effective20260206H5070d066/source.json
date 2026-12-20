@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-qwen-previousservices-us-5070d0668e3d4009",
+  "agreement_id": "alibaba-qwen-previousservices-us",
+  "official_url": "https://p.qwen.com/140092c1/terms-service?hideNavBar=true&inFullScreen=1&qwcontainer=qk&webCompassApp=true&uc_biz_str=OPT%3AIMMERSIVE%401&lang=en-US",
+  "retrieval_url": "https://p.qwen.com/140092c1/terms-service?hideNavBar=true&inFullScreen=1&qwcontainer=qk&webCompassApp=true&uc_biz_str=OPT%3AIMMERSIVE%401&lang=en-US",
+  "observed_at": "2026-12-20T05:15:46.164781+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-02-06",
+  "last_updated_on": null,
+  "date_evidence": "服务协议所列 Previous Versions 页面，保留前一版的适用范围与生效日期，未以当前版替换。其余日期未单列。",
+  "raw_sha256": "bd9f22ccd561db6192bba56e5c5b1298c3307d09163469a12a118dc6974d69c8",
+  "normalized_sha256": "96eb81ef703fb54a327dff18cea3b4b5babcbadd487d6a74e14138f096d5c800",
+  "raw_bytes": 2210,
+  "normalized_bytes": 28186,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract",
+  "rendered_sha256": "5070d0668e3d400975ed98ee0c8cab799ada65f2b24bca2a3007830d7672b9a0",
+  "rendered_bytes": 45737,
+  "capture_note": "独立无登录浏览器读取同一地址的英文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T05:16:30.173663+08:00。"
+}

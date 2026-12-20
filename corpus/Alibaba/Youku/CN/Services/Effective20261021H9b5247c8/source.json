@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-youku-services-cn-9b5247c80fd45dc4",
+  "agreement_id": "alibaba-youku-services-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_unification/suit_bu1_unification202005142208_14749.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_unification/suit_bu1_unification202005142208_14749.html",
+  "observed_at": "2026-12-19T21:38:40.131692+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": "2026-10-14",
+  "effective_on": "2026-10-21",
+  "last_updated_on": null,
+  "date_evidence": "页首列明发布、生效日期。其余日期未单列。",
+  "raw_sha256": "9b5247c80fd45dc47c082700d695b93cd94ef77f516b44af48c394a8ace13e33",
+  "normalized_sha256": "fefd1d96d5958d7f59a0c1402c39f99d219304ec2dde1883a17b0e541b0983f6",
+  "raw_bytes": 103800,
+  "normalized_bytes": 38914,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

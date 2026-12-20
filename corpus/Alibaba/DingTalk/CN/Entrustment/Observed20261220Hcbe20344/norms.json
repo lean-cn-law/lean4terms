@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "2-1-f4b17ee65a",
+    "id": "ADDP01",
+    "article": "2.1",
+    "modality": "范围",
+    "actor": "钉钉",
+    "when": "实现钉钉服务的企业控制数据委托处理",
+    "effect": "组织为处理者，钉钉依管理员配置和服务功能自动化受托处理",
+    "start": 2342,
+    "end": 2686,
+    "span_sha256": "f4b17ee65ac9b5a6a51dbfc0e6d909c3836d3296dd735b7c47e485e5e16c4082"
+  },
+  {
+    "clause": "9-3-b892e07c12",
+    "id": "ADDP02",
+    "article": "9.3",
+    "modality": "优先",
+    "actor": "双方",
+    "when": "本协议与钉钉服务协议冲突",
+    "effect": "本协议相关约定优先",
+    "start": 8540,
+    "end": 8668,
+    "span_sha256": "b892e07c124f08f245a275063b0e1cad9e740ebd0810bd1bbfe4f0ada7736701"
+  }
+]

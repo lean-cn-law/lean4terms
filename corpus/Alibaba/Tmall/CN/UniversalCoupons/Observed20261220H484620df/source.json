@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-tmall-universalcoupons-cn-484620dfb10fe767",
+  "agreement_id": "alibaba-tmall-universalcoupons-cn",
+  "official_url": "https://pages.tmall.com/wow/z/rules/act/tongyonghongbaoty",
+  "retrieval_url": "https://pages.tmall.com/wow/z/rules/act/tongyonghongbaoty",
+  "observed_at": "2026-12-20T01:56:49.685461+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "会员权益规则明确纳入的通用红包通用规则。未标明统一日期。",
+  "raw_sha256": "ede4a4c73521139c6d90b64707332e2764f3783616129f4ea302451f2cb14f63",
+  "normalized_sha256": "3e2774e4d0ca40150607c219ab89808260aac2b4ec0df1d56604be2ab8e6871b",
+  "raw_bytes": 53138,
+  "normalized_bytes": 3527,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "484620dfb10fe7676bb22899ede5a652ef81dbfc023e60f3cad4210295099cb7",
+  "rendered_bytes": 197568,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T01:57:05.895691+08:00。"
+}

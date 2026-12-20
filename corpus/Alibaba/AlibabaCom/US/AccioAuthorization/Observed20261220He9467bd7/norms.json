@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "3-2-11e315c925",
+    "id": "AIA01",
+    "article": "3.2",
+    "modality": "义务",
+    "actor": "国际站与Accio主体",
+    "when": "撤回授权",
+    "effect": "停止共同处理，先前处理的信息仍受各自隐私政策约束",
+    "start": 5345,
+    "end": 5694,
+    "span_sha256": "11e315c92559d919855e062b908ed554fe46989f91f77042b5cfc61b9e5377ca"
+  },
+  {
+    "clause": "8-c0a312f7e8",
+    "id": "AIA02",
+    "article": "8",
+    "modality": "优先",
+    "actor": "三方",
+    "when": "与其他条款冲突且涉及互联服务目的",
+    "effect": "在相关冲突范围内适用本协议",
+    "start": 6707,
+    "end": 7095,
+    "span_sha256": "c0a312f7e8eaab5005e286fe8779fdb55fadb79170ebb281fa16aa010a7a9313"
+  }
+]

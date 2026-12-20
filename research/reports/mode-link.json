@@ -1,0 +1,38 @@
+{
+  "file": "research/inventory/mode-link.md",
+  "label": "国际站 · Accio 互联",
+  "service": "Alibaba · Accio account linkage",
+  "claim": "撤回互联授权、取消自动续订与停用第三方服务各有自己的触发条件。",
+  "title": "Withdrawal and Recurring Charges",
+  "summary": "Tests linkage, joint processing and renewal separately. A proposed fallback keeps cancellation reachable when the original path is lost after withdrawal.",
+  "keywords": "Accio 关联 共同处理 撤回 自动续订 入口",
+  "review": "核实授权页、撤回生效时间、独立账单入口与经销商回执。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "creation": {
+      "section": "一、凭据复用与授权接受分开留证",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeLink.created",
+        "Lean4Terms.Analysis.Alibaba.InternationalAuthorization.newAccount"
+      ]
+    },
+    "switches": {
+      "section": "二、三个操作各切断哪条路径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeLink.independent",
+        "Lean4Terms.Analysis.Alibaba.InternationalAuthorization.consent",
+        "Lean4Terms.Analysis.Alibaba.InternationalAuthorization.priority"
+      ]
+    },
+    "fallback": {
+      "section": "三、撤回后保留无需再授权的取消路径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeLink.alternative"
+      ],
+      "seeAlso": [
+        "mode-billing/route"
+      ]
+    }
+  }
+}

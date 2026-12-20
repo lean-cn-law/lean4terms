@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwen-memory-cn-6cf7ece712402ecf",
+  "agreement_id": "alibaba-qwen-memory-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_other/20260727102217955/20260727102217955.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_other/20260727102217955/20260727102217955.html",
+  "observed_at": "2026-12-20T05:15:44.043723+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-07-31",
+  "date_evidence": "页首列明更新日期。其余日期未单列。",
+  "raw_sha256": "6cf7ece712402ecf642b0b40def19c7b0dace75e70b6501a743473af6d0728d6",
+  "normalized_sha256": "b98e583f278e40b01e3825c1cdcb999876d591e51d192eccc72c64852b8f713f",
+  "raw_bytes": 20664,
+  "normalized_bytes": 3532,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

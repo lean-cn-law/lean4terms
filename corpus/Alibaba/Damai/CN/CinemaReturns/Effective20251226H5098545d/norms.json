@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "三-2-49d8b5ea50",
+    "id": "ADF01",
+    "article": "三.2",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "一般用户每自然月快速自助退改各两次",
+    "effect": "超额仍可请求协助沟通，会员升级以页面为准",
+    "start": 1079,
+    "end": 1218,
+    "span_sha256": "49d8b5ea50604dacbf6a9590c5f1187b6c9aed9852037934526cb776b4eed769"
+  },
+  {
+    "clause": "五-1-04f2505523",
+    "id": "ADF02",
+    "article": "五.1",
+    "modality": "条件",
+    "actor": "购票人",
+    "when": "一笔订单符合影城和协议政策",
+    "effect": "改签限一次，改后不再支持退改，微信小程序不支持改签",
+    "start": 2314,
+    "end": 2389,
+    "span_sha256": "04f250552340a04e5adaeadc9fcbd6a0f010a54f9551cb8daa08b4bcb47556be"
+  }
+]

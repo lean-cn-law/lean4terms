@@ -1,0 +1,40 @@
+{
+  "file": "research/inventory/cloud-exam.md",
+  "label": "阿里云 · 认证考试",
+  "service": "Alibaba · Certification and exam charges",
+  "claim": "身份信息不符和取消资格可能对应不同退费时点。公示、作废未用考券和索赔还需另证违规及损失。",
+  "title": "Identity, Refunds and Exam Vouchers on Alibaba Cloud",
+  "summary": "Two readings of a no-refund clause diverge before disqualification. Publication, voucher cancellation and compensation have separate triggers, as do score review and correction of identity data.",
+  "keywords": "阿里云 认证 身份 考试费 考券 成绩 Pearson VUE",
+  "review": "分别核实报考者、付款人、核验差异、取消决定、适用考试规则及可能的授权或损失证据。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "finding": {
+      "section": "一、查出差异和取消资格之间有一个判断空档",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExam.disqualification",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.qualifications"
+      ]
+    },
+    "sanction": {
+      "section": "二、作废全部未用考券需要哪类违规",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExam.sanction",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.exam"
+      ]
+    },
+    "correction": {
+      "section": "三、不提供成绩复核仍能走资料更正渠道",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExam.correctIdentity"
+      ]
+    },
+    "venue": {
+      "section": "四、场地提供方和代报名者各自承担什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudExam.candidate"
+      ]
+    }
+  }
+}

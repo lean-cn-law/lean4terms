@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwen-theater-cn-1ad707f5e23b729f",
+  "agreement_id": "alibaba-qwen-theater-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20251211093519996/20251211093519996.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20251211093519996/20251211093519996.html",
+  "observed_at": "2026-12-20T03:14:45.251065+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "功能须知没有明示发布日期、生效日期或更新时间。",
+  "raw_sha256": "1ad707f5e23b729ff75ed5f1a8f078940861f9ba5d26d1a43dda8f0a1d4f398c",
+  "normalized_sha256": "d4c680eb0f584a6f174abdc94b0d2181e6a0fdf43445805457ec21a1e4fe83f7",
+  "raw_bytes": 35855,
+  "normalized_bytes": 4029,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

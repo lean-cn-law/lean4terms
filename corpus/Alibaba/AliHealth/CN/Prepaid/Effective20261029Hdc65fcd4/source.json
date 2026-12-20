@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alihealth-prepaid-cn-dc65fcd4586841a4",
+  "agreement_id": "alibaba-alihealth-prepaid-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/product/20220527170045913/20220527170045913.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/product/20220527170045913/20220527170045913.html",
+  "observed_at": "2026-12-19T23:30:44.113687+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-10-29",
+  "last_updated_on": null,
+  "date_evidence": "页首列明生效日期。其余日期未单列。",
+  "raw_sha256": "dc65fcd4586841a4e9c0da23178d622fc5845d86500d48ebe3458614c836d945",
+  "normalized_sha256": "a37127bf2447c298af8ec1bbba7db327176c259d439a3832122846552692c98c",
+  "raw_bytes": 72448,
+  "normalized_bytes": 14746,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

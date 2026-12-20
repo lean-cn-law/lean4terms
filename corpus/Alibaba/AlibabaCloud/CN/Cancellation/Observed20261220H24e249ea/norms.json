@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "2-3-18285caf0f",
+    "id": "ACLC01",
+    "article": "2.3",
+    "modality": "效果",
+    "actor": "平台",
+    "when": "自动核查发现未履行合同或其他未结事项",
+    "effect": "提示错误并终止流程，不会自动恢复",
+    "start": 493,
+    "end": 642,
+    "span_sha256": "18285caf0fbe66137adeed203f81a9d5ceac532dac75b2076d977add2fd935d2"
+  }
+]

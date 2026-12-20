@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-qwen-privacy-us-6294bd3ce1c30595",
+  "agreement_id": "alibaba-qwen-privacy-us",
+  "official_url": "https://qwen.ai/privacypolicy",
+  "retrieval_url": "https://qwen.ai/privacypolicy",
+  "observed_at": "2026-12-20T03:14:47.274651+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-12-17",
+  "last_updated_on": null,
+  "date_evidence": "页首列明生效日期。其余日期未单列。",
+  "raw_sha256": "0774a8f9a327f543504a99e5c322b620968c12138699a70a0b7b03266dcf0dd2",
+  "normalized_sha256": "2db92a4f7e34c98c8063e3a4fa117c81cc294397445880e2df9856f57a566e74",
+  "raw_bytes": 88880,
+  "normalized_bytes": 37880,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "6294bd3ce1c30595e642a012d6c72a62bc185651e4b6e126c3094ef7d3881f9d",
+  "rendered_bytes": 332913,
+  "capture_note": "独立无登录浏览器读取同一地址的英文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T03:15:59.609788+08:00。"
+}

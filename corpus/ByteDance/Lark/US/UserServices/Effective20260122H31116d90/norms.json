@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "1-375b39008d",
+    "id": "FLU01",
+    "article": "1",
+    "modality": "主体",
+    "actor": "服务提供者",
+    "when": "美国Lark个人用户与授权用户",
+    "effect": "TikTok_USDS_Joint_Venture_LLC为美国运营者及签约方，另列服务伙伴",
+    "start": 217,
+    "end": 1590,
+    "span_sha256": "375b39008d86b4caa112184366834614fefbbbf433c0c22467ad675d4f575f2d"
+  },
+  {
+    "clause": "3-8920a876a8",
+    "id": "FLU02",
+    "article": "3",
+    "modality": "身份",
+    "actor": "自然人",
+    "when": "使用服务",
+    "effect": "区分个人与获授权或受邀请的用户",
+    "start": 3213,
+    "end": 3577,
+    "span_sha256": "8920a876a818b7ec6f4dc4ead518a348c1c758eb7775ea9abbf78a2627f3b62e"
+  },
+  {
+    "clause": "3-646eb449ea",
+    "id": "FLU03",
+    "article": "3",
+    "modality": "范围",
+    "actor": "自然人",
+    "when": "个人使用Lark",
+    "effect": "以商业及职业目的为对象，排除面向个人家庭或家居用途的消费定位",
+    "start": 3012,
+    "end": 3213,
+    "span_sha256": "646eb449eae095b490cc5761d404ad9fc1b799c058bfe52cf5a25dd812f6c69f"
+  }
+]

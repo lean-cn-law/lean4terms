@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "三-1-c18cfe2d02",
+    "id": "AQDC01",
+    "article": "三.1",
+    "modality": "义务",
+    "actor": "接收方",
+    "when": "合格投诉进入处理流程",
+    "effect": "在五至十个工作日内处理并反馈",
+    "start": 1164,
+    "end": 1240,
+    "span_sha256": "c18cfe2d026130121b124058660c809c2856a272dc8f919bb2d0d5b19bf5296b"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "引言-d29aff6fc1",
+    "id": "AQWNK01",
+    "article": "引言",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "接入第三方组件",
+    "effect": "严格安全监测并审慎保护",
+    "start": 61,
+    "end": 170,
+    "span_sha256": "d29aff6fc1e21f0e103797f38a59680587f29cf9ac50cde1d59019f8a7028630"
+  }
+]

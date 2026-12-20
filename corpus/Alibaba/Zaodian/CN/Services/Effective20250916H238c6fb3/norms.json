@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "四-5-320a89a07d",
+    "id": "AZD01",
+    "article": "四.5",
+    "modality": "义务",
+    "actor": "造点",
+    "when": "收到本人账号注销申请",
+    "effect": "及时处理，条件和后果另引夸克账号注销协议",
+    "start": 2720,
+    "end": 3016,
+    "span_sha256": "320a89a07dbcbf87aa0b9b68446651ae49ebd8a8c25d517f010eaee75637c399"
+  },
+  {
+    "clause": "十-4-0b692f8dc7",
+    "id": "AZD02",
+    "article": "十.4",
+    "modality": "许可",
+    "actor": "造点",
+    "when": "为服务优化模型安全等",
+    "effect": "获取输入输出和发布信息的免费全球永久非独占可转让及再许可权",
+    "start": 9077,
+    "end": 9234,
+    "span_sha256": "0b692f8dc78f5147fb1ab459c563f8e4328b8804620c4287423cbf97ec9f5a49"
+  }
+]

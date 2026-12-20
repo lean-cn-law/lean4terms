@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-amap-family-cn-c09e48b5a3da1bfe",
+  "agreement_id": "alibaba-amap-family-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_other/20250313225923864/20250313225923864.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_other/20250313225923864/20250313225923864.html",
+  "observed_at": "2026-12-20T00:14:11.710045+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "家人地图条款未标明独立发布、更新或生效日期。",
+  "raw_sha256": "c09e48b5a3da1bfe8829259eb68d46a5210a237e6f559ebdca86473e15ee3459",
+  "normalized_sha256": "9848e0002d335f2206d5471c25a08dc1faf8a1211569f8859b89f4df1989c17b",
+  "raw_bytes": 23455,
+  "normalized_bytes": 6140,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

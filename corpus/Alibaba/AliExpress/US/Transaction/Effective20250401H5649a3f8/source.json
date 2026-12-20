@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-aliexpress-transaction-us-5649a3f86d4a5176",
+  "agreement_id": "alibaba-aliexpress-transaction-us",
+  "official_url": "https://rule.alibaba.com/rule/detail/2054.htm",
+  "retrieval_url": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=2054&cId=1304#/rule/detail?cId=1304&ruleId=2054",
+  "observed_at": "2026-12-20T06:16:03.956122+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2025-04-01",
+  "last_updated_on": "2025-03-01",
+  "date_evidence": "正文 Part A 给出更新及生效日期。规则中心标题旁的 2015 时间未说明类型，未采用为发布日。Part B 作为旧版存档。其余日期未单列。",
+  "raw_sha256": "7c6af71a99b18945f8f750b1b3df0e7b58268e3abf909d559fb05fee046d3490",
+  "normalized_sha256": "29bfddb7574ae1763afc1189c9dbf65171ca5d6f45e0b405d48eb1b09a4c188d",
+  "raw_bytes": 259202,
+  "normalized_bytes": 117730,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract",
+  "rendered_sha256": "5649a3f86d4a517679f24acde32b7b2c3fbca74ee20b2e8121a0bd946461284a",
+  "rendered_bytes": 863995,
+  "capture_note": "独立无登录浏览器读取同一地址的英文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T06:16:35.618115+08:00。"
+}

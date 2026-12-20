@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "Content-39ad6f8aa8",
+    "id": "ATB01",
+    "article": "Content",
+    "modality": "范围",
+    "actor": "境外买家",
+    "when": "英文购物条款",
+    "effect": "浏览和购买或境外收货地址，区分中文并列表述",
+    "start": 348,
+    "end": 970,
+    "span_sha256": "39ad6f8aa82f685e15e82fdb1372c77a05945f59cccfd70a2a92fded21732969"
+  },
+  {
+    "clause": "优先-02f88e2706",
+    "id": "ATB02",
+    "article": "优先",
+    "modality": "适用",
+    "actor": "订约双方",
+    "when": "已有本服务约定",
+    "effect": "购物协议在该事项优先适用",
+    "start": 1438,
+    "end": 1714,
+    "span_sha256": "02f88e2706b925ff999ff44cfb22cddaa6fed80f99148f99a7f14f0744e502eb"
+  },
+  {
+    "clause": "IV-74d12e77d5",
+    "id": "ATB03",
+    "article": "IV",
+    "modality": "期限",
+    "actor": "订约双方",
+    "when": "已提交订单",
+    "effect": "首期三年，另核自动续展及数据义务存续",
+    "start": 11917,
+    "end": 12463,
+    "span_sha256": "74d12e77d50863d3683b3faee629635e32c62e558045777662cedff7af55de83"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "III-1-cf43706bb3",
+    "id": "ADME01",
+    "article": "III.1",
+    "modality": "义务",
+    "actor": "Damai",
+    "when": "终止服务",
+    "effect": "至少提前三十日公示",
+    "start": 5963,
+    "end": 6418,
+    "span_sha256": "cf43706bb3b9a5745dad71fab95a29ceaffe58e380cac657ceb2543b205f493b"
+  }
+]
