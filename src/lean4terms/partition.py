@@ -188,14 +188,19 @@ def ranges(alias, text, marks, profile):
             kind = "contents"
         elif not s or s in (".", "。", "💡"):
             kind = "separator"
+        elif start in profile.get("titles", []):
+            # Some help centers place the agreement title in a table row.
+            kind = "title"
         elif tag in ("td", "th", "tr"):
             kind = "row" if tag == "tr" else "cell"
+        elif start in profile.get("substantive", []):
+            # Some pages use heading tags for operative paragraphs, including
+            # entire numbered procedures. Keep their original marks and text.
+            kind = "number" if token else "paragraph"
         elif re.match(r"^(?:附录|附則|附件|Appendix\b|Exhibit\b|Annex\b)", s, re.I):
             kind = "appendix"
         elif re.match(r"^(?:更新日期|生效日期|发布日期|最新生效|发布时间|更新时间|Last (?:updated|revised)|Published:|Effective:)", s, re.I):
             kind = "date"
-        elif start in profile.get("titles", []):
-            kind = "title"
         elif tag.startswith("h") or start in profile.get("heads", []):
             kind = "heading"
         elif token:

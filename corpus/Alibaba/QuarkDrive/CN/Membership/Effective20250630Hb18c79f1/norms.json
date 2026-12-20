@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "一-3-f5f751c813",
+    "id": "AKV01",
+    "article": "一.3",
+    "modality": "效果",
+    "actor": "夸克网盘",
+    "when": "会员扣款成功",
+    "effect": "即供服务且原则不退，确需退费提示联系客服",
+    "start": 2027,
+    "end": 2104,
+    "span_sha256": "f5f751c813d20415fe69e3826bac4e3ac465e14d18fea592536b3ca661c25eb6"
+  }
+]

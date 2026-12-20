@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacloud-productservices-cn-e3ba8c85edd8c4f2",
+  "agreement_id": "alibaba-alibabacloud-productservices-cn",
+  "official_url": "https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud201802281451_77479.html",
+  "retrieval_url": "https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud201802281451_77479.html",
+  "observed_at": "2026-12-19T21:39:01.573410+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-12-03",
+  "last_updated_on": "2026-11-26",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "e3ba8c85edd8c4f2c9926b8423672df12aa6ea35f9df4e413f836d649cd017a1",
+  "normalized_sha256": "b749186bc74f5af4ec23f45e93e4ac418dae1cb0d528f4a88ab38547e76cbca6",
+  "raw_bytes": 883159,
+  "normalized_bytes": 301760,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

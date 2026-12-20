@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "VI-43718e450a",
+    "id": "AQA01",
+    "article": "VI",
+    "modality": "义务",
+    "actor": "订阅用户",
+    "when": "欲避开下期续费与计费",
+    "effect": "须至少在当前订阅期末日之前二十四小时取消",
+    "start": 16481,
+    "end": 16673,
+    "span_sha256": "43718e450a3bab5c8d82311db350f8e4da8b001623e1b623287413770a58ce97"
+  },
+  {
+    "clause": "VI-7a2edb3ae3",
+    "id": "AQA02",
+    "article": "VI",
+    "modality": "效果",
+    "actor": "订阅用户",
+    "when": "取消订阅",
+    "effect": "已付费用依本段不退，可继续访问至已付期末，另查强制法及其他例外",
+    "start": 16673,
+    "end": 16857,
+    "span_sha256": "7a2edb3ae396f6b3ad9882a20471d5598b538fe72e375b2f53e2b7511c34df15"
+  }
+]

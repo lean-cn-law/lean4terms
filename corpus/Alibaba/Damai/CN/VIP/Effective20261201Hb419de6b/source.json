@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-damai-vip-cn-b419de6b87a13687",
+  "agreement_id": "alibaba-damai-vip-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20240408165629601/20240408165629601.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20240408165629601/20240408165629601.html",
+  "observed_at": "2026-12-20T02:10:12.618385+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-12-01",
+  "last_updated_on": null,
+  "date_evidence": "页面列明版本生效日期。其余日期未单列。",
+  "raw_sha256": "b419de6b87a13687cdc49bc0a5d39ac512731d92e67723836cb0c821c9739509",
+  "normalized_sha256": "331053f4ebef15e2bf1639d67b731913de0b4e3d4a8e4d52ec58c92b1b2dfea6",
+  "raw_bytes": 96440,
+  "normalized_bytes": 22055,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

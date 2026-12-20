@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-accounting-cn-ec62e29cb9f88118",
+  "agreement_id": "alibaba-quark-accounting-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20230411171606188/20230411171606188.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20230411171606188/20230411171606188.html",
+  "observed_at": "2026-12-20T03:48:36.091729+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-06-06",
+  "last_updated_on": "2023-05-30",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "ec62e29cb9f88118cbce0abb9a7f183194e3a4eb8b2363fcc94d5f6145a7f694",
+  "normalized_sha256": "b654e9e4adc798e280b8f09721450eba2c9c7eed2d98a64b8fc4c919b0450527",
+  "raw_bytes": 45622,
+  "normalized_bytes": 9612,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

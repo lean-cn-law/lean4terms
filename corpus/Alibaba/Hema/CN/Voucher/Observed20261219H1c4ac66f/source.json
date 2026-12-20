@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-hema-voucher-cn-1c4ac66fb21b46b8",
+  "agreement_id": "alibaba-hema-voucher-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202204191833_83813.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202204191833_83813.html",
+  "observed_at": "2026-12-19T23:46:38.696930+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "落款为2022年4月18日，无独立发布、生效或更新日期。",
+  "raw_sha256": "1c4ac66fb21b46b8c66bd76ab2aac075f7d5aee18996fabd787a3caba411019c",
+  "normalized_sha256": "0f814c55e3a6d4506a6d40d844279f28a0d3d1de2a1f78c012c663e8d329bc42",
+  "raw_bytes": 44650,
+  "normalized_bytes": 9669,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

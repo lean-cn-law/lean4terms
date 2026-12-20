@@ -1,0 +1,50 @@
+[
+  {
+    "clause": "3-2-c130e105c8",
+    "id": "ATP01",
+    "article": "3.2",
+    "modality": "权力",
+    "actor": "天猫供应链",
+    "when": "一次性购买达到条文所列门槛",
+    "effect": "可查验留存购卡人或代理人身份资料，门槛的超过和含两种表达并列",
+    "start": 818,
+    "end": 1068,
+    "span_sha256": "c130e105c8bc6e45194982fe205cd5876fa08636b11cea7acfa7cea05dbcbc73"
+  },
+  {
+    "clause": "4-6-d8d5918c7d",
+    "id": "ATP02",
+    "article": "4.6",
+    "modality": "义务",
+    "actor": "天猫供应链",
+    "when": "以卡兑付的商品或服务因退换货返还价款",
+    "effect": "退款进入购卡所用原始账户",
+    "start": 2256,
+    "end": 2323,
+    "span_sha256": "d8d5918c7d4b846c6e11ffde451a4cd2fff881eb25b53bd2f2c511482e53057a"
+  },
+  {
+    "clause": "5-1-f475a56090",
+    "id": "ATP03",
+    "article": "5.1",
+    "modality": "许可",
+    "actor": "购买人",
+    "when": "购买成功后且同时满足下列条件",
+    "effect": "可申请退卡，另查第5.1.6项",
+    "start": 2333,
+    "end": 2367,
+    "span_sha256": "f475a5609065aabc3f9b81aadca1ea6e91218c3d2b8e194a6fad58a78a92dd42"
+  },
+  {
+    "clause": "6-2-4-f09931c44b",
+    "id": "ATP04",
+    "article": "6.2.4",
+    "modality": "义务",
+    "actor": "天猫供应链",
+    "when": "终止未到期单用途卡的兑付",
+    "effect": "为持卡人免费退卡且至少提前三十个自然日公示",
+    "start": 3622,
+    "end": 3702,
+    "span_sha256": "f09931c44b3d71682286885c0b26eb25bc671c29ac235469a85564a99b6d93ea"
+  }
+]

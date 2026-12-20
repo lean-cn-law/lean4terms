@@ -1,0 +1,46 @@
+{
+  "file": "research/inventory/wear-account.md",
+  "label": "千问穿戴 · 解绑与销号",
+  "service": "Alibaba · Wearable account",
+  "claim": "换绑重置和联动注销需要不同事实，引用的同名注销文本有两种锁定期。",
+  "title": "Device Pairing and Account Closure",
+  "summary": "Tests factory resets, linked accounts, lock periods, termination and the clock for clearing voiceprints.",
+  "keywords": "千问 眼镜 夸克 解绑 销号 声纹 淘宝",
+  "review": "核对绑定关系、注销界面版本、触发时间和数据分项留存。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "reset": {
+      "section": "一、换绑会动哪一份数据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearAccount.pair",
+        "Lean4Terms.Analysis.Alibaba.QwenWear.unpair"
+      ]
+    },
+    "linked": {
+      "section": "二、删穿戴账号为何会影响手机",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearAccount.cascade",
+        "Lean4Terms.Analysis.Alibaba.QwenWear.exit"
+      ]
+    },
+    "period": {
+      "section": "三、七天和十四天都不能直接填入",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearAccount.missingVersion"
+      ]
+    },
+    "external": {
+      "section": "四、淘宝账号受限会不会传到眼镜",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearAccount.propagation"
+      ]
+    },
+    "voice": {
+      "section": "五、九十日从申请还是完成算起",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearAccount.timeOrigin"
+      ]
+    }
+  }
+}

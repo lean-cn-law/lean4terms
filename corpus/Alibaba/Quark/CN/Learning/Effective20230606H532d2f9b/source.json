@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-learning-cn-532d2f9b3cb96444",
+  "agreement_id": "alibaba-quark-learning-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20230529224421433/20230529224421433.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20230529224421433/20230529224421433.html",
+  "observed_at": "2026-12-20T03:14:44.747075+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-06-06",
+  "last_updated_on": "2023-05-30",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "532d2f9b3cb9644457042195ccb4871d8baba6c726560a51852c556ba714d933",
+  "normalized_sha256": "ad4dc9398fcf153eec4a7720b2ea4d6e8aae9a8fec8cc91b8cb53ccc068c2322",
+  "raw_bytes": 36316,
+  "normalized_bytes": 6767,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

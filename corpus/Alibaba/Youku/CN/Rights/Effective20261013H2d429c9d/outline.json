@@ -1,0 +1,23 @@
+{
+  "version": "alibaba-youku-rights-cn-2d429c9d8a926273",
+  "text_sha256": "00e3a78b55c907fb5d1aac90b8aaad362e66ce7416906bed29a15d97a8ab9b44",
+  "length": 1169,
+  "binding": "70a3c3b232dd56136a23333447942b71fa52e929fe0861e4d732764459339414",
+  "rows": [
+    [0, 22, "chrome", "", 0, "057139c8e7106dc664105cafd206308c9b8ebee1d54afbf11f1d5d4933baf432"],
+    [22, 29, "title", "", 0, "3061b483f7808e59727643eb74fd4240874e97cdd76a8dc7941c0ba544bf9e75"],
+    [29, 46, "date", "", 0, "1c62032c493287ae9e79e9a322032a099e884a0318391148f5c0c079330d39d9"],
+    [46, 51, "heading", "", 0, "4f3bf8092595c9bd5e7959ff4cac73fa5e129a34fd90b3a45e58116e810ced7a"],
+    [51, 316, "paragraph", "", 0, "067cabceb2e261af32d5cd4e859e97f5b2ec5684a025da0ea90e09cc2bfb2ebd"],
+    [316, 321, "heading", "", 0, "ba238e4424ff365f67801f389ab12812260b063fdbbe126eed5c00f0d1ee355c"],
+    [321, 473, "paragraph", "", 0, "0126ee119165b62b5a92554b6c381a27984ae58768221395268263f49b3cb8f0"],
+    [473, 478, "heading", "", 0, "83be56e9b55c285ffb9a2b1147e3a06d9ee49acaa59ccc9c54468b5f30efce77"],
+    [478, 581, "paragraph", "", 0, "e0c980db47b352c06a4703e94736c42e98337a47bd3754c4199864920d0fbb5c"],
+    [581, 653, "paragraph", "", 0, "a7605ac704d3b5e21371cbbccc48ff32318050b28adf21b308ed50123df5d724"],
+    [653, 660, "heading", "", 0, "625bb5edc9bcae17038fdaacc82c49c2718486e466778d2d2c88b214e8000884"],
+    [660, 808, "paragraph", "", 0, "a52951bd489bde8e2709cb646e26d6ac64ac887a2e9ab64f102ebab345dc1907"],
+    [808, 813, "heading", "", 0, "14a08dfd5cf05419949b7af802f5e377c6f474ae7e384b607b8acd69e760df9d"],
+    [813, 1167, "paragraph", "", 0, "d5a12c664b494cfa4dae15ec31c786e7d8f2b7e816373cc7782daf652099d50d"],
+    [1167, 1169, "chrome", "", 0, "fac2a67ad87807c4112af2b9201ef929d8c1c80214a6ad5198423398369371a4"]
+  ]
+}

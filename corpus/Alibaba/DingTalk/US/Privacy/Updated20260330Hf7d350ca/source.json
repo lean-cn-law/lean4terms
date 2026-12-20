@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-privacy-us-f7d350ca2a9a75b8",
+  "agreement_id": "alibaba-dingtalk-privacy-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202102181006_34132.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202102181006_34132.html",
+  "observed_at": "2026-12-20T07:47:31.769003+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-03-30",
+  "date_evidence": "DingTalk 英文服务条款直接链接版本，更新日见正文，保留地域补充规则。与国际站政策所引英文页分开。其余日期未单列。",
+  "raw_sha256": "f7d350ca2a9a75b828974742292e7916b67b56dcba9591e32bdecf4ff03342e4",
+  "normalized_sha256": "09936cb3be9540599e400147fbace7a4da6362def97f6b9bfefbf820489f312c",
+  "raw_bytes": 160726,
+  "normalized_bytes": 63804,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

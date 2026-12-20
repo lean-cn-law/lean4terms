@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "二-十二-61a1cac723",
+    "id": "AKVP01",
+    "article": "二.十二",
+    "modality": "范围",
+    "actor": "夸克",
+    "when": "安全加密且严格去标识并无法重新识别特定个人",
+    "effect": "使用所收集数据作机器学习、算法模型训练等",
+    "start": 9641,
+    "end": 9733,
+    "span_sha256": "61a1cac723f952dc9d096871e565a87e298b7741be7bdebf4c61ff4ec4b351f4"
+  }
+]

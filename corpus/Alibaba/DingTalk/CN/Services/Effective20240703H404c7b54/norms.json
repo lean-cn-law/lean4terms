@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "二-3-b6d80f3c15",
+    "id": "ADD01",
+    "article": "二.3",
+    "modality": "主体",
+    "actor": "钉钉服务提供者",
+    "when": "本协议所涉服务",
+    "effect": "分列钉钉两主体、提供云存储及钱包等服务的相应主体",
+    "start": 1965,
+    "end": 2083,
+    "span_sha256": "b6d80f3c1581b246f05df3787952a66b8583a425e3c718251aa2972ac6084e19"
+  },
+  {
+    "clause": "五-1-0ba716397a",
+    "id": "ADD02",
+    "article": "五.1",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "依约使用钉钉",
+    "effect": "非独占且不得转让，仅容许备份一份并保留全部著作权信息",
+    "start": 6645,
+    "end": 6729,
+    "span_sha256": "0ba716397ae0d8326f0a7ad70c4ee4b134d0c4da7a61f6930ed5c7761d064d05"
+  },
+  {
+    "clause": "七-一-3-3b99f547e6",
+    "id": "ADD03",
+    "article": "七.一.3",
+    "modality": "权力",
+    "actor": "钉钉公司",
+    "when": "注册后连续超过十二个月未登录",
+    "effect": "可为管理等目的回收账号",
+    "start": 7615,
+    "end": 7667,
+    "span_sha256": "3b99f547e64d50db4c3e0d5cbe9d7bf37495a6b5d51121d2a40419dd1fddde89"
+  }
+]

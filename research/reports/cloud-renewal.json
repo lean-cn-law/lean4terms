@@ -1,0 +1,50 @@
+{
+  "file": "research/inventory/cloud-renewal.md",
+  "label": "阿里云大陆站 · 续费与通知",
+  "service": "Alibaba · Cloud renewal and notice in China",
+  "claim": "两种续费期限读法只在提前七整日时重合。跨产品引用、异议起算和队列恢复需要分别核对。",
+  "title": "Cloud renewal windows, mismatched references and restored jobs",
+  "summary": "Checks a seven-day payment boundary, cross-references for DataWorks and CDDC, DataV notices, bill timing and the fate of a queued job.",
+  "keywords": "阿里云 续费 提前七日 CDDC DataWorks 账单 DataV 异步队列",
+  "review": "核对原编号、到期付款与停用回执、账单实收时间和恢复前后的请求状态。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "calendar": {
+      "section": "一、提前六天、七天和八天付款有什么区别",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudRenewal.calendar",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.renewal"
+      ]
+    },
+    "reference": {
+      "section": "二、跨到别的产品的引文能否保证提醒和保留",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudRenewal.oneService",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.specifics",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.cluster"
+      ]
+    },
+    "change": {
+      "section": "三、登录受限和反对改约都可能导致停用",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudRenewal.change",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.dataV"
+      ]
+    },
+    "clock": {
+      "section": "四、账单异议和在线验收都写五个工作日",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudRenewal.disagreement",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.payments"
+      ]
+    },
+    "queue": {
+      "section": "五、充值后，排过队的请求是否还会运行",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudRenewal.restoration",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.queue"
+      ]
+    }
+  }
+}

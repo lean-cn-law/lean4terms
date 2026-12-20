@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-infringement-cn-ee89c6c5b78bc5c0",
+  "agreement_id": "alibaba-quark-infringement-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230726161323891/20230726161323891.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230726161323891/20230726161323891.html",
+  "observed_at": "2026-12-20T03:14:44.867161+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "末段指向公布之日，正文未列明具体公布日期。",
+  "raw_sha256": "ee89c6c5b78bc5c0f501f66c3b7010b521b8747199ec8b84d75f920412d38031",
+  "normalized_sha256": "ac276c304e0710b2d8dcdda52e29ac034e50b269e09196313bf9b7c02093812d",
+  "raw_bytes": 94793,
+  "normalized_bytes": 12321,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

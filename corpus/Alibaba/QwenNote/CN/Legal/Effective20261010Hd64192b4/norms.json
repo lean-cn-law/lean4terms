@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "二-3-1e0187d35a",
+    "id": "AQWNL01",
+    "article": "二.3",
+    "modality": "范围",
+    "actor": "用户",
+    "when": "本人正常下载注册使用",
+    "effect": "不受前列自动化等限制影响",
+    "start": 522,
+    "end": 551,
+    "span_sha256": "1e0187d35afe45b32c774a0be61fc8a659a4ab160f2d8de9fe1716bf3083c227"
+  }
+]

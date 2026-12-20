@@ -1,0 +1,27 @@
+{
+  "version": "alibaba-qwennote-legal-cn-d64192b437fe318d",
+  "text_sha256": "1807623ae71c8db6c76cf3423876d03332aac2c1c7c1c309c7dbaedf31e18729",
+  "length": 863,
+  "binding": "c657cf6d8724d2b54eae2605af9c2a308c53133b1737fbdf83d7de462c93f21b",
+  "rows": [
+    [0, 28, "chrome", "", 0, "e14edb58d11388fbf0839c9440304b2565bce27c6fbee12f7e5711a185e56b18"],
+    [28, 41, "title", "", 0, "4cb6d9bfa59b7f72a6135ced6526e2f2046f585401c3511fb33be73a2a5f9351"],
+    [41, 62, "paragraph", "", 0, "2df12a32ea7924a92174da00db845b140d291748572f53d357d79b9b245549de"],
+    [62, 69, "heading", "一、", 0, "50edc151bcc38b60fdde4e1faaa5d50d77a5cd2174efaf7d6a87d24f31478697"],
+    [69, 240, "paragraph", "", 0, "dd264746046ada79c059fc46a154cc0f8deab4355f3d07daa665d92bc5ab36e7"],
+    [240, 242, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [242, 255, "heading", "二、", 0, "e554f794d4db130bfc008baef56b02879cc9825b7e1a17d89980082c5e810c37"],
+    [255, 336, "number", "1.", 0, "609ef5af6533c8996c46cae05641f6306540f52949d4d58df3d40a4ca4842b2b"],
+    [336, 522, "number", "2.", 0, "cec99e35cb21452feede9e8696fb53ce9ac2ef4ffe293fbf56d22224f6a8d8b3"],
+    [522, 551, "number", "3.", 0, "1e0187d35afe45b32c774a0be61fc8a659a4ab160f2d8de9fe1716bf3083c227"],
+    [551, 606, "number", "4.", 0, "2aa987c8cedd81703d106da621c9999d4c06cc208449bfaaac6663e6894038d0"],
+    [606, 608, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [608, 620, "heading", "三、", 0, "14d6223a8da18f3d3e44c09d4e52a398777efb1aff431271d568ed04f3569e61"],
+    [620, 706, "number", "1.", 0, "0119747fade919c318ce02b98537cb0407211a1bc4b8a7d265a7f35faa827fb2"],
+    [706, 782, "number", "2.", 0, "3efb50851a4e408a212d8587a6ea6689d46f4e5aba473816eb9b7fd83cc3bfb5"],
+    [782, 784, "separator", "", 0, "6f75f02bc7f65e75ad7e3cf0aa48d03276ac196d810f71f0eb162e127bee4a59"],
+    [784, 791, "heading", "四、", 0, "acdaeec07aca88db306e5326943632f0e5331cefe17b3e5ed5e8aa1157ab72c3"],
+    [791, 858, "paragraph", "", 0, "98f48d17ec8cb05b1914a02223ce392dc351968fc91eca0499f12470211a28c1"],
+    [858, 863, "chrome", "", 0, "08ba89cd54f1920325429f9e479102fab522d6d97c4fd8885750033d50981618"]
+  ]
+}

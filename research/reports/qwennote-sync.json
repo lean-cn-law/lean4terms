@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/qwennote-sync.md",
+  "label": "QwenNote · 互通和撤回",
+  "service": "Alibaba · QwenNote account and synchronization",
+  "claim": "手机号可以接到未激活的钉钉账号。头像修改仅在本端生效，声纹随账号保存，原音删除和声纹撤回各有条件。",
+  "title": "QwenNote Account Linking, Synchronization and Voiceprint Withdrawal",
+  "summary": "A phone login can create an inactive account. Profile edits, paired recordings, transcript edits and stored speaker features have different routes and deletion triggers.",
+  "keywords": "QwenNote 钉钉 未激活 头像 声纹 录音 硬件 双端同步 注销",
+  "review": "核对手机号注册历史、硬件品牌、录入端、原始文件类型、声纹开关及撤回回执。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "account": {
+      "section": "一、登录能生成标识，核心功能还要绑定设备",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteSync.account",
+        "Lean4Terms.Analysis.Alibaba.QwenNotePrivacy.activation"
+      ]
+    },
+    "direction": {
+      "section": "二、默认同步有方向，也分对象",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteSync.directions",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteServices.sync",
+        "Lean4Terms.Analysis.Alibaba.QwenNotePrivacy.synced"
+      ],
+      "seeAlso": [
+        "qwenwork-exit/unlink"
+      ]
+    },
+    "voice": {
+      "section": "三、录音、改名与留存声纹分别问谁",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteSync.labels",
+        "Lean4Terms.Analysis.Alibaba.NotesVoice.remove"
+      ]
+    },
+    "data": {
+      "section": "四、可删内容与服务所需许可可以并存",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteSync.layers",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteServices.deletion",
+        "Lean4Terms.Analysis.Alibaba.QwenNotePrivacy.withdraw"
+      ]
+    }
+  }
+}

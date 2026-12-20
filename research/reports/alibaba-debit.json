@@ -1,0 +1,55 @@
+{
+  "file": "research/inventory/alibaba-debit.md",
+  "label": "阿里巴巴 · 划扣与抵减",
+  "service": "Alibaba · Payment instructions and recovery",
+  "claim": "风险止付、第三人损失、垫款和欠费各有适用条件。同一笔运费可以同时落入两项抵扣安排，须核对已收回的金额。",
+  "title": "Payment Instructions, Third-Party Losses and Recovery",
+  "summary": "A risk alert, an instruction to a payment provider and a transfer are distinct events. The study compares alternative readings of public interest and tests a shared ledger for recovery of unpaid freight.",
+  "keywords": "划扣 止付 抵扣 支付宝 公益目的 运费 淘宝 闲鱼 1688 菜鸟 淘宝闪购",
+  "review": "核对主体、授权、事由、公益与权益目的、已承担的义务、实际垫付及抵减明细。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "risk": {
+      "section": "一、出现风险后，谁来决定止付",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DebitScope.stopAndNotify",
+        "Lean4Terms.Analysis.Alibaba.XianyuCommunity.paymentRisk"
+      ],
+      "seeAlso": [
+        "alibaba-channel/uses"
+      ]
+    },
+    "purpose": {
+      "section": "二、公益目的写在什么位置，会改变哪些判断",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DebitScope.ambiguity",
+        "Lean4Terms.Analysis.Alibaba.DebitScope.affiliate",
+        "Lean4Terms.Analysis.Alibaba.DebitScope.purposes",
+        "Lean4Terms.Analysis.Alibaba.DebitScope.differentPurposes",
+        "Lean4Terms.Analysis.Alibaba.TaobaoPlatform.deductionReadings",
+        "Lean4Terms.Analysis.Alibaba.CainiaoAccount.compensation"
+      ]
+    },
+    "shortfall": {
+      "section": "三、追偿、垫款和跨协议抵减各缺什么证据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DebitScope.thirdParty",
+        "Lean4Terms.Analysis.Alibaba.DebitScope.shortfall",
+        "Lean4Terms.Analysis.Alibaba.DebitScope.elsewhere",
+        "Lean4Terms.Analysis.Alibaba.Ali1688Services.fundingDiscretion"
+      ]
+    },
+    "ledger": {
+      "section": "四、两处都能扣，如何避免多收 30 元",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DebitScope.feeRoutes",
+        "Lean4Terms.Analysis.Alibaba.DebitScope.limitRecovery",
+        "Lean4Terms.Analysis.Alibaba.DebitScope.reconciliation"
+      ],
+      "seeAlso": [
+        "cainiao-parcel/recipient"
+      ]
+    }
+  }
+}

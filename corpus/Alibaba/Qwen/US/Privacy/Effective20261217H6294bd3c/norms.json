@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "IV-e91ee4762f",
+    "id": "AQQ01",
+    "article": "IV",
+    "modality": "效果",
+    "actor": "Qwen",
+    "when": "使用人工智能功能",
+    "effect": "将输入交由阿里云新加坡公司在当地按指令受托处理",
+    "start": 13853,
+    "end": 14303,
+    "span_sha256": "e91ee4762f70c47ad08e061a88b4f35a357144bfbfbe634d900e5e91c889ec34"
+  }
+]

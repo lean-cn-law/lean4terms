@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-hema-membership-cn-ccf936b1caaec091",
+  "agreement_id": "alibaba-hema-membership-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202108302158_99955.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202108302158_99955.html",
+  "observed_at": "2026-12-19T21:38:39.832725+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-10-20",
+  "last_updated_on": "2026-10-20",
+  "date_evidence": "首页合列更新与生效日期。其余日期未单列。",
+  "raw_sha256": "ccf936b1caaec091239454f3014e0a7f5bef2b5d3b6ce205b2b44fc83f97f747",
+  "normalized_sha256": "4fb8dd2c89ab56de6c83764076be63cca9ce06cf95145b3387b8f36417f480fa",
+  "raw_bytes": 56250,
+  "normalized_bytes": 29092,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

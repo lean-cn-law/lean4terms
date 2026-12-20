@@ -1,0 +1,49 @@
+{
+  "file": "research/inventory/cloud-calls.md",
+  "label": "阿里云 · 外呼与录音",
+  "service": "Alibaba · Outbound calls and recording",
+  "claim": "预约不能消除自动外呼条文的两种读法。录音另有全体事前授权机制，模型改进还要核对书面同意与用途限制。",
+  "title": "Requested Calls, Recording and Reuse on Alibaba Cloud",
+  "summary": "An automated-call prohibition admits two readings. Recording safeguards, notice before suspension and use for model improvement have independent conditions.",
+  "keywords": "阿里云 智能外呼 睿呼宝 伶鹊 录音 同意 Real Call Buddy",
+  "review": "核对实际产品、适格用户、请求和拒绝记录、录音地、事前授权、停用通知、处理指示及改进用途。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "recording": {
+      "section": "一、只要求一方同意的假设，能否排除全体授权",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCalls.record",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.recording",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.communications"
+      ]
+    },
+    "automation": {
+      "section": "二、用户确实预约了必要的回电，仍有一处歧义",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCalls.outbound",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.calls"
+      ]
+    },
+    "refusal": {
+      "section": "三、平台准许呼叫的读法也不能替代收件人同意",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCalls.lowQuality",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.sms",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.twoConsents"
+      ]
+    },
+    "warning": {
+      "section": "四、审核通过能否替代事前通知",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCalls.warning"
+      ]
+    },
+    "reuse": {
+      "section": "五、录音授权没有覆盖模型测试",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCalls.improvement"
+      ]
+    }
+  }
+}

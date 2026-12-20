@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-tmall-marketing-cn-026790419b601da3",
+  "agreement_id": "alibaba-tmall-marketing-cn",
+  "official_url": "https://pages.tmall.com/wow/rules/act/yonghuguize",
+  "retrieval_url": "https://pages.tmall.com/wow/rules/act/yonghuguize",
+  "observed_at": "2026-12-20T01:56:49.499015+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "会员权益规则所指天猫官方营销活动通用用户规则，未标明统一日期。",
+  "raw_sha256": "96ffa7cae0e98246db996deb8cf0cfe668d59372e5fdbae4ef4d28def48e9d6e",
+  "normalized_sha256": "9d4aa12972afcf077e60a77b29860b7ac725218995894c687443cd21af6b08e6",
+  "raw_bytes": 45705,
+  "normalized_bytes": 4336,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "026790419b601da3eb76087e1684dd22b0638860074451b778b1befc00b77eda",
+  "rendered_bytes": 190096,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T01:57:09.518415+08:00。"
+}

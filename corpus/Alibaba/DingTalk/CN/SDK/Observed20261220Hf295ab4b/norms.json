@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "引言-cf129a775c",
+    "id": "ADPK01",
+    "article": "引言",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "使用第三方SDK",
+    "effect": "尽审慎义务并严格安全监测",
+    "start": 49,
+    "end": 151,
+    "span_sha256": "cf129a775c22945b7b1f882981e4c4a1648a53648e57ba5916e6e0571eeb7fdd"
+  }
+]

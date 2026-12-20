@@ -1,0 +1,41 @@
+{
+  "file": "research/inventory/alibaba-evidence.md",
+  "label": "阿里巴巴 · 数据异常与举证",
+  "service": "Alibaba · Evidence of anomalous activity",
+  "claim": "三份协议要求答复，闪购写作权利。在同一读法下四份示例的不利认定条件仍一致。举证与解释状态不同时，改变答复标准才会改变判断。",
+  "title": "Anomalous Activity and Responses on Taobao, Xianyu, 1688 and Taobao Instant Commerce",
+  "summary": "The four examples yield the same adverse ground under a shared reading despite a duty versus permission distinction. Once an anomaly is established, the readings diverge exactly when proof and explanation have different evidence states. A proposed screen requires opportunity and corroboration. It can delay review and does not establish actual sanctions.",
+  "keywords": "淘宝 闲鱼 1688 淘宝闪购 违约 举证 合理解释 数据异常 程序 复核",
+  "review": "核对具体认定规则、通知、材料可及性、佐证来源与处置记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "right": {
+      "section": "一、允许答复和要求答复可能接上同一后果",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.sameConsequence",
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.differentForces",
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.alternativeConsequence",
+        "Lean4Terms.Analysis.Alibaba.InstantServices.explanation"
+      ]
+    },
+    "readings": {
+      "section": "二、两项答复的状态不同时，两种读法才分开",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.incompleteRecords",
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.exactDisagreement",
+        "Lean4Terms.Analysis.Alibaba.TaobaoPlatform.informationAnomaly",
+        "Lean4Terms.Analysis.Alibaba.XianyuCommunity.paymentRisk"
+      ]
+    },
+    "review": {
+      "section": "三、把补证机会和独立佐证放在转交复核之前",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.exactReferral",
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.costAndControls",
+        "Lean4Terms.Analysis.Alibaba.EvidenceAndExit.contestedReply",
+        "Lean4Terms.Analysis.Alibaba.InstantServices.requestForFiles"
+      ]
+    }
+  }
+}

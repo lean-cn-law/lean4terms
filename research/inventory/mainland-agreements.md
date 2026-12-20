@@ -1,21 +1,21 @@
-# 字节跳动九款产品的主协议研究与逐段索引
+# 字节跳动十款产品的主协议研究与逐段索引
 
-中国大陆留存版本 · 2026 年 12 月 14 日 · 独立语义复核待完成
+中国大陆留存版本 · 2026 年 12 月 19 日增补 · 独立语义复核待完成
 
 ## 一、索引范围
 
-本页核对十份主协议的版本、正文位置和定理依赖。下列四项比较的完整推导均在[字节跳动综合报告](combined-remedies.md)附录，表内区分证据类型与适用限制。
+本页核对十一份主协议的版本、正文位置和定理依赖。下列四项比较的完整推导均在[字节跳动综合报告](combined-remedies.md)附录，表内区分证据类型与适用限制。
 
 | 核验事项 | 论证位置及适用范围 |
 | --- | --- |
 | 账号收回 | [附录一](combined-remedies.md#附录一账号收回的起算事件与等待期限)比较今日头条与红果短剧的收悉及等待期限 |
 | 服务许可 | [附录二](combined-remedies.md#附录二一般使用许可与访问方式限制)比较八份一般使用许可及访问行为 |
 | 退款条件 | [附录三](combined-remedies.md#附录三扣子-token-的退款裁量与用户请求权)区分扣子历史文本中的裁量与请求权 |
-| 自动执行 | [附录四](combined-remedies.md#附录四自动执行中的指令范围与人工确认)单列 TRAE 轻量版待生效文本 |
+| 自动执行 | [附录四](combined-remedies.md#附录四自动执行中的指令范围与人工确认)单列初稿观察时尚待生效的 TRAE 轻量版 |
 
 ## 二、版本、条文与证明索引
 
-九款产品对应十份主协议。火山引擎的两份总约分别建模。表中每个产品名链接到官方页面，版本列指向本次使用的模型，定位表记录各段用途、解释疑点和外部文件。官方页面可能已经更新，版本身份请以同目录的 `source.json` 和 `outline.json` 核对。日期只按来源标签记录。最后一列合计单份协议与组合证明涉及的单元，数字指向单份协议证明，跨协议文件另见[组合证明计数](#组合证明怎样计数)。
+十款产品对应十一份主协议。火山引擎的两份总约分别建模。表中每个产品名链接到官方页面，版本列指向本次使用的模型，定位表记录各段用途、解释疑点和外部文件。官方页面可能已经更新，版本身份请以同目录的 `source.json` 和 `outline.json` 核对。日期只按来源标签记录。最后一列合计单份协议与组合证明涉及的单元，数字指向单份协议证明，跨协议文件另见[组合证明计数](#组合证明怎样计数)。
 
 | 官方正文 | 版本及模型 | 逐段定位 | 正文 | 含规则 | 说明 | 展开记录 | 专项触达 |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -29,7 +29,14 @@
 | [扣子](https://www.coze.cn/legal/terms) | [更新 2024-05-10](../../Lean4Terms/Corporations/ByteDance/Coze/CN/Terms/Updated20240510H786ba6b8/Agreement.lean) | [CT](../../corpus/ByteDance/Coze/CN/Terms/Updated20240510H786ba6b8/reading.json) | 193 | 184 | 9 | 954 | [70](../../Lean4Terms/Analysis/ByteDance/CozeAgreement.lean) |
 | [TRAE](https://docs.trae.cn/ide_terms-of-service?lang=zh) | [更新 2026-12-11](../../Lean4Terms/Corporations/ByteDance/Trae/CN/Terms/Updated20261211H073876b1/Agreement.lean) | [TRC](../../corpus/ByteDance/Trae/CN/Terms/Updated20261211H073876b1/reading.json) | 151 | 147 | 4 | 798 | [61](../../Lean4Terms/Analysis/ByteDance/TraeAgreement.lean) |
 | [红果短剧](https://web.qznovel.com/wap-hongguo/dr-agreement-v2-ad.html) | [生效 2026-08-13](../../Lean4Terms/Corporations/ByteDance/Hongguo/CN/UserAgreement/Effective20260813H5a39740a/Agreement.lean) | [HG](../../corpus/ByteDance/Hongguo/CN/UserAgreement/Effective20260813H5a39740a/reading.json) | 161 | 152 | 9 | 901 | [61](../../Lean4Terms/Analysis/ByteDance/HongguoAgreement.lean) |
-| 合计 | | | 1477 | 1397 | 80 | 6985 | 581 |
+| [飞书](https://www.feishu.cn/terms) | [生效 2026-11-25](../../Lean4Terms/Corporations/ByteDance/Feishu/CN/Services/Effective20261125H4aa7e86f/Agreement.lean) | [FS](../../corpus/ByteDance/Feishu/CN/Services/Effective20261125H4aa7e86f/reading.json) | 188 | 171 | 17 | 497 | [20](../../Lean4Terms/Analysis/ByteDance/FeishuServices.lean) |
+| 合计 | | | 1665 | 1568 | 97 | 7482 | 601 |
+
+**飞书配套文件。** 主表纳入原先作为关联文本留存的飞书用户服务协议，保留当时来源角色。其援引的[豆包飞书账号服务须知](https://www.doubao.com/legal/doubao_account_service_terms)于 2026 年 12 月 2 日生效。[DB 定位](../../corpus/ByteDance/Doubao/CN/FeishuLogin/Effective20261202He3ff3f21/reading.json)对应[账号模型](../../Lean4Terms/Corporations/ByteDance/Doubao/CN/FeishuLogin/Effective20261202He3ff3f21/Agreement.lean)的 119 个单元，其中 95 个含规则，24 个保留说明，共 263 条记录。该须知单列，未再计作一款产品或一份主协议。联读见[组织退出和交接](feishu-exit.md)与[组合证明](../../Lean4Terms/Analysis/ByteDance/FeishuExit.lean)。
+
+[隐私政策](https://www.feishu.cn/privacy?lang=zh)与主协议同日生效，另计 285 个正文单元、220 个含规则单元与 482 条记录。参见 [FP 定位](../../corpus/ByteDance/Feishu/CN/Privacy/Effective20261125H75f9b4ff/reading.json)、[隐私模型](../../Lean4Terms/Corporations/ByteDance/Feishu/CN/Privacy/Effective20261125H75f9b4ff/Agreement.lean)及[跨产品数据证明](../../Lean4Terms/Analysis/ByteDance/FeishuFlows.lean)。
+
+**美国对照。** [Lark 用户条款](https://www.larksuite.com/user-terms-of-service-us)和[客户条款](https://www.larksuite.com/en_us/customer-terms-of-service-us)均标明 2026 年 1 月 22 日更新及相应生效关系。[FLU 定位](../../corpus/ByteDance/Lark/US/UserServices/Effective20260122H31116d90/reading.json)与[用户模型](../../Lean4Terms/Corporations/ByteDance/Lark/US/UserServices/Effective20260122H31116d90/Agreement.lean)覆盖 72 个正文单元，69 个含规则，181 条记录。[FLC 定位](../../corpus/ByteDance/Lark/US/CustomerServices/Effective20260122Hf903186f/reading.json)与[客户模型](../../Lean4Terms/Corporations/ByteDance/Lark/US/CustomerServices/Effective20260122Hf903186f/Agreement.lean)覆盖 114 个正文单元，109 个含规则，256 条记录。两份美国版单独核对[创建人、客户与通知](lark-roles.md)，不计入大陆表。
 
 **另列版本。** [TRAE 轻量版](https://docs.coze.cn/guides_terms-of-service)按 2026 年 12 月 18 日标注的生效日单列。[模型](../../Lean4Terms/Corporations/ByteDance/TraeLite/CN/Terms/Effective20261218H6099b825/Agreement.lean)包含 193 个正文单元，187 个含规则，6 个保留说明，展开为 882 条记录。18 个单元进入[专项证明](../../Lean4Terms/Analysis/ByteDance/TraeLiteAgreement.lean)。它不进入上表的合计，也不能替代 TRAE 的主协议。
 
@@ -37,15 +44,15 @@
 
 ### 正文建模与专项证明的覆盖范围
 
-- **原文位置。** 1,477 个正文单元都有独立声明。标题、目录、网页导航等结构位置另存。80 个不独立产生规则的正文单元保留理由，其中包括由下级分项继承的引导语。TRAE 第 5.3 条两个（13）分别保留。扣子第 16.1 条开头的条件残缺，模型保留待定条件，未替原文补入“违反”。
-- **规则。** 1,397 个单元展开出 6,985 条记录。制作、复制、发布等动作会拆开，不同解释也会分别记载。`everyRuleHasWitness` 证明每条记录都存在能触发它的抽象输入。3,707 条带条件的记录含 6,130 处条件输入。`everyInputMatters` 固定其余证据，依次改变每处输入，验证规则能区分肯定、否定和未知。检验任选条件时，明确排除其他选项。该证明不能发现原文有而模型根本没有写入的条件，也不能保证所有输入现实可达。
-- **具体性质。** 表中最后一列按有专项证明直接使用的正文单元去重，计入[单份协议](agreements.json)与[跨协议比较](combinations.json)，排除整份协议的通用检查。581 个单元进入了这类证明，占含规则单元的 41.6%，占全部正文的 39.3%，每个单元可能只检验了部分动作。其余单元保留模型与通用检查，不能据此宣称已逐条查清冲突。十份协议共 261 处外部引用，含重复指向，不能视为已取得 261 份配套协议。
+- **原文位置。** 1,665 个正文单元都有独立声明。标题、目录、网页导航等结构位置另存。97 个不独立产生规则的正文单元保留理由，其中包括由下级分项继承的引导语。TRAE 第 5.3 条两个（13）分别保留。扣子第 16.1 条开头的条件残缺，模型保留待定条件，未替原文补入“违反”。
+- **规则。** 1,568 个单元展开出 7,482 条记录。制作、复制、发布等动作会拆开，不同解释也会分别记载。`everyRuleHasWitness` 证明每条记录都存在能触发它的抽象输入。4,033 条带条件的记录含 6,657 处条件输入。`everyInputMatters` 固定其余证据，依次改变每处输入，验证规则能区分肯定、否定和未知。检验任选条件时，明确排除其他选项。该证明不能发现原文有而模型根本没有写入的条件，也不能保证所有输入现实可达。
+- **具体性质。** 表中最后一列按有专项证明直接使用的正文单元去重，计入[单份协议](agreements.json)与[跨协议比较](combinations.json)，排除整份协议的通用检查。601 个单元进入了这类证明，占含规则单元的 38.3%，占全部正文的 36.1%，每个单元可能只检验了部分动作。其余单元保留模型与通用检查，不能据此宣称已逐条查清冲突。十份协议共 292 处外部引用，含重复指向，不能视为已取得 292 份配套协议。
 
-在这 581 个单元里，516 个与[原有选段](README.md)没有任何字符交集。例如西瓜视频第 4.3 条的删除限制，只看原来选入的片段便容易错过。这个比较计量的是本库原有证据片段与证明的距离，无法用来估算独立问题的数量。
+在这 601 个单元里，532 个与[原有选段](README.md)没有任何字符交集。例如西瓜视频第 4.3 条的删除限制，只看原来选入的片段便容易错过。这个比较计量的是本库原有证据片段与证明的距离，无法用来估算独立问题的数量。
 
 ### 组合证明怎样计数
 
-[企业综合报告](combined-remedies.md)和三篇主协议专项报告引用了六组组合证明，也引用了部分单份协议的既有性质。下面仅核算六组组合证明的增量。这 32 项组合定理实际引用 470 个不同正文单元。按版本和单元去重，其中 32 个已有其他专项证明，438 个首次进入专项证明。轻量版、素材许可、会员协议、账号注销等单列文件不在此处分母内。
+2026 年 12 月 14 日的[企业综合报告](combined-remedies.md)和当时三篇主协议专项报告引用了六组组合证明，也引用了部分单份协议的既有性质。下面仅核算当时十份主协议上六组组合证明的增量。飞书及其配套文件和组合证明均不进入这组历史比较。这 32 项组合定理实际引用 470 个不同正文单元。按版本和单元去重，其中 32 个已有其他专项证明，438 个首次进入专项证明。轻量版、素材许可、会员协议、账号注销等单列文件不在此处分母内。
 
 以下按问题区分两类证明。一类把同一个推断放到整组清单上逐项检验，例如一份书面许可是否会同时排除对允许、协助和直接实施的限制。另一类固定具体条款，改变事实或解释，比较下游结果。两类均用到的新增单元只计入“新增含具体推导”。19 项具体推导实际引用了 49 个单元，其中 13 个过去已进入其他证明。
 
@@ -74,17 +81,18 @@
 | [参与方式](../../Lean4Terms/Analysis/ByteDance/Participation.lean) | `indirectWitnesses`、`assistanceAcrossSystems` |
 | [内容分类](../../Lean4Terms/Analysis/ByteDance/ContentClassification.lean) | `distributionRequiresClassification`、`sameDistributionDifferentErasure` |
 
-这些证明的强度并不相同。逐项构造可触发的输入只证明该组合有见证。三值穷举覆盖给定变量的所有赋值，未枚举现实中所有合同、事件或证据。金额比较则对任意自然数成立。条文被引用一次，也可能只检验了其中一个动作。尚有 816 个含规则的正文单元没有进入专项证明。平台实际执行、独立语义复核及法律评价均须另行取证。
+这些证明的强度并不相同。逐项构造可触发的输入只证明该组合有见证。三值穷举覆盖给定变量的所有赋值，未枚举现实中所有合同、事件或证据。金额比较则对任意自然数成立。条文被引用一次，也可能只检验了其中一个动作。原十份主协议尚有 816 个含规则的正文单元没有进入专项证明。平台实际执行、独立语义复核及法律评价均须另行取证。
 
 ### 复算
 
-在项目根目录用锁定环境运行。前四条从编译后的协议中提取规则，条号可替换为定位表中的字符起点。两条构建命令分别检查已有对照及六组组合证明，最后一条核对全部登记依赖。另有留存原件时，可在最后一条命令后加 `--full-source`。
+在项目根目录用锁定环境运行。前四条从编译后的协议中提取规则，条号可替换为定位表中的字符起点。三条构建命令分别检查飞书、原有对照及六组组合证明，最后一条核对全部登记依赖。另有留存原件时，可在最后一条命令后加 `--full-source`。
 
 ```sh
 uv run --frozen lean4terms agreement Xigua --clause 4.3
 uv run --frozen lean4terms agreement Hongguo --clause 2.9
 uv run --frozen lean4terms agreement Coze --clause '@8941'
 uv run --frozen lean4terms agreement TraeLite --clause 5.6
+lake build Lean4Terms.Analysis.ByteDance.FeishuServices Lean4Terms.Analysis.ByteDance.FeishuAccount Lean4Terms.Analysis.ByteDance.FeishuExit Lean4Terms.Analysis.ByteDance.FeishuPrivacy Lean4Terms.Analysis.ByteDance.FeishuFlows Lean4Terms.Analysis.ByteDance.LarkUsers Lean4Terms.Analysis.ByteDance.LarkCustomers Lean4Terms.Analysis.ByteDance.LarkRoles
 lake build Lean4Terms.Analysis.ByteDance.ServiceLicenses Lean4Terms.Analysis.ByteDance.PublicationAndRecovery
 lake build Lean4Terms.Analysis.ByteDance.ContentClassification Lean4Terms.Analysis.ByteDance.Participation Lean4Terms.Analysis.ByteDance.ConsentScope Lean4Terms.Analysis.ByteDance.CloudRemedies Lean4Terms.Analysis.ByteDance.ProtectionMandate Lean4Terms.Analysis.ByteDance.CloudLossAllocation
 uv run --frozen python research/studies/check.py

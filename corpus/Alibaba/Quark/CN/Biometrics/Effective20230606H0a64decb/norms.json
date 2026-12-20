@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "四-4-93828ce9b7",
+    "id": "AKBI01",
+    "article": "四.4",
+    "modality": "权力",
+    "actor": "动悦",
+    "when": "终止生物识别登录服务",
+    "effect": "可无需事先通知，提示改用账号密码",
+    "start": 1699,
+    "end": 1743,
+    "span_sha256": "93828ce9b7dd87863d9dbfecd7eb0ef27bc1a0aba0c376f3ff097bae6faeee5e"
+  }
+]

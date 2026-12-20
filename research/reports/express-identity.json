@@ -1,0 +1,43 @@
+{
+  "file": "research/inventory/express-identity.md",
+  "label": "速卖通 · 会员与消费者",
+  "service": "Alibaba · AliExpress identities",
+  "claim": "美国买方的使用、会员和交易服务主体可能不同，商业目的声明未消灭法定权利保留。",
+  "title": "AliExpress Buyers and Membership",
+  "summary": "Separates seller, visitor and registered buyer roles, the China cross-reference, activation and discretionary cancellation. No consumer status is presumed.",
+  "keywords": "速卖通 会员 消费者 主体 退货 杭州",
+  "review": "核对同版中英文、访问地区、销售身份、退货政策和处分证据。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "parties": {
+      "section": "一、同一位买家可能要找两家公司",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressIdentity.counterparts",
+        "Lean4Terms.Analysis.Alibaba.ExpressTerms.seller"
+      ]
+    },
+    "court": {
+      "section": "二、大陆会员的法院条款指向了哪里",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressIdentity.mainland",
+        "Lean4Terms.Analysis.Alibaba.ExpressMainland.mainland"
+      ]
+    },
+    "entry": {
+      "section": "三、同意条款、激活账户和消费身份",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressIdentity.entry",
+        "Lean4Terms.Analysis.Alibaba.ExpressMember.activation",
+        "Lean4Terms.Analysis.Alibaba.ExpressMainland.activation"
+      ]
+    },
+    "discipline": {
+      "section": "四、合理怀疑如何影响退货中的订单",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressIdentity.suspectedReturn",
+        "Lean4Terms.Analysis.Alibaba.ExpressTerms.discipline"
+      ]
+    }
+  }
+}

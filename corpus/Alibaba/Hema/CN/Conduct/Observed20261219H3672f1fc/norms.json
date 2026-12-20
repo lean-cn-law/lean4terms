@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "范围-d27f7d08c8",
+    "id": "AHG01",
+    "article": "范围",
+    "modality": "适用",
+    "actor": "用户",
+    "when": "适用此补充规范",
+    "effect": "包括注册用户和X会员",
+    "start": 117,
+    "end": 156,
+    "span_sha256": "d27f7d08c830cff6ee097efb08e458c4609ec68b5bfc46c5dff77d0874b2c7f7"
+  }
+]

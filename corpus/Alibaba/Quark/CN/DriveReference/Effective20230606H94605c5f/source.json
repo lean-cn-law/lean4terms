@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-drivereference-cn-94605c5fadfcfa01",
+  "agreement_id": "alibaba-quark-drivereference-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230919175544364/20230919175544364.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230919175544364/20230919175544364.html",
+  "observed_at": "2026-12-20T03:17:21.202019+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-06-06",
+  "last_updated_on": "2023-05-30",
+  "date_evidence": "网盘协议指向这份用户协议。页首明示更新及生效日期，不依链接数字推断。其余日期未单列。",
+  "raw_sha256": "94605c5fadfcfa010c7ce3f482138d5bfed817043a1115da2d10f61479394d99",
+  "normalized_sha256": "064232acb9eed12ab1cfc3d24ecdb9b4cbce7cfdbbc7fcfac20fc64f1f442193",
+  "raw_bytes": 87525,
+  "normalized_bytes": 19279,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

@@ -1,0 +1,44 @@
+{
+  "file": "research/inventory/cloud-money.md",
+  "label": "阿里云国际站 · 停服与限额",
+  "service": "Alibaba · Cloud fees, credits and liability caps",
+  "claim": "暂停服务后要分别核费用发生日和剩余访问权。一般会员的合计责任上限比较三项，镜像发布商和处理附录还要另核适用规则。",
+  "title": "Fees, Credits and Liability Caps on Alibaba Cloud International",
+  "summary": "The suspension clause distinguishes usable services and outstanding rights. The general cap takes the greatest applicable amount, subject to exclusions. A publisher cap and a cross-reference require separate analysis.",
+  "keywords": "阿里云 国际站 额度 停服 抵扣 SLA 责任上限 赔偿 镜像",
+  "review": "核账期、恢复访问日、已付服务费、SLA具体金额、币种、请求时点和适用角色。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "suspension": {
+      "section": "一、购买额度不足可以触发暂停，费用还要看相应服务",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudMoney.accessOrRight",
+        "Lean4Terms.Analysis.Alibaba.CloudMembership.credits"
+      ]
+    },
+    "ceiling": {
+      "section": "二、合计限额可能由年费、固定金额或服务约定决定",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudMoney.highest",
+        "Lean4Terms.Analysis.Alibaba.CloudMoney.creditRoute",
+        "Lean4Terms.Analysis.Alibaba.CloudMembership.cap"
+      ]
+    },
+    "reference": {
+      "section": "三、处理附录的引用位置没有独立给出金额",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudMoney.unresolvedReference",
+        "Lean4Terms.Analysis.Alibaba.CloudProcessor.liability"
+      ]
+    },
+    "market": {
+      "section": "四、购买镜像和发布镜像适用不同角色条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudMoney.market",
+        "Lean4Terms.Analysis.Alibaba.CloudMembership.buyer",
+        "Lean4Terms.Analysis.Alibaba.CloudMembership.publisher"
+      ]
+    }
+  }
+}

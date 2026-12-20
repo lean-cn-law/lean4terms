@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "四-五-addaeea156",
+    "id": "AKH01",
+    "article": "四.五",
+    "modality": "范围",
+    "actor": "用户",
+    "when": "PC设备本地浏览器历史",
+    "effect": "注销不能清除，须自行删除",
+    "start": 10026,
+    "end": 10101,
+    "span_sha256": "addaeea1562b446d2ae86e4f1b519a42e7e37b0e37b81dcc41d181edeb19bc93"
+  }
+]

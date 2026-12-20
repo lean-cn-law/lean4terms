@@ -1,0 +1,49 @@
+{
+  "file": "research/inventory/zaodian-mark.md",
+  "label": "造点 · 水印与再发布",
+  "service": "Alibaba · Zaodian labels",
+  "claim": "两处默认位置可同时满足，只有额外限制为一处才无解。申请、取得、再发布对应不同条件。",
+  "title": "Zaodian Watermarks and Later Publication",
+  "summary": "Proves the placement and height boundary, then separates the application log, metadata and duties on publication.",
+  "keywords": "造点 夸克 智能 水印 标识 图片 视频",
+  "review": "核对生成入口、标识文字位置、申请记录与原始元数据。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "entry": {
+      "section": "一、同一服务从哪里进入",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ZaodianMark.routes",
+        "Lean4Terms.Analysis.Alibaba.QuarkAI.notice"
+      ]
+    },
+    "position": {
+      "section": "二、两处能否同时满足",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ZaodianMark.placements",
+        "Lean4Terms.Analysis.Alibaba.ZaodianMark.oneOnly",
+        "Lean4Terms.Analysis.Alibaba.ZaodianMark.routes"
+      ]
+    },
+    "request": {
+      "section": "三、申请和取得分属两步",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ZaodianMark.asked",
+        "Lean4Terms.Analysis.Alibaba.ZaodianMark.unchanged",
+        "Lean4Terms.Analysis.Alibaba.QuarkAI.labels",
+        "Lean4Terms.Analysis.Alibaba.ZaodianTerms.mark"
+      ]
+    },
+    "share": {
+      "section": "四、取得无显式版本后转发",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ZaodianMark.repost",
+        "Lean4Terms.Analysis.Alibaba.ZaodianConduct.rights",
+        "Lean4Terms.Analysis.Alibaba.QuarkTerms.privateFiles"
+      ],
+      "seeAlso": [
+        "quark-training/after"
+      ]
+    }
+  }
+}

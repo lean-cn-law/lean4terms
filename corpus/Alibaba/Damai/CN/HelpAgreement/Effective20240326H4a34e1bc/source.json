@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-damai-helpagreement-cn-4a34e1bcc2af6036",
+  "agreement_id": "alibaba-damai-helpagreement-cn",
+  "official_url": "https://help.damai.cn/helpPage.htm?pageId=38",
+  "retrieval_url": "https://help.damai.cn/helpPage.htm?pageId=38",
+  "observed_at": "2026-12-20T02:12:07.387098+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2024-03-26",
+  "last_updated_on": "2024-03-19",
+  "date_evidence": "帮助中心中文协议专区入口。末尾标注更新及生效日。保留作与另一个正文入口的比较。其余日期未单列。",
+  "raw_sha256": "4a34e1bcc2af60361a6a974c2cd8a8dda67115096de0fa1f154486549358c8c8",
+  "normalized_sha256": "7f3902d4b7bc512c3dcc5799e7fe4bc286a6178e02bd18d0ab8cc615a3529511",
+  "raw_bytes": 55830,
+  "normalized_bytes": 18284,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

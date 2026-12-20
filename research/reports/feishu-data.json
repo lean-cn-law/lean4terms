@@ -1,0 +1,45 @@
+{
+  "file": "research/inventory/feishu-data.md",
+  "label": "飞书 · 业务数据与人工智能反馈",
+  "service": "Feishu · Data and AI feedback",
+  "claim": "统一账号默认规则不足以复原文档同步条件。管理员同意是否影响此次处理取决于共享范围，主动反馈与基础版企业数据的改进依据还须分开核实。",
+  "title": "Feishu and Doubao: Document Synchronization, Administrator Consent and AI Feedback",
+  "summary": "A common account default cannot determine the product-specific condition for sending a document. An administrator consent test changes with the classification of the transfer. A plan-based enterprise grant and an active feedback channel vary independently. The proposed restriction covers overlapping data and purposes only. No transmission or training is inferred.",
+  "keywords": "飞书 豆包 AI 数据 企业 反馈 共享 管理员 基础版 文档 个人信息 受托",
+  "review": "核对共享定义、成员权限、服务必要性和反馈中的数据归属。",
+  "form": "focus",
+  "group": "ByteDance",
+  "findings": {
+    "documents": {
+      "section": "一、登录状态无法确定具体文档的去向",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.featureConditions",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.noAccountShortcut",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.personalOffice"
+      ],
+      "seeAlso": [
+        "bytedance/sign-in"
+      ]
+    },
+    "sharing": {
+      "section": "二、对企业控制的个人信息，还要核对共享的含义",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.sameRestriction",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.exactScreen",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.contestedTransfer",
+        "Lean4Terms.Analysis.ByteDance.FeishuServices.thirdPartyControl"
+      ]
+    },
+    "feedback": {
+      "section": "三、没有主动反馈仍不能排除另一项改进依据",
+      "proofs": [
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.feedbackAlignment",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.personalFeedback",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.separateRoutes",
+        "Lean4Terms.Analysis.ByteDance.FeishuFlows.combinedGate",
+        "Lean4Terms.Analysis.ByteDance.FeishuServices.improvementChannels",
+        "Lean4Terms.Analysis.ByteDance.FeishuPrivacy.voluntaryFeedback"
+      ]
+    }
+  }
+}

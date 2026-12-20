@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-uc-drive-cn-3e90f273325169e9",
+  "agreement_id": "alibaba-uc-drive-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202002251037_26015.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202002251037_26015.html",
+  "observed_at": "2026-12-20T03:17:21.224534+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-07-17",
+  "last_updated_on": "2025-07-10",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "3e90f273325169e9723626c4ff5d43b67987cb21c722aa5acb92e2f9ae8aeb63",
+  "normalized_sha256": "9552ba8cd6be381fae6aaa7506a347003a8d6c501ee1c92bac9c4f8a281f0133",
+  "raw_bytes": 84230,
+  "normalized_bytes": 17702,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

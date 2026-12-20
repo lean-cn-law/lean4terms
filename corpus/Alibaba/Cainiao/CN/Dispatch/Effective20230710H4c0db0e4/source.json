@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-cainiao-dispatch-cn-4c0db0e4a1c1e147",
+  "agreement_id": "alibaba-cainiao-dispatch-cn",
+  "official_url": "https://page.cainiao.com/waybill/activity-page-html/qn-agreement.html",
+  "retrieval_url": "https://page.cainiao.com/waybill/activity-page-html/qn-agreement.html",
+  "observed_at": "2026-12-20T00:14:37.023707+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-07-10",
+  "last_updated_on": null,
+  "date_evidence": "千牛在线寄件入口所列寄件协议，正文列生效日期，仅在该服务用于个人寄件时分析，不据标题推定一般消费者均可使用。其余日期未单列。",
+  "raw_sha256": "4c0db0e4a1c1e147d7ca404e00f140a227ca644fb286ac2b11a9fbab3b74a2bb",
+  "normalized_sha256": "c4b4b54e68b298e72d091c1eaff8acba0afda8dd7ba3ea7311ea6a79ac27dd00",
+  "raw_bytes": 39211,
+  "normalized_bytes": 30631,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

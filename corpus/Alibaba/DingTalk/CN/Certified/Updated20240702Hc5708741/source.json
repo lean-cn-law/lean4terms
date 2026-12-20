@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-certified-cn-c57087416e3269a5",
+  "agreement_id": "alibaba-dingtalk-certified-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202110191000_53233.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202110191000_53233.html",
+  "observed_at": "2026-12-20T08:44:00.076223+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2024-07-02",
+  "date_evidence": "更新标在页首，认证组织管理员代表组织的条款。保留组织内个人的账户控制与退出影响。其余日期未单列。",
+  "raw_sha256": "c57087416e3269a560c457d91a32ba2ebefd13dc91fe4185e3bc4ae9d302d5e5",
+  "normalized_sha256": "e27b9201c9462552409cee1082ac3d92ec57ea384e758205af1c396662f610f2",
+  "raw_bytes": 126460,
+  "normalized_bytes": 49547,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "scope_exclusion"
+}

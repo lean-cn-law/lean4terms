@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwenwork-permissions-cn-b544534ba0838bb3",
+  "agreement_id": "alibaba-qwenwork-permissions-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20260917211324317/20260917211324317.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20260917211324317/20260917211324317.html",
+  "observed_at": "2026-12-20T07:59:45.511747+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "千问办公隐私政策所引权限说明，未单列发布日期、更新时间或生效日。",
+  "raw_sha256": "b544534ba0838bb3e21d5c8890683136d22092ffc7664a1c150e4bd0f89328d1",
+  "normalized_sha256": "a2d3363c9310c4e7e32c2d38fde72b8c5f5b6d7924f72d47b23b5182d0cba538",
+  "raw_bytes": 85872,
+  "normalized_bytes": 11057,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

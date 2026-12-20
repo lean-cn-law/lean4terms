@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "1-2-2a489ff764",
+    "id": "ASG01",
+    "article": "1.2",
+    "modality": "主体",
+    "actor": "平台",
+    "when": "提供闪购服务",
+    "effect": "经营者为上海拉扎斯信息科技有限公司，调整不影响原有权益",
+    "start": 659,
+    "end": 937,
+    "span_sha256": "2a489ff7642a07aa0fd719ca0c9f3177d0c451aad68b7aee007e81193c6631a4"
+  },
+  {
+    "clause": "3-2-1-e3d3bf891c",
+    "id": "ASG02",
+    "article": "3.2.1",
+    "modality": "账户",
+    "actor": "平台",
+    "when": "原则上一人一号",
+    "effect": "保留认可的历史原因、业务整合等特殊情形",
+    "start": 1794,
+    "end": 1960,
+    "span_sha256": "e3d3bf891ce460dd101642b3d69c8129d8a1cd40017f729c626b9aa28923438c"
+  }
+]

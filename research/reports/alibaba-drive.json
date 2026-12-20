@@ -1,0 +1,54 @@
+{
+  "file": "research/inventory/alibaba-drive.md",
+  "label": "阿里巴巴 · 钉钉解绑与云盘恢复",
+  "service": "Alibaba · DingTalk links and drive recovery",
+  "claim": "解绑关闭钉钉直达路径。免费云盘能否恢复还要查独立登录、指定申请和冻结期间。其他终止事由可能在及时申请后仍然成立。",
+  "title": "Recovering Files After Unlinking DingTalk Personal and Alibaba Cloud Drive",
+  "summary": "Unlinking removes the integrated route. Recovery of free storage depends on separate access and a timely application. A separate termination ground can remain. The proposed protection for a usable window changes only the elapsed-window ground. Availability, costs and actual storage events remain open.",
+  "keywords": "阿里云盘 钉钉 个人版 解冻 超容 免费 闲置 解绑 申请 数据丢失",
+  "review": "核对绑定授权页面、集成调用的登录计数、冻结原因与起算、实际独立登录及申请记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "binding": {
+      "section": "一、先确认文件进了哪一个账号",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingDrive.beforeBinding",
+        "Lean4Terms.Analysis.Alibaba.DingDrive.alreadyRegistered",
+        "Lean4Terms.Analysis.Alibaba.DingPersonal.twoAccounts"
+      ]
+    },
+    "routes": {
+      "section": "二、关闭直达入口后要看另一条路是否可用",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingDrive.routeOnly",
+        "Lean4Terms.Analysis.Alibaba.DingDrive.accountAndStorage",
+        "Lean4Terms.Analysis.Alibaba.DingPersonal.switchingAccounts",
+        "Lean4Terms.Analysis.Alibaba.DriveStorage.exactIdle",
+        "Lean4Terms.Analysis.Alibaba.DriveStorage.freeAfterCancellation"
+      ]
+    },
+    "grounds": {
+      "section": "三、保留文件、允许下载和可以回收各有条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingDrive.frozenAfterExit",
+        "Lean4Terms.Analysis.Alibaba.DingDrive.otherGrounds",
+        "Lean4Terms.Analysis.Alibaba.DingDrive.accessFailure",
+        "Lean4Terms.Analysis.Alibaba.DriveStorage.storedButConstrained",
+        "Lean4Terms.Analysis.Alibaba.DriveStorage.remedyWindow",
+        "Lean4Terms.Analysis.Alibaba.DriveStorage.independentTermination",
+        "Lean4Terms.Analysis.Alibaba.DriveStorage.exactGrounds",
+        "Lean4Terms.Analysis.Alibaba.DriveStorage.unresolvedTermination",
+        "Lean4Terms.Analysis.Alibaba.DingAgreement.notices"
+      ]
+    },
+    "window": {
+      "section": "四、让一个月从实际可申请时发挥作用",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingDrive.guardOnly",
+        "Lean4Terms.Analysis.Alibaba.DingDrive.priceOfGuard",
+        "Lean4Terms.Analysis.Alibaba.DriveStorage.allegationAndRemedy"
+      ]
+    }
+  }
+}

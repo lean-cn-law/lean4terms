@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-tmallglobal-servicerules-cn-70aa173daecda5f0",
+  "agreement_id": "alibaba-tmallglobal-servicerules-cn",
+  "official_url": "https://rule.tmall.hk/rule/rule_detail.htm?id=2916",
+  "retrieval_url": "https://rule.tmall.hk/?type=detail&ruleId=2916&cId=628#/rule/detail?ruleId=2916&cId=628",
+  "observed_at": "2026-12-19T23:30:48.275353+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": "2025-09-22",
+  "effective_on": "2025-09-29",
+  "last_updated_on": null,
+  "date_evidence": "服务条款规则首行明确2025年9月22日公示及29日生效，另保留页头2024年9月29日时间戳，不作更新日。中英合页，覆盖商家文字但不外推到消费者。其余日期未单列。",
+  "raw_sha256": "6a316bb118fd72c2add091f40a210bb20d853a0618236a8b44b2cac33dabf461",
+  "normalized_sha256": "6d286cacb471c7e0c13340b4ab1c15d9be7f52e68666aa3ef83b3678c6d7308b",
+  "raw_bytes": 1986,
+  "normalized_bytes": 48699,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "70aa173daecda5f088d9109d48fed7bf668eb4c07538f5cc453251c3d3dbe555",
+  "rendered_bytes": 1185623,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-19T23:31:51.599344+08:00。"
+}

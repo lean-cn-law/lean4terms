@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "四-五-3-1-95e9edc810",
+    "id": "ATJMP01",
+    "article": "四.五.3.1",
+    "modality": "条件",
+    "actor": "用户",
+    "when": "商城注销",
+    "effect": "有未完成或售后订单须待完结，完成订单并确认收货满十五天后可正常注销",
+    "start": 11181,
+    "end": 11264,
+    "span_sha256": "95e9edc8101074aa8c1ac2c5f790cfd1bc6ae4753fd457552b595fe7b23c63e0"
+  },
+  {
+    "clause": "四-五-3-4-88563cb502",
+    "id": "ATJMP02",
+    "article": "四.五.3.4",
+    "modality": "义务",
+    "actor": "商城",
+    "when": "注销后的订单数据",
+    "effect": "依法保存三年",
+    "start": 11355,
+    "end": 11387,
+    "span_sha256": "88563cb502d27b74e279350273a09c54feb15ff67c5069002a07c39d796e6f95"
+  }
+]

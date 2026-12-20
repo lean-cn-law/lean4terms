@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "四-3-2-81fe8ea0ac",
+    "id": "AZDN01",
+    "article": "四.3.2",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "发现应用内侵害自身权利内容",
+    "effect": "可经生成图片上方的举报选择理由投诉",
+    "start": 10287,
+    "end": 10344,
+    "span_sha256": "81fe8ea0ac151f5d6f9b9bc57459eea79ca822827dc2d5ce73e717ad1dac8674"
+  }
+]

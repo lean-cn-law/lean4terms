@@ -1,0 +1,41 @@
+{
+  "file": "research/inventory/cloud-offboarding.md",
+  "label": "阿里云大陆站 · 退出与交接",
+  "service": "Alibaba · Support plans and workspace departures",
+  "claim": "增加实名账号、取消顾问勾选、离开企业空间和关闭邮箱，分别影响授权、成员访问和数据处置。",
+  "title": "What survives a change of account or a workspace departure?",
+  "summary": "Separates account-wide support authority, revocable inspection access, workspace instructions and ten-day mailbox deletion powers.",
+  "keywords": "阿里云 支持计划 智能顾问 Aidge 企业空间 成员 企业邮箱 取回",
+  "review": "核对实名主体、代巡检权限、退订回执、空间指令、原始购买账号和实际删除记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "support": {
+      "section": "一、一个账号买了支持计划，新开的账号也可能进入范围",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudOffboarding.support"
+      ]
+    },
+    "advisor": {
+      "section": "二、取消勾选后，支持计划是否还在",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudOffboarding.advisor",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.advisor"
+      ]
+    },
+    "member": {
+      "section": "三、成员没有违规，访问也可能中断",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudOffboarding.formerMember",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.spaces"
+      ]
+    },
+    "mail": {
+      "section": "四、邮箱关闭后十日，删除仍要看实际处置",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudOffboarding.closeMailbox",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.mail"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "四-二-64f6a213b1",
+    "id": "ACVZ01",
+    "article": "四.二",
+    "modality": "义务",
+    "actor": "视频服务方",
+    "when": "收到应用提供者转来的最终用户请求并核实真实合法",
+    "effect": "积极配合响应",
+    "start": 7750,
+    "end": 7847,
+    "span_sha256": "64f6a213b1c5330a0e5468627ac60edcde7186b68540be28ac5bae93f9a4b338"
+  }
+]

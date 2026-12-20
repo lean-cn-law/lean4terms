@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "一-3-a4dcfad364",
+    "id": "AKSV01",
+    "article": "一.3",
+    "modality": "效果",
+    "actor": "夸克扫描王",
+    "when": "会员扣款成功",
+    "effect": "即供服务且原则不退，确需退费提示联系客服",
+    "start": 1846,
+    "end": 1920,
+    "span_sha256": "a4dcfad3649322d2f203dc87cd5210399f92894242b89144057eadcad8893e86"
+  }
+]

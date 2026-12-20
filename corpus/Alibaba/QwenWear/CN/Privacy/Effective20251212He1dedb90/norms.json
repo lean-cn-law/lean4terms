@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "四-五-94291c7e8d",
+    "id": "AQDP01",
+    "article": "四.五",
+    "modality": "效果",
+    "actor": "个人",
+    "when": "注销穿戴账号",
+    "effect": "同时注销千问账号",
+    "start": 20476,
+    "end": 20535,
+    "span_sha256": "94291c7e8d0b09eaa3611090870f58c08f645e7347b8e4dedadd861ba6297b04"
+  },
+  {
+    "clause": "二-三-22-5f29804834",
+    "id": "AQDP02",
+    "article": "二.三.22",
+    "modality": "范围",
+    "actor": "用户",
+    "when": "关闭默认开启的云端同步",
+    "effect": "要求二次确认，关闭后不再上传而留在本地",
+    "start": 11127,
+    "end": 11227,
+    "span_sha256": "5f29804834649e0c6a43292ce048dae626afc28360036efc0ec330b4c36bbfd9"
+  }
+]

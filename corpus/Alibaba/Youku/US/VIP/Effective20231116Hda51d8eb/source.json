@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-youku-vip-us-da51d8ebc0d6f161",
+  "agreement_id": "alibaba-youku-vip-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/product/20220531191524167/20220531191524167.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/product/20220531191524167/20220531191524167.html",
+  "observed_at": "2026-12-20T02:09:39.484940+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2023-11-16",
+  "last_updated_on": null,
+  "date_evidence": "页首列明生效日期。其余日期未单列。",
+  "raw_sha256": "da51d8ebc0d6f1617ce267986fe9cba506727d2ccd6d813f262365da86b85ba0",
+  "normalized_sha256": "83e25b4d02cbd6966a110da97cac521fd28ecbfd2c563b74d5ffbbb6d166f2eb",
+  "raw_bytes": 63027,
+  "normalized_bytes": 21958,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

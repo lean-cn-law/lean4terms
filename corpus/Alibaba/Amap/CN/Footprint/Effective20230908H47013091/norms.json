@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "三-2-2ddab0ee7e",
+    "id": "AGPZ01",
+    "article": "三.2",
+    "modality": "限定",
+    "actor": "高德",
+    "when": "未主动分享",
+    "effect": "可视化分析展示与排名仅用户单独可见",
+    "start": 1922,
+    "end": 1971,
+    "span_sha256": "2ddab0ee7e3d40030062a2d00f404bf910474b38a4fe6320b33bc86f4629c9d3"
+  },
+  {
+    "clause": "三-3-94c4ee7819",
+    "id": "AGPZ02",
+    "article": "三.3",
+    "modality": "选择",
+    "actor": "用户",
+    "when": "开启足迹后",
+    "effect": "可随时关闭或经设置删不需要的数据",
+    "start": 1971,
+    "end": 2023,
+    "span_sha256": "94c4ee78199f597fbce6938295fb63d3a4f3b8b4f9c6f674541f7d9b9740a4a8"
+  }
+]

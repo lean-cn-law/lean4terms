@@ -1,0 +1,40 @@
+{
+  "file": "research/inventory/cloud-files.md",
+  "label": "阿里云 · 数据去向",
+  "service": "Alibaba · Cloud China data controls and backups",
+  "claim": "主动注销会停止账号访问。业务数据控制、个人信息删除与备份隔离各有适用对象和例外，持有残留副本并不自动产生找回服务。",
+  "title": "Personal Records, Workloads and Backups on Alibaba Cloud China",
+  "summary": "The model tests a regulatory exception, restricted backup storage and the separate rules for customer workloads. A recovery service cannot be inferred from the presence of a backup.",
+  "keywords": "阿里云 用户信息 业务数据 复制 备份 清除 出境",
+  "review": "核对对象分类、是否真的已删除、备份可清除或可匿名化日期、监管依据及数据中心。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "copy": {
+      "section": "一、复制个人信息和恢复业务文件要走不同的证据路径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudFiles.backup",
+        "Lean4Terms.Analysis.Alibaba.CloudWebsitePrivacy.backups"
+      ]
+    },
+    "retention": {
+      "section": "二、行业监管规则与法律法规的例外措辞不同",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudFiles.retention"
+      ]
+    },
+    "workload": {
+      "section": "三、服务必要例外没有自动扩展到未经授权的业务数据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudFiles.business"
+      ]
+    },
+    "offshore": {
+      "section": "四、顾问所在地、用户信息与业务数据分开记录",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudFiles.offshore",
+        "Lean4Terms.Analysis.Alibaba.CloudWebsitePrivacy.crossBorder"
+      ]
+    }
+  }
+}

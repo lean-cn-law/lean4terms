@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwen-services-cn-3790739374996e2b",
+  "agreement_id": "alibaba-qwen-services-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20231011201348415/20231011201348415.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20231011201348415/20231011201348415.html",
+  "observed_at": "2026-12-19T21:39:01.899111+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-03-27",
+  "last_updated_on": "2026-03-20",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "3790739374996e2bfacf27d5d18dcc9c38238f163381b20f5ecdbd04027aa2b9",
+  "normalized_sha256": "8d857fe9166e9b5ee72313a35c66836d4f1f4c5f81759155f374e8bbf7ab2c1e",
+  "raw_bytes": 170517,
+  "normalized_bytes": 33928,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "33-ba42f9483f",
+    "id": "AQK01",
+    "article": "33",
+    "modality": "范围",
+    "actor": "支付SDK",
+    "when": "千问内闪购下单",
+    "effect": "AI付组件分别列明苹果和安卓采集数据",
+    "start": 6096,
+    "end": 6394,
+    "span_sha256": "ba42f9483f449303d4b94bd163bbea51b262e779700658bb7ab2738912382f29"
+  }
+]

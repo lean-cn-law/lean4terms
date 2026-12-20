@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-taobao-overseasreference-cn-b506b2477f6a6108",
+  "agreement_id": "alibaba-taobao-overseasreference-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20240717213127627/20240717213127627.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20240717213127627/20240717213127627.html",
+  "observed_at": "2026-12-19T22:55:42.203590+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-09-02",
+  "last_updated_on": "2025-08-26",
+  "date_evidence": "大陆版末段链接的中文境外业务文本。按大陆版中文关联材料归档，实体适用范围限境外业务，不能当作大陆通用条款。页首分列更新及生效日。其余日期未单列。",
+  "raw_sha256": "b506b2477f6a610892fa1ea3a613e85907daddf9c9f9c28417ba3e44f860c2f6",
+  "normalized_sha256": "315dcab0f06780f737e239ed69a6a4e98b729fa12733c4ae2eb9d88f122e50ae",
+  "raw_bytes": 162716,
+  "normalized_bytes": 32216,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

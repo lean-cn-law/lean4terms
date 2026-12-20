@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-accio-privacy-us-14d824cc65ee31df",
+  "agreement_id": "alibaba-accio-privacy-us",
+  "official_url": "https://terms.accio.com/terms/privacy_policy_full/20260128160936548/20260128160936548.html",
+  "retrieval_url": "https://terms.accio.com/terms/privacy_policy_full/20260128160936548/20260128160936548.html",
+  "observed_at": "2026-12-20T06:59:00.649528+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-07-20",
+  "last_updated_on": null,
+  "date_evidence": "国际站互联授权书所列全球隐私政策，正文列出生效日并另引中国大陆政策。其余日期未单列。",
+  "raw_sha256": "14d824cc65ee31dfd5c09a76e5612b45a2287fdf7d7a082ada133541db6b2bc0",
+  "normalized_sha256": "40444174c6ae4edbf09b9d6f6c19207acf8eafa7ae412dcb0d1d681c3cb10b3d",
+  "raw_bytes": 420235,
+  "normalized_bytes": 48399,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

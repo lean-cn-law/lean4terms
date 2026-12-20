@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-amap-privacy-cn-3e237054aaaf6c25",
+  "agreement_id": "alibaba-amap-privacy-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20250314145608599/20250314145608599.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20250314145608599/20250314145608599.html",
+  "observed_at": "2026-12-20T00:13:51.010707+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-11-05",
+  "last_updated_on": "2026-10-29",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "3e237054aaaf6c259e934e22afea64689ef2ec4f544add1c603e26f5a8e940ec",
+  "normalized_sha256": "ad8c9e75b3ad24d2ecd46a8f35c009bc23c4698beae4a68dd2e9e57b372387cc",
+  "raw_bytes": 283131,
+  "normalized_bytes": 52135,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "重要提示-条款构成-bd9ddeadbe",
+    "id": "AGI01",
+    "article": "重要提示.条款构成",
+    "modality": "顺位",
+    "actor": "双方",
+    "when": "与高德服务条款冲突",
+    "effect": "较新发布内容优先，发布时间相同则以信息服务条款为准",
+    "start": 133,
+    "end": 393,
+    "span_sha256": "bd9ddeadbe7c443fbff35bbc903f72b6f30f26a7e3adefcd3a970be464462b9f"
+  },
+  {
+    "clause": "三-9-3-2de6152dc5",
+    "id": "AGI02",
+    "article": "三.9.3",
+    "modality": "退款",
+    "actor": "平台",
+    "when": "符合退款条件",
+    "effect": "原路退款，需另查下列商品服务例外",
+    "start": 4949,
+    "end": 5000,
+    "span_sha256": "2de6152dc5c1e030604cd73d74d0c582800e0c071b3fc255fe9f926e75987e22"
+  }
+]

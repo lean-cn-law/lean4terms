@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-taobao-legalstatement-cn-49eebbcc1b586217",
+  "agreement_id": "alibaba-taobao-legalstatement-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_taobao/suit_bu1_taobao201811121436_80276.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_taobao/suit_bu1_taobao201811121436_80276.html",
+  "observed_at": "2026-12-20T02:13:44.174678+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-10-07",
+  "last_updated_on": null,
+  "date_evidence": "法律声明页首为最新版本生效日期。其余日期未单列。",
+  "raw_sha256": "49eebbcc1b5862173bfe7a3b3c0aeeb38d51dc7a0d1028957a10d97a554ada28",
+  "normalized_sha256": "ac0d98da1d933628dd0e55cbe36db64285b79fdc5bd63de32229323b6c3e32fa",
+  "raw_bytes": 16988,
+  "normalized_bytes": 3815,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

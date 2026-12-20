@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-linkedclosure-cn-7861d4064ab3640c",
+  "agreement_id": "alibaba-quark-linkedclosure-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202103161731_53666.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202103161731_53666.html",
+  "observed_at": "2026-12-20T03:16:43.284474+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "造点指向的注销文本未见发布日期、生效日期或更新时间。",
+  "raw_sha256": "7861d4064ab3640cedf643f8ab73c01c006b7bb3a2b4a22278fde650b8c7d97b",
+  "normalized_sha256": "f1485819245f6ca0e87d296b71a2a74195eba58741140cfdc1801a4edf18a934",
+  "raw_bytes": 32988,
+  "normalized_bytes": 8491,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

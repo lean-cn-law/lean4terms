@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-amap-tickets-cn-fd4bb26123cba7a3",
+  "agreement_id": "alibaba-amap-tickets-cn",
+  "official_url": "https://cache.gaode.com/activity/lowcode/h5/V5RFCdJ7/index.html",
+  "retrieval_url": "https://cache.gaode.com/activity/lowcode/h5/V5RFCdJ7/index.html",
+  "observed_at": "2026-12-20T00:13:50.792021+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-11-28",
+  "last_updated_on": "2025-11-21",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "4d4dd5f7081a6c825f30d7be6b4c5b16f2419691220af6cba5eecee511ae88ff",
+  "normalized_sha256": "9a09ee0cd4e10b78184a97efb162a3448352215bb4110e342a17a191880a6ff9",
+  "raw_bytes": 4817,
+  "normalized_bytes": 31691,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract",
+  "rendered_sha256": "fd4bb26123cba7a3eb85d3cb63fe5242bbb0d322332327d10f147e8495c2045d",
+  "rendered_bytes": 284944,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T00:14:28.830966+08:00。"
+}

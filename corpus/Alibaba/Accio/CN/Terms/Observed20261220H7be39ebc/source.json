@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-accio-terms-cn-7be39ebc85c04565",
+  "agreement_id": "alibaba-accio-terms-cn",
+  "official_url": "https://cdn.contract.alibaba.com/terms/common_platform_service/20260406201217181/20260406201217181.html",
+  "retrieval_url": "https://cdn.contract.alibaba.com/terms/common_platform_service/20260406201217181/20260406201217181.html",
+  "observed_at": "2026-12-20T07:04:29.836385+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "未见独立发布日期、更新日或生效日。第一部分第二项明确排除非业务实体及专业人士身份的使用。",
+  "raw_sha256": "7be39ebc85c045655c24d5ba9f32c2a0188247c44427eb65fe40b8aa9e3eb8df",
+  "normalized_sha256": "4e3a568f3b6e2de1650b16da15188af06a06f06c5a71bc145cdbeaefc47ad480",
+  "raw_bytes": 119308,
+  "normalized_bytes": 49882,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "scope_exclusion"
+}

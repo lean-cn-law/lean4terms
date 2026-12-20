@@ -1,0 +1,52 @@
+{
+  "file": "research/inventory/accio-data.md",
+  "label": "Accio · 授权与文件",
+  "service": "Alibaba · Accio data flows",
+  "claim": "互联撤回、本地权限、停用第三方和删除旧内容各有触发条件。境内新隐私版本只作前瞻比较。",
+  "title": "Accio Consent and Local Files",
+  "summary": "Separates joint processing, device and service switches, old copies, restricted backups and content labels.",
+  "keywords": "Accio 授权 撤回 本地文件 备份 智能体 生成标识",
+  "review": "确认撤回回执、登录身份及版本生效日，区分资料包内不同权利。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "consent": {
+      "section": "一、发出请求后，先查撤回是否完成",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioData.split",
+        "Lean4Terms.Analysis.Alibaba.AccioAuthorization.credentials",
+        "Lean4Terms.Analysis.Alibaba.AccioAuthorization.forum"
+      ]
+    },
+    "local": {
+      "section": "二、本地目录和第三方应用各有开关",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioData.localAccess",
+        "Lean4Terms.Analysis.Alibaba.AccioMainland.localAccess",
+        "Lean4Terms.Analysis.Alibaba.AccioPrivacyCN.localControl"
+      ]
+    },
+    "files": {
+      "section": "三、允许访问文件，和取得文件权属是两回事",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioData.uploads",
+        "Lean4Terms.Analysis.Alibaba.AccioPrivacyCN.objection"
+      ]
+    },
+    "retention": {
+      "section": "四、删生成记录、留备份、停用账号",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioData.removal",
+        "Lean4Terms.Analysis.Alibaba.AccioPrivacyUS.regions",
+        "Lean4Terms.Analysis.Alibaba.AccioPrivacyCN.request"
+      ]
+    },
+    "labels": {
+      "section": "五、技能中含有生成材料时",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioData.labelling",
+        "Lean4Terms.Analysis.Alibaba.AccioMainland.marks"
+      ]
+    }
+  }
+}

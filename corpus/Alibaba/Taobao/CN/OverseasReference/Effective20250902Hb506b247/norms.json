@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "定义-4e92f0d855",
+    "id": "ATC01",
+    "article": "定义",
+    "modality": "适用",
+    "actor": "使用者",
+    "when": "大陆版指向境外文本后",
+    "effect": "该文本按境外使用或平台合理推断界定境外用户",
+    "start": 760,
+    "end": 834,
+    "span_sha256": "4e92f0d855cea288a4b20f612185dac491a8f7be5d1b55a3e458325e769a9c9d"
+  },
+  {
+    "clause": "6-1-f00a8e52cb",
+    "id": "ATC02",
+    "article": "6.1",
+    "modality": "后果",
+    "actor": "用户",
+    "when": "用户数据异常",
+    "effect": "中文文本并列举证与解释，保留两种欠缺标准",
+    "start": 7516,
+    "end": 7644,
+    "span_sha256": "f00a8e52cb4afe9f8abe4c4105df871832348ff090a08fb5a011de211b16ec09"
+  },
+  {
+    "clause": "10-6d4deaefbf",
+    "id": "ATC03",
+    "article": "10",
+    "modality": "优先",
+    "actor": "订约双方",
+    "when": "境外协议多语文本冲突",
+    "effect": "本页以中文为准",
+    "start": 11074,
+    "end": 11111,
+    "span_sha256": "6d4deaefbfbdcffcc61828b995a5f82bff96312d823d2696372af3ec8fc54d90"
+  }
+]

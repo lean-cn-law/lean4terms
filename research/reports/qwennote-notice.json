@@ -1,0 +1,50 @@
+{
+  "file": "research/inventory/qwennote-notice.md",
+  "label": "钉钉与 QwenNote · 通知和导出",
+  "service": "Alibaba · Minutes notice, objections and export",
+  "claim": "处置前说明、终止前导出、收到通知后七日异议是三个节点。紧急事由的适用范围会影响证据能否保全。",
+  "title": "Minutes Notices, Objections and the Last Chance to Export",
+  "summary": "Different DingTalk entries with identical dates contain different adjustment clauses. A separate timing proof tests export access up to the last day to object.",
+  "keywords": "钉钉 QwenNote 听记 通知 导出 紧急 七天 异议 扣费",
+  "review": "保留实际签署入口、版本内容、措施层级、送达时间、可读权限和删除记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "entry": {
+      "section": "一、同名同日期的文件要查第六条",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteNotice.entry",
+        "Lean4Terms.Analysis.Alibaba.DingNotesTerms.updates"
+      ]
+    },
+    "amend": {
+      "section": "二、公告七天要先分变更对象",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteNotice.amendment",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteServices.notice"
+      ]
+    },
+    "emergency": {
+      "section": "三、紧急例外紧跟的是措施说明",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteNotice.urgent",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteMinutes.emergency"
+      ]
+    },
+    "last": {
+      "section": "四、最后一天提出异议仍可能赶不上导出",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteNotice.lastObjection"
+      ]
+    },
+    "debit": {
+      "section": "五、自动扣费是否暂停另查处置依据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteNotice.suspension"
+      ],
+      "seeAlso": [
+        "qwennote-money/channel"
+      ]
+    }
+  }
+}

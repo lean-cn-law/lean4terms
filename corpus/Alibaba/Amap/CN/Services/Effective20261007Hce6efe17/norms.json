@@ -1,0 +1,62 @@
+[
+  {
+    "clause": "1-1-c4a293bae5",
+    "id": "AGD01",
+    "article": "1.1",
+    "modality": "范围",
+    "actor": "用户",
+    "when": "境外用户或版本设备未提供功能",
+    "effect": "境外适用境外版，缺少的功能及其个人信息条款不适用",
+    "start": 69,
+    "end": 564,
+    "span_sha256": "c4a293bae55ba9590f43de293e2c35e1e8a976292009f68e27866c6951c6ff7c"
+  },
+  {
+    "clause": "5-6-620475fee7",
+    "id": "AGD02",
+    "article": "5.6",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "依约联合特定设备",
+    "effect": "获可撤销个人许可，商业用途须另行查书面同意或协议",
+    "start": 3034,
+    "end": 3254,
+    "span_sha256": "620475fee7df0aab5ca97945d6099a52f4094dab49d654f766c76b5b1433ae76"
+  },
+  {
+    "clause": "8-6-e2670c8cdd",
+    "id": "AGD03",
+    "article": "8.6",
+    "modality": "申请",
+    "actor": "用户",
+    "when": "因个人原因不能使用且想找回",
+    "effect": "以最新注册资料或使用记录依提示完成身份验证后可申请",
+    "start": 11410,
+    "end": 11964,
+    "span_sha256": "e2670c8cdd8e481e0957c0bcc1db04f13eb8a1ab90c0943319bc0ee0917af531"
+  },
+  {
+    "clause": "8-8-12917eccc8",
+    "id": "AGD04",
+    "article": "8.8",
+    "modality": "后果",
+    "actor": "高德",
+    "when": "连续六个月未登录并使用",
+    "effect": "有权冻结封禁或回收，实际回收触发删除账号内上传存储的信息及文件",
+    "start": 12509,
+    "end": 12653,
+    "span_sha256": "12917eccc872525955f688e222bbd5cf13590630376cb4b820e024dd56ca1381"
+  },
+  {
+    "clause": "17-4-1-6b6fc5cf39",
+    "id": "AGD05",
+    "article": "17.4.1",
+    "modality": "保留",
+    "actor": "高德",
+    "when": "协议终止",
+    "effect": "可继续保存使用提交信息，保留法律及基本功能隐私政策例外",
+    "start": 19971,
+    "end": 20033,
+    "span_sha256": "6b6fc5cf39b47d380844b0f90223dd43423e8a52f888ba7e1dc0ad2ebcd4d685"
+  }
+]

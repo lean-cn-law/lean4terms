@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "三-2-62391fe961",
+    "id": "AVR01",
+    "article": "三.2",
+    "modality": "义务",
+    "actor": "淘宝",
+    "when": "当期届满前五日",
+    "effect": "发送续费提示，收到后未取消还要核实其他指示扣费条件",
+    "start": 2206,
+    "end": 2320,
+    "span_sha256": "62391fe9612bbd6e02d0d30dcfe2f2fbda7a2ac46077dff35566aa6a30677d3e"
+  },
+  {
+    "clause": "三-3-db9cb177ca",
+    "id": "AVR02",
+    "article": "三.3",
+    "modality": "效果",
+    "actor": "淘宝",
+    "when": "续费时或之前的续费价高于当期开通价",
+    "effect": "不执行自动扣款，当期届满终止",
+    "start": 2320,
+    "end": 2527,
+    "span_sha256": "db9cb177ca1e19ac51382c395f03c57a7d69a967f7cadf5d076d43cad8640071"
+  },
+  {
+    "clause": "四-2-4ec37da4e5",
+    "id": "AVR03",
+    "article": "四.2",
+    "modality": "效果",
+    "actor": "会员",
+    "when": "选择取消前已委托扣款",
+    "effect": "指令仍有效，依该指令收取的费用不退",
+    "start": 2748,
+    "end": 2855,
+    "span_sha256": "4ec37da4e5fc31979084c976dc48e5546b0c9b366f5d428208257d03b21ba8f2"
+  }
+]

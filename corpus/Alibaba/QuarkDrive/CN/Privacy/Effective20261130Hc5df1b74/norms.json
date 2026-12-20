@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "二-九-c821fe7c6b",
+    "id": "AKJP01",
+    "article": "二.九",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "支持自定义或编辑网盘Skill调用规则时",
+    "effect": "可配置不向命令行传提问，提问非执行功能必需",
+    "start": 3073,
+    "end": 3414,
+    "span_sha256": "c821fe7c6bbafd56c92f8f0b201a1916f39a4a31247f2bd03e949f718aa2dd09"
+  }
+]

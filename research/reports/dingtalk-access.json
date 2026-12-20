@@ -1,0 +1,44 @@
+{
+  "file": "research/inventory/dingtalk-access.md",
+  "label": "钉钉与 QwenNote · 权限和组件",
+  "service": "Alibaba · DingTalk permissions and software components",
+  "claim": "系统权限、录音定位开关和组件采集时机是三种控制。清单列出的信息类别不能逐次等同于实际传输。",
+  "title": "Permission Controls and Component-Specific Collection",
+  "summary": "A recording location switch affects a particular collection path. Component lists, operating systems and device variants carry different restrictions.",
+  "keywords": "钉钉 QwenNote 录音 定位 高德 组件 SDK 权限 声纹 鸿蒙手表",
+  "review": "核对系统、设备、版本、选用功能、具体权限开关、组件是否接入和数据实际流向。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "pair": {
+      "section": "一、扫码绑定不等于录音时取位置",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingAccess.binding",
+        "Lean4Terms.Analysis.Alibaba.QwenNotePermissions.position",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteCollection.typed"
+      ]
+    },
+    "off": {
+      "section": "二、关闭的是哪一道开关",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingAccess.position",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteSDK.twoLists"
+      ]
+    },
+    "watch": {
+      "section": "三、手表发现设备有自己的位置条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingAccess.watch",
+        "Lean4Terms.Analysis.Alibaba.DingPermissions.watch"
+      ]
+    },
+    "sdk": {
+      "section": "四、同为认证，留存承诺逐项核对",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingAccess.distinctTools",
+        "Lean4Terms.Analysis.Alibaba.DingSDK.camera",
+        "Lean4Terms.Analysis.Alibaba.DingSDK.branches"
+      ]
+    }
+  }
+}

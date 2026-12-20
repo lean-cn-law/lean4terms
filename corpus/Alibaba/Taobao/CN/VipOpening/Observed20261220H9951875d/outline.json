@@ -1,0 +1,21 @@
+{
+  "version": "alibaba-taobao-vipopening-cn-9951875d0b414384",
+  "text_sha256": "2d6d6e6626ce5b9b84bea73f1620a745ee3eebf03481edbf5aed8ed90e5752f0",
+  "length": 279,
+  "binding": "1c37687dd0ab0536f428df42ec991d9ec13224c3129ad868e170a6eb4a53424e",
+  "rows": [
+    [0, 28, "chrome", "", 0, "8224de55c64fc133039503c47700c26bc15b519eea217c6bed03404d871bb090"],
+    [28, 41, "title", "", 0, "06bf576cbb6434f3e21ba9e0a18fb672899809979c4f0c196c00459779cef3bb"],
+    [41, 48, "paragraph", "", 0, "8c9ff517ef5721183fda1882bd58ba759a6a9b3b3ee22dbda971d0a026aeb19d"],
+    [48, 101, "paragraph", "", 0, "2d3d2cc38eea209d039be6334d98cddb036071e1ea62b770c0cd23ca5591b862"],
+    [101, 118, "heading", "", 0, "3efe2f0baa5a74c5e55a879516a54e3a3aaaa2e0d8917c4da27f84cd39200ef8"],
+    [118, 134, "paragraph", "", 0, "e500839ce52ae7e3e8798959f0b20b551f61fa4d58c75a26ee335a360497a05c"],
+    [134, 166, "paragraph", "", 0, "79b9ca388a965cd26067219b10730852b8ea3c37b408c824819c684989af9609"],
+    [166, 182, "paragraph", "", 0, "6ec1e7fcde4209cd98032dfa45941f97771cae57997e924f5eb583f5428b1b49"],
+    [182, 204, "heading", "", 0, "f6e1d6b52fdae4f8cc3ddf065c657a602e92350d40ced65ba53f65c560dcb693"],
+    [204, 222, "paragraph", "", 0, "29e16b13109f49ef72252431d82d4e7f57e0173691ac44da88dfdb684640e528"],
+    [222, 254, "paragraph", "", 0, "d7e95914006a7e7b91a89348be77246a2cbc9ca6a07d58716dab6b733497fdba"],
+    [254, 276, "paragraph", "", 0, "e8c3dc9c366207b0aec0dd9c266b1407385d8ef3782b3d2a13951194ee06414c"],
+    [276, 279, "chrome", "", 0, "3490bfc74264cd9803ef64604baf6584eaa9a89f495c990c83ab4b500e141de1"]
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-taobao-vipbenefits-cn-b46e961e78445faf",
+  "agreement_id": "alibaba-taobao-vipbenefits-cn",
+  "official_url": "https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7",
+  "retrieval_url": "https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7",
+  "observed_at": "2026-12-20T00:15:24.605077+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-09-29",
+  "last_updated_on": null,
+  "date_evidence": "开通指引与续费协议所链权益规则，页首标注生效时间，适用仍需查实际套餐和页面。其余日期未单列。",
+  "raw_sha256": "8456456e34bacb773da2a8f02c0e38677946d00046959e1357fb2673010c622e",
+  "normalized_sha256": "4b1208368989685984ba2ede895970cdfe48a7e47d467a15c9371bfed88f2b80",
+  "raw_bytes": 207369,
+  "normalized_bytes": 26436,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "b46e961e78445fafcfb15032ece4897961cb575a8f57346ded99d6d5a22e4560",
+  "rendered_bytes": 460443,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T00:16:12.130627+08:00。"
+}

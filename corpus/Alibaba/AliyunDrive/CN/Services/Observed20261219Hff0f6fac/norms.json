@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "一-7b9410a101",
+    "id": "AYP01",
+    "article": "一",
+    "modality": "主体",
+    "actor": "服务提供方",
+    "when": "个人用户",
+    "effect": "杭州短趣网络传媒技术有限公司",
+    "start": 390,
+    "end": 501,
+    "span_sha256": "7b9410a101da5ace4ad2c6aaa13379f392923266f6a43add14e08668290e2395"
+  },
+  {
+    "clause": "4-8-0f6c5b6ee7",
+    "id": "AYP02",
+    "article": "4.8",
+    "modality": "保障",
+    "actor": "短趣公司",
+    "when": "因业务需要调整容量",
+    "effect": "既存超出调整后容量的数据不因调整而强删",
+    "start": 2520,
+    "end": 2606,
+    "span_sha256": "0f6c5b6ee791cb2a684b6bfd9f8d281fc6c860fee50f443c4e6a5663b4a68688"
+  },
+  {
+    "clause": "4-9-c774c018cf",
+    "id": "AYP03",
+    "article": "4.9",
+    "modality": "权力",
+    "actor": "短趣公司",
+    "when": "免费服务且满足本款闲置条件",
+    "effect": "通知与临时冻结权并列，回收另有条件",
+    "start": 2606,
+    "end": 2901,
+    "span_sha256": "c774c018cfe7334f0f6ca7e469a057d995f74e5cb08e265003b887f230b601d7"
+  }
+]

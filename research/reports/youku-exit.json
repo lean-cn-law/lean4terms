@@ -1,0 +1,49 @@
+{
+  "file": "research/inventory/youku-exit.md",
+  "label": "优酷 · 会员退出与退款",
+  "service": "Alibaba · Youku membership and exit",
+  "claim": "有效年费不一定排除闲置清理。注销、退订和退费各有独立条件，两份同名注销协议的处置权也不同。",
+  "title": "Youku Membership, Inactivity and Refunds",
+  "summary": "A live annual subscription only rules out one reading of one branch of the inactivity clause. The study tracks two cancellation texts, a delivery safeguard and five refund grounds.",
+  "keywords": "优酷 视频 年费 会员 注销 退款 清理 续费",
+  "review": "核对实际入口、有效业务、送达记录、投诉时间、退款核实与支付路径。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "idle": {
+      "section": "一、有效年费能挡住哪一种清理",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuExit.liveAnnual",
+        "Lean4Terms.Analysis.Alibaba.YoukuExit.delivery",
+        "Lean4Terms.Analysis.Alibaba.Youku.idle"
+      ]
+    },
+    "complaint": {
+      "section": "二、同名注销协议给了不同的处置权",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuExit.sameComplaint",
+        "Lean4Terms.Analysis.Alibaba.YoukuClosure.pending",
+        "Lean4Terms.Analysis.Alibaba.YoukuVipClosure.halt"
+      ]
+    },
+    "stop": {
+      "section": "三、退订、注销和协议终止后的记录",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuExit.threeStops",
+        "Lean4Terms.Analysis.Alibaba.YoukuVip.channels",
+        "Lean4Terms.Analysis.Alibaba.YoukuVip.timeout",
+        "Lean4Terms.Analysis.Alibaba.YoukuClosure.survival",
+        "Lean4Terms.Analysis.Alibaba.YoukuVipClosure.bound"
+      ]
+    },
+    "refund": {
+      "section": "四、会员退款、单项付费与在途交易",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuExit.refundNotAmount",
+        "Lean4Terms.Analysis.Alibaba.YoukuExit.singleTitle",
+        "Lean4Terms.Analysis.Alibaba.YoukuVip.remedy",
+        "Lean4Terms.Analysis.Alibaba.YoukuVip.termination"
+      ]
+    }
+  }
+}

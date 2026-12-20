@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "3-1-c820740606",
+    "id": "AVM01",
+    "article": "3.1",
+    "modality": "效果",
+    "actor": "会员",
+    "when": "月卡三十一天",
+    "effect": "首开次日起算，自动续费从扣费当日起算",
+    "start": 2128,
+    "end": 2298,
+    "span_sha256": "c820740606af59b0a4e7a3aa1552d39852eee2982426ca1412a0f410e10bcb32"
+  },
+  {
+    "clause": "4-4-eb0ff4c7ff",
+    "id": "AVM02",
+    "article": "4.4",
+    "modality": "义务",
+    "actor": "淘宝",
+    "when": "因自身原因不能续供",
+    "effect": "按会员期剩余天数比例退款",
+    "start": 5183,
+    "end": 5275,
+    "span_sha256": "eb0ff4c7ffbd453120bb90ff92ca6af38995a4f6a59a02cad4259e8ad58ee5b8"
+  }
+]

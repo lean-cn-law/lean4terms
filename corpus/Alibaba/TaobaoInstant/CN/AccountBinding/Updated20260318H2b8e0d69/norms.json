@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "6-1-8b4f176d1c",
+    "id": "ASB01",
+    "article": "6.1",
+    "modality": "权利",
+    "actor": "用户",
+    "when": "依闪购个人资料下账号绑定指引",
+    "effect": "可以主动解除两账户绑定",
+    "start": 2136,
+    "end": 2200,
+    "span_sha256": "8b4f176d1c8c4efdd9a2bbf1cc1582c5d31f5cdf0d7307db570cc4f0ee2c9488"
+  },
+  {
+    "clause": "6-2-469c2684b4",
+    "id": "ASB02",
+    "article": "6.2",
+    "modality": "效果",
+    "actor": "双方",
+    "when": "已互绑的一方或双方账户终止或注销",
+    "effect": "自动解除绑定",
+    "start": 2200,
+    "end": 2266,
+    "span_sha256": "469c2684b4834bd0161d3994c4e2fd9dad3f5461a580225104ac2989898e96ff"
+  },
+  {
+    "clause": "6-4-62603dcb10",
+    "id": "ASB03",
+    "article": "6.4",
+    "modality": "限制",
+    "actor": "双平台经营者",
+    "when": "自解绑时起",
+    "effect": "停止本协议项下的信息共享",
+    "start": 2558,
+    "end": 2620,
+    "span_sha256": "62603dcb1061300a7722a8bae82d97e6ce726eef1c30fb037f09a11c11caab0f"
+  }
+]

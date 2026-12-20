@@ -1,0 +1,44 @@
+{
+  "file": "research/inventory/uc-complaints.md",
+  "label": "UC · 侵权通知与申诉",
+  "service": "Alibaba · UC notices",
+  "claim": "分享者收到通知与平台收到合格通知可有不同后果。明显侵权的处理权不保证反通知后恢复。",
+  "title": "UC File Notices and Restoration Requests",
+  "summary": "Tests the difference between receipt, qualification and clear infringement, with a separate comparison of the English terms where applicable.",
+  "keywords": "UC 网盘 投诉 反通知 补正 断链 恢复",
+  "review": "分别核对两方收件、合格性、明显侵权依据、转送与恢复处理。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "incoming": {
+      "section": "一、同一文件的两份通知",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCComplaint.incoming",
+        "Lean4Terms.Analysis.Alibaba.UCBrowser.content",
+        "Lean4Terms.Analysis.Alibaba.UCDrive.copyright",
+        "Lean4Terms.Analysis.Alibaba.UCNotices.status"
+      ]
+    },
+    "appeal": {
+      "section": "二、先选对渠道，再保留申诉材料",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCComplaint.twoSides",
+        "Lean4Terms.Analysis.Alibaba.UCNotices.file",
+        "Lean4Terms.Analysis.Alibaba.UCNotices.rebuttal"
+      ]
+    },
+    "triage": {
+      "section": "三、暂缓和直接处理同时可选",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCComplaint.triage"
+      ]
+    },
+    "english": {
+      "section": "四、英文版另有先行通知条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCComplaint.twoEditions",
+        "Lean4Terms.Analysis.Alibaba.UCGlobal.notice"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "5-4-865c9644e5",
+    "id": "ADCT01",
+    "article": "5.4",
+    "modality": "效果",
+    "actor": "管理员",
+    "when": "管理账号解散组织",
+    "effect": "提示控制数据不可逆后果并清理组织资料及权益",
+    "start": 10161,
+    "end": 10456,
+    "span_sha256": "865c9644e574b08f55196df4583b1e33496612da0c660ec6430e210faa8e6317"
+  },
+  {
+    "clause": "7-4-8506ad287e",
+    "id": "ADCT02",
+    "article": "7.4",
+    "modality": "义务",
+    "actor": "认证用户",
+    "when": "对最终用户",
+    "effect": "通过平台工具或认可形式告知相关权利义务",
+    "start": 15671,
+    "end": 15905,
+    "span_sha256": "8506ad287eeb58b7e11c70e62e2c93b9e076f73975c240bbeef6b599bd4f5261"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "version": "alibaba-taobao-legalstatement-us-f0e3772ab29db8d2",
+  "text_sha256": "3cd00d83af63f0e9f62ac5513e73b099fedb0f106e5570794b4d332de8324eb0",
+  "length": 5077,
+  "binding": "0c67d9ccc69684aceef761e24a0dc9632540541b7b82eece7c7fd4de802b0823",
+  "rows": [
+    [0, 31, "chrome", "", 0, "bedbe867937ae01e60b112bf05428d5a85d5b1258a154e44e214bc6aade26fad"],
+    [31, 47, "heading", "", 0, "bdc2487d3a0860d93e1bc78b95e536554f4d3ccf6abfd88a3d6a0159df9ea6c7"],
+    [47, 82, "heading", "", 0, "65f61ce2d6d3bdd397444edb7535a51d47ed19ed72317213214a0c6027c1cdaf"],
+    [82, 117, "heading", "", 0, "46266f089c2e43ac36a5f815cd5c5af54bd35f463083133b460f5a9f105049cd"],
+    [117, 137, "heading", "", 0, "7e1484f60388a7253d6054841d54d305dc8cd57da0fe2451b45daee75ca39576"],
+    [137, 910, "paragraph", "", 0, "be790360721488105cec128c87ce320582cd1449b4a0f13be1855234669335e8"],
+    [910, 933, "heading", "", 0, "f6ff7954c75a2897b0e5dd8505ab55c57f42bce8c104eaeaffbf24c94f5fc5c9"],
+    [933, 1572, "paragraph", "", 0, "22f7e92bd09b37c60fcb352cd0623db15d290f5ae23096b7632bb9bb0d782da9"],
+    [1572, 1585, "heading", "", 0, "f203f380567a58af9b352449ad2cb1c01ff357813236c6acc9be39e02ad60f89"],
+    [1585, 3240, "paragraph", "", 0, "121c9b1569e2b3ad8b7b9b3eef41dba7d046b4b819be3bdfaa4e0632e26ef3ce"],
+    [3240, 3264, "heading", "", 0, "9830c4ca5481a36206a18627df83979ba0cf167d695fe3c67c244ff454cc9e78"],
+    [3264, 4435, "paragraph", "", 0, "7d6b3c192cd3106a96d93cc0ef913ffde5dcb3b2b93aa4d84ddce7840290bf44"],
+    [4435, 4468, "heading", "", 0, "fc87b5678690837322bf25294c556e53cb6ea452ebc146a235ec256457333536"],
+    [4468, 5074, "paragraph", "", 0, "7b179186ba71f9ea98e3ec696dc9ec2576c23648e2ec90910b4fbda89fa113d0"],
+    [5074, 5077, "chrome", "", 0, "3490bfc74264cd9803ef64604baf6584eaa9a89f495c990c83ab4b500e141de1"]
+  ]
+}

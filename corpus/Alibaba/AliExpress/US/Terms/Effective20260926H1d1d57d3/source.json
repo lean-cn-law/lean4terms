@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-aliexpress-terms-us-1d1d57d3acd8104a",
+  "agreement_id": "alibaba-aliexpress-terms-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_aliexpress/suit_bu1_aliexpress202204182115_66077.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_aliexpress/suit_bu1_aliexpress202204182115_66077.html",
+  "observed_at": "2026-12-19T21:39:13.352255+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-09-26",
+  "last_updated_on": "2026-08-26",
+  "date_evidence": "Part A 标明更新及生效时间。保留同页 Part B 旧版响应，条款目录只研究 Part A。其余日期未单列。",
+  "raw_sha256": "1d1d57d3acd8104a7451b66eb0a8eeea015066e9b4a2222e1df625f0bb06e6ec",
+  "normalized_sha256": "3a73da19c6ea58efebef3c0c6645deed8bd6636bb1f56c3cdbcf0b0eb8731ea2",
+  "raw_bytes": 397710,
+  "normalized_bytes": 122087,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

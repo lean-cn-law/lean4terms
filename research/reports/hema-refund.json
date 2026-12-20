@@ -1,0 +1,68 @@
+{
+  "file": "research/inventory/hema-refund.md",
+  "label": "盒马 · 注销与礼品卡退款",
+  "service": "Alibaba · Hema account closure and gift card refunds",
+  "claim": "礼品卡退货款可能转到购买人其他卡，也可能转到使用人余额。注销前需区分应入账、已入账和已经放弃。",
+  "title": "Hema Account Closure, Gift Cards and the Destination of Refunds",
+  "summary": "A merchandise refund can move to the purchaser’s other instrument or the user’s balance. A blocked account need not be cancelled. Replacement and fee-free returns have distinct conditions. The proposed safeguard preserves a separate claim route. The actual closure screen, ledger and historical versions remain unverified.",
+  "keywords": "盒马 鲜生 礼品卡 提货券 清零 区别 退货 退卡 账户注销 上海盒礼",
+  "review": "核查购买协议与版本、发卡主体、原卡状态、使用人授权、门店补卡途径、在途退款与注销前实际提示。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "owners": {
+      "section": "一、谁买的卡，谁的账户能使用",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.HemaExit.scopeIsNotInterchangeable",
+        "Lean4Terms.Analysis.Alibaba.HemaMembership.quickLogin",
+        "Lean4Terms.Analysis.Alibaba.HemaMembership.doubleAccount",
+        "Lean4Terms.Analysis.Alibaba.HemaGift.ownerAndUser",
+        "Lean4Terms.Analysis.Alibaba.HemaVoucher.ownerAndUser",
+        "Lean4Terms.Analysis.Alibaba.HemaRedemption.store",
+        "Lean4Terms.Analysis.Alibaba.HemaRedemption.crossBorder"
+      ]
+    },
+    "destination": {
+      "section": "二、退货款先看原凭证，再看购买人名下的其他凭证",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.HemaExit.sameOrder",
+        "Lean4Terms.Analysis.Alibaba.HemaExit.differentRecipients",
+        "Lean4Terms.Analysis.Alibaba.HemaGift.threeRoutes",
+        "Lean4Terms.Analysis.Alibaba.HemaVoucher.threeRoutes"
+      ]
+    },
+    "access": {
+      "section": "三、不能登录时，补卡与退卡各要什么证据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.HemaExit.usedButReplaceable",
+        "Lean4Terms.Analysis.Alibaba.HemaExit.allegationOnly",
+        "Lean4Terms.Analysis.Alibaba.HemaConduct.reportOnly",
+        "Lean4Terms.Analysis.Alibaba.HemaGift.reissue",
+        "Lean4Terms.Analysis.Alibaba.HemaGift.fees",
+        "Lean4Terms.Analysis.Alibaba.HemaVoucher.reissue",
+        "Lean4Terms.Analysis.Alibaba.HemaVoucher.fees",
+        "Lean4Terms.Analysis.Alibaba.HemaGift.changes"
+      ]
+    },
+    "closure": {
+      "section": "四、余额到账、注销成功和放弃处分分属不同步骤",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.HemaExit.noAutomaticClearance",
+        "Lean4Terms.Analysis.Alibaba.HemaExit.twoStages",
+        "Lean4Terms.Analysis.Alibaba.HemaExit.expiredPoints",
+        "Lean4Terms.Analysis.Alibaba.HemaMembership.preExit",
+        "Lean4Terms.Analysis.Alibaba.HemaPrivacy.timing",
+        "Lean4Terms.Analysis.Alibaba.HemaPrivacy.deletion",
+        "Lean4Terms.Analysis.Alibaba.HemaXBenefits.differentPoints",
+        "Lean4Terms.Analysis.Alibaba.HemaConduct.returnIsNotEnough"
+      ]
+    },
+    "repair": {
+      "section": "五、注销前为已退货款保留独立领取途径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.HemaExit.safeguard",
+        "Lean4Terms.Analysis.Alibaba.HemaExit.protectedRefund"
+      ]
+    }
+  }
+}

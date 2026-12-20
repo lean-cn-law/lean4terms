@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/quark-history.md",
+  "label": "夸克 · 本地历史与账号",
+  "service": "Alibaba · Quark PC privacy",
+  "claim": "扫码登录可以同步权益，注销后的本地历史、日志、备份及争议联系仍须按载体和版本分开核对。",
+  "title": "Quark Local History and Account Closure",
+  "summary": "Follows the controller transition, private browsing, remaining data and differences between complaint clauses.",
+  "keywords": "夸克 无痕 浏览器 扫码 注销 备份 日志",
+  "review": "核对所在设备、数据类别、适用政策及服务主体。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "transfer": {
+      "section": "一、认准服务方和文件版本",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkHistory.controller",
+        "Lean4Terms.Analysis.Alibaba.QuarkTransferPrivacy.change"
+      ]
+    },
+    "mode": {
+      "section": "二、无痕模式管到哪里",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkHistory.localMode",
+        "Lean4Terms.Analysis.Alibaba.QuarkPCPrivacy.pointer",
+        "Lean4Terms.Analysis.Alibaba.QuarkTransferPrivacy.device"
+      ]
+    },
+    "left": {
+      "section": "三、设备、账号与备份各自清理",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkHistory.residual",
+        "Lean4Terms.Analysis.Alibaba.QuarkPCPrivacy.residue"
+      ],
+      "seeAlso": [
+        "quark-closure/version"
+      ]
+    },
+    "forum": {
+      "section": "四、对答复不满意时查哪一版",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkHistory.forum",
+        "Lean4Terms.Analysis.Alibaba.QuarkCarbonPrivacy.copies",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanPrivacy.submit"
+      ]
+    }
+  }
+}

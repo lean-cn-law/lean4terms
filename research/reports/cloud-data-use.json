@@ -1,0 +1,44 @@
+{
+  "file": "research/inventory/cloud-data-use.md",
+  "label": "阿里云大陆站 · 业务数据",
+  "service": "Alibaba · Cloud data use in China",
+  "claim": "排障、改进功能和训练有不同条件。数据是否出境取决于产品版本，停止使用、提交删除和服务终止也会触发不同义务。",
+  "title": "Cloud training, transfer and deletion depend on the product",
+  "summary": "Compares training exclusions, ambiguous content licences, transfer safeguards, deletion requests and backups for several cloud services.",
+  "keywords": "阿里云 业务数据 训练 备份 跨境 开析 AgentBay Aidge ModelX 睿译宝",
+  "review": "区分训练、排障、创新和交互日志，核查版本、处理目的、流向、请求与备份记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "instruction": {
+      "section": "一、允许排障，训练限制还在不在",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudDataUse.instruction",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.training"
+      ]
+    },
+    "purpose": {
+      "section": "二、改进产品的许可覆盖哪种记录",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudDataUse.secondaryPurpose",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.innovation",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.feedback"
+      ]
+    },
+    "location": {
+      "section": "三、选版本时，匿名化要求和存储地点要分开查",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudDataUse.location",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.regions",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.agentBay"
+      ]
+    },
+    "deletion": {
+      "section": "四、停用、删除指令和备份清除各有时点",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudDataUse.deletion",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.locality"
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "file": "research/inventory/qianwen-history.md",
+  "label": "千问 · 记忆、分身和原片",
+  "service": "Alibaba · Qianwen memory and avatars",
+  "claim": "关闭记忆保留未删记录，禁止后续翻拍也不追溯清除已生成作品。",
+  "title": "Qianwen Memory, Avatars and Earlier Videos",
+  "summary": "Follows a saved preference and a published avatar through training settings, deletion, later reuse and attribution.",
+  "keywords": "千问 记忆 历史 分身 小剧场 训练 标识",
+  "review": "复核功能版本、历史参考延时、作品范围和处理记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "data": {
+      "section": "一、同一句话的不同用途",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenHistory.background",
+        "Lean4Terms.Analysis.Alibaba.QianwenPrivacy.consent",
+        "Lean4Terms.Analysis.Alibaba.QianwenDisclosure.inputs"
+      ]
+    },
+    "off": {
+      "section": "二、关停与删除的操作顺序",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenHistory.resurfacing",
+        "Lean4Terms.Analysis.Alibaba.QianwenMemory.off",
+        "Lean4Terms.Analysis.Alibaba.QianwenMemory.delay"
+      ]
+    },
+    "remake": {
+      "section": "三、旧片还在，能否再拍",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenHistory.remake",
+        "Lean4Terms.Analysis.Alibaba.QianwenAvatar.release",
+        "Lean4Terms.Analysis.Alibaba.QianwenAvatar.separation"
+      ]
+    },
+    "marks": {
+      "section": "四、申请无显式水印后",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenHistory.watermark",
+        "Lean4Terms.Analysis.Alibaba.Qianwen.marks"
+      ]
+    },
+    "health": {
+      "section": "五、敏感信息的单独入口",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenHistory.sensitive",
+        "Lean4Terms.Analysis.Alibaba.QianwenUsage.personal"
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/quark-drive.md",
+  "label": "夸克 · 网盘回收",
+  "service": "Alibaba · Quark Drive",
+  "claim": "账号注销权可早于网盘冻结出现，备份期不保证仍有登录入口。检验加设完整取回窗口的效果。",
+  "title": "Quark Drive Recovery after Account Closure",
+  "summary": "Compares help with outstanding assets and tests when loss of login makes an unfreezing window ineffective.",
+  "keywords": "夸克 网盘 免费 冻结 存储 备份 登录 资产",
+  "review": "核对登录途径、冻结通知、备份期、可用通道和其他终止事由。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "accounts": {
+      "section": "一、三个账号入口，两组协助对象",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkLapse.routes",
+        "Lean4Terms.Analysis.Alibaba.QuarkLapse.assets",
+        "Lean4Terms.Analysis.Alibaba.QuarkTerms.idle",
+        "Lean4Terms.Analysis.Alibaba.QuarkPC.account"
+      ]
+    },
+    "clocks": {
+      "section": "二、账号满六月，网盘可能还没有冻结",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkLapse.clocks",
+        "Lean4Terms.Analysis.Alibaba.QuarkLapse.assets",
+        "Lean4Terms.Analysis.Alibaba.QuarkDrive.free",
+        "Lean4Terms.Analysis.Alibaba.QuarkDrivePC.storage"
+      ]
+    },
+    "access": {
+      "section": "三、账号先失效，申请窗口还剩什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkLapse.access",
+        "Lean4Terms.Analysis.Alibaba.QuarkLapse.sequence"
+      ]
+    },
+    "revision": {
+      "section": "四、回收容量、超额限制和修订成本",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkLapse.protection",
+        "Lean4Terms.Analysis.Alibaba.QuarkLapse.sequence",
+        "Lean4Terms.Analysis.Alibaba.QuarkDrive.quota"
+      ]
+    }
+  }
+}

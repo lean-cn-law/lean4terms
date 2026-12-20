@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-alibabacom-freemembership-us-48eea8b2ec26cc16",
+  "agreement_id": "alibaba-alibabacom-freemembership-us",
+  "official_url": "https://rule.alibaba.com/rule/detail/2042.htm",
+  "retrieval_url": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=2042&cId=1303#/rule/detail?cId=1303&ruleId=2042",
+  "observed_at": "2026-12-20T06:17:31.553265+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-03-09",
+  "last_updated_on": "2026-03-03",
+  "date_evidence": "只用 Part A 标明的更新及生效日期，标题旁另有 2019 标记，Part B 为旧版。其余日期未单列。",
+  "raw_sha256": "41f2d6deaf233532cfee3a41a704938e14a66b24d86f9a59471adde469f20007",
+  "normalized_sha256": "24248518fc962a20c7a1976713905e0b56f45477e18067453d2564618bc54889",
+  "raw_bytes": 259202,
+  "normalized_bytes": 104395,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "scope_exclusion",
+  "rendered_sha256": "48eea8b2ec26cc160d319c12d8e3b1be036881d6fd187ea14c36565ba90ac546",
+  "rendered_bytes": 778664,
+  "capture_note": "独立无登录浏览器读取同一地址的英文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T06:17:38.280743+08:00。"
+}

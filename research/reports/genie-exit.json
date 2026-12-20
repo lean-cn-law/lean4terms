@@ -1,0 +1,43 @@
+{
+  "file": "research/inventory/genie-exit.md",
+  "label": "天猫精灵 · 家庭共用与退出",
+  "service": "Alibaba · Tmall Genie accounts",
+  "claim": "设备分享、账号授权与同步注销有不同条件。交易服务方还取决于入口、版本和交易类型。",
+  "title": "Tmall Genie Account Sharing and Exit",
+  "summary": "Tracks shared control, account linking, the direction of cancellation and the seller-facing service route.",
+  "keywords": "天猫精灵 家庭 音箱 车机 淘宝 同步注销 商城",
+  "review": "核对绑定关系、设备类型、过错程度、申请与完成时间、平台提供者。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "shared": {
+      "section": "一、家庭成员获得了什么权限",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieAccounts.deviceAccess",
+        "Lean4Terms.Analysis.Alibaba.Genie.sharing"
+      ]
+    },
+    "phone": {
+      "section": "二、绑定手机号、解绑设备和销号",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieAccounts.importedPhone",
+        "Lean4Terms.Analysis.Alibaba.Genie.transfer"
+      ]
+    },
+    "closure": {
+      "section": "三、注销方向决定能否恢复",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieAccounts.directions",
+        "Lean4Terms.Analysis.Alibaba.Genie.termination",
+        "Lean4Terms.Analysis.Alibaba.GeniePrivacy.device"
+      ]
+    },
+    "version": {
+      "section": "四、先找提供交易服务的一方",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieAccounts.boundary",
+        "Lean4Terms.Analysis.Alibaba.GenieStore.login"
+      ]
+    }
+  }
+}

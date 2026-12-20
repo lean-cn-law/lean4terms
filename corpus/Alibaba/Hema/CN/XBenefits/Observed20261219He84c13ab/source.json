@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-hema-xbenefits-cn-e84c13abb4604d5d",
+  "agreement_id": "alibaba-hema-xbenefits-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202101301335_95554.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202101301335_95554.html",
+  "observed_at": "2026-12-19T23:34:39.903303+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": "2021-05-08",
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "发布日期和法定程序要求见首尾。仅在所列权益存续期间有效，未确认为观察日默认方案，所指X会员服务协议未随附。其余日期未单列。",
+  "raw_sha256": "e84c13abb4604d5def2eb764e109c705e092245e472f98efaf2daeb443eae277",
+  "normalized_sha256": "bce041099428d758c463d2fef5b43f846f08b598a0ebddb8424de6f5ece15e0e",
+  "raw_bytes": 24660,
+  "normalized_bytes": 13466,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-alibabacom-sellerprivacy-cn-d6888925a9061ab5",
+  "agreement_id": "alibaba-alibabacom-sellerprivacy-cn",
+  "official_url": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=11000427&cId=1262#/rule/detail?cId=1262&ruleId=11000427",
+  "retrieval_url": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=11000427&cId=1262#/rule/detail?cId=1262&ruleId=11000427",
+  "observed_at": "2026-12-20T07:21:08.663886+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-10-27",
+  "last_updated_on": "2025-10-22",
+  "date_evidence": "境内授权书链接的是境内卖家隐私政策，标题旁2024年时间性质不明。正文列明更新及生效日。由定义核对使用范围，未纳入右侧重复导航。其余日期未单列。",
+  "raw_sha256": "ba08e668a48676338851d1de085f5bb7e1cf6852ab9b8f6bb8924a78e47b254d",
+  "normalized_sha256": "fd3feb30c724e5fbc8b1eb46ec89065311dd8f01531b8c8d9959999bdd86fe9a",
+  "raw_bytes": 258937,
+  "normalized_bytes": 54335,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "d6888925a9061ab536e04dd44e7a69fea5575a9ac00c52b66ea8b0fc9b6f3989",
+  "rendered_bytes": 772268,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T07:21:14.966771+08:00。"
+}

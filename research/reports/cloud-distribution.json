@@ -1,0 +1,45 @@
+{
+  "file": "research/inventory/cloud-distribution.md",
+  "label": "阿里云国际站 · 渠道与服务保证",
+  "service": "Alibaba · Cloud reseller terms",
+  "claim": "经销排除条款点名的编号与事项范围不完全重合。付费终端用户遇到故障，平台向经销商提供保证与用户取得抵扣之间仍有条件。",
+  "title": "Reseller Orders and Service Guarantees on Alibaba Cloud",
+  "summary": "A list of excluded provisions names data and novation clauses. A separate reseller promise has a causation test and a different recipient from direct customer credits.",
+  "keywords": "阿里云 国际站 经销 分销 服务保证 SLA 变更 通知",
+  "review": "核对订单渠道、服务保证适用项、最终归因、已付抵扣、故障时段与各次变更通知。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "numbers": {
+      "section": "一、排除事项和括号里的条号对不上",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudDistribution.numbered",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.reseller"
+      ]
+    },
+    "guarantees": {
+      "section": "二、经销商获服务保证还差哪一步才能到用户手中",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudDistribution.guarantees",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.sla",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.recovery"
+      ]
+    },
+    "clocks": {
+      "section": "三、更新第二天继续使用产品，证明了哪次接受",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudDistribution.revised"
+      ],
+      "seeAlso": [
+        "cloud-notice/assent"
+      ]
+    },
+    "operations": {
+      "section": "四、计划维护、停供和不利修改需要不同通知",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudDistribution.operational",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.maintenance"
+      ]
+    }
+  }
+}

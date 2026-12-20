@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "4-4-dd29b92c12",
+    "id": "AKP01",
+    "article": "4.4",
+    "modality": "义务",
+    "actor": "夸克公司",
+    "when": "账号关联会员资产、待处理交易或余额",
+    "effect": "在合理范围协助处理",
+    "start": 1753,
+    "end": 1905,
+    "span_sha256": "dd29b92c12ada505bcb114c395f0612e369a97be4940d177e0d5de21f6184ff4"
+  }
+]

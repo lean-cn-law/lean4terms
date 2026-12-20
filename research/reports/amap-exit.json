@@ -1,0 +1,72 @@
+{
+  "file": "research/inventory/amap-exit.md",
+  "label": "高德 · 找回与注销",
+  "service": "Alibaba · Amap recovery, account closure and team records",
+  "claim": "初始与最新注册资料的作用不同。申请注销、收益放弃、记录留存及组织虚拟账号注销分别取决于不同事实。",
+  "title": "Amap Account Recovery, Closure and Organizational Copies",
+  "summary": "Recovery inputs differ between the two Chinese service texts. The mainland closure notice and the English overseas privacy policy have different order checks. Team accounts, other users’ copies and evidence systems require separate findings. The overseas Chinese text is not a verified US English service agreement.",
+  "keywords": "高德 找回 注销 资产 跳转订单 虚拟账号 地图小程序 组织 备份 期限 法院",
+  "review": "查地区转换记录、交易完成状态、退出弹窗、晚到账明细、各副本控制者和验身时间。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "recovery": {
+      "section": "一、换过手机号后，找回账号要看哪份资料",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapRecovery.requestConditions",
+        "Lean4Terms.Analysis.Alibaba.AmapRecovery.noGuaranteedRestoration",
+        "Lean4Terms.Analysis.Alibaba.AmapRecovery.recordBeforeSwitch",
+        "Lean4Terms.Analysis.Alibaba.AmapRecovery.sharedIntake",
+        "Lean4Terms.Analysis.Alibaba.AmapRecovery.addedReview",
+        "Lean4Terms.Analysis.Alibaba.AmapAccount.identify",
+        "Lean4Terms.Analysis.Alibaba.AmapOverseas.whoIsCovered",
+        "Lean4Terms.Analysis.Alibaba.AmapOverseasPrivacy.application"
+      ]
+    },
+    "orders": {
+      "section": "二、一笔已完成的订单仍可能影响立即注销",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapExit.paidRecord",
+        "Lean4Terms.Analysis.Alibaba.AmapExit.eligibleButDelayed",
+        "Lean4Terms.Analysis.Alibaba.AmapPrivacy.unpaidRide",
+        "Lean4Terms.Analysis.Alibaba.AmapCancellation.gates",
+        "Lean4Terms.Analysis.Alibaba.AmapOverseasPrivacy.pending"
+      ]
+    },
+    "assets": {
+      "section": "三、提交申请后才到账的收益怎么办",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapExit.lateEarnings",
+        "Lean4Terms.Analysis.Alibaba.AmapExit.noShortcut",
+        "Lean4Terms.Analysis.Alibaba.AmapExit.changedCases",
+        "Lean4Terms.Analysis.Alibaba.AmapRecovery.threeLosses",
+        "Lean4Terms.Analysis.Alibaba.AmapCancellation.oneWay",
+        "Lean4Terms.Analysis.Alibaba.AmapTerms.idleExit",
+        "Lean4Terms.Analysis.Alibaba.AmapCancellation.reuse"
+      ]
+    },
+    "teams": {
+      "section": "四、个人退出、组织删除和注销高德号各动哪份数据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapExit.survivingCopies",
+        "Lean4Terms.Analysis.Alibaba.AmapExit.organizationExit",
+        "Lean4Terms.Analysis.Alibaba.AmapWork.separateAccounts",
+        "Lean4Terms.Analysis.Alibaba.AmapWork.retention",
+        "Lean4Terms.Analysis.Alibaba.AmapWork.scopeOfDelegation",
+        "Lean4Terms.Analysis.Alibaba.AmapWork.scopeOfUse",
+        "Lean4Terms.Analysis.Alibaba.AmapPrivacy.controller"
+      ]
+    },
+    "relief": {
+      "section": "五、答复期限与争议地点需要哪些记录",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapExit.venueReadings",
+        "Lean4Terms.Analysis.Alibaba.AmapExit.responseGap",
+        "Lean4Terms.Analysis.Alibaba.AmapExit.verifiedOnDayFive",
+        "Lean4Terms.Analysis.Alibaba.AmapPrivacy.requestTime",
+        "Lean4Terms.Analysis.Alibaba.AmapOverseasPrivacy.twoClocks",
+        "Lean4Terms.Analysis.Alibaba.AmapOverseasPrivacy.venues"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "file": "research/inventory/qwen-subscription.md",
+  "label": "Qwen · 退订与法定退款",
+  "service": "Alibaba · Qwen subscriptions",
+  "claim": "末日和期末两种时间锚点会改变取消窗口，法定退款另查资格和渠道。",
+  "title": "Qwen Cancellation Deadlines and Statutory Refunds",
+  "summary": "Computes the disagreement interval, follows web and store refunds and distinguishes deletion from cancellation.",
+  "keywords": "Qwen 美国 续费 末日 退款 换档 上限",
+  "review": "核对时区、渠道规则、适用州法及收到退款通知的时间。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "window": {
+      "section": "一、从哪一刻往前数",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenSubscription.window"
+      ]
+    },
+    "exit": {
+      "section": "二、想留住当期访问，先核哪一项",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenSubscription.exitFirst",
+        "Lean4Terms.Analysis.Alibaba.Qwen.switch"
+      ]
+    },
+    "refund": {
+      "section": "三、什么情况下才有十四天",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenSubscription.notice",
+        "Lean4Terms.Analysis.Alibaba.Qwen.recover"
+      ]
+    },
+    "cap": {
+      "section": "四、免费用户的责任上限",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenSubscription.noPayment",
+        "Lean4Terms.Analysis.Alibaba.Qwen.forum"
+      ]
+    }
+  }
+}

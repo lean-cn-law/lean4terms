@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "第一章-7-e1c0f46dc0",
+    "id": "AUL01",
+    "article": "第一章.7",
+    "modality": "义务",
+    "actor": "UC",
+    "when": "错误纠正措施导致实收U币少于应得",
+    "effect": "在确认错误后尽快补差",
+    "start": 1376,
+    "end": 1555,
+    "span_sha256": "e1c0f46dc0be07e00123f5073180439308064a4fae4bc02e7e0d482ad10369ce"
+  }
+]

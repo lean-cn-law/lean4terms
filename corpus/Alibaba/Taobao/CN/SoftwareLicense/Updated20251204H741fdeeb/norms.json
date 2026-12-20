@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "提示-dff0b63134",
+    "id": "ATL01",
+    "article": "提示",
+    "modality": "主体",
+    "actor": "软件许可方",
+    "when": "签署淘宝软件许可",
+    "effect": "淘宝（中国）软件有限公司",
+    "start": 44,
+    "end": 103,
+    "span_sha256": "dff0b631342e4e51e0a5ab11328c6c614f1b483df56cf774a69aab3708636942"
+  },
+  {
+    "clause": "二-2-f8bb59d343",
+    "id": "ATL02",
+    "article": "二.2",
+    "modality": "限制",
+    "actor": "用户",
+    "when": "商业运营且无许可",
+    "effect": "不得安装、使用或运行客户端",
+    "start": 666,
+    "end": 723,
+    "span_sha256": "f8bb59d343ac1290507d6734efe73d071d5428d7d0290d7a12c07d6efc16bfbd"
+  }
+]

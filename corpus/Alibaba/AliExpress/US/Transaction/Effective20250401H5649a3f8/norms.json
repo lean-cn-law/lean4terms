@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "2-8-2cce8d014a",
+    "id": "AAT01",
+    "article": "2.8",
+    "modality": "权力",
+    "actor": "平台",
+    "when": "受理在线交易双方争议",
+    "effect": "可向一方或双方要求支持文件并酌定收受或驳回",
+    "start": 23793,
+    "end": 25103,
+    "span_sha256": "2cce8d014aded07ab40555a6d3b5c00488b8b10500635d40f6377d112d7ceb35"
+  }
+]

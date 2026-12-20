@@ -1,0 +1,63 @@
+{
+  "file": "research/inventory/damai-film.md",
+  "label": "大麦与淘票票 · 电影退改与会员",
+  "service": "Alibaba · Film tickets and joint membership",
+  "claim": "实付等于退票费时，差额为零仍须另核退票资格。两个渠道合计满足的自然等级可能在解除绑定后均不满足。",
+  "title": "Cinema Refunds and Joint Membership on Damai and TaoPiaoPiao",
+  "summary": "A zero net refund need not trigger the strict fee exclusion. The study separates channel-specific quotas, the sales contract, points and an exact natural-tier threshold after unlinking.",
+  "keywords": "大麦 淘票票 电影 影院 退票 改签 黄金 成长值 影城卡 会员 绑定",
+  "review": "核对签约入口、票面和实付、影院政策、次数合计范围、绑定撤回、等级迁移与保级记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "terms": {
+      "section": "一、两条淘票票链接指向不同的购票约定",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.FilmReturn.counters",
+        "Lean4Terms.Analysis.Alibaba.TaoReference.purchase",
+        "Lean4Terms.Analysis.Alibaba.DamaiFees.bundle",
+        "Lean4Terms.Analysis.Alibaba.TaoFees.bundle",
+        "Lean4Terms.Analysis.Alibaba.DamaiFees.fallback",
+        "Lean4Terms.Analysis.Alibaba.TaoFees.fallback"
+      ],
+      "seeAlso": [
+        "damai-show/sale"
+      ]
+    },
+    "limits": {
+      "section": "二、快速自助用尽仍可请求协助",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.FilmReturn.quota",
+        "Lean4Terms.Analysis.Alibaba.FilmReturn.channel",
+        "Lean4Terms.Analysis.Alibaba.DamaiFilm.selfService",
+        "Lean4Terms.Analysis.Alibaba.TaoFilm.single",
+        "Lean4Terms.Analysis.Alibaba.TaoFilm.mini",
+        "Lean4Terms.Analysis.Alibaba.TaoFilm.monthly"
+      ]
+    },
+    "difference": {
+      "section": "三、实付和服务费相等时仍需分账",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.FilmReturn.zeroCredit",
+        "Lean4Terms.Analysis.Alibaba.FilmReturn.items",
+        "Lean4Terms.Analysis.Alibaba.DamaiFilm.threshold",
+        "Lean4Terms.Analysis.Alibaba.DamaiFilm.exchange",
+        "Lean4Terms.Analysis.Alibaba.DamaiFilm.differentAssets"
+      ]
+    },
+    "split": {
+      "section": "四、撤回跨端授权后，两端都可能够不到黄金",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TicketTier.loss",
+        "Lean4Terms.Analysis.Alibaba.TicketTier.thresholds",
+        "Lean4Terms.Analysis.Alibaba.TicketTier.purposes",
+        "Lean4Terms.Analysis.Alibaba.TicketTier.clocks",
+        "Lean4Terms.Analysis.Alibaba.DamaiStatus.withdrawal",
+        "Lean4Terms.Analysis.Alibaba.DamaiStatus.sameLevel",
+        "Lean4Terms.Analysis.Alibaba.DamaiStatus.waitPeriod",
+        "Lean4Terms.Analysis.Alibaba.DamaiStatus.signature",
+        "Lean4Terms.Analysis.Alibaba.DamaiStatus.scope"
+      ]
+    }
+  }
+}

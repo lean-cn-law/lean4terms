@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "处理保障-cbaedb3ef2",
+    "id": "ACUD01",
+    "article": "处理保障",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "有法定特定权利及书面要求并签保密且核实非竞争者",
+    "effect": "提供审计报告与认证摘要副本",
+    "start": 9094,
+    "end": 10150,
+    "span_sha256": "cbaedb3ef242fbb59c1f179f0fdf75606d0ade30552a33a3611d181a9d7f45fb"
+  }
+]

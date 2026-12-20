@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "提示-7e25da76b4",
+    "id": "ABL01",
+    "article": "提示",
+    "modality": "主体",
+    "actor": "软件许可方",
+    "when": "签署1688客户端许可",
+    "effect": "阿里巴巴（中国）网络技术有限公司",
+    "start": 53,
+    "end": 110,
+    "span_sha256": "7e25da76b43b40edfd20295f5c93c565217a65e4baaa2dd5428b524338e60518"
+  },
+  {
+    "clause": "二-2-81c78e66a8",
+    "id": "ABL02",
+    "article": "二.2",
+    "modality": "禁止",
+    "actor": "用户",
+    "when": "商业运营目的",
+    "effect": "不得安装、使用或运行许可软件",
+    "start": 706,
+    "end": 752,
+    "span_sha256": "81c78e66a8a27851e0a0bf0f2032c07a84dc507e0b9b3620f1daab24d71b38e8"
+  }
+]

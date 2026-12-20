@@ -1,0 +1,25 @@
+{
+  "version": "alibaba-qwenwork-legal-cn-e2d7dbfa7c4e60c3",
+  "text_sha256": "b6d31e127b999e84e7ccff24cc337a73656340bc1d54f500db9773ee68ccae0a",
+  "length": 1724,
+  "binding": "36ddc822e31f0c8815babbf8c46538bf2fa238ff0dfd6f610839c75e08b1d72f",
+  "rows": [
+    [0, 24, "chrome", "", 0, "c4eac608a496e648c8189c336749bb1ba1fdb264a9b225d246301533385d7e6b"],
+    [24, 33, "title", "", 0, "c5734fdb5ef9a0620da86e3d5add01ca76405fc1f4831991fa1de30e621f7cb3"],
+    [33, 54, "heading", "", 0, "2df12a32ea7924a92174da00db845b140d291748572f53d357d79b9b245549de"],
+    [54, 245, "paragraph", "", 0, "4e410cbe43066006bf34aee30d4ddd3e2ee843a7feae4baf22eb946b60eed987"],
+    [245, 252, "heading", "一、", 0, "50edc151bcc38b60fdde4e1faaa5d50d77a5cd2174efaf7d6a87d24f31478697"],
+    [252, 444, "paragraph", "", 0, "1524c34e3e5b10f513aeda0f92725bda4931ccabcf7a9e288dbe1ccbb7fad791"],
+    [444, 564, "paragraph", "", 0, "eda7e0e80063eb6045c59919a81fb383bc206a9dcc74d39e7b6af186941b6208"],
+    [564, 571, "heading", "二、", 0, "ebf4600dc432913bbaf87b8d25b40c4fa7a7e62ec372ca97785b8419ff7efa58"],
+    [571, 723, "paragraph", "", 0, "103134acc8ea95713e1a4a74c03f1539b079259bc76fcad267d4890d0a1a0c84"],
+    [723, 730, "heading", "三、", 0, "2457b6cf7a9aed4525da468944ef4af9fe8eacc3eb281fe512016c17d3a52dd2"],
+    [730, 1315, "paragraph", "", 0, "a97de96726814e81df10cff8b2c857303f6b6209753f9c71f38b8a1f7b1d5d17"],
+    [1315, 1322, "heading", "四、", 0, "3d86ac0cabf39c440303ef75c278faef8eabf8530b3120a4c446668b91426c3d"],
+    [1322, 1463, "paragraph", "", 0, "2ed1ae7a1050249e824d08e404710504e8f528b10ca7944e6d5748bc35b2d0a1"],
+    [1463, 1589, "paragraph", "", 0, "f6817abfb0584a1b2067e20b230f3f63bd5e79c29b9f1ae5162523da64c704e7"],
+    [1589, 1598, "heading", "五、", 0, "8377ecd88dd746cd30ceba68960fdab57015b270a5d3288a9508fa8933f9ee4f"],
+    [1598, 1721, "paragraph", "", 0, "8dd181d51778e3b54c4155f77fcff90e0a5775ad7a5226444d5daa1c1aefe99a"],
+    [1721, 1724, "chrome", "", 0, "3490bfc74264cd9803ef64604baf6584eaa9a89f495c990c83ab4b500e141de1"]
+  ]
+}

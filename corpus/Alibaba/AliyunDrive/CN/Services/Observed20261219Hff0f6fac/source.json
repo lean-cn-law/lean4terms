@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-aliyundrive-services-cn-ff0f6fac91347eb0",
+  "agreement_id": "alibaba-aliyundrive-services-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202103191654_76478.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202103191654_76478.html",
+  "observed_at": "2026-12-19T21:39:14.202188+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "该页未见单独列出的版本日期，按观察日定位。",
+  "raw_sha256": "ff0f6fac91347eb03a0fcf682fb69eb2fd14e62a8aeec8e087824fb517c12bf5",
+  "normalized_sha256": "01919e80ec68578d8592a029d77ccf17d549e45ae22cd9b27baad583bdd3cc58",
+  "raw_bytes": 73528,
+  "normalized_bytes": 27000,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

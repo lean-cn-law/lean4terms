@@ -1,0 +1,48 @@
+{
+  "file": "research/inventory/international-forum.md",
+  "label": "国际站 · 争议通知",
+  "service": "Alibaba · Alibaba.com dispute routes",
+  "claim": "新增签约方未在通知及仲裁条款中同名出现。免费会员第 9 条与第 10.7 条的重叠取决于法院条款读法。",
+  "title": "Contracting Companies and Dispute Notices",
+  "summary": "Separates notices to a second Singapore company from free membership, then tests two readings of court jurisdiction and the promotion exception.",
+  "keywords": "国际站 通知 仲裁 会员 管辖 推广",
+  "review": "调取当次相对方、附加协议、收件回执及适用法例外。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "company": {
+      "section": "一、新增的公司是否接上通知和仲裁",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalForum.company",
+        "Lean4Terms.Analysis.Alibaba.InternationalRules.soleSupplier"
+      ],
+      "seeAlso": [
+        "international-entry/agents"
+      ]
+    },
+    "recipient": {
+      "section": "二、会员协议有自己的收件范围",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalForum.separatePapers",
+        "Lean4Terms.Analysis.Alibaba.InternationalTerms.service",
+        "Lean4Terms.Analysis.Alibaba.InternationalTermsCN.notice"
+      ]
+    },
+    "venue": {
+      "section": "三、同一份会员协议中的两条专属路径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalForum.residual",
+        "Lean4Terms.Analysis.Alibaba.InternationalFree.merits",
+        "Lean4Terms.Analysis.Alibaba.InternationalFree.claim"
+      ]
+    },
+    "ads": {
+      "section": "四、大陆推广服务怎样改变相对方",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalForum.promotion",
+        "Lean4Terms.Analysis.Alibaba.InternationalFreeCN.signature",
+        "Lean4Terms.Analysis.Alibaba.InternationalFree.promotion"
+      ]
+    }
+  }
+}

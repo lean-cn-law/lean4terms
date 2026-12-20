@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-cainiao-terms-us-a4856d6c7899af78",
+  "agreement_id": "alibaba-cainiao-terms-us",
+  "official_url": "https://page.cainiao.com/cn/docs/#/content/cainiao_terms_of_use_updated",
+  "retrieval_url": "https://page.cainiao.com/cn/docs/#/content/cainiao_terms_of_use_updated",
+  "observed_at": "2026-12-20T00:13:50.698996+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2023-03-31",
+  "last_updated_on": null,
+  "date_evidence": "英文官网页脚法律条款，页首标明生效日，正文另称自发布即生效，未单列发布或更新日期。仅研究适用到美国成年个人的情形。其余日期未单列。",
+  "raw_sha256": "8ce5aae3b0fb8929b96d4200ed595a553d2bb2e2b4b9e2c632cfafff94b6209b",
+  "normalized_sha256": "960df995834111f258045637788b7fc50ad14cf32d863dade32aa4dcd2e6365c",
+  "raw_bytes": 2906,
+  "normalized_bytes": 44236,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement",
+  "rendered_sha256": "a4856d6c7899af788239c66d2175445908d5919dfc55691fde2a32ae28a2d32f",
+  "rendered_bytes": 192722,
+  "capture_note": "独立无登录浏览器读取同一地址的英文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T00:14:37.728212+08:00。"
+}

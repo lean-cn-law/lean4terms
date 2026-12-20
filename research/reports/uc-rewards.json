@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/uc-rewards.md",
+  "label": "UC · 提现与充值",
+  "service": "Alibaba · UC rewards and coins",
+  "claim": "活动同人认定、分享条件和封禁后果分开核验。误充举证入口不保证成年人获得特定退款。",
+  "title": "UC Rewards, Recharges and Frozen Balances",
+  "summary": "Tests similar identity data, a disputed sharing step, the scope of mistaken-payment relief and the causal link to membership charges.",
+  "keywords": "UC U币 提现 误充 退款 封禁 奖励",
+  "review": "核对活动主体、绑定、分享、处理差额与实际处分依据。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "identity": {
+      "section": "一、同一用户和舞弊有不同证据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCRewardsExit.attribution",
+        "Lean4Terms.Analysis.Alibaba.UCRewards.identity",
+        "Lean4Terms.Analysis.Alibaba.UCRewards.host"
+      ]
+    },
+    "payment": {
+      "section": "二、没有金额门槛时还要不要分享",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCRewardsExit.sharing",
+        "Lean4Terms.Analysis.Alibaba.UCRewardsExit.promise",
+        "Lean4Terms.Analysis.Alibaba.UCRewards.zero",
+        "Lean4Terms.Analysis.Alibaba.UCRewards.timing"
+      ]
+    },
+    "coins": {
+      "section": "三、成年误充的入口与返款对象",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCRewardsExit.review",
+        "Lean4Terms.Analysis.Alibaba.UCCoins.misplaced",
+        "Lean4Terms.Analysis.Alibaba.UCCoins.amount"
+      ]
+    },
+    "sanction": {
+      "section": "四、封禁前后分账核对",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCRewardsExit.sanction",
+        "Lean4Terms.Analysis.Alibaba.UCCoins.banned",
+        "Lean4Terms.Analysis.Alibaba.UCMember.differ"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-privacylinked-us-838e6f4c1dd3c36a",
+  "agreement_id": "alibaba-dingtalk-privacylinked-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20231103142915365/20231103142915365.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20231103142915365/20231103142915365.html",
+  "observed_at": "2026-12-20T07:33:15.875978+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-01-20",
+  "last_updated_on": "2026-01-20",
+  "date_evidence": "国际站与 Accio 海外隐私政策即时通信段共用的英文链接。正文列明更新和生效日，明示简体中文版本优先。未由英文反推境外版普遍适用。其余日期未单列。",
+  "raw_sha256": "838e6f4c1dd3c36a4011a94298832c705495044fcc2cc4adeba363dba503a713",
+  "normalized_sha256": "a18ac03cc567a1b99834006231ea27dece8bf543a89d220368449e109d335e07",
+  "raw_bytes": 394175,
+  "normalized_bytes": 71161,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

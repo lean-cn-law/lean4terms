@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "第2条-70e402fc99",
+    "id": "AGF01",
+    "article": "第2条",
+    "modality": "共享",
+    "actor": "高德及钉钉",
+    "when": "家人地图即时通信",
+    "effect": "向钉钉提供设备昵称头像等，聊天信息从钉钉回传高德供安全和客服使用",
+    "start": 135,
+    "end": 268,
+    "span_sha256": "70e402fc99f997635d8f6fa1e23b5609e3fe9574ace04a0c8cc8afbbe1b32a5e"
+  }
+]

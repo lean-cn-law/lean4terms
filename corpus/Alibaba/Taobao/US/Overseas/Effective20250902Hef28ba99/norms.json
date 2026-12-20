@@ -1,0 +1,50 @@
+[
+  {
+    "clause": "Article1-Taobao-56964295cf",
+    "id": "ATO01",
+    "article": "Article1-Taobao",
+    "modality": "主体",
+    "actor": "境外业务经营者",
+    "when": "适用境外版",
+    "effect": "约定经营者为TAOBAO (SINGAPORE) E-COMMERCE PTE. LTD.",
+    "start": 1463,
+    "end": 1584,
+    "span_sha256": "56964295cf6a2677716221d2d18401cafd791dae3c79d335926d509c85cd6718"
+  },
+  {
+    "clause": "Article1-Services-6e2e63d4e6",
+    "id": "ATO02",
+    "article": "Article1-Services",
+    "modality": "范围",
+    "actor": "平台",
+    "when": "判断境外具体服务可用地区",
+    "effect": "取决于网页展示及实际支持",
+    "start": 1584,
+    "end": 2104,
+    "span_sha256": "6e2e63d4e6c9d0dbe433b9bcd25387ba2112c2dd09617e4394d977fa2fb39ab0"
+  },
+  {
+    "clause": "Article1-Non-mainland-050b710ce5",
+    "id": "ATO03",
+    "article": "Article1-Non-mainland",
+    "modality": "范围",
+    "actor": "平台",
+    "when": "认定境外用户",
+    "effect": "保留境内实名及以境内手机注册且未实名境外两类排除情形",
+    "start": 2104,
+    "end": 3007,
+    "span_sha256": "050b710ce5eed21bb2be300ee041eb8eb16fda0a488d2269991eeedfcd3a2c8a"
+  },
+  {
+    "clause": "2-1-a27c4079e5",
+    "id": "ATO04",
+    "article": "2.1",
+    "modality": "适用",
+    "actor": "用户",
+    "when": "境外用户使用所指服务",
+    "effect": "包括基础浏览和购物",
+    "start": 4206,
+    "end": 4411,
+    "span_sha256": "a27c4079e5b94649e96156d0c83f576db4394856b0d764b023ae4dd1a95777e3"
+  }
+]

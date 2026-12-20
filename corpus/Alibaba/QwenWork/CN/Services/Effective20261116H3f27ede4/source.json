@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwenwork-services-cn-3f27ede443b582de",
+  "agreement_id": "alibaba-qwenwork-services-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/b_end_product_protocol/20260708175856831/20260708175856831.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/b_end_product_protocol/20260708175856831/20260708175856831.html",
+  "observed_at": "2026-12-20T07:49:46.137277+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-11-16",
+  "last_updated_on": null,
+  "date_evidence": "钉钉基本功能政策链接的千问办公独立协议，标题下列明生效日。其余日期未单列。",
+  "raw_sha256": "3f27ede443b582de357b8240c32cb6f9b5fccdad3c83ef61526cfb0bd96d2a1e",
+  "normalized_sha256": "94446c378a20accc6cbbd243225512b4508b5a8bad1171dc6bd5d1271f1fa889",
+  "raw_bytes": 209693,
+  "normalized_bytes": 45307,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

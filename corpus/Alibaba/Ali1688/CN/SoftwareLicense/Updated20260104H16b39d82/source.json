@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-ali1688-softwarelicense-cn-16b39d82017bb8b9",
+  "agreement_id": "alibaba-ali1688-softwarelicense-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_b2b/suit_bu1_b2b201708142012_69597.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_b2b/suit_bu1_b2b201708142012_69597.html",
+  "observed_at": "2026-12-19T21:38:39.164127+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-01-04",
+  "date_evidence": "页首列明更新日期。其余日期未单列。",
+  "raw_sha256": "16b39d82017bb8b9ce27bd95fdcdc115570d5f5eea37f1a21f6c1bc86c024735",
+  "normalized_sha256": "c5927e2924e07e626c06e23a02b22f9379ac47a6f44c1cd4e2d74039ad527445",
+  "raw_bytes": 49068,
+  "normalized_bytes": 14061,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

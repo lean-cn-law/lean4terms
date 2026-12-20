@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quarkgames-services-cn-e1fbcc2b24db0d18",
+  "agreement_id": "alibaba-quarkgames-services-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202105261553_54923.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202105261553_54923.html",
+  "observed_at": "2026-12-20T03:48:36.030884+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-06-06",
+  "last_updated_on": "2023-05-30",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "e1fbcc2b24db0d18b25deb16da56cb72acdae7699278be40b3357a007ff067ec",
+  "normalized_sha256": "be60041a644e6318337e1b995dc8c5ac61061bdf005caca325b763b711ff2f3b",
+  "raw_bytes": 272231,
+  "normalized_bytes": 46602,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

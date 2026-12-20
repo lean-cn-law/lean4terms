@@ -1,0 +1,41 @@
+{
+  "file": "research/inventory/qwennote-raw.md",
+  "label": "QwenNote · 原音删除",
+  "service": "Alibaba · QwenNote original audio and transcription",
+  "claim": "转写完成和总结展示是两个事件。两组删除表述能否同时兑现，取决于是否针对同一份文件、同一次删除。",
+  "title": "When Can a QwenNote User Verify the Original Recording?",
+  "summary": "A timing model identifies when the raw recording and a later transcript can have distinct erasure events and when an independent verification route is needed.",
+  "keywords": "QwenNote 无痕 录音 删除 转写 纪要 备份 AI 问答",
+  "review": "核实设备版本、模式开关、流式处理和文件命名，查每一步实际可访问的对象。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "stages": {
+      "section": "一、先找模式开关，再看文件类型",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteRaw.stages",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteServices.raw",
+        "Lean4Terms.Analysis.Alibaba.QwenNotePrivacy.synced"
+      ]
+    },
+    "file": {
+      "section": "二、同一份文件只能删一次吗",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteRaw.sameObject"
+      ]
+    },
+    "route": {
+      "section": "三、重要信息需要独立核对路径",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteRaw.verification"
+      ]
+    },
+    "paths": {
+      "section": "四、设备到手机和手机到模型是两段处理",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteRaw.processing",
+        "Lean4Terms.Analysis.Alibaba.QwenNotePrivacy.purposes"
+      ]
+    }
+  }
+}

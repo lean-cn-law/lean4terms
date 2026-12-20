@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "1-2-c-0d253bf9f3",
+    "id": "AIO01",
+    "article": "1.2(c)",
+    "modality": "禁止",
+    "actor": "用户",
+    "when": "并非以企业或专业身份使用",
+    "effect": "不得访问使用或接受条款",
+    "start": 2202,
+    "end": 2359,
+    "span_sha256": "0d253bf9f3aee937e0fed0a46e4d9a462753f060b591f2a7eb3d759b954e5f0f"
+  },
+  {
+    "clause": "7-9-23f9bde518",
+    "id": "AIO02",
+    "article": "7.9",
+    "modality": "禁止",
+    "actor": "会员",
+    "when": "个人消费或个人用途",
+    "effect": "不得使用网站服务",
+    "start": 24206,
+    "end": 24397,
+    "span_sha256": "23f9bde518fe38c67def2b61581b2db00c391d513f2986a83020f212d80d1996"
+  },
+  {
+    "clause": "Exhibit2-8-56545454a6",
+    "id": "AIO03",
+    "article": "Exhibit2.8",
+    "modality": "效果",
+    "actor": "平台",
+    "when": "按比例定价",
+    "effect": "向上取到小数点后两位",
+    "start": 60700,
+    "end": 60776,
+    "span_sha256": "56545454a61ec5fd530d5bd39e0363993c23e143c09e8d42083de0c88d304de7"
+  }
+]

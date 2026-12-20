@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-closure-cn-f6301d5a516c16f0",
+  "agreement_id": "alibaba-quark-closure-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20230516131619345/20230516131619345.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20230516131619345/20230516131619345.html",
+  "observed_at": "2026-12-20T03:16:43.222850+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-09-26",
+  "last_updated_on": "2025-09-20",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "f6301d5a516c16f0262147acd08e397e337fa4df9114a25006cf3a3621b0434a",
+  "normalized_sha256": "d35166e7471eeb088dbbade9ba503135a9f50c09f5e1856088fbd66eb83db5f5",
+  "raw_bytes": 63850,
+  "normalized_bytes": 8453,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

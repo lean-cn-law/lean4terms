@@ -65,16 +65,16 @@ theorem missingOrder (f : Nat → List Nat → Nat → Bool) :
 
 | 研究记录 | 数量 |
 | --- | ---: |
-| [主目录协议版本](research/studies/catalog.json) | **95** |
-| [独立协议模型](research/inventory/agreements.json) | **31** |
-| [组合研究登记规则](research/studies/README.md) | **529** |
-| [报告引用定理](research/reports/README.md) | **360** |
-| [现行研究报告](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html) | **15** |
-| [报告论点](research/reports/) | **69** |
+| [主目录协议版本](research/studies/catalog.json) | **338** |
+| [独立协议模型](research/inventory/agreements.json) | **278** |
+| [组合研究登记规则](research/studies/README.md) | **907** |
+| [报告引用定理](research/reports/README.md) | **1853** |
+| [现行研究报告](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html) | **143** |
+| [报告论点](research/reports/) | **600** |
 
 收录版本不代表已建模全文。多篇报告引用同一定理只计一次，证据索引不计入报告数。
 
-- **企业综合报告** · [字节跳动产品协议体系研究——九款产品的授权范围、责任分配与救济条件](https://lean-cn-law.com/lean4terms/zh-CN/studies/bytedance.html)
+- **企业综合报告** · [字节跳动产品协议体系研究——十款产品的授权范围、责任分配与救济条件](https://lean-cn-law.com/lean4terms/zh-CN/studies/bytedance.html)
 - **企业专项报告** · [百度网盘会员服务与自动续费协议研究——退款规则的适用顺位与退订效力](https://lean-cn-law.com/lean4terms/zh-CN/studies/baidu-netdisk.html)
 - **跨企业专题报告** · [平台通知与用户回应机会——微软、淘宝和抖音协议的比较研究](https://lean-cn-law.com/lean4terms/zh-CN/studies/notice-opportunity.html)
 

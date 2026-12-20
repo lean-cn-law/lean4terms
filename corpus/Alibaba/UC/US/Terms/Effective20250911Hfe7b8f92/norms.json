@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "5-f4bba6828b",
+    "id": "AUU01",
+    "article": "5",
+    "modality": "范围",
+    "actor": "UCWeb",
+    "when": "UC云盘",
+    "effect": "提供二十GB免费空间，另购会员存储和功能须明确同意收费及条件",
+    "start": 9249,
+    "end": 9820,
+    "span_sha256": "f4bba6828be8f3e611db91af86ac9d9218c3429352f69b6eac6df2a044b9916f"
+  },
+  {
+    "clause": "14-c58269f66d",
+    "id": "AUU02",
+    "article": "14",
+    "modality": "权力",
+    "actor": "UCWeb",
+    "when": "认定账户长时间未登录等情况",
+    "effect": "可暂停或终止访问或删除账号，闲置期间由平台确定",
+    "start": 22190,
+    "end": 22707,
+    "span_sha256": "c58269f66d8df0040b874fdb19de6441ba758aa31a453e7d9c009cd80a49f4e7"
+  }
+]

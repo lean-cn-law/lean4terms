@@ -1,0 +1,69 @@
+{
+  "file": "research/inventory/amap-license.md",
+  "label": "高德 · 开放平台许可",
+  "service": "Alibaba · Amap developer licences and charges",
+  "claim": "月免费额度和并发限制各有门槛。按请求还是按实际服务计费，影响没有有效结果时的收费依据。退出时还须区分应删材料和应留账目。",
+  "title": "Amap Developer Licences, Quotas and Exit Costs",
+  "summary": "A free monthly quota does not settle the treatment of excess requests. The Chinese and English terms also differ on vehicle projection, termination, record keeping and liability caps. US access remains conditional.",
+  "keywords": "高德 开放平台 个人认证 配额 并发 许可 计费 车载 投屏 备份 赔偿",
+  "review": "核对地区资格、并发计量、补交材料指引、书面许可、费用归集与清理范围。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "roles": {
+      "section": "一、先看是谁在开发，应用给谁用",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.territory",
+        "Lean4Terms.Analysis.Alibaba.AmapInternational.naturalUser",
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.quota"
+      ]
+    },
+    "rates": {
+      "section": "二、没有收到有效结果的请求是否计费",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.chargeDifference",
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.chargeCost",
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.quota"
+      ]
+    },
+    "grants": {
+      "section": "三、允许分发应用，是否允许投屏或转交位置数据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapLicense.differentGrants",
+        "Lean4Terms.Analysis.Alibaba.AmapLicense.consentOnly",
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.noImplicitGrant",
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.signage",
+        "Lean4Terms.Analysis.Alibaba.AmapInternational.projection",
+        "Lean4Terms.Analysis.Alibaba.AmapInternational.transferRule"
+      ]
+    },
+    "review": {
+      "section": "四、按时补交材料会不会被封号",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.missingReference",
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.reviewUnresolved",
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.reportOnly"
+      ]
+    },
+    "records": {
+      "section": "五、结束订阅后，哪些文件要删，哪些记录要留",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapLicense.separateDeletion",
+        "Lean4Terms.Analysis.Alibaba.AmapLicense.exceptionAndDiscretion",
+        "Lean4Terms.Analysis.Alibaba.AmapInternational.orders",
+        "Lean4Terms.Analysis.Alibaba.AmapInternational.partialExit",
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.ordinaryExit"
+      ]
+    },
+    "cap": {
+      "section": "六、另一项服务付过的钱是否计入责任上限",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapLicense.twoLedgers",
+        "Lean4Terms.Analysis.Alibaba.AmapLicense.boundary",
+        "Lean4Terms.Analysis.Alibaba.AmapLicense.noticeAndForum",
+        "Lean4Terms.Analysis.Alibaba.AmapInternational.notice",
+        "Lean4Terms.Analysis.Alibaba.AmapDeveloper.notice"
+      ]
+    }
+  }
+}

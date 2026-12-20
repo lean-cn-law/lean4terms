@@ -1,0 +1,36 @@
+{
+  "file": "research/inventory/qwennote-hardware.md",
+  "label": "QwenNote A2 · 硬件与订阅",
+  "service": "Alibaba · QwenNote A2 hardware returns",
+  "claim": "退货总览与质量细则使用不同门槛。寄回设备、解绑、退出账号和停续费都要分开核实。",
+  "title": "QwenNote A2 Returns, Warranty and Remaining Subscriptions",
+  "summary": "The headline mentions no-reason returns while the detailed quality route requires confirmation. Shipping the device alone does not establish account cancellation or benefit transfer.",
+  "keywords": "QwenNote A2 七天 无理由 质量 换货 保修 解绑",
+  "review": "仅限中国大陆销售的 QwenNote A2，核对签收、故障发生、售后结论和购买账户。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "reason": {
+      "section": "一、总览说无理由，细则讲质量问题",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NoteHardware.noFault",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteAfterSales.headline"
+      ]
+    },
+    "days": {
+      "section": "二、故障日期和排查完成日期分开记录",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NoteHardware.windows"
+      ]
+    },
+    "return": {
+      "section": "三、寄回机器以外还有三件事",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NoteHardware.returnDevice"
+      ],
+      "seeAlso": [
+        "qwennote-money/channel"
+      ]
+    }
+  }
+}

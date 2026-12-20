@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-aliexpress-freemembership-cn-6463882d2f1d7184",
+  "agreement_id": "alibaba-aliexpress-freemembership-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/platform_service/20220608183550744/20220608183550744.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/platform_service/20220608183550744/20220608183550744.html",
+  "observed_at": "2026-12-20T06:16:37.575372+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-04-01",
+  "last_updated_on": "2025-03-01",
+  "date_evidence": "中文页列第一部分更新及生效时间。旧版同页存档，不作为英文现行会员版本的译文。其余日期未单列。",
+  "raw_sha256": "6463882d2f1d7184986da808194bd48a3daf1074a1a982f7f21fa54a23b4bd21",
+  "normalized_sha256": "9ab4844fabaee821ad4d4d6fca8984c113702ee757b2943865a9c91c079fc3c3",
+  "raw_bytes": 221936,
+  "normalized_bytes": 82145,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

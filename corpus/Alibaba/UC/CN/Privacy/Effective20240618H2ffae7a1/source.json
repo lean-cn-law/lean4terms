@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-uc-privacy-cn-2ffae7a1cf23e0fb",
+  "agreement_id": "alibaba-uc-privacy-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20230410160156152/20230410160156152.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20230410160156152/20230410160156152.html",
+  "observed_at": "2026-12-20T03:14:44.327180+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2024-06-18",
+  "last_updated_on": "2025-06-11",
+  "date_evidence": "生效日期早于更新日期，依页首原标签记录，未推断更新内容的另行生效日。其余日期未单列。",
+  "raw_sha256": "2ffae7a1cf23e0fb3c187271633d81c639c1cf59ac07e0fabd1d6a15dd92de50",
+  "normalized_sha256": "1cd8d0a51bed0ad61dbab32665186403d4f7efecf14dbee01d5762f48b440f48",
+  "raw_bytes": 229005,
+  "normalized_bytes": 37205,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

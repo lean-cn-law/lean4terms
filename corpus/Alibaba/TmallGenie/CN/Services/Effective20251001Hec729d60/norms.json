@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "2-2-2-c5c13197d3",
+    "id": "ATJ01",
+    "article": "2.2.2",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "完全遵守协议且合法占有使用Inside设备",
+    "effect": "语音助手限当前设备有限非独占不可转让使用",
+    "start": 3178,
+    "end": 3365,
+    "span_sha256": "c5c13197d3d4af88e2441edeea368418f0d2ec7bd8aca23887ddc46b01d51c2c"
+  }
+]

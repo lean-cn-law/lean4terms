@@ -42,11 +42,15 @@ def historical_engine(log):
         files = {entry.name: digest(archive.extractfile(entry).read())
                  for entry in archive if entry.isfile()}
     require(files == lock["files"], "Historical engine drift")
-    # Keep drift detection for the live replay too. Only registered contract and
-    # proof modules may be added. Changes to an existing file need a separate pin.
+    # Compare the live replay separately. Pin the two continuation tables
+    # as strictly as the original vocabulary, without extending the historical seal.
+    replay = studies.load(HERE / "replay.json")
     current = {p: digest((ROOT / p).read_bytes()) for p in files}
     changed = {p: h for p, h in current.items() if h != files[p]}
-    require(changed == studies.load(HERE / "replay.json")["changes"], "Replay input drift")
+    require(changed == replay["changes"], "Replay input drift")
+    tables = {f"Lean4Terms/Domains/Terms/Vocabulary{part}.lean" for part in ("Facts", "Actions")}
+    require({p: digest((ROOT / p).read_bytes()) for p in tables} == replay["vocabulary"],
+            "Vocabulary table drift")
     roots = list(agreements.COMBINATIONS) + [r["module"] for r in agreements.REGISTRY.values()]
     registered = {studies.module_path(m).relative_to(ROOT).as_posix()
                   for root in roots for m in studies.sources(root)
@@ -54,7 +58,7 @@ def historical_engine(log):
     added = {p.relative_to(ROOT).as_posix() for directory, ext in
              [("src/lean4terms", "*.py"), ("Lean4Terms", "*.lean")]
              for p in (ROOT / directory).rglob(ext)} - files.keys()
-    require(added <= registered, "Unregistered engine extension")
+    require(added - tables <= registered, "Unregistered engine extension")
     log["baseline"] = dict(commit=commit, command=args, verified=len(files), changed=changed,
                            additions={p: digest((ROOT / p).read_bytes()) for p in sorted(added)})
     return engine

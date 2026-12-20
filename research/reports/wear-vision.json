@@ -1,0 +1,49 @@
+{
+  "file": "research/inventory/wear-vision.md",
+  "label": "千问眼镜 · 会议录音",
+  "service": "Alibaba · Wearable vision",
+  "claim": "关画集、停感知、停止已拉起的录音分别受不同规则控制。",
+  "title": "Smart Glasses and Ongoing Recordings",
+  "summary": "Follows versioned links, scene triggers, recording exits, cloud transcription and complaint timing.",
+  "keywords": "千问 AI眼镜 视觉感知 会议 录音 授权 投诉",
+  "review": "核对实际开关回显、退出状态、场所、在场人同意及转写服务记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "links": {
+      "section": "一、同一个条号指向两种功能",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearVisionFlow.links",
+        "Lean4Terms.Analysis.Alibaba.JulyWear.automatic"
+      ]
+    },
+    "defaults": {
+      "section": "二、上次关掉的画集，再开时怎么办",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearVisionFlow.reopen",
+        "Lean4Terms.Analysis.Alibaba.WearVision.retained"
+      ]
+    },
+    "stop": {
+      "section": "三、散会后需要确认什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearVisionFlow.continuing",
+        "Lean4Terms.Analysis.Alibaba.WearVision.scope"
+      ]
+    },
+    "audio": {
+      "section": "四、灰度图不上传，纪要是否也只在本地",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearVisionFlow.channels",
+        "Lean4Terms.Analysis.Alibaba.WearPrivacy.consent"
+      ]
+    },
+    "response": {
+      "section": "五、被拍者何时能等到反馈",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearVisionFlow.complaint",
+        "Lean4Terms.Analysis.Alibaba.WearComplaint.timing"
+      ]
+    }
+  }
+}

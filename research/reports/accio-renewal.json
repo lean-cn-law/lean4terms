@@ -1,0 +1,35 @@
+{
+  "file": "research/inventory/accio-renewal.md",
+  "label": "Accio · 退订与在途扣款",
+  "service": "Alibaba · Accio auto-renewal",
+  "claim": "为避免续费，既要满足退订期限，也要核对渠道是否已收到本笔指令。",
+  "title": "Cancelling Accio Before Collection",
+  "summary": "Checks the two time thresholds, the effect of a pre-existing mandate and a proposed per-order receipt.",
+  "keywords": "Accio 自动续订 退订 提醒 重试 在途 支付授权",
+  "review": "查时区、扣款指令标识、取消回执、渠道重试和不可抗力。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "cutoff": {
+      "section": "一、剩三十六小时，两个截止点",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRenewal.cutoff",
+        "Lean4Terms.Analysis.Alibaba.AccioSubscriptionCN.late",
+        "Lean4Terms.Analysis.Alibaba.AccioSubscriptionCN.monthly"
+      ]
+    },
+    "mandate": {
+      "section": "二、原来授权的是某一笔，还是持续代扣",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRenewal.mandate",
+        "Lean4Terms.Analysis.Alibaba.AccioSubscriptionCN.debit"
+      ]
+    },
+    "receipt": {
+      "section": "三、把取消回执与重试记录对起来",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioRenewal.receipt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "1-7-c0e7c56233",
+    "id": "ACN01",
+    "article": "1.7",
+    "modality": "条件",
+    "actor": "菜鸟",
+    "when": "无特别约定且符合平台核验、时差和确认条件",
+    "effect": "实际成交价可视为有效货值，指定范围排除闲鱼",
+    "start": 1719,
+    "end": 1922,
+    "span_sha256": "c0e7c562334927a6660dc13bd7177fe5347aaed0374248b7279ae4307b14d99f"
+  },
+  {
+    "clause": "5-1-2-8b9e94c4ab",
+    "id": "ACN02",
+    "article": "5.1.2",
+    "modality": "效果",
+    "actor": "菜鸟或指定物流商",
+    "when": "满足订单面单条件的未保价整件丢失",
+    "effect": "依淘系逆向件及货值证据分流，另有六百元及运费倍数限制",
+    "start": 8004,
+    "end": 8204,
+    "span_sha256": "8b9e94c4ab8c7dfff2ebb3e13ce9911d915625c4ced016e7d384a9b23d76a274"
+  },
+  {
+    "clause": "5-3-1-bb6f0fcbc1",
+    "id": "ACN03",
+    "article": "5.3.1",
+    "modality": "顺位",
+    "actor": "菜鸟",
+    "when": "合作客户代付且无特别约定",
+    "effect": "按要求优先赔给合作客户，依特别指示且不重复时可直接赔用户",
+    "start": 8550,
+    "end": 8764,
+    "span_sha256": "bb6f0fcbc10b4a85a1955dafb1354fc8658fff96418b2ef5e7fb46317995c69a"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-xianyu-softwarelicense-cn-4879498e2b7ac17c",
+  "agreement_id": "alibaba-xianyu-softwarelicense-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230509172204596/20230509172204596.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230509172204596/20230509172204596.html",
+  "observed_at": "2026-12-19T21:38:38.835929+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "页首仅标最新版本日期 2026-04-18，未区分发布、更新和生效。",
+  "raw_sha256": "4879498e2b7ac17cb6fef795ea013091d629bdc9f66fad42e491cfe92f3a31fc",
+  "normalized_sha256": "1b1c13cb2b643c2afe4bc7152b0885a68fb2546c3d013f9d17717fb16ecca8a6",
+  "raw_bytes": 87222,
+  "normalized_bytes": 16321,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

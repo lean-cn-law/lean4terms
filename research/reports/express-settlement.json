@@ -1,0 +1,55 @@
+{
+  "file": "research/inventory/express-settlement.md",
+  "label": "速卖通 · 订单与资金",
+  "service": "Alibaba · AliExpress settlement",
+  "claim": "付款义务履行、会员终止和结算分离，只有一方及时申请时终局条件的两种读法分开。",
+  "title": "AliExpress Payment and the Twenty-Day Decision",
+  "summary": "Checks receipt of funds, protection-plan exclusions, competing finality readings, dispute parties and notice addresses. Actual settlement and enforceability remain open.",
+  "keywords": "速卖通 交易 仲裁 资金 召回 期限 送达",
+  "review": "核对双方收件时刻、申请回执、约束文本、平台记录及真实资金流向。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "paid": {
+      "section": "一、付款完成与失去交易资格可以并存",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressSettlement.paid",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersCN.payment",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersUS.payment"
+      ]
+    },
+    "plan": {
+      "section": "二、买家保障还要核对购买范围",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressSettlement.plan",
+        "Lean4Terms.Analysis.Alibaba.ExpressMainland.productRecall",
+        "Lean4Terms.Analysis.Alibaba.ExpressMember.productRecall"
+      ]
+    },
+    "deadline": {
+      "section": "三、只有一方及时申请仲裁时",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressSettlement.filing",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersCN.dispute",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersUS.dispute"
+      ]
+    },
+    "forum": {
+      "section": "四、谁掌握证据，向谁提出请求",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressSettlement.forums",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersCN.exit",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersUS.exit",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersUS.record"
+      ]
+    },
+    "delivery": {
+      "section": "五、寄往同一幢楼也有不同收件要求",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressSettlement.addresses",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersCN.invalid",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersUS.invalid"
+      ]
+    }
+  }
+}

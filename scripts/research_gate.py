@@ -40,7 +40,7 @@ def plan(targets):
         by_target[name].add(file)
         if file not in dependencies:
             dependencies[file] = {}
-            trace.sources(file, dependencies[file])
+            trace.sources(file, dependencies[file], db.imports)
             by_target[file].add(file)
             by_target[registry].add(file)
             if file.startswith("research/articles/"):

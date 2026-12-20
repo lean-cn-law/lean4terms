@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "定位SDK-840568bfde",
+    "id": "AQWOK01",
+    "article": "定位SDK",
+    "modality": "效果",
+    "actor": "SDK",
+    "when": "使用录音定位功能时收集",
+    "effect": "关闭定位后停止收集",
+    "start": 2804,
+    "end": 2834,
+    "span_sha256": "840568bfde391ff59eea04396386b881a8cd9f71c42602becd47143fd21b16f8"
+  }
+]

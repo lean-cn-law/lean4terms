@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "II-b4020acd8f",
+    "id": "AQC01",
+    "article": "II",
+    "modality": "范围",
+    "actor": "用户",
+    "when": "使用多个设备或浏览器",
+    "effect": "偏好依各设备浏览器设置",
+    "start": 5902,
+    "end": 6022,
+    "span_sha256": "b4020acd8f9b975c3b2e7aa1e18f693a92670f0d6d8c4fb92224bd6dbf6fe96f"
+  }
+]

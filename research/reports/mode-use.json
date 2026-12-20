@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/mode-use.md",
+  "label": "AI Mode · 使用与许可",
+  "service": "Alibaba · AI Mode access",
+  "claim": "中英文第 1.2(c) 项极性相反，订阅步骤并不解除个人用途限制。公开展示与非个人资料的服务处理另有条件。",
+  "title": "AI Mode Eligibility and User Materials",
+  "summary": "Compares identity predicates, contracting names, the purpose of the content license, notice duties and the exact tribunal-size threshold.",
+  "keywords": "AI Mode 国际站 资格 授权 译文 仲裁",
+  "review": "核对双语版本、主体登记、展示行为、信息性质及收件资料。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "role": {
+      "section": "一、第 1.2(c) 项中一个否定词的影响",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeUse.polarity",
+        "Lean4Terms.Analysis.Alibaba.InternationalModeCN.role",
+        "Lean4Terms.Analysis.Alibaba.InternationalMode.role"
+      ],
+      "seeAlso": [
+        "international-entry/role"
+      ]
+    },
+    "payee": {
+      "section": "二、收费版也要分清主体和限制",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeUse.counterpart"
+      ]
+    },
+    "upload": {
+      "section": "三、输入一份材料和公开展示它",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeUse.products",
+        "Lean4Terms.Analysis.Alibaba.InternationalMode.purpose",
+        "Lean4Terms.Analysis.Alibaba.InternationalModeCN.directLicense",
+        "Lean4Terms.Analysis.Alibaba.InternationalModeCN.withdraw"
+      ]
+    },
+    "panel": {
+      "section": "四、仲裁员人数变化的边界",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ModeUse.threshold",
+        "Lean4Terms.Analysis.Alibaba.InternationalModeCN.arbitrators"
+      ]
+    }
+  }
+}

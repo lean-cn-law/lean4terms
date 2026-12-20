@@ -1,0 +1,50 @@
+{
+  "file": "research/inventory/seller-copies.md",
+  "label": "国际站 · 对话副本",
+  "service": "Alibaba · Marketplace communications",
+  "claim": "即时通信可能形成平台副本，音视频另有独立处理方。销号、通知接收人和删除原件需要不同证据。",
+  "title": "Who Holds the Conversation?",
+  "summary": "Compares text copies, independent video processing, downstream requests and the linked DingTalk transcription and voiceprint notices.",
+  "keywords": "国际站 中国卖家 Accio 钉钉 阿里云 聊天 音视频 副本",
+  "review": "核对实际启用的功能、处理主体、收件方向、留存依据与独立授权。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "channels": {
+      "section": "一、文字消息有副本，音视频另找服务方",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.SellerCopies.channels",
+        "Lean4Terms.Analysis.Alibaba.InternationalPrivacy.copies",
+        "Lean4Terms.Analysis.Alibaba.InternationalSellerPrivacy.seller"
+      ]
+    },
+    "copies": {
+      "section": "二、谁发出删除通知，谁持有原件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.SellerCopies.independentExit",
+        "Lean4Terms.Analysis.Alibaba.DingLinkedPrivacy.departure"
+      ],
+      "seeAlso": [
+        "dingtalk-records/access"
+      ]
+    },
+    "proof": {
+      "section": "三、两个已注销状态仍不回答两处是否清除",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.SellerCopies.receipts"
+      ]
+    },
+    "feedback": {
+      "section": "四、另行使用听记时才进入反馈与声纹规则",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.SellerCopies.minutes",
+        "Lean4Terms.Analysis.Alibaba.DingMinutesFeedback.feedback",
+        "Lean4Terms.Analysis.Alibaba.DingVoiceprint.tags",
+        "Lean4Terms.Analysis.Alibaba.DingVoiceprint.withdraw"
+      ],
+      "seeAlso": [
+        "qwenwork-voice/withdraw"
+      ]
+    }
+  }
+}

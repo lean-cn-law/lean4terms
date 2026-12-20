@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacloud-membership-us-ce079a7c9a3b1cc4",
+  "agreement_id": "alibaba-alibabacloud-membership-us",
+  "official_url": "https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-membership-agreement",
+  "retrieval_url": "https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-membership-agreement",
+  "observed_at": "2026-12-19T21:39:14.062155+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-09-10",
+  "date_evidence": "页首列明更新日期。其余日期未单列。",
+  "raw_sha256": "ce079a7c9a3b1cc466c8a0ee6e0f179e5d5145db5bcd18beae5964d054c777c5",
+  "normalized_sha256": "c5d0ecc1d64adf941711d26511bc6c2cd2ee1288f918e7f532b17cf9dadefbf9",
+  "raw_bytes": 89849,
+  "normalized_bytes": 75064,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

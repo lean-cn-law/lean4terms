@@ -1,0 +1,45 @@
+{
+  "file": "research/inventory/qwen-rules.md",
+  "label": "千问与 Qwen · 申诉和退出",
+  "service": "Alibaba · Qianwen and Qwen account controls",
+  "claim": "分别检验举报、认定、个别账号处置、停运通知与注销，区分申诉机会和恢复结果。",
+  "title": "Qianwen and Qwen Account Restrictions, Appeals and Exit",
+  "summary": "Checks reported violations, discretion, related accounts, age criteria, policy changes and backups across two separate products.",
+  "keywords": "千问 Qwen 申诉 停运 退出 注销 账号 违规",
+  "review": "复核具体账号认定、通知实际到达、申诉答复和适用版本。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "appeal": {
+      "section": "一、举报之后有哪几步",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenRules.appeal",
+        "Lean4Terms.Analysis.Alibaba.QianwenUsage.report",
+        "Lean4Terms.Analysis.Alibaba.QwenUsage.appeal"
+      ]
+    },
+    "account": {
+      "section": "二、一个账号与整个服务",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenRules.reach",
+        "Lean4Terms.Analysis.Alibaba.Qianwen.identity",
+        "Lean4Terms.Analysis.Alibaba.Qwen.switchOff"
+      ]
+    },
+    "age": {
+      "section": "三、达到了一个门槛还要查什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenRules.stricter",
+        "Lean4Terms.Analysis.Alibaba.QwenUsage.age"
+      ]
+    },
+    "exit": {
+      "section": "四、不同意更新和注销的差别",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenRules.rights",
+        "Lean4Terms.Analysis.Alibaba.Qianwen.depart",
+        "Lean4Terms.Analysis.Alibaba.QianwenPrivacy.erase"
+      ]
+    }
+  }
+}

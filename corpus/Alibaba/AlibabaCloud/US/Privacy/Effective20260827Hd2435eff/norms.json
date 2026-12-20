@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "加州附录-bc1b3ccd61",
+    "id": "ACUP01",
+    "article": "加州附录",
+    "modality": "范围",
+    "actor": "平台",
+    "when": "未按加州消费者隐私法作为企业处理的信息",
+    "effect": "排除在该附录外，包括代客户处理",
+    "start": 30440,
+    "end": 30733,
+    "span_sha256": "bc1b3ccd61eb36c0cb7c0dee5c883f1819898f53a04ca1490b5162876cd5d542"
+  }
+]

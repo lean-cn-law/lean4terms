@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "2-5-2cece1549a",
+    "id": "AVY01",
+    "article": "2.5",
+    "modality": "许可",
+    "actor": "会员",
+    "when": "提前续费且下一周期未生效",
+    "effect": "可申请续费部分退款",
+    "start": 1985,
+    "end": 2053,
+    "span_sha256": "2cece1549a42035ecf560830238bf302291e5fdf87105bac4b3e500faec7d515"
+  },
+  {
+    "clause": "4-4-8c08bc77db",
+    "id": "AVY02",
+    "article": "4.4",
+    "modality": "义务",
+    "actor": "淘宝",
+    "when": "因自身原因不能续供",
+    "effect": "按会员期剩余整月比例退款",
+    "start": 5290,
+    "end": 5389,
+    "span_sha256": "8c08bc77dbd3a05406c8346be91672a3454257315bace9c640fe84f07bf78192"
+  }
+]

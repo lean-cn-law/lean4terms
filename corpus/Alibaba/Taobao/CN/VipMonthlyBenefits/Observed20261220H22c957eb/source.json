@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-taobao-vipmonthlybenefits-cn-22c957ebc487009d",
+  "agreement_id": "alibaba-taobao-vipmonthlybenefits-cn",
+  "official_url": "https://huodong.taobao.com/wow/z/blackvip/rule/RWM89Y7F19Q",
+  "retrieval_url": "https://huodong.taobao.com/wow/z/blackvip/rule/RWM89Y7F19Q",
+  "observed_at": "2026-12-20T00:15:24.979350+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "页面说明属限时测试活动，调整见页面公告，未标出统一的发布、生效或更新日期。",
+  "raw_sha256": "8a2ec44dbbef9839f80c101ab228cdd7e43adb41b284e88aabbdf8dd8875074f",
+  "normalized_sha256": "a2019735005f8af88b5ee3eb9d9a8de7c5bc99d5bd1bb2f34a7884d3bd1e7192",
+  "raw_bytes": 72562,
+  "normalized_bytes": 4186,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "22c957ebc487009dc31333a7852095c90ec1b2a9076b9b27d85f22b266338823",
+  "rendered_bytes": 263226,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T00:16:09.885473+08:00。"
+}

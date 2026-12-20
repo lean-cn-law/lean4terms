@@ -1,0 +1,41 @@
+{
+  "file": "research/inventory/cloud-return.md",
+  "label": "阿里云国际站 · 数据返还",
+  "service": "Alibaba · Cloud processor duties and termination",
+  "claim": "关闭控制台会切断普通访问。若处理附录适用、用户选返还且不属例外，仍需另核履行返还的通道。",
+  "title": "Returning Customer Data After an Alibaba Cloud Account Closes",
+  "summary": "A closed console can coexist with a conditional return obligation. The model tests a verified second channel and distinguishes continued licence language from permission for a specific use.",
+  "keywords": "阿里云 国际站 数据返还 处理者 控制台 许可 存续 备份",
+  "review": "查实际附录版本、数据处理角色、返还选择、法律允许留存依据和门控交付记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "gate": {
+      "section": "一、表列适用所有用户，正文仍有三个条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudReturn.gate",
+        "Lean4Terms.Analysis.Alibaba.CloudMembership.processor"
+      ]
+    },
+    "channel": {
+      "section": "二、关户后普通恢复服务与约定返还是两件事",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudReturn.separateChannel",
+        "Lean4Terms.Analysis.Alibaba.CloudProcessor.returnData"
+      ]
+    },
+    "handoff": {
+      "section": "三、接收通道需要在关闭账户前约定",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudReturn.handoff"
+      ]
+    },
+    "license": {
+      "section": "四、保留许可的文字不能单独确定后续用途",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudReturn.continuingLicense",
+        "Lean4Terms.Analysis.Alibaba.CloudMembership.loss"
+      ]
+    }
+  }
+}

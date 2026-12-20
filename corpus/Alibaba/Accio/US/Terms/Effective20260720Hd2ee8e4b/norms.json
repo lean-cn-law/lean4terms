@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "1-2-c-dcf00e1696",
+    "id": "ADX01",
+    "article": "1.2(c)",
+    "modality": "禁止",
+    "actor": "用户",
+    "when": "不以企业或专业身份使用",
+    "effect": "不得访问使用或接受条款",
+    "start": 2454,
+    "end": 2915,
+    "span_sha256": "dcf00e1696ce473881d4d0b92c687a8707b4b99079a48bb68d250101065e0e1c"
+  },
+  {
+    "clause": "4-4-3-7215079971",
+    "id": "ADX02",
+    "article": "4.4(3)",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "用户停用该第三方服务",
+    "effect": "停止向该第三方传输信息",
+    "start": 17643,
+    "end": 17821,
+    "span_sha256": "7215079971e87aa97596bed74d2ca9fbe6f7bfd3ffc055e0a0a2c4d36f5e2b81"
+  }
+]

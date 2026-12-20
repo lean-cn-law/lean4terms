@@ -1,0 +1,49 @@
+{
+  "file": "research/inventory/express-records.md",
+  "label": "速卖通 · 留存与许可",
+  "service": "Alibaba · AliExpress records",
+  "claim": "会员退出后，平台留存权、保密资料清理、评价许可和跨站登录分别需要依据。",
+  "title": "AliExpress Records After Exit",
+  "summary": "Distinguishes retention from access, seller records from platform backups, and permission to use content from US privacy rights. No actual transfer is inferred.",
+  "keywords": "速卖通 退出 保密 评价 美国 隐私 登录",
+  "review": "核对实际保管者、法律期限、是否可导出、交叉身份与素材授权。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "exit": {
+      "section": "一、留存权与用户的删除请求",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressRecords.afterExit",
+        "Lean4Terms.Analysis.Alibaba.ExpressPrivacy.retention",
+        "Lean4Terms.Analysis.Alibaba.ExpressPrivacy.rights",
+        "Lean4Terms.Analysis.Alibaba.ExpressPrivacy.time"
+      ]
+    },
+    "copies": {
+      "section": "二、卖家的副本和员工的访问分开判断",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressRecords.separateCopies",
+        "Lean4Terms.Analysis.Alibaba.ExpressPrivacy.location",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersUS.retention",
+        "Lean4Terms.Analysis.Alibaba.ExpressOrdersCN.retention"
+      ]
+    },
+    "review": {
+      "section": "三、发布评价与允许改用照片之间",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressRecords.review",
+        "Lean4Terms.Analysis.Alibaba.ExpressTerms.derivative",
+        "Lean4Terms.Analysis.Alibaba.ExpressPrivacy.review",
+        "Lean4Terms.Analysis.Alibaba.ExpressPrivacy.sale"
+      ]
+    },
+    "login": {
+      "section": "四、跨站用户名不会证明每站都已开通",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ExpressRecords.separateLogin",
+        "Lean4Terms.Analysis.Alibaba.ExpressMainland.login",
+        "Lean4Terms.Analysis.Alibaba.ExpressMember.login"
+      ]
+    }
+  }
+}

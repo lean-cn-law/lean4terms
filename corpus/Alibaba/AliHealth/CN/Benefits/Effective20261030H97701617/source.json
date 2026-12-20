@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alihealth-benefits-cn-97701617b8c0b8cb",
+  "agreement_id": "alibaba-alihealth-benefits-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261022095943887/20261022095943887.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261022095943887/20261022095943887.html",
+  "observed_at": "2026-12-19T23:30:43.746310+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-10-30",
+  "last_updated_on": null,
+  "date_evidence": "日期标为版本生效日期。与全家卡用户协议分列，其余日期未单列。其余日期未单列。",
+  "raw_sha256": "97701617b8c0b8cbebc7989930619129a0d81488f0f6eb88445f8763653ced1d",
+  "normalized_sha256": "0e7c7a86005b5e5c52b0597fbd7fc3fe71a5a9129b31154f5f9fa487b8bc87d7",
+  "raw_bytes": 212124,
+  "normalized_bytes": 23348,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

@@ -1,0 +1,55 @@
+{
+  "file": "research/inventory/dingtalk-notice.md",
+  "label": "阿里巴巴 · 钉钉账号与调价异议",
+  "service": "Alibaba · DingTalk accounts and objections",
+  "claim": "恰满十二个月出现不同账号处置门槛。英文涨价通知期和取消条件需分开判断，异议已送达但平台未打开时，双向收悉推定可以不同。",
+  "title": "DingTalk Across Regions · Account Measures, Price Changes and Receipt of Objections",
+  "summary": "At exactly twelve months, the two inactivity tests differ. Conflicting cross-references can change immediate repossession grounds. In the English terms, a fee increase, a right to cancel and effective receipt are distinct. Allowing verified delivery could preserve timely objections without itself effecting cancellation.",
+  "keywords": "钉钉 DingTalk 账号回收 交叉引用 涨价 取消 电子送达 异议",
+  "review": "复查实际注册路径、条号解释、是否开放取消、指定收件方式、打开时间和扣费记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "clock": {
+      "section": "一、先确定账号走哪一套服务条款",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingControls.twelfthMonth",
+        "Lean4Terms.Analysis.Alibaba.DingControls.notYetDeleted",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.reachAndForum",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.noCollapse",
+        "Lean4Terms.Analysis.Alibaba.DingAgreement.personalExit"
+      ],
+      "seeAlso": [
+        "alibaba-drive/routes"
+      ]
+    },
+    "anchors": {
+      "section": "二、立即收回的依据随条号解释改变",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingControls.referenceIsMaterial",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.consequences",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.crossReferences",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.recordAndActor"
+      ]
+    },
+    "increase": {
+      "section": "三、十五日提前通知能否留出取消机会",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingControls.priceAndExit",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.pricing",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.cancellationGap"
+      ]
+    },
+    "receipt": {
+      "section": "四、送达回执能补哪一段证据",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingControls.unopenable",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.timelyReceipt",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.messageGap",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.readReceipt",
+        "Lean4Terms.Analysis.Alibaba.DingInternational.deliveryRepair",
+        "Lean4Terms.Analysis.Alibaba.DingAgreement.notices"
+      ]
+    }
+  }
+}

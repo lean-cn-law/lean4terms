@@ -1,0 +1,18 @@
+{
+  "version": "alibaba-tmallglobal-purchase-cn-bdad34f314595776",
+  "text_sha256": "aed205bbb76929c2765b5ee5eb20738a0e0f923db834c8e703be3d9e7af9b2bf",
+  "length": 864,
+  "binding": "8c22ed229ea149ec2264fa42c690cec44bf4b104e35faf9be9aa98afd2e7537d",
+  "rows": [
+    [0, 11, "chrome", "", 0, "360d37dd9262a3fedc0e68612dec72fbf0945d8ee4927fbbbbb864703be12996"],
+    [11, 117, "paragraph", "", 0, "2347cc87f16f6aaeefcb1e5c7c3e5474d31343f215eeccc29780cd35a924c28a"],
+    [117, 128, "title", "", 0, "360d37dd9262a3fedc0e68612dec72fbf0945d8ee4927fbbbbb864703be12996"],
+    [128, 346, "paragraph", "", 0, "32d7352aff10cebc9ba3b3fb731b7abb921997a760a67e23a573a5c5bdebf41e"],
+    [346, 451, "number", "1.", 0, "20f3814dcdce591641b8ce20ab064a437a3d8c179a02400c372c86732731db18"],
+    [451, 568, "number", "2.", 0, "e32aa192284cdd62e788177a4c95a0fa7f5b1292946b1502cf36b956f8bf8bf7"],
+    [568, 608, "number", "3.", 0, "312f0306d74aa77ec7130f0cac05a524c5f803375c78e91492321f7ac909b1bb"],
+    [608, 684, "number", "4.", 0, "cf80ea0011bf69690c475e2e1a05c8ead98727bac85fe2fe825d2f5c6e96dd3a"],
+    [684, 766, "number", "5.", 0, "81594cc1a29b56f0a89260b51e7600243cdd05b58a9b1a8fee1eb997ede2aa04"],
+    [766, 864, "number", "6.", 0, "88b0344d4547911b887bb5d886c8b2b8d0ab7a473ed2f277cb1d9733d0fec04b"]
+  ]
+}

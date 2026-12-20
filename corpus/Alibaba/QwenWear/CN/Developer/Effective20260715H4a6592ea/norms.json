@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "13-3-a06e8a770c",
+    "id": "AQDX01",
+    "article": "13.3",
+    "modality": "权力",
+    "actor": "平台",
+    "when": "开发者连续十二个月未使用服务",
+    "effect": "有权单方终止协议",
+    "start": 11874,
+    "end": 11916,
+    "span_sha256": "a06e8a770c094c29988a45b289b4254782fc7fbd2b21d51cd59dd05a5cc29ddd"
+  },
+  {
+    "clause": "13-5-3-8b835f3658",
+    "id": "AQDX02",
+    "article": "13.5.3",
+    "modality": "义务",
+    "actor": "开发者",
+    "when": "协议终止",
+    "effect": "三十日内删除或销毁取得的SDK文档和数据，保留法定例外",
+    "start": 12019,
+    "end": 12074,
+    "span_sha256": "8b835f3658188277f0db3947b3399e6f4df3ec288b18f63414da31e14e0dd539"
+  }
+]

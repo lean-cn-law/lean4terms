@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "6-f12aa97d95",
+    "id": "ADXS01",
+    "article": "6",
+    "modality": "效果",
+    "actor": "用户",
+    "when": "以国际站账户注册AccioWork自动关联",
+    "effect": "订阅变更在关联账户的AI服务与AccioWork自动同时生效，点数等权益依套餐共享",
+    "start": 3702,
+    "end": 4360,
+    "span_sha256": "f12aa97d95c3f32b7b76c1f5fd6b68ce931651211728a5b8fadfe98d0a9db932"
+  },
+  {
+    "clause": "ExhibitA-II-1-7e7bf8976f",
+    "id": "ADXS02",
+    "article": "ExhibitA.II.1",
+    "modality": "效果",
+    "actor": "平台",
+    "when": "加购点数购买满六个月",
+    "effect": "未用点数到期自动清除，不得延长恢复",
+    "start": 10970,
+    "end": 11277,
+    "span_sha256": "7e7bf8976f77b7d1f01a86a424cfaaf28cb7989af6a465c372eb711d76408956"
+  }
+]

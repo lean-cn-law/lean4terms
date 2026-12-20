@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "四-2-1-2-725286b220",
+    "id": "ADE01",
+    "article": "四.2.1.2",
+    "modality": "条件",
+    "actor": "大麦",
+    "when": "条件退且距演出开始日期至多三日",
+    "effect": "不支持因用户原因退票",
+    "start": 2660,
+    "end": 2765,
+    "span_sha256": "725286b220b9a3f179c2d87eca7bf79bb7c6e8d67b28c5f3851a2d7effeeafe7"
+  },
+  {
+    "clause": "四-2-1-2-1-b07262b016",
+    "id": "ADE02",
+    "article": "四.2.1.2.1",
+    "modality": "期限",
+    "actor": "用户",
+    "when": "纸票配送中申请条件退",
+    "effect": "根据送回签收单日期确定申请日",
+    "start": 2774,
+    "end": 3016,
+    "span_sha256": "b07262b0162845d039ea8109517d6e9fee020a62e2496e483da48f5f1ee6ad42"
+  }
+]

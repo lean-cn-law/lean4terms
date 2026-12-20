@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "开篇-028ad48f8d",
+    "id": "ABA01",
+    "article": "开篇",
+    "modality": "主体",
+    "actor": "境内服务提供者",
+    "when": "用户来自中国大陆",
+    "effect": "杭州阿里巴巴广告有限公司与用户签约",
+    "start": 58,
+    "end": 251,
+    "span_sha256": "028ad48f8d439a7ed9e50e8caee33796fe1f9cfa4ecaa8fc759b8427794ca7ca"
+  },
+  {
+    "clause": "5-3-2-253b6502b7",
+    "id": "ABA02",
+    "article": "5.3.2",
+    "modality": "义务",
+    "actor": "用户",
+    "when": "在贸易采购平台询价采购",
+    "effect": "必须出于真实贸易需求，恶意扰序可能导致关单",
+    "start": 4866,
+    "end": 5034,
+    "span_sha256": "253b6502b7ef7b58416ae506a0819685d125226a0f503b89e4d65c8bc0853c3a"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "六-1985ac67ee",
+    "id": "AQWOA01",
+    "article": "六",
+    "modality": "效果",
+    "actor": "用户",
+    "when": "拒绝撤回权限",
+    "effect": "影响对应功能，系统选择器指定访问与整个相册或广泛存储授权分开",
+    "start": 3971,
+    "end": 4051,
+    "span_sha256": "1985ac67eefbf079deac9a2dfc0aa8eb12680281ff210b79544d420e1449a032"
+  }
+]

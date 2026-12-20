@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "七日退货-e885eef34b",
+    "id": "AQWNT01",
+    "article": "七日退货",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "签收次日起七日内出现功能故障或质量问题且售后确认非人为",
+    "effect": "免费退货",
+    "start": 395,
+    "end": 727,
+    "span_sha256": "e885eef34bfea79ba64fdba28f2da43bcf95ce4a137807e50f8b92fa431b55ad"
+  }
+]

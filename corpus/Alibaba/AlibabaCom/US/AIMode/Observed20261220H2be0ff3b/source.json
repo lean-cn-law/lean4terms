@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacom-aimode-us-2be0ff3ba231c1eb",
+  "agreement_id": "alibaba-alibabacom-aimode-us",
+  "official_url": "https://cdn.contract.alibaba.com/terms/c_platform_service_agreement/20251120045741417/20251120045741417.html?lng=en",
+  "retrieval_url": "https://cdn.contract.alibaba.com/terms/c_platform_service_agreement/20251120045741417/20251120045741417.html?lng=en",
+  "observed_at": "2026-12-20T06:16:39.573887+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "条款和定价政策未见单列日期。页首编辑控件及页尾确认区不纳入正文。按第1.2及7.9条识别商业身份边界。",
+  "raw_sha256": "2be0ff3ba231c1ebd00d0d488b84859ab5a76cd62d41dba092480759d3011b87",
+  "normalized_sha256": "d0cb1e08c1ce66ac3370708e302ceedf9a617a32355ce1a7b4185f96a236d02d",
+  "raw_bytes": 152107,
+  "normalized_bytes": 61038,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "scope_exclusion"
+}

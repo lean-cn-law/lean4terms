@@ -1,0 +1,62 @@
+[
+  {
+    "clause": "1-3a15577b51",
+    "id": "ATR01",
+    "article": "1",
+    "modality": "补充",
+    "actor": "天猫国际",
+    "when": "使用天猫国际网站服务",
+    "effect": "规则明示补充用户和商户协议，具有同等效力",
+    "start": 324,
+    "end": 524,
+    "span_sha256": "3a15577b51db9958a3dd7f43cd7cbc3ad60bfc65e04e13eeb1334e7f9bc56437"
+  },
+  {
+    "clause": "13-六-3-7b2e612747",
+    "id": "ATR02",
+    "article": "13.六.3",
+    "modality": "期限",
+    "actor": "买家",
+    "when": "发起上门取件",
+    "effect": "暂停原时钟，物流回传换档，取消重起168小时",
+    "start": 18664,
+    "end": 18781,
+    "span_sha256": "7b2e612747ffff45d9ca1cf64fd05c1cd491c14d5d1fb596a5f009d6ebdec5e8"
+  },
+  {
+    "clause": "13-六-4-01a594dbca",
+    "id": "ATR03",
+    "article": "13.六.4",
+    "modality": "退款",
+    "actor": "天猫国际",
+    "when": "填写退货信息后快递或平邮240小时内商家未确认收货",
+    "effect": "通知支付宝退款",
+    "start": 19198,
+    "end": 19262,
+    "span_sha256": "01a594dbca3b0fe7da76f43b8e29b3fcca2b4ab9e138fc9d57dcdc66758faf7d"
+  },
+  {
+    "clause": "13-VI-4-a4ce43f65f",
+    "id": "ATR04",
+    "article": "13.VI.4",
+    "modality": "主体",
+    "actor": "天猫国际",
+    "when": "同段英文未确认方写作买家",
+    "effect": "与中文版对照，再核语种优先",
+    "start": 19262,
+    "end": 19541,
+    "span_sha256": "a4ce43f65fc06274770256bc09536e2b642d55c535ecdad370daeab0cfa5c4a6"
+  },
+  {
+    "clause": "第六章-b0dfc3f18c",
+    "id": "ATR05",
+    "article": "第六章",
+    "modality": "优先",
+    "actor": "双方",
+    "when": "中文和英文产生歧义",
+    "effect": "以中文版为准",
+    "start": 33219,
+    "end": 33242,
+    "span_sha256": "b0dfc3f18c58101c738616b6298130fb25cb3f59741ce3a136e0bb8b2ebfda1c"
+  }
+]

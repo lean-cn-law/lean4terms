@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "二-十-3-dcccfce5b1",
+    "id": "AZDP01",
+    "article": "二.十.3",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "不愿数据被用于机器学习、训练优化",
+    "effect": "可依第八条联系要求撤回训练优化用途",
+    "start": 5651,
+    "end": 5827,
+    "span_sha256": "dcccfce5b1cdcbcf32a001b65531b3e83b1e0a5442d40602a7b975fc57354b8f"
+  }
+]

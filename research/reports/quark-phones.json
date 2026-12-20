@@ -1,0 +1,45 @@
+{
+  "file": "research/inventory/quark-phones.md",
+  "label": "夸克 · 会员多机使用",
+  "service": "Alibaba · Quark paid devices",
+  "claim": "绑定数量、并发登录和二十四小时内的使用设备数分别决定是否进入处置范围。",
+  "title": "Quark Membership on Multiple Devices",
+  "summary": "Compares binding limits, overlapping sessions and rolling use. Tests a verified handover exception and independent account-sharing restrictions.",
+  "keywords": "夸克 手机 会员 换机 登录 并发 验证",
+  "review": "对照登录、实际使用、会员种类及处分记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "phones": {
+      "section": "一、两台与两台以上",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkUse.twoPhones",
+        "Lean4Terms.Analysis.Alibaba.QuarkDriveMember.phones"
+      ],
+      "seeAlso": [
+        "quark-devices/caps"
+      ]
+    },
+    "sessions": {
+      "section": "二、登录记录和实际使用记录",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkUse.sessions",
+        "Lean4Terms.Analysis.Alibaba.QuarkStudyMember.multi"
+      ]
+    },
+    "shield": {
+      "section": "三、给正常换机保留复核机会",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkUse.independence"
+      ]
+    },
+    "verify": {
+      "section": "四、通过验证之后",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkUse.verification",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanMember.identity",
+        "Lean4Terms.Analysis.Alibaba.QuarkStudy.liability"
+      ]
+    }
+  }
+}

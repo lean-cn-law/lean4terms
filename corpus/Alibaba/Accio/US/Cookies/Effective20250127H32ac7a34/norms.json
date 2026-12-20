@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "Controls-ef2e3ff56e",
+    "id": "ADXPCK01",
+    "article": "Controls",
+    "modality": "可能",
+    "actor": "用户",
+    "when": "选择屏蔽Cookies",
+    "effect": "部分功能可能无法使用，包括登录",
+    "start": 6900,
+    "end": 7191,
+    "span_sha256": "ef2e3ff56e614950af7079348c361cb1835a3fbf07e2fc18bf7abbebc86c118e"
+  }
+]

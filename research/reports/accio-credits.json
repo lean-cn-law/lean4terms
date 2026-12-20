@@ -1,0 +1,41 @@
+{
+  "file": "research/inventory/accio-credits.md",
+  "label": "Accio · 积分到期",
+  "service": "Alibaba · Accio credits",
+  "claim": "加购包先到期时，月度额度优先可能增加过期量。调换顺序有严格改善条件。",
+  "title": "When Accio Top-Ups Expire First",
+  "summary": "Proves a necessary and sufficient condition for fewer expired top-up credits without changing aggregate consumption.",
+  "keywords": "Accio 加油包 月度积分 到期 顺序 AI Mode",
+  "review": "查有效期、另约、跨账户流水与赠分，区分展示余额和支付记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "loss": {
+      "section": "一、月度积分还够时，加购余额可以原封不动地过期",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioCredits.loss",
+        "Lean4Terms.Analysis.Alibaba.AccioSubscriptionCN.credits"
+      ]
+    },
+    "alternative": {
+      "section": "二、调换顺序不会凭空增加积分",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioCredits.alternative"
+      ]
+    },
+    "links": {
+      "section": "三、两端显示的额度能否相加",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioCredits.links",
+        "Lean4Terms.Analysis.Alibaba.AccioSubscriptionUS.changes"
+      ]
+    },
+    "quote": {
+      "section": "四、价格表不能直接给过期积分估价",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AccioCredits.quote",
+        "Lean4Terms.Analysis.Alibaba.AccioSubscriptionUS.paid"
+      ]
+    }
+  }
+}

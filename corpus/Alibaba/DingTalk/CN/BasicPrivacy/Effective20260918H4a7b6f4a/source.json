@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-basicprivacy-cn-4a7b6f4a23adfb37",
+  "agreement_id": "alibaba-dingtalk-basicprivacy-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010070946_49604.html",
+  "observed_at": "2026-12-20T07:47:31.727985+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-09-18",
+  "last_updated_on": "2026-09-18",
+  "date_evidence": "钉钉服务协议所指链接落在基本功能政策，列更新、生效日。排除页首控件、尾部确定和项目符号。其余日期未单列。",
+  "raw_sha256": "4a7b6f4a23adfb378c69abc2094a42ebc0eae9bb97f892e92c1ba84f57042238",
+  "normalized_sha256": "db2c346de531351db43f4db8aff969c81f41e25778724b714869cc21475526dc",
+  "raw_bytes": 400170,
+  "normalized_bytes": 55321,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

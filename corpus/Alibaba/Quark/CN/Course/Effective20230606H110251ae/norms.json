@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "3-5-9244392a89",
+    "id": "AKLC01",
+    "article": "3.5",
+    "modality": "可能",
+    "actor": "用户",
+    "when": "部分内容版权到期",
+    "effect": "可能无法继续在线打开",
+    "start": 1272,
+    "end": 1329,
+    "span_sha256": "9244392a893a667e8babe9053442cc6717169cbaf0eaee567a6db0badda22fef"
+  }
+]

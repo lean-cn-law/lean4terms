@@ -1,0 +1,48 @@
+{
+  "file": "research/inventory/qwenwork-voice.md",
+  "label": "千问办公 · 录音与声纹",
+  "service": "Alibaba · Qwen Work speaker identification",
+  "claim": "录音上传、声纹比对和手动标记各有条件。删除声纹特征未给出清理旧纪要上标注的保证。",
+  "title": "Recording Consent, Voiceprints and Location in Qwen Work",
+  "summary": "Distinguishes a recording upload from storage, speaker labels from voiceprint features, and component startup from precise location access.",
+  "keywords": "千问办公 声纹 听记 会议 同意 录音 标注 位置",
+  "review": "查所链规则的适用入口、个人开关、手动标记人、可见范围及实际授权日志。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "recording": {
+      "section": "一、另有合法基础时，上传前仍有一项同意要求",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NotesApproval.upload",
+        "Lean4Terms.Analysis.Alibaba.QwenWork.notes"
+      ]
+    },
+    "personal": {
+      "section": "二、听记、声纹和手动标记分开开启",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NotesApproval.split",
+        "Lean4Terms.Analysis.Alibaba.NotesVoice.gate",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPrivacy.link"
+      ]
+    },
+    "withdraw": {
+      "section": "三、撤权应核查三个不同结果",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NotesApproval.withdrawal",
+        "Lean4Terms.Analysis.Alibaba.NotesVoice.remove"
+      ],
+      "seeAlso": [
+        "qwenwork-exit/unlink"
+      ]
+    },
+    "position": {
+      "section": "四、录音地点标记不能由设置页跳转推断",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.NotesApproval.location",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPrivacy.separate",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPermissions.again",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkSDK.location"
+      ]
+    }
+  }
+}

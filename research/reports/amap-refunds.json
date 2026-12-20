@@ -1,0 +1,51 @@
+{
+  "file": "research/inventory/amap-refunds.md",
+  "label": "高德 · 预订与退款",
+  "service": "Alibaba · Amap information services, tickets and travel",
+  "claim": "部分订单支付后仍待商家确认。消费后缺证据与服务方有权拒绝是两项判断，含券退款还需查明扣券前的金额。",
+  "title": "Amap Bookings, Proof After Consumption and Voucher Refunds",
+  "summary": "For mainland information services and admission tickets, merchant confirmation can remain pending after payment. Evidence, the right to refuse and the refund route have different triggers. A hypothetical gross-basis calculation addresses one source of double deduction.",
+  "keywords": "高德 酒店 门票 预订 退款 优惠券 票务 发布时间",
+  "review": "核对付款与确认记录、质量证据、优惠券明细、具体取消政策和交易时的发布时间。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "confirmation": {
+      "section": "一、付过款之后，还可能要等一条确认消息",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapBookings.failedBooking",
+        "Lean4Terms.Analysis.Alibaba.AmapInformation.threeSteps",
+        "Lean4Terms.Analysis.Alibaba.AmapTickets.ticketContract",
+        "Lean4Terms.Analysis.Alibaba.AmapTickets.support",
+        "Lean4Terms.Analysis.Alibaba.AmapTravel.interface"
+      ]
+    },
+    "proof": {
+      "section": "二、消费后的两道判断可能方向相反",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapBookings.evidenceFrontier",
+        "Lean4Terms.Analysis.Alibaba.AmapBookings.defectAndDelay",
+        "Lean4Terms.Analysis.Alibaba.AmapInformation.hotel",
+        "Lean4Terms.Analysis.Alibaba.AmapInformation.consumed",
+        "Lean4Terms.Analysis.Alibaba.AmapInformation.risk",
+        "Lean4Terms.Analysis.Alibaba.AmapTickets.refund"
+      ]
+    },
+    "voucher": {
+      "section": "三、三十元的差额来自哪一步",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapBookings.conflictingBases",
+        "Lean4Terms.Analysis.Alibaba.AmapBookings.fullReversal"
+      ]
+    },
+    "publication": {
+      "section": "四、条款换版应保留哪个时间",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.AmapBookings.publicationOrder",
+        "Lean4Terms.Analysis.Alibaba.AmapBookings.publicNotice",
+        "Lean4Terms.Analysis.Alibaba.AmapInformation.whichTerms",
+        "Lean4Terms.Analysis.Alibaba.AmapTickets.precedence"
+      ]
+    }
+  }
+}

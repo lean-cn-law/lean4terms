@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "退款-0ae354ba38",
+    "id": "AQWNM01",
+    "article": "退款",
+    "modality": "路径",
+    "actor": "用户",
+    "when": "通过苹果应用商店购买订阅",
+    "effect": "联系苹果支持处理退款",
+    "start": 8098,
+    "end": 8153,
+    "span_sha256": "0ae354ba38a571f3cfd4eb1ccec87b5d6f583a019c6c4e50d43425fb989046b3"
+  }
+]

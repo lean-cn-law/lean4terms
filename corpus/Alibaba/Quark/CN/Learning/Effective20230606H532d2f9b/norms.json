@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "3-3-22dfea43e1",
+    "id": "AKL01",
+    "article": "3.3",
+    "modality": "义务",
+    "actor": "用户",
+    "when": "账号密码遭未经授权使用",
+    "effect": "应立即通知动悦，否则该使用按本人行为处理",
+    "start": 830,
+    "end": 948,
+    "span_sha256": "22dfea43e1a0c78a21d7faec8db308b44c0eedb059c6f935bfd863aa8b1b8d75"
+  }
+]

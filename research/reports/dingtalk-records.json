@@ -1,0 +1,44 @@
+{
+  "file": "research/inventory/dingtalk-records.md",
+  "label": "钉钉 · 离职与组织记录",
+  "service": "Alibaba · DingTalk employee records",
+  "claim": "付费专属安全服务可改变离职后单聊可见性。平台转送、组织答复与架构注销后的备份处理各有条件。",
+  "title": "DingTalk Records After Employment Ends",
+  "summary": "Separates access to a former colleague’s messages from a rights request, the administrator’s instructions and deletion after organizational closure.",
+  "keywords": "钉钉 离职 人事 单聊 备份 注销 委托 组织",
+  "review": "查组织认证、服务付费记录、转送签收、授权主体和解散完成时间。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "access": {
+      "section": "一、离职后不可见的范围取决于会话和付费服务",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingRecords.departed",
+        "Lean4Terms.Analysis.Alibaba.DingAgreement.twoConsents"
+      ]
+    },
+    "handoff": {
+      "section": "二、平台转告与组织收到是两步",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingRecords.handoff",
+        "Lean4Terms.Analysis.Alibaba.DingEntrustment.requests",
+        "Lean4Terms.Analysis.Alibaba.DingEntrustment.audit",
+        "Lean4Terms.Analysis.Alibaba.DingBasicPrivacy.request"
+      ]
+    },
+    "windup": {
+      "section": "三、网页解散和账号注销的边界",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingRecords.windup",
+        "Lean4Terms.Analysis.Alibaba.DingBasicPrivacy.mobile"
+      ]
+    },
+    "other": {
+      "section": "四、必要办公与另行同意的限度",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.DingRecords.limited",
+        "Lean4Terms.Analysis.Alibaba.DingAIPrivacy.inputs"
+      ]
+    }
+  }
+}

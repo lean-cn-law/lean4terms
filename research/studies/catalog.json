@@ -378,5 +378,977 @@
   "Baidu/DuMate/CN/PrivacyPolicy/Effective20260321H99aea836": {
     "version_id": "baidu-dumate-privacypolicy-cn-99aea836afe00b49",
     "alias": "BDI"
+  },
+  "Alibaba/Taobao/CN/SoftwareLicense/Updated20251204H741fdeeb": {
+    "version_id": "alibaba-taobao-softwarelicense-cn-741fdeeb53087aa1",
+    "alias": "ATL"
+  },
+  "Alibaba/Xianyu/CN/Community/Effective20260615H2907474a": {
+    "version_id": "alibaba-xianyu-community-cn-2907474acefd8118",
+    "alias": "AXY"
+  },
+  "Alibaba/Xianyu/CN/SoftwareLicense/Observed20261219H4879498e": {
+    "version_id": "alibaba-xianyu-softwarelicense-cn-4879498e2b7ac17c",
+    "alias": "AXL"
+  },
+  "Alibaba/TaobaoInstant/CN/UserServices/Effective20261015H64004acd": {
+    "version_id": "alibaba-taobaoinstant-userservices-cn-64004acd5f80e021",
+    "alias": "ASG"
+  },
+  "Alibaba/TaobaoInstant/CN/AccountBinding/Updated20260318H2b8e0d69": {
+    "version_id": "alibaba-taobaoinstant-accountbinding-cn-2b8e0d69696f5a7a",
+    "alias": "ASB"
+  },
+  "Alibaba/Ali1688/CN/Services/Updated20261212H583f9e7e": {
+    "version_id": "alibaba-ali1688-services-cn-583f9e7e6c7ae460",
+    "alias": "ABA"
+  },
+  "Alibaba/Ali1688/CN/SoftwareLicense/Updated20260104H16b39d82": {
+    "version_id": "alibaba-ali1688-softwarelicense-cn-16b39d82017bb8b9",
+    "alias": "ABL"
+  },
+  "Alibaba/Taobao/US/Overseas/Effective20250902Hef28ba99": {
+    "version_id": "alibaba-taobao-overseas-us-ef28ba9996f91c65",
+    "alias": "ATO"
+  },
+  "ByteDance/Lark/US/UserServices/Effective20260122H31116d90": {
+    "version_id": "bytedance-lark-userservices-us-31116d90a2a4cd9b",
+    "alias": "FLU"
+  },
+  "ByteDance/Lark/US/CustomerServices/Effective20260122Hf903186f": {
+    "version_id": "bytedance-lark-customerservices-us-f903186f889344ee",
+    "alias": "FLC"
+  },
+  "Alibaba/Taobao/CN/OverseasReference/Effective20250902Hb506b247": {
+    "version_id": "alibaba-taobao-overseasreference-cn-b506b2477f6a6108",
+    "alias": "ATC"
+  },
+  "Alibaba/Taobao/US/OverseasShopping/Effective20250902H6706bb0e": {
+    "version_id": "alibaba-taobao-overseasshopping-us-6706bb0ecf842458",
+    "alias": "ATB"
+  },
+  "Alibaba/Taobao/US/LegalStatement/Effective20261019Hf0e3772a": {
+    "version_id": "alibaba-taobao-legalstatement-us-f0e3772ab29db8d2",
+    "alias": "ATZ"
+  },
+  "Alibaba/DingTalk/CN/Services/Effective20240703H404c7b54": {
+    "version_id": "alibaba-dingtalk-services-cn-404c7b542c8a3f4c",
+    "alias": "ADD"
+  },
+  "Alibaba/DingTalk/CN/Personal/Effective20230707H5e03c134": {
+    "version_id": "alibaba-dingtalk-personal-cn-5e03c134b18541cc",
+    "alias": "ADP"
+  },
+  "Alibaba/AliyunDrive/CN/Services/Observed20261219Hff0f6fac": {
+    "version_id": "alibaba-aliyundrive-services-cn-ff0f6fac91347eb0",
+    "alias": "AYP"
+  },
+  "Alibaba/DingTalk/US/Services/Effective20260108H43ed63cf": {
+    "version_id": "alibaba-dingtalk-services-us-43ed63cf740c361f",
+    "alias": "ADU"
+  },
+  "Alibaba/Hema/CN/Membership/Effective20261020Hccf936b1": {
+    "version_id": "alibaba-hema-membership-cn-ccf936b1caaec091",
+    "alias": "AHE"
+  },
+  "Alibaba/Hema/CN/Conduct/Observed20261219H3672f1fc": {
+    "version_id": "alibaba-hema-conduct-cn-3672f1fcccdfbc7a",
+    "alias": "AHG"
+  },
+  "Alibaba/TmallSupermarket/CN/Membership/Updated20230525Hf5be22c4": {
+    "version_id": "alibaba-tmallsupermarket-membership-cn-f5be22c4589b74b3",
+    "alias": "ATS"
+  },
+  "Alibaba/TmallGlobal/CN/Purchase/Observed20261219Hbdad34f3": {
+    "version_id": "alibaba-tmallglobal-purchase-cn-bdad34f314595776",
+    "alias": "ATI"
+  },
+  "Alibaba/TmallGlobal/CN/Services/Observed20261219H62b98792": {
+    "version_id": "alibaba-tmallglobal-services-cn-62b987928ac79f26",
+    "alias": "ATX"
+  },
+  "Alibaba/AliHealth/CN/FamilyCard/Effective20261029H8ef05ce0": {
+    "version_id": "alibaba-alihealth-familycard-cn-8ef05ce01cce244e",
+    "alias": "AAH"
+  },
+  "Alibaba/AliHealth/CN/Benefits/Effective20261030H97701617": {
+    "version_id": "alibaba-alihealth-benefits-cn-97701617b8c0b8cb",
+    "alias": "AHR"
+  },
+  "Alibaba/AliHealth/CN/Prepaid/Effective20261029Hdc65fcd4": {
+    "version_id": "alibaba-alihealth-prepaid-cn-dc65fcd4586841a4",
+    "alias": "AHC"
+  },
+  "Alibaba/TmallGlobal/CN/ServiceRules/Effective20250929H70aa173d": {
+    "version_id": "alibaba-tmallglobal-servicerules-cn-70aa173daecda5f0",
+    "alias": "ATR"
+  },
+  "Alibaba/Hema/CN/GiftCard/Observed20261219H9fb05c3c": {
+    "version_id": "alibaba-hema-giftcard-cn-9fb05c3c2d5b39ba",
+    "alias": "AHJ"
+  },
+  "Alibaba/Hema/CN/Voucher/Observed20261219H1c4ac66f": {
+    "version_id": "alibaba-hema-voucher-cn-1c4ac66fb21b46b8",
+    "alias": "AHD"
+  },
+  "Alibaba/Hema/CN/Redemption/Updated20260226Ha0c05bf4": {
+    "version_id": "alibaba-hema-redemption-cn-a0c05bf47030d05d",
+    "alias": "AHS"
+  },
+  "Alibaba/Hema/CN/XBenefits/Observed20261219He84c13ab": {
+    "version_id": "alibaba-hema-xbenefits-cn-e84c13abb4604d5d",
+    "alias": "AHX"
+  },
+  "Alibaba/Hema/CN/BasicPrivacy/Effective20240328Hfbc8b47f": {
+    "version_id": "alibaba-hema-basicprivacy-cn-fbc8b47f25c7f3b0",
+    "alias": "AHP"
+  },
+  "Alibaba/Amap/CN/Services/Effective20261007Hce6efe17": {
+    "version_id": "alibaba-amap-services-cn-ce6efe1706361d99",
+    "alias": "AGD"
+  },
+  "Alibaba/Amap/CN/OverseasReference/Effective20250702H46d17efd": {
+    "version_id": "alibaba-amap-overseasreference-cn-46d17efdc6ecc741",
+    "alias": "AGO"
+  },
+  "Alibaba/Amap/CN/Information/Effective20251128Hf0b0d4b3": {
+    "version_id": "alibaba-amap-information-cn-f0b0d4b3c09c30bb",
+    "alias": "AGI"
+  },
+  "Alibaba/Amap/CN/Tickets/Effective20251128Hfd4bb261": {
+    "version_id": "alibaba-amap-tickets-cn-fd4bb26123cba7a3",
+    "alias": "AGT"
+  },
+  "Alibaba/Amap/CN/Family/Observed20261220Hc09e48b5": {
+    "version_id": "alibaba-amap-family-cn-c09e48b5a3da1bfe",
+    "alias": "AGF"
+  },
+  "Alibaba/Amap/CN/AccountPrivacy/Effective20260907Hd6769f45": {
+    "version_id": "alibaba-amap-accountprivacy-cn-d6769f4548db1fcb",
+    "alias": "AGH"
+  },
+  "Alibaba/Amap/CN/Footprint/Effective20230908H47013091": {
+    "version_id": "alibaba-amap-footprint-cn-47013091e28a4b16",
+    "alias": "AGPZ"
+  },
+  "Alibaba/Amap/CN/Group/Effective20230925H18119677": {
+    "version_id": "alibaba-amap-group-cn-18119677aecd7416",
+    "alias": "AGQZ"
+  },
+  "Alibaba/Amap/CN/Travel/Observed20261220H498d2998": {
+    "version_id": "alibaba-amap-travel-cn-498d2998f8e360d4",
+    "alias": "AGZ"
+  },
+  "Alibaba/Amap/CN/MiniMap/Observed20261220H01b0d0f6": {
+    "version_id": "alibaba-amap-minimap-cn-01b0d0f6a9903118",
+    "alias": "AGM"
+  },
+  "Alibaba/Amap/CN/Privacy/Effective20261105H3e237054": {
+    "version_id": "alibaba-amap-privacy-cn-3e237054aaaf6c25",
+    "alias": "AGP"
+  },
+  "Alibaba/Amap/US/Privacy/Effective20260102Hc66007c0": {
+    "version_id": "alibaba-amap-privacy-us-c66007c05f6fc013",
+    "alias": "AGV"
+  },
+  "Alibaba/Amap/CN/Cancellation/Observed20261220H9b5b3d57": {
+    "version_id": "alibaba-amap-cancellation-cn-9b5b3d573e775069",
+    "alias": "AGX"
+  },
+  "Alibaba/Amap/CN/OpenPlatform/Updated20251203He3fee4ea": {
+    "version_id": "alibaba-amap-openplatform-cn-e3fee4ead2378fe4",
+    "alias": "AGC"
+  },
+  "Alibaba/Amap/US/OpenPlatform/Updated20261028H5fb1b971": {
+    "version_id": "alibaba-amap-openplatform-us-5fb1b971ecad9aa6",
+    "alias": "AGB"
+  },
+  "Alibaba/Cainiao/CN/Account/Effective20231130H133877a1": {
+    "version_id": "alibaba-cainiao-account-cn-133877a1ec0b81fa",
+    "alias": "ACM"
+  },
+  "Alibaba/Cainiao/US/Terms/Effective20230331Ha4856d6c": {
+    "version_id": "alibaba-cainiao-terms-us-a4856d6c7899af78",
+    "alias": "ACE"
+  },
+  "Alibaba/Cainiao/CN/Pickup/Effective20220401H572a971a": {
+    "version_id": "alibaba-cainiao-pickup-cn-572a971a308acc18",
+    "alias": "ACN"
+  },
+  "Alibaba/Cainiao/CN/Dispatch/Effective20230710H4c0db0e4": {
+    "version_id": "alibaba-cainiao-dispatch-cn-4c0db0e4a1c1e147",
+    "alias": "ACQ"
+  },
+  "Alibaba/Cainiao/CN/Station/Observed20261220Hced57cc1": {
+    "version_id": "alibaba-cainiao-station-cn-ced57cc1ffe8722e",
+    "alias": "ACS"
+  },
+  "Alibaba/Cainiao/CN/BasicPrivacy/Effective20240612H74164545": {
+    "version_id": "alibaba-cainiao-basicprivacy-cn-74164545a66f6a30",
+    "alias": "ACH"
+  },
+  "Alibaba/Cainiao/US/Privacy/Effective20230403H6a2f7b0d": {
+    "version_id": "alibaba-cainiao-privacy-us-6a2f7b0d17abfad8",
+    "alias": "ACUE"
+  },
+  "Alibaba/TmallSupermarket/CN/CardPurchase/Observed20261220H6d468b00": {
+    "version_id": "alibaba-tmallsupermarket-cardpurchase-cn-6d468b00cd5de681",
+    "alias": "ATP"
+  },
+  "Alibaba/TmallSupermarket/CN/CardCharter/Effective20160328H19cec621": {
+    "version_id": "alibaba-tmallsupermarket-cardcharter-cn-19cec6219bfdbd72",
+    "alias": "ATJZ"
+  },
+  "Alibaba/Taobao/CN/VipAnnual/Effective20221220H51b9a703": {
+    "version_id": "alibaba-taobao-vipannual-cn-51b9a703f3955538",
+    "alias": "AVY"
+  },
+  "Alibaba/Taobao/CN/VipMonthly/Effective20240416H7df20519": {
+    "version_id": "alibaba-taobao-vipmonthly-cn-7df20519356633c8",
+    "alias": "AVM"
+  },
+  "Alibaba/Taobao/CN/VipOpening/Observed20261220H9951875d": {
+    "version_id": "alibaba-taobao-vipopening-cn-9951875d0b414384",
+    "alias": "AVO"
+  },
+  "Alibaba/Taobao/CN/VipRenewal/Effective20250130H6f1ca48a": {
+    "version_id": "alibaba-taobao-viprenewal-cn-6f1ca48aeb3d99bf",
+    "alias": "AVR"
+  },
+  "Alibaba/Taobao/CN/VipBenefits/Effective20260929Hb46e961e": {
+    "version_id": "alibaba-taobao-vipbenefits-cn-b46e961e78445faf",
+    "alias": "AVH"
+  },
+  "Alibaba/Taobao/CN/VipMonthlyBenefits/Observed20261220H22c957eb": {
+    "version_id": "alibaba-taobao-vipmonthlybenefits-cn-22c957ebc487009d",
+    "alias": "AVK"
+  },
+  "Alibaba/Taobao/CN/VipUpgrade/Observed20261220Hc766ac70": {
+    "version_id": "alibaba-taobao-vipupgrade-cn-c766ac70ff07a78c",
+    "alias": "AVG"
+  },
+  "Alibaba/Tmall/CN/UniversalCoupons/Observed20261220H484620df": {
+    "version_id": "alibaba-tmall-universalcoupons-cn-484620dfb10fe767",
+    "alias": "AVP"
+  },
+  "Alibaba/Tmall/CN/Marketing/Observed20261220H02679041": {
+    "version_id": "alibaba-tmall-marketing-cn-026790419b601da3",
+    "alias": "AVU"
+  },
+  "Alibaba/Taobao/CN/PaymentPartner/Observed20261220H0633b325": {
+    "version_id": "alibaba-taobao-paymentpartner-cn-0633b325936e6b6a",
+    "alias": "AVD"
+  },
+  "Alibaba/Damai/CN/Services/Effective20250811Hd17c73af": {
+    "version_id": "alibaba-damai-services-cn-d17c73af2a2d2543",
+    "alias": "ADM"
+  },
+  "Alibaba/Damai/CN/ShowTickets/Updated20250811Hba30193e": {
+    "version_id": "alibaba-damai-showtickets-cn-ba30193ec54a8ff5",
+    "alias": "ADE"
+  },
+  "Alibaba/Damai/CN/CinemaReturns/Effective20251226H5098545d": {
+    "version_id": "alibaba-damai-cinemareturns-cn-5098545d4e12ba0f",
+    "alias": "ADF"
+  },
+  "Alibaba/Damai/CN/CinemaFees/Observed20261220H32247cb3": {
+    "version_id": "alibaba-damai-cinemafees-cn-32247cb3b64dc6e1",
+    "alias": "ADJ"
+  },
+  "Alibaba/Damai/CN/VIP/Effective20261201Hb419de6b": {
+    "version_id": "alibaba-damai-vip-cn-b419de6b87a13687",
+    "alias": "ADW"
+  },
+  "Alibaba/TmallGenie/CN/Services/Effective20251001Hec729d60": {
+    "version_id": "alibaba-tmallgenie-services-cn-ec729d60c215fc43",
+    "alias": "ATJ"
+  },
+  "Alibaba/TmallGenie/CN/Store/Effective20250715H9dc189d3": {
+    "version_id": "alibaba-tmallgenie-store-cn-9dc189d3f77c81fb",
+    "alias": "ATJM"
+  },
+  "Alibaba/Youku/CN/Services/Effective20261021H9b5247c8": {
+    "version_id": "alibaba-youku-services-cn-9b5247c80fd45dc4",
+    "alias": "AYK"
+  },
+  "Alibaba/Youku/US/Services/Effective20231116H80e5d12e": {
+    "version_id": "alibaba-youku-services-us-80e5d12e901b8d61",
+    "alias": "AYU"
+  },
+  "Alibaba/Youku/CN/VIP/Effective20260714H4f4d6cd6": {
+    "version_id": "alibaba-youku-vip-cn-4f4d6cd6c858141b",
+    "alias": "AYV"
+  },
+  "Alibaba/Youku/US/VIP/Effective20231116Hda51d8eb": {
+    "version_id": "alibaba-youku-vip-us-da51d8ebc0d6f161",
+    "alias": "AYUV"
+  },
+  "Alibaba/Youku/CN/Closure/Observed20261220H7b656597": {
+    "version_id": "alibaba-youku-closure-cn-7b656597f91672b4",
+    "alias": "AYX"
+  },
+  "Alibaba/Youku/CN/VipClosure/Observed20261220Hbe284017": {
+    "version_id": "alibaba-youku-vipclosure-cn-be284017f0736892",
+    "alias": "AYHX"
+  },
+  "Alibaba/Youku/CN/Generation/Observed20261220H7e99c000": {
+    "version_id": "alibaba-youku-generation-cn-7e99c000edbee364",
+    "alias": "AYC"
+  },
+  "Alibaba/Youku/CN/Rights/Effective20261013H2d429c9d": {
+    "version_id": "alibaba-youku-rights-cn-2d429c9d8a926273",
+    "alias": "AYS"
+  },
+  "Alibaba/TaoPiaoPiao/CN/Services/Effective20230728H0ab74637": {
+    "version_id": "alibaba-taopiaopiao-services-cn-0ab74637773d4bc7",
+    "alias": "ATPP"
+  },
+  "Alibaba/TaoPiaoPiao/CN/CinemaReturns/Effective20260113H81c6d8ab": {
+    "version_id": "alibaba-taopiaopiao-cinemareturns-cn-81c6d8ab9e90e792",
+    "alias": "ATPR"
+  },
+  "Alibaba/Damai/US/Website/Effective20201118H43cfa8e0": {
+    "version_id": "alibaba-damai-website-us-43cfa8e0691f5674",
+    "alias": "ADME"
+  },
+  "Alibaba/Damai/US/ShowTickets/Effective20201118H44d2a226": {
+    "version_id": "alibaba-damai-showtickets-us-44d2a22616b85c04",
+    "alias": "ADEE"
+  },
+  "Alibaba/TaoPiaoPiao/CN/ReturnsReference/Effective20200527He76cfcfc": {
+    "version_id": "alibaba-taopiaopiao-returnsreference-cn-e76cfcfc97cf43d7",
+    "alias": "ATPQ"
+  },
+  "Alibaba/TaoPiaoPiao/CN/CinemaFees/Observed20261220Hc2799598": {
+    "version_id": "alibaba-taopiaopiao-cinemafees-cn-c279959806bc9d07",
+    "alias": "ATPS"
+  },
+  "Alibaba/Taobao/CN/LegalStatement/Effective20261007H49eebbcc": {
+    "version_id": "alibaba-taobao-legalstatement-cn-49eebbcc1b586217",
+    "alias": "ATLN"
+  },
+  "Alibaba/Damai/CN/HelpAgreement/Effective20240326H4a34e1bc": {
+    "version_id": "alibaba-damai-helpagreement-cn-4a34e1bcc2af6036",
+    "alias": "ADMZ"
+  },
+  "Alibaba/TmallGenie/CN/Algorithms/Updated20231020Hf107bc48": {
+    "version_id": "alibaba-tmallgenie-algorithms-cn-f107bc4897f9bed5",
+    "alias": "ATJA"
+  },
+  "Alibaba/TmallGenie/CN/Privacy/Effective20250905Hdc3dbced": {
+    "version_id": "alibaba-tmallgenie-privacy-cn-dc3dbced55706ba0",
+    "alias": "ATJP"
+  },
+  "Alibaba/TmallGenie/CN/StorePrivacy/Updated20250709H9c56256d": {
+    "version_id": "alibaba-tmallgenie-storeprivacy-cn-9c56256d11d864c7",
+    "alias": "ATJMP"
+  },
+  "Alibaba/UC/CN/License/Effective20250904Hda633a14": {
+    "version_id": "alibaba-uc-license-cn-da633a14f395d319",
+    "alias": "AUN"
+  },
+  "Alibaba/UC/US/Terms/Effective20250911Hfe7b8f92": {
+    "version_id": "alibaba-uc-terms-us-fe7b8f924f5a8fec",
+    "alias": "AUU"
+  },
+  "Alibaba/Quark/CN/UserAgreement/Effective20261016H5943c755": {
+    "version_id": "alibaba-quark-useragreement-cn-5943c755f8c7e84f",
+    "alias": "AKK"
+  },
+  "Alibaba/Quark/CN/Desktop/Effective20231215H8ec4158d": {
+    "version_id": "alibaba-quark-desktop-cn-8ec4158dba799158",
+    "alias": "AKP"
+  },
+  "Alibaba/Qwen/CN/Services/Effective20260327H37907393": {
+    "version_id": "alibaba-qwen-services-cn-3790739374996e2b",
+    "alias": "AQW"
+  },
+  "Alibaba/Qwen/US/Services/Effective20260910Hfa721aaa": {
+    "version_id": "alibaba-qwen-services-us-fa721aaa1c0debe0",
+    "alias": "AQA"
+  },
+  "Alibaba/UC/CN/Account/Effective20241216Hdad4f710": {
+    "version_id": "alibaba-uc-account-cn-dad4f7100f0c15d6",
+    "alias": "AUG"
+  },
+  "Alibaba/UC/CN/Privacy/Effective20240618H2ffae7a1": {
+    "version_id": "alibaba-uc-privacy-cn-2ffae7a1cf23e0fb",
+    "alias": "AUP"
+  },
+  "Alibaba/UC/CN/Infringement/Observed20261220He6d09723": {
+    "version_id": "alibaba-uc-infringement-cn-e6d09723e102c35e",
+    "alias": "AUI"
+  },
+  "Alibaba/UC/CN/Rewards/Effective20251002H59fa208c": {
+    "version_id": "alibaba-uc-rewards-cn-59fa208c061b0180",
+    "alias": "AUK"
+  },
+  "Alibaba/UC/US/Privacy/Updated20261029H389ed5a6": {
+    "version_id": "alibaba-uc-privacy-us-389ed5a67a8a8d73",
+    "alias": "AUPR"
+  },
+  "Alibaba/UC/CN/DriveMembership/Effective20250717H68992842": {
+    "version_id": "alibaba-uc-drivemembership-cn-68992842a17a2198",
+    "alias": "AUV"
+  },
+  "Alibaba/UC/CN/DriveRenewal/Effective20250718Hab15008c": {
+    "version_id": "alibaba-uc-driverenewal-cn-ab15008c36fe6574",
+    "alias": "AUR"
+  },
+  "Alibaba/UC/CN/Coins/Updated20240119H1e1ae996": {
+    "version_id": "alibaba-uc-coins-cn-1e1ae996b6849c5d",
+    "alias": "AUL"
+  },
+  "Alibaba/UC/CN/Drive/Effective20250717H3e90f273": {
+    "version_id": "alibaba-uc-drive-cn-3e90f273325169e9",
+    "alias": "AUW"
+  },
+  "Alibaba/Quark/CN/Intelligence/Observed20261220H73f5112e": {
+    "version_id": "alibaba-quark-intelligence-cn-73f5112ec5cf37b7",
+    "alias": "AKI"
+  },
+  "Alibaba/Quark/CN/Learning/Effective20230606H532d2f9b": {
+    "version_id": "alibaba-quark-learning-cn-532d2f9b3cb96444",
+    "alias": "AKL"
+  },
+  "Alibaba/Quark/CN/AIPrivacy/Observed20261220Hc056bb3a": {
+    "version_id": "alibaba-quark-aiprivacy-cn-c056bb3a508e0c10",
+    "alias": "AKS"
+  },
+  "Alibaba/Quark/CN/Infringement/Observed20261220Hee89c6c5": {
+    "version_id": "alibaba-quark-infringement-cn-ee89c6c5b78bc5c0",
+    "alias": "AKC"
+  },
+  "Alibaba/Quark/CN/Privacy/Effective20261204H4b1ae795": {
+    "version_id": "alibaba-quark-privacy-cn-4b1ae7954b51a1ff",
+    "alias": "AKD"
+  },
+  "Alibaba/Quark/CN/PCPrivacy/Effective20250101He9e2d559": {
+    "version_id": "alibaba-quark-pcprivacy-cn-e9e2d559161fdeeb",
+    "alias": "AKH"
+  },
+  "Alibaba/Quark/CN/Closure/Effective20250926Hf6301d5a": {
+    "version_id": "alibaba-quark-closure-cn-f6301d5a516c16f0",
+    "alias": "AKZ"
+  },
+  "Alibaba/Quark/CN/LinkedClosure/Observed20261220H7861d406": {
+    "version_id": "alibaba-quark-linkedclosure-cn-7861d4064ab3640c",
+    "alias": "AKX"
+  },
+  "Alibaba/QuarkDrive/CN/Services/Effective20251028He257f084": {
+    "version_id": "alibaba-quarkdrive-services-cn-e257f084bac6cef9",
+    "alias": "AKW"
+  },
+  "Alibaba/QuarkDrive/CN/Desktop/Effective20260130H51e936a1": {
+    "version_id": "alibaba-quarkdrive-desktop-cn-51e936a1dec2c3b9",
+    "alias": "AKJ"
+  },
+  "Alibaba/QuarkDrive/CN/Membership/Effective20250630Hb18c79f1": {
+    "version_id": "alibaba-quarkdrive-membership-cn-b18c79f1addaabb7",
+    "alias": "AKV"
+  },
+  "Alibaba/QuarkDrive/CN/MembershipNotice/Effective20230606Hea345455": {
+    "version_id": "alibaba-quarkdrive-membershipnotice-cn-ea34545592dea74c",
+    "alias": "AKN"
+  },
+  "Alibaba/Quark/CN/LearningMembership/Effective20230606H8bf8a5a4": {
+    "version_id": "alibaba-quark-learningmembership-cn-8bf8a5a4687be654",
+    "alias": "AKLV"
+  },
+  "Alibaba/Quark/CN/ScanMembership/Effective20241203Hb85f4366": {
+    "version_id": "alibaba-quark-scanmembership-cn-b85f43665c22c810",
+    "alias": "AKSV"
+  },
+  "Alibaba/Zaodian/CN/Services/Effective20250916H238c6fb3": {
+    "version_id": "alibaba-zaodian-services-cn-238c6fb388b474cf",
+    "alias": "AZD"
+  },
+  "Alibaba/Quark/CN/DriveReference/Effective20230606H94605c5f": {
+    "version_id": "alibaba-quark-drivereference-cn-94605c5fadfcfa01",
+    "alias": "AKY"
+  },
+  "Alibaba/QuarkDrive/CN/Privacy/Effective20261130Hc5df1b74": {
+    "version_id": "alibaba-quarkdrive-privacy-cn-c5df1b741ba52f1c",
+    "alias": "AKJP"
+  },
+  "Alibaba/Zaodian/CN/Privacy/Observed20261220Hd6cf55fa": {
+    "version_id": "alibaba-zaodian-privacy-cn-d6cf55fa6e68347a",
+    "alias": "AZDP"
+  },
+  "Alibaba/Quark/CN/MembershipPrivacy/Effective20230606Hb0c7eb95": {
+    "version_id": "alibaba-quark-membershipprivacy-cn-b0c7eb957f536a00",
+    "alias": "AKVP"
+  },
+  "Alibaba/QuarkScan/CN/Services/Effective20230721Hc304ca87": {
+    "version_id": "alibaba-quarkscan-services-cn-c304ca87250ef7b0",
+    "alias": "AKSB"
+  },
+  "Alibaba/QuarkScan/CN/Privacy/Effective20240627Hf54425dd": {
+    "version_id": "alibaba-quarkscan-privacy-cn-f54425dd8e8ea2cf",
+    "alias": "AKSP"
+  },
+  "Alibaba/Quark/CN/ScanRenewal/Effective20250924H20d032ba": {
+    "version_id": "alibaba-quark-scanrenewal-cn-20d032bababcbff0",
+    "alias": "AKSR"
+  },
+  "Alibaba/QuarkDrive/CN/Renewal/Effective20231011H805bd06f": {
+    "version_id": "alibaba-quarkdrive-renewal-cn-805bd06ff42deab5",
+    "alias": "AKR"
+  },
+  "Alibaba/QuarkDrive/CN/RenewalNotice/Effective20230606H915de272": {
+    "version_id": "alibaba-quarkdrive-renewalnotice-cn-915de2724c7df531",
+    "alias": "AKRN"
+  },
+  "Alibaba/Quark/CN/LearningRenewal/Effective20230606Hecccbb42": {
+    "version_id": "alibaba-quark-learningrenewal-cn-ecccbb4221c987c2",
+    "alias": "AKLR"
+  },
+  "Alibaba/Quark/CN/ServiceProvider/Effective20230606Hafd089e1": {
+    "version_id": "alibaba-quark-serviceprovider-cn-afd089e1f8514960",
+    "alias": "AKB"
+  },
+  "Alibaba/Quark/CN/NovelRenewal/Effective20250617Hb2b98d40": {
+    "version_id": "alibaba-quark-novelrenewal-cn-b2b98d40292a8902",
+    "alias": "AKNB"
+  },
+  "Alibaba/Quark/CN/Carbon/Effective20230606Hca8cbd49": {
+    "version_id": "alibaba-quark-carbon-cn-ca8cbd4905161d8b",
+    "alias": "AKCO"
+  },
+  "Alibaba/Quark/CN/CarbonPrivacy/Effective20230606Hed29f6af": {
+    "version_id": "alibaba-quark-carbonprivacy-cn-ed29f6afa196f4f2",
+    "alias": "AKCP"
+  },
+  "Alibaba/Quark/CN/Biometrics/Effective20230606H0a64decb": {
+    "version_id": "alibaba-quark-biometrics-cn-0a64decb3390d698",
+    "alias": "AKBI"
+  },
+  "Alibaba/Quark/CN/Document/Effective20230606Hd802a03d": {
+    "version_id": "alibaba-quark-document-cn-d802a03d4c6623c8",
+    "alias": "AKDO"
+  },
+  "Alibaba/Quark/CN/NovelMembership/Effective20230606H50e67d6a": {
+    "version_id": "alibaba-quark-novelmembership-cn-50e67d6a2e913902",
+    "alias": "AKNV"
+  },
+  "Alibaba/QuarkGames/CN/Services/Effective20230606He1fbcc2b": {
+    "version_id": "alibaba-quarkgames-services-cn-e1fbcc2b24db0d18",
+    "alias": "AKGM"
+  },
+  "Alibaba/Quark/CN/Accounting/Effective20230606Hec62e29c": {
+    "version_id": "alibaba-quark-accounting-cn-ec62e29cb9f88118",
+    "alias": "AKCF"
+  },
+  "Alibaba/Quark/CN/Course/Effective20230606H110251ae": {
+    "version_id": "alibaba-quark-course-cn-110251ae98e0dbf7",
+    "alias": "AKLC"
+  },
+  "Alibaba/Quark/CN/Engineering/Effective20230606Hb8ded434": {
+    "version_id": "alibaba-quark-engineering-cn-b8ded4344cea7145",
+    "alias": "AKCE"
+  },
+  "Alibaba/Quark/CN/Algorithm/Observed20261220Hcad583d0": {
+    "version_id": "alibaba-quark-algorithm-cn-cad583d0ab2b5e83",
+    "alias": "AKAI"
+  },
+  "Alibaba/Zaodian/CN/Use/Observed20261220H4b7998cd": {
+    "version_id": "alibaba-zaodian-use-cn-4b7998cd59ea5d7d",
+    "alias": "AZDN"
+  },
+  "Alibaba/Qwen/CN/Agent/Observed20261220Ha66c3430": {
+    "version_id": "alibaba-qwen-agent-cn-a66c34304a01e774",
+    "alias": "AQP"
+  },
+  "Alibaba/Qwen/CN/Theater/Observed20261220H1ad707f5": {
+    "version_id": "alibaba-qwen-theater-cn-1ad707f5e23b729f",
+    "alias": "AQG"
+  },
+  "Alibaba/Qwen/CN/Usage/Observed20261220H1b956f02": {
+    "version_id": "alibaba-qwen-usage-cn-1b956f0247a4095f",
+    "alias": "AQS"
+  },
+  "Alibaba/Qwen/CN/Model/Observed20261220H1c72df91": {
+    "version_id": "alibaba-qwen-model-cn-1c72df913bfdea0a",
+    "alias": "AQM"
+  },
+  "Alibaba/Qwen/CN/Privacy/Effective20261217Hc0129787": {
+    "version_id": "alibaba-qwen-privacy-cn-c0129787c02b9bba",
+    "alias": "AQT"
+  },
+  "Alibaba/Qwen/CN/Memory/Updated20260731H6cf7ece7": {
+    "version_id": "alibaba-qwen-memory-cn-6cf7ece712402ecf",
+    "alias": "AQH"
+  },
+  "Alibaba/Qwen/CN/Sharing/Updated20260206Hc3dd471c": {
+    "version_id": "alibaba-qwen-sharing-cn-c3dd471c9901b8f5",
+    "alias": "AQE"
+  },
+  "Alibaba/Qwen/CN/SDK/Observed20261220Hc1e48171": {
+    "version_id": "alibaba-qwen-sdk-cn-c1e48171b25ae7ee",
+    "alias": "AQK"
+  },
+  "Alibaba/Qwen/US/PreviousServices/Effective20260206H5070d066": {
+    "version_id": "alibaba-qwen-previousservices-us-5070d0668e3d4009",
+    "alias": "AQV"
+  },
+  "Alibaba/Qwen/US/Usage/Effective20260908Hee9d74a1": {
+    "version_id": "alibaba-qwen-usage-us-ee9d74a13e74c045",
+    "alias": "AQL"
+  },
+  "Alibaba/Qwen/US/Privacy/Effective20261217H6294bd3c": {
+    "version_id": "alibaba-qwen-privacy-us-6294bd3ce1c30595",
+    "alias": "AQQ"
+  },
+  "Alibaba/Qwen/US/GoogleConnector/Updated20261217H0b6f5261": {
+    "version_id": "alibaba-qwen-googleconnector-us-0b6f52613b16c0e5",
+    "alias": "AQB"
+  },
+  "Alibaba/Qwen/US/Cookies/Updated20260917Ha4510d4a": {
+    "version_id": "alibaba-qwen-cookies-us-a4510d4ab1f57e03",
+    "alias": "AQC"
+  },
+  "Alibaba/QwenWear/CN/JulyServices/Effective20251212H85120724": {
+    "version_id": "alibaba-qwenwear-julyservices-cn-851207243f97e9d2",
+    "alias": "AQD"
+  },
+  "Alibaba/QwenWear/CN/Services/Effective20251212H70702af6": {
+    "version_id": "alibaba-qwenwear-services-cn-70702af6835a7601",
+    "alias": "AQDL"
+  },
+  "Alibaba/QwenWear/CN/Navigation/Effective20251212H76042c70": {
+    "version_id": "alibaba-qwenwear-navigation-cn-76042c705df9d513",
+    "alias": "AQDA"
+  },
+  "Alibaba/QwenWear/CN/Calls/Updated20260420H545870fa": {
+    "version_id": "alibaba-qwenwear-calls-cn-545870fa39f4b911",
+    "alias": "AQDB"
+  },
+  "Alibaba/QwenWear/CN/Algorithms/Updated20260420H39efa183": {
+    "version_id": "alibaba-qwenwear-algorithms-cn-39efa183e41d0e69",
+    "alias": "AQDM"
+  },
+  "Alibaba/QwenWear/CN/Privacy/Effective20251212He1dedb90": {
+    "version_id": "alibaba-qwenwear-privacy-cn-e1dedb90a429a3c2",
+    "alias": "AQDP"
+  },
+  "Alibaba/QwenWear/CN/Complaints/Updated20260420H4a2292fc": {
+    "version_id": "alibaba-qwenwear-complaints-cn-4a2292fce229a90b",
+    "alias": "AQDC"
+  },
+  "Alibaba/QwenWear/CN/CloudHealth/Observed20261220H86de532a": {
+    "version_id": "alibaba-qwenwear-cloudhealth-cn-86de532a4cae620b",
+    "alias": "AQDS"
+  },
+  "Alibaba/QwenWear/CN/Vision/Observed20261220H10b397e4": {
+    "version_id": "alibaba-qwenwear-vision-cn-10b397e4ddc2d714",
+    "alias": "AQDV"
+  },
+  "Alibaba/QwenWear/CN/Sharing/Observed20261220H3bd1f2dc": {
+    "version_id": "alibaba-qwenwear-sharing-cn-3bd1f2dc939acf14",
+    "alias": "AQDE"
+  },
+  "Alibaba/QwenWear/CN/Developer/Effective20260715H4a6592ea": {
+    "version_id": "alibaba-qwenwear-developer-cn-4a6592ea76290f43",
+    "alias": "AQDX"
+  },
+  "Alibaba/AliExpress/US/Terms/Effective20260926H1d1d57d3": {
+    "version_id": "alibaba-aliexpress-terms-us-1d1d57d3acd8104a",
+    "alias": "AAE"
+  },
+  "Alibaba/AliExpress/US/FreeMembership/Effective20260926H3cb35ac3": {
+    "version_id": "alibaba-aliexpress-freemembership-us-3cb35ac3dd539197",
+    "alias": "AAM"
+  },
+  "Alibaba/AliExpress/CN/FreeMembership/Effective20250401H6463882d": {
+    "version_id": "alibaba-aliexpress-freemembership-cn-6463882d2f1d7184",
+    "alias": "AEC"
+  },
+  "Alibaba/AliExpress/US/Transaction/Effective20250401H5649a3f8": {
+    "version_id": "alibaba-aliexpress-transaction-us-5649a3f86d4a5176",
+    "alias": "AAT"
+  },
+  "Alibaba/AliExpress/CN/Transaction/Effective20250401Hf9208f4f": {
+    "version_id": "alibaba-aliexpress-transaction-cn-f9208f4ffa1ee608",
+    "alias": "AACT"
+  },
+  "Alibaba/AliExpress/US/Privacy/Effective20260730H470859ce": {
+    "version_id": "alibaba-aliexpress-privacy-us-470859ce4f813370",
+    "alias": "AAP"
+  },
+  "Alibaba/AlibabaCom/US/Terms/Effective20260317H35fa2155": {
+    "version_id": "alibaba-alibabacom-terms-us-35fa21556969e060",
+    "alias": "AIT"
+  },
+  "Alibaba/AlibabaCom/US/ChannelTerms/Effective20260317Hc8f1c014": {
+    "version_id": "alibaba-alibabacom-channelterms-us-c8f1c014fce1e99c",
+    "alias": "AIU"
+  },
+  "Alibaba/AlibabaCom/CN/Terms/Effective20250929H89e0837f": {
+    "version_id": "alibaba-alibabacom-terms-cn-89e0837fa5036d6f",
+    "alias": "AIC"
+  },
+  "Alibaba/AlibabaCom/US/FreeMembership/Effective20260309H48eea8b2": {
+    "version_id": "alibaba-alibabacom-freemembership-us-48eea8b2ec26cc16",
+    "alias": "AIF"
+  },
+  "Alibaba/AlibabaCom/CN/FreeMembership/Effective20191009H3deef656": {
+    "version_id": "alibaba-alibabacom-freemembership-cn-3deef6568ee03758",
+    "alias": "AICF"
+  },
+  "Alibaba/AlibabaCom/CN/AIMode/Observed20261220H302b384c": {
+    "version_id": "alibaba-alibabacom-aimode-cn-302b384c38e6ce4e",
+    "alias": "AIM"
+  },
+  "Alibaba/AlibabaCom/US/AIMode/Observed20261220H2be0ff3b": {
+    "version_id": "alibaba-alibabacom-aimode-us-2be0ff3ba231c1eb",
+    "alias": "AIO"
+  },
+  "Alibaba/AlibabaCom/US/AccioAuthorization/Observed20261220He9467bd7": {
+    "version_id": "alibaba-alibabacom-accioauthorization-us-e9467bd77af9c244",
+    "alias": "AIA"
+  },
+  "Alibaba/Accio/US/Terms/Effective20260720Hd2ee8e4b": {
+    "version_id": "alibaba-accio-terms-us-d2ee8e4b106c2a3d",
+    "alias": "ADX"
+  },
+  "Alibaba/Accio/US/Privacy/Effective20260720H14d824cc": {
+    "version_id": "alibaba-accio-privacy-us-14d824cc65ee31df",
+    "alias": "ADXP"
+  },
+  "Alibaba/AlibabaCom/US/Privacy/Updated20261218H6bfc028e": {
+    "version_id": "alibaba-alibabacom-privacy-us-6bfc028e4a75bc8b",
+    "alias": "ADXC"
+  },
+  "Alibaba/Accio/US/Subscription/Observed20261220H990a2126": {
+    "version_id": "alibaba-accio-subscription-us-990a2126ab2f0265",
+    "alias": "ADXS"
+  },
+  "Alibaba/Accio/CN/AgentHub/Updated20260709H1929f1ce": {
+    "version_id": "alibaba-accio-agenthub-cn-1929f1ce572751e6",
+    "alias": "ADXH"
+  },
+  "Alibaba/Accio/CN/Terms/Observed20261220H7be39ebc": {
+    "version_id": "alibaba-accio-terms-cn-7be39ebc85c04565",
+    "alias": "ADXZ"
+  },
+  "Alibaba/Accio/CN/Subscription/Effective20261015H2886b01d": {
+    "version_id": "alibaba-accio-subscription-cn-2886b01dc4236ee0",
+    "alias": "ADXT"
+  },
+  "Alibaba/Accio/CN/Authorization/Observed20261220He5fa7e0c": {
+    "version_id": "alibaba-accio-authorization-cn-e5fa7e0c212ccae9",
+    "alias": "ADXUQ"
+  },
+  "Alibaba/Accio/CN/Privacy/Effective20261224H806f34d3": {
+    "version_id": "alibaba-accio-privacy-cn-806f34d32af272f1",
+    "alias": "ADXPZ"
+  },
+  "Alibaba/Accio/CN/AgentHubPrivacy/Effective20260716H6bf1ec61": {
+    "version_id": "alibaba-accio-agenthubprivacy-cn-6bf1ec61ba03465a",
+    "alias": "ADXHP"
+  },
+  "Alibaba/AlibabaCom/CN/SellerPrivacy/Effective20251027Hd6888925": {
+    "version_id": "alibaba-alibabacom-sellerprivacy-cn-d6888925a9061ab5",
+    "alias": "ADXCZ"
+  },
+  "Alibaba/DingTalk/US/PrivacyLinked/Effective20260120H838e6f4c": {
+    "version_id": "alibaba-dingtalk-privacylinked-us-838e6f4c1dd3c36a",
+    "alias": "ADPC"
+  },
+  "Alibaba/AlibabaCloud/US/VideoPrivacy/Updated20250823Hbd9a66c8": {
+    "version_id": "alibaba-alibabacloud-videoprivacy-us-bd9a66c8a28a8fd0",
+    "alias": "ACVP"
+  },
+  "Alibaba/AlibabaCom/US/PrivacyAddendum/Updated20260730Hc8f51815": {
+    "version_id": "alibaba-alibabacom-privacyaddendum-us-c8f5181537659261",
+    "alias": "AIUS"
+  },
+  "Alibaba/Accio/US/Cookies/Effective20250127H32ac7a34": {
+    "version_id": "alibaba-accio-cookies-us-32ac7a34a63a6b21",
+    "alias": "ADXPCK"
+  },
+  "Alibaba/AlibabaCom/US/Cookies/Updated20240103H52dc4ba5": {
+    "version_id": "alibaba-alibabacom-cookies-us-52dc4ba57544bbaa",
+    "alias": "AICK"
+  },
+  "Alibaba/AlibabaCloud/CN/VideoPrivacy/Updated20260805H410f6402": {
+    "version_id": "alibaba-alibabacloud-videoprivacy-cn-410f640257a90799",
+    "alias": "ACVZ"
+  },
+  "Alibaba/DingTalk/CN/BasicPrivacy/Effective20260918H4a7b6f4a": {
+    "version_id": "alibaba-dingtalk-basicprivacy-cn-4a7b6f4a23adfb37",
+    "alias": "ADPZ"
+  },
+  "Alibaba/DingTalk/US/Privacy/Updated20260330Hf7d350ca": {
+    "version_id": "alibaba-dingtalk-privacy-us-f7d350ca2a9a75b8",
+    "alias": "ADPU"
+  },
+  "Alibaba/DingTalk/CN/AI/Effective20251229Hf9cc37da": {
+    "version_id": "alibaba-dingtalk-ai-cn-f9cc37da76db97a3",
+    "alias": "ADAI"
+  },
+  "Alibaba/DingTalk/CN/AIPrivacy/Effective20251229H93678747": {
+    "version_id": "alibaba-dingtalk-aiprivacy-cn-93678747eee32374",
+    "alias": "ADAIP"
+  },
+  "Alibaba/DingTalk/CN/Models/Observed20261220H4a2a0a49": {
+    "version_id": "alibaba-dingtalk-models-cn-4a2a0a494b9f37fc",
+    "alias": "ADLA"
+  },
+  "Alibaba/QwenWork/CN/Services/Effective20261116H3f27ede4": {
+    "version_id": "alibaba-qwenwork-services-cn-3f27ede443b582de",
+    "alias": "AQWO"
+  },
+  "Alibaba/QwenWork/CN/Privacy/Effective20261127H47bc2bbf": {
+    "version_id": "alibaba-qwenwork-privacy-cn-47bc2bbf42ad9823",
+    "alias": "AQWOP"
+  },
+  "Alibaba/QwenWork/CN/Platform/Effective20261207Hb8472df3": {
+    "version_id": "alibaba-qwenwork-platform-cn-b8472df3ce3fe951",
+    "alias": "AQWOS"
+  },
+  "Alibaba/QwenWork/CN/Legal/Effective20261010He2d7dbfa": {
+    "version_id": "alibaba-qwenwork-legal-cn-e2d7dbfa7c4e60c3",
+    "alias": "AQWOL"
+  },
+  "Alibaba/QwenWork/CN/NotesFeedback/Effective20260814H1418bae0": {
+    "version_id": "alibaba-qwenwork-notesfeedback-cn-1418bae09edbc812",
+    "alias": "AQWOR"
+  },
+  "Alibaba/QwenWork/CN/Voiceprint/Updated20260826H109ec28b": {
+    "version_id": "alibaba-qwenwork-voiceprint-cn-109ec28b850e8c33",
+    "alias": "AQWOV"
+  },
+  "Alibaba/QwenWork/CN/Permissions/Observed20261220Hb544534b": {
+    "version_id": "alibaba-qwenwork-permissions-cn-b544534ba0838bb3",
+    "alias": "AQWOA"
+  },
+  "Alibaba/QwenWork/CN/SDK/Observed20261220H43a20afd": {
+    "version_id": "alibaba-qwenwork-sdk-cn-43a20afd6f028992",
+    "alias": "AQWOK"
+  },
+  "Alibaba/DingTalk/CN/Entrustment/Observed20261220Hcbe20344": {
+    "version_id": "alibaba-dingtalk-entrustment-cn-cbe20344ea38c11b",
+    "alias": "ADDP"
+  },
+  "Alibaba/DingTalk/US/MinutesFeedback/Effective20250821H509b1db1": {
+    "version_id": "alibaba-dingtalk-minutesfeedback-us-509b1db1be50a7bb",
+    "alias": "ADFR"
+  },
+  "Alibaba/DingTalk/US/Voiceprint/Effective20250828Hd7ebc6ae": {
+    "version_id": "alibaba-dingtalk-voiceprint-us-d7ebc6ae1fb270f8",
+    "alias": "ADVR"
+  },
+  "Alibaba/DingTalk/US/Cookie/Observed20261220Hdce4e6f3": {
+    "version_id": "alibaba-dingtalk-cookie-us-dce4e6f3995fd4e0",
+    "alias": "ADUCK"
+  },
+  "Alibaba/QwenNote/CN/Services/Observed20261220Hbf5a74f4": {
+    "version_id": "alibaba-qwennote-services-cn-bf5a74f4c42640c2",
+    "alias": "AQWN"
+  },
+  "Alibaba/QwenNote/CN/Privacy/Effective20260817H815c43ff": {
+    "version_id": "alibaba-qwennote-privacy-cn-815c43ffca5b7f57",
+    "alias": "AQWNP"
+  },
+  "Alibaba/QwenNote/CN/Legal/Effective20261010Hd64192b4": {
+    "version_id": "alibaba-qwennote-legal-cn-d64192b437fe318d",
+    "alias": "AQWNL"
+  },
+  "Alibaba/QwenNote/CN/Minutes/Effective20260911Heeee21cb": {
+    "version_id": "alibaba-qwennote-minutes-cn-eeee21cb75c885a6",
+    "alias": "AQWNI"
+  },
+  "Alibaba/DingTalk/CN/NotesServices/Effective20240703H3442823b": {
+    "version_id": "alibaba-dingtalk-notesservices-cn-3442823baa98bc41",
+    "alias": "AQWNE"
+  },
+  "Alibaba/QwenNote/CN/Permissions/Updated20260815He8c2c520": {
+    "version_id": "alibaba-qwennote-permissions-cn-e8c2c520db59ad45",
+    "alias": "AQWNA"
+  },
+  "Alibaba/QwenNote/CN/Collection/Observed20261220Had1018f7": {
+    "version_id": "alibaba-qwennote-collection-cn-ad1018f7de10ee76",
+    "alias": "AQWNF"
+  },
+  "Alibaba/QwenNote/CN/SDK/Observed20261220Hb85dc862": {
+    "version_id": "alibaba-qwennote-sdk-cn-b85dc86218d263af",
+    "alias": "AQWNK"
+  },
+  "Alibaba/DingTalk/CN/Algorithms/Observed20261220Hcf2a8782": {
+    "version_id": "alibaba-dingtalk-algorithms-cn-cf2a87828917d8ce",
+    "alias": "AQWNB"
+  },
+  "Alibaba/QwenNote/CN/Flagship/Observed20261220Hbfd66b26": {
+    "version_id": "alibaba-qwennote-flagship-cn-bfd66b26f6c83da0",
+    "alias": "AQWNU"
+  },
+  "Alibaba/QwenNote/CN/Subscription/Observed20261220Hf068afa9": {
+    "version_id": "alibaba-qwennote-subscription-cn-f068afa9cad4fd10",
+    "alias": "AQWNM"
+  },
+  "Alibaba/QwenNote/CN/AfterSales/Observed20261220Hb341cf86": {
+    "version_id": "alibaba-qwennote-aftersales-cn-b341cf86e8c59aba",
+    "alias": "AQWNT"
+  },
+  "Alibaba/DingTalk/CN/Permissions/Observed20261220Hd6616466": {
+    "version_id": "alibaba-dingtalk-permissions-cn-d6616466f1180c26",
+    "alias": "ADPA"
+  },
+  "Alibaba/DingTalk/CN/Partners/Observed20261220H2c9f6a48": {
+    "version_id": "alibaba-dingtalk-partners-cn-2c9f6a480ff6d805",
+    "alias": "ADPS"
+  },
+  "Alibaba/DingTalk/CN/Collection/Updated20260120H6466a970": {
+    "version_id": "alibaba-dingtalk-collection-cn-6466a9704d035a91",
+    "alias": "ADPF"
+  },
+  "Alibaba/DingTalk/CN/SDK/Observed20261220Hf295ab4b": {
+    "version_id": "alibaba-dingtalk-sdk-cn-f295ab4bebd6c725",
+    "alias": "ADPK"
+  },
+  "Alibaba/DingTalk/CN/Certified/Updated20240702Hc5708741": {
+    "version_id": "alibaba-dingtalk-certified-cn-c57087416e3269a5",
+    "alias": "ADCT"
+  },
+  "Alibaba/AlibabaCloud/CN/UserAgreement/Effective20250603H77f88e1e": {
+    "version_id": "alibaba-alibabacloud-useragreement-cn-77f88e1e35b2887d",
+    "alias": "ACL"
+  },
+  "Alibaba/AlibabaCloud/CN/Cancellation/Observed20261220H24e249ea": {
+    "version_id": "alibaba-alibabacloud-cancellation-cn-24e249ea21e56502",
+    "alias": "ACLC"
+  },
+  "Alibaba/AlibabaCloud/CN/WebsitePrivacy/Effective20250404H019b9c71": {
+    "version_id": "alibaba-alibabacloud-websiteprivacy-cn-019b9c713326f103",
+    "alias": "ACLP"
+  },
+  "Alibaba/AlibabaCloud/US/WebsiteTerms/Updated20260904H9d9f7639": {
+    "version_id": "alibaba-alibabacloud-websiteterms-us-9d9f7639c17d3db5",
+    "alias": "ACW"
+  },
+  "Alibaba/AlibabaCloud/US/Membership/Updated20260910Hce079a7c": {
+    "version_id": "alibaba-alibabacloud-membership-us-ce079a7c9a3b1cc4",
+    "alias": "ACU"
+  },
+  "Alibaba/AlibabaCloud/US/Cancellation/Updated20260320H5aa578a0": {
+    "version_id": "alibaba-alibabacloud-cancellation-us-5aa578a0bbb1d568",
+    "alias": "ACUC"
+  },
+  "Alibaba/AlibabaCloud/US/Privacy/Effective20260827Hd2435eff": {
+    "version_id": "alibaba-alibabacloud-privacy-us-d2435eff4ce954f8",
+    "alias": "ACUP"
+  },
+  "Alibaba/AlibabaCloud/US/DataProcessing/Updated20231129He0c0c574": {
+    "version_id": "alibaba-alibabacloud-dataprocessing-us-e0c0c574fe54f1b6",
+    "alias": "ACUD"
+  },
+  "Alibaba/AlibabaCloud/CN/ProductServices/Effective20261203He3ba8c85": {
+    "version_id": "alibaba-alibabacloud-productservices-cn-e3ba8c85edd8c4f2",
+    "alias": "ACP"
+  },
+  "Alibaba/AlibabaCloud/US/ProductTerms/Updated20261216Hde6bfc30": {
+    "version_id": "alibaba-alibabacloud-productterms-us-de6bfc30a5efba85",
+    "alias": "ACUT"
   }
 }

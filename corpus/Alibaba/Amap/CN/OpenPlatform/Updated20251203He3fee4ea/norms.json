@@ -1,0 +1,50 @@
+[
+  {
+    "clause": "3-1-fae86578f7",
+    "id": "AGC01",
+    "article": "3.1",
+    "modality": "许可",
+    "actor": "自然人",
+    "when": "个人研究学习且个人开发者认证签约",
+    "effect": "基础服务在月度配额内免费，超额需付费，其他目的可工单联系付费许可",
+    "start": 4802,
+    "end": 5004,
+    "span_sha256": "fae86578f7567fe1ef0ee7655eb3b5fb6674a3b72b1ba1b328efd57d9bedbed4"
+  },
+  {
+    "clause": "9-6-74d92767e8",
+    "id": "AGC02",
+    "article": "9.6",
+    "modality": "后果",
+    "actor": "开发者",
+    "when": "终止协议或服务",
+    "effect": "另有书面约定外不退款，高德可留删数据，开发者需自行备份处理与用户事项",
+    "start": 21051,
+    "end": 21301,
+    "span_sha256": "74d92767e860ba30028176284f7720be7da2853ef81c65d22580f8b22fa7991b"
+  },
+  {
+    "clause": "10-1-d7be31af7f",
+    "id": "AGC03",
+    "article": "10.1",
+    "modality": "处置",
+    "actor": "高德",
+    "when": "发现或收到可能违规的反馈等",
+    "effect": "可采取配额调整、停服等措施，违反第4.12条另写特定违约金",
+    "start": 21618,
+    "end": 22110,
+    "span_sha256": "d7be31af7fdb4d7ba170b51451e5aceb311d21530926e26dc1302ff4c2f484dd"
+  },
+  {
+    "clause": "14-1-f952fcd6e6",
+    "id": "AGC04",
+    "article": "14.1",
+    "modality": "范围",
+    "actor": "开发者",
+    "when": "本人或服务器或服务对象在大陆以外等情况",
+    "effect": "书面告知，高德可决定是否提供服务",
+    "start": 25455,
+    "end": 25785,
+    "span_sha256": "f952fcd6e6c4f6b3e90534160cc248631a9978d37ad50216c6abc171a07395b9"
+  }
+]

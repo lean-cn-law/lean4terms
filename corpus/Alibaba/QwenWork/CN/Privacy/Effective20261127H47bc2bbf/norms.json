@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "6-5-7ffe255731",
+    "id": "AQWOP01",
+    "article": "6.5",
+    "modality": "效果",
+    "actor": "用户",
+    "when": "仅注销钉钉账号",
+    "effect": "听记等依赖钉钉关联的功能不可用，反向仅注销千问办公不注销钉钉",
+    "start": 7681,
+    "end": 7807,
+    "span_sha256": "7ffe2557312a6404eae34a2b4feecc157fa7a7ad671551c0857b013d827b23e6"
+  }
+]

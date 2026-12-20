@@ -1,0 +1,43 @@
+{
+  "file": "research/inventory/cloud-model-roles.md",
+  "label": "阿里云国际站 · 模型数据处理",
+  "service": "Alibaba · Processing of model requests",
+  "claim": "模型市场推理和云平台代客处理要分别确定角色。另行同意、服务必要性、处理指示和区域选择不能互相代替。",
+  "title": "Who Handles a Model Request on Alibaba Cloud?",
+  "summary": "Marketplace inference, platform processing and disclosure of usage information follow distinct tests. A region choice alone does not settle transfers or later use.",
+  "keywords": "阿里云 Model Studio Aidge DataWorks 推理 训练 隐私 区域",
+  "review": "核对服务提供者、数据项与流向、个人信息处理角色、单独授权、选择区域和实际处理位置。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "processor": {
+      "section": "一、谁处理了请求中的个人信息",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudModelRoles.roles",
+        "Lean4Terms.Analysis.Alibaba.CloudProcessor.appointment"
+      ]
+    },
+    "usage": {
+      "section": "二、使用信息能否包括输入和输出",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudModelRoles.usage",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.models"
+      ]
+    },
+    "training": {
+      "section": "三、另行同意训练后，还要检查什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudModelRoles.improvement",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.training"
+      ]
+    },
+    "destination": {
+      "section": "四、选美国区域后，哪些事实还待确认",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudModelRoles.destination",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.agentRegion",
+        "Lean4Terms.Analysis.Alibaba.CloudProcessor.regions"
+      ]
+    }
+  }
+}

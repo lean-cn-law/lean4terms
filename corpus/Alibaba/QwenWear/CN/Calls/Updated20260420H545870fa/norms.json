@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "3-1-064d8f9b1a",
+    "id": "AQDB01",
+    "article": "3.1",
+    "modality": "许可",
+    "actor": "个人",
+    "when": "手机端眼镜设置的服务应用电话入口",
+    "effect": "可关闭通话功能并删除通讯录信息",
+    "start": 757,
+    "end": 812,
+    "span_sha256": "064d8f9b1ab798270e1da1bd1742f2caa0fb80dc530736e7b78ad2d6ec174e4f"
+  }
+]

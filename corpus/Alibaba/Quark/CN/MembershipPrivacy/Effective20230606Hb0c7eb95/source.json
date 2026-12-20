@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-membershipprivacy-cn-b0c7eb957f536a00",
+  "agreement_id": "alibaba-quark-membershipprivacy-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202002251416_20839.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202002251416_20839.html",
+  "observed_at": "2026-12-20T03:46:48.830698+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-06-06",
+  "last_updated_on": "2023-05-30",
+  "date_evidence": "网盘会员页面指向的隐私政策，更新与生效日期按页首，不替代另列的基本功能政策。其余日期未单列。",
+  "raw_sha256": "b0c7eb957f536a0058ad2d1c078deb6fa56e283749664edc5704487db22f55d2",
+  "normalized_sha256": "db9d240ee466e69fb568a79b1935d98e796fa73ae5be7c3d2d337d8dfcb7af68",
+  "raw_bytes": 326972,
+  "normalized_bytes": 50676,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

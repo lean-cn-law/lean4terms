@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "二-5-3ff35f247c",
+    "id": "AQWOV01",
+    "article": "二.5",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "撤回个人信息授权",
+    "effect": "删除声纹特征信息且不影响先前基于同意的处理",
+    "start": 1347,
+    "end": 1487,
+    "span_sha256": "3ff35f247ce4a4a5fb97c2c7df8c29f7e44ae3785d38d872bd3eb37608320150"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "5-4-8105c0574a",
+    "id": "AUW01",
+    "article": "5.4",
+    "modality": "可能",
+    "actor": "用户",
+    "when": "网盘服务取消或终止",
+    "effect": "所存信息可能不能恢复",
+    "start": 5737,
+    "end": 5870,
+    "span_sha256": "8105c0574a3587bebde0bd5fced493ca468e279f26e7bb189b3fb15fef492653"
+  }
+]

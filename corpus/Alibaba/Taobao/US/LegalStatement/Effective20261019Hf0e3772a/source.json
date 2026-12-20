@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-taobao-legalstatement-us-f0e3772ab29db8d2",
+  "agreement_id": "alibaba-taobao-legalstatement-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20250822114124762/20250822114124762.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20250822114124762/20250822114124762.html",
+  "observed_at": "2026-12-19T22:55:42.414412+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-10-19",
+  "last_updated_on": "2026-10-12",
+  "date_evidence": "境外版第2.3条引入的法律声明，页首列明更新及生效日期。其余日期未单列。",
+  "raw_sha256": "f0e3772ab29db8d26194969394cfd3c6e70d0277fadf6b436b50a8b58b1a4db8",
+  "normalized_sha256": "3cd00d83af63f0e9f62ac5513e73b099fedb0f106e5570794b4d332de8324eb0",
+  "raw_bytes": 17940,
+  "normalized_bytes": 5109,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

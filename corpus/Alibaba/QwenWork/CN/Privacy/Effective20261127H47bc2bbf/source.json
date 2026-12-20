@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-qwenwork-privacy-cn-47bc2bbf42ad9823",
+  "agreement_id": "alibaba-qwenwork-privacy-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260709092132640/20260709092132640.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260709092132640/20260709092132640.html",
+  "observed_at": "2026-12-20T07:49:46.168498+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-11-27",
+  "last_updated_on": null,
+  "date_evidence": "钉钉基本功能政策链接的千问办公隐私政策，标题下列明生效日。其余日期未单列。",
+  "raw_sha256": "47bc2bbf42ad9823b05d48b43d72f20c23d73a4c26dd00bcef2411b55ccdf8fa",
+  "normalized_sha256": "0eafe0030f87222f137988e6ff1426110b3b7e76dd7f6e5dfd97da5bb705a842",
+  "raw_bytes": 118145,
+  "normalized_bytes": 25105,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

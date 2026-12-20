@@ -1,0 +1,66 @@
+{
+  "file": "research/inventory/alihealth-exit.md",
+  "label": "阿里健康 · 全家卡到期与退卡",
+  "service": "Alibaba · AliHealth family membership and prepaid value",
+  "claim": "年度会籍到期、退订单和退卡触发不同规则。退卡时已用充值赠金会抵减本金。已领到店权益的九十日期限还要和身份失效及页面说明联读。",
+  "title": "AliHealth Family Membership Expiry, Order Reversals and Prepaid Card Refunds",
+  "summary": "Under the October 2026 mainland terms, unused principal can exceed cash refundable on card cancellation. Sharing eligibility does not transfer the points account. The redemption period for an issued in-store benefit can outlast membership, subject to release notices and applicable page terms. Actual allocations, payment and service delivery remain unverified.",
+  "keywords": "阿里健康 大药房 健康全家卡 充值金 赠金 退款 会籍 报销 守护金 到店",
+  "review": "核对当时的权益发放页、收货与完单时间、报销核准、赠金类型、实际退卡和分卡冲回。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "points": {
+      "section": "一、家庭成员可以消费，积分归主卡使用",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.HealthExit.separateWallets",
+        "Lean4Terms.Analysis.Alibaba.HealthFamily.dualRegistration",
+        "Lean4Terms.Analysis.Alibaba.HealthFamily.twoPermissions",
+        "Lean4Terms.Analysis.Alibaba.HealthBenefits.sharedWithLimits",
+        "Lean4Terms.Analysis.Alibaba.HealthBenefits.exitWithOrder",
+        "Lean4Terms.Analysis.Alibaba.HealthBenefits.boundaryDays",
+        "Lean4Terms.Analysis.Alibaba.HealthBenefits.expiryAndFiling"
+      ]
+    },
+    "orders": {
+      "section": "二、退货会把钱和积分退到哪里",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.HealthExit.orderReversal",
+        "Lean4Terms.Analysis.Alibaba.HealthBenefits.pointsReversal",
+        "Lean4Terms.Analysis.Alibaba.HealthPrepaid.principalAndGifts",
+        "Lean4Terms.Analysis.Alibaba.HealthPrepaid.channelsAndLimits"
+      ]
+    },
+    "amount": {
+      "section": "三、退充值卡时，剩余本金还要扣已用充值赠金",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.HealthPrepaid.publishedExample",
+        "Lean4Terms.Analysis.Alibaba.HealthPrepaid.notACashout",
+        "Lean4Terms.Analysis.Alibaba.HealthPrepaid.singlePurchase",
+        "Lean4Terms.Analysis.Alibaba.HealthPrepaid.noCashIff",
+        "Lean4Terms.Analysis.Alibaba.HealthPrepaid.applicationBeforeCheck",
+        "Lean4Terms.Analysis.Alibaba.HealthPrepaid.differentRemedies"
+      ]
+    },
+    "fee": {
+      "section": "四、退会费与收回额外赠金要分别核实",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.HealthExit.providerExit",
+        "Lean4Terms.Analysis.Alibaba.HealthExit.bonusTimeline",
+        "Lean4Terms.Analysis.Alibaba.HealthFamily.threeDifferentCharges",
+        "Lean4Terms.Analysis.Alibaba.HealthFamily.distinctGrounds",
+        "Lean4Terms.Analysis.Alibaba.HealthPrepaid.familyGrant"
+      ]
+    },
+    "expiry": {
+      "section": "五、到店服务的九十日从领取日起算",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.HealthExit.twoEndDates",
+        "Lean4Terms.Analysis.Alibaba.HealthExit.priorityNeedsEvidence",
+        "Lean4Terms.Analysis.Alibaba.HealthExit.ordinaryExpiry",
+        "Lean4Terms.Analysis.Alibaba.HealthExit.repairCost",
+        "Lean4Terms.Analysis.Alibaba.HealthBenefits.storeUnavailable"
+      ]
+    }
+  }
+}

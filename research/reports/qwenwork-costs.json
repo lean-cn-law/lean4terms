@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/qwenwork-costs.md",
+  "label": "千问办公 · 收费与输出",
+  "service": "Alibaba · Qwen Work and DingTalk AI costs",
+  "claim": "外部代收、平台销售和开发者售后有不同依据。退款要分开核对已发生费用与未履行部分，许可还须查试用及传播条件。",
+  "title": "Payments, Refunds and Output Restrictions in Qwen Work and DingTalk AI",
+  "summary": "Distinguishes model-generated promises, undelivered service, seller status, and the twelve-month ceiling. Ownership can coexist with use restrictions on trial outputs.",
+  "keywords": "千问办公 费用 退款 责任上限 模型 标识 钉钉 炼丹炉",
+  "review": "检查收费主体、实付区间、销售与代收、书面承诺、试用输出和标识。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "refund": {
+      "section": "一、失败调用、退款文字和未交付期间",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkCosts.refund",
+        "Lean4Terms.Analysis.Alibaba.QwenWork.order",
+        "Lean4Terms.Analysis.Alibaba.DingAI.billing"
+      ]
+    },
+    "seller": {
+      "section": "二、先确认收费的是谁",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkCosts.seller",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPlatform.charge"
+      ]
+    },
+    "ceiling": {
+      "section": "三、即使排除一项免责，数额仍有独立门槛",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkCosts.ceiling",
+        "Lean4Terms.Analysis.Alibaba.QwenWorkPlatform.ending"
+      ],
+      "seeAlso": [
+        "qwenwork-review/copies"
+      ]
+    },
+    "marks": {
+      "section": "四、付费、生成权益与对外传播",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenWorkCosts.marks",
+        "Lean4Terms.Analysis.Alibaba.DingAI.labels",
+        "Lean4Terms.Analysis.Alibaba.DingModels.trial"
+      ]
+    }
+  }
+}

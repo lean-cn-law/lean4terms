@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "第十五条-e41b28bfa3",
+    "id": "AHD01",
+    "article": "第十五条",
+    "modality": "退款",
+    "actor": "发券人",
+    "when": "提货券购物退货",
+    "effect": "与礼品卡退款适用不同文件",
+    "start": 2108,
+    "end": 2242,
+    "span_sha256": "e41b28bfa336e73b7e24cf042d5abca01319d22f1e94d1535cedca22a9e6f5b0"
+  },
+  {
+    "clause": "第十八条-三-0dc6732c55",
+    "id": "AHD02",
+    "article": "第十八条.三",
+    "modality": "条件",
+    "actor": "购券人",
+    "when": "通常免手续费退券情形",
+    "effect": "要求退券标的未消费使用",
+    "start": 2653,
+    "end": 2672,
+    "span_sha256": "0dc6732c551edd5cc4c3643bfc760d9787b868ccb3cbafbf5d5d3f0aab0646b0"
+  }
+]

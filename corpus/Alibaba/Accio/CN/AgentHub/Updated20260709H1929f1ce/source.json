@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-accio-agenthub-cn-1929f1ce572751e6",
+  "agreement_id": "alibaba-accio-agenthub-cn",
+  "official_url": "https://cdn.contract.alibaba.com/terms/common_platform_service/20260625104313210/20260625104313210.html",
+  "retrieval_url": "https://cdn.contract.alibaba.com/terms/common_platform_service/20260625104313210/20260625104313210.html",
+  "observed_at": "2026-12-20T06:59:02.308331+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-07-09",
+  "date_evidence": "页首列明更新日期。其余日期未单列。",
+  "raw_sha256": "1929f1ce572751e6def263372ddce5d96ceee676143d82de0339d1cb67d84669",
+  "normalized_sha256": "cf1048f2ee2663ea966c5eefa0e73fb6d75f1d9a24a04cd5e645662bf17447d6",
+  "raw_bytes": 77031,
+  "normalized_bytes": 18040,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

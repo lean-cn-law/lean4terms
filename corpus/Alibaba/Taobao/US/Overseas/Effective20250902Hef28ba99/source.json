@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-taobao-overseas-us-ef28ba9996f91c65",
+  "agreement_id": "alibaba-taobao-overseas-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20240717213501393/20240717213501393.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20240717213501393/20240717213501393.html",
+  "observed_at": "2026-12-19T21:47:28.777030+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2025-09-02",
+  "last_updated_on": "2025-08-26",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "ef28ba9996f91c657de509a996705f5061beba651f546d7d3c73b9db1ebd6927",
+  "normalized_sha256": "188d7d07673e9dc426204cb7dc0a90d8dffeb3a9f55f9030f739ed17ddae4836",
+  "raw_bytes": 158511,
+  "normalized_bytes": 42202,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

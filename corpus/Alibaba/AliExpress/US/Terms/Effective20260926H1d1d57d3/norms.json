@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "5-1-b-2dfd08725b",
+    "id": "AAE01",
+    "article": "5.1(b)",
+    "modality": "义务",
+    "actor": "会员",
+    "when": "访问使用网站和服务",
+    "effect": "陈述仅用于商业目的",
+    "start": 16468,
+    "end": 16555,
+    "span_sha256": "2dfd08725b2fccca498324f54f9e5d1a18002dc86e3631bac13eb825e1a94da2"
+  },
+  {
+    "clause": "12-11-5f153951a4",
+    "id": "AAE02",
+    "article": "12.11",
+    "modality": "范围",
+    "actor": "双方",
+    "when": "争议条款与强行法冲突",
+    "effect": "将相关条文调整至合规所需最小程度，其余继续有效",
+    "start": 65429,
+    "end": 66176,
+    "span_sha256": "5f153951a4660545f7df621f95a69733565af8100a3688f5871496103eb7e614"
+  }
+]

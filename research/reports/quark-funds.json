@@ -1,0 +1,49 @@
+{
+  "file": "research/inventory/quark-funds.md",
+  "label": "夸克 · 书豆与会员费",
+  "service": "Alibaba · Quark balances",
+  "claim": "书豆退款要审查未耗份额、渠道费和收款账户。在途订单的退款裁量与赔偿上限另计。",
+  "title": "Quark Reading Credits, Refunds and Compensation",
+  "summary": "Checks net refunds on unused reading credits, the impact of account closure and the difference between discretion and compensation limits.",
+  "keywords": "夸克 小说 书豆 原路退款 赔偿 会员 违约金",
+  "review": "查现金折算、支付方、手续费、订单履行和账户注销记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "coins": {
+      "section": "一、不能直接提现，还可以申请审核",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkFunds.net",
+        "Lean4Terms.Analysis.Alibaba.QuarkFunds.coin",
+        "Lean4Terms.Analysis.Alibaba.QuarkNovelMember.credit"
+      ]
+    },
+    "close": {
+      "section": "二、先弄清未耗财产，再申请销号",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkFunds.coin",
+        "Lean4Terms.Analysis.Alibaba.QuarkFunds.net"
+      ],
+      "seeAlso": [
+        "quark-closure/waiver"
+      ]
+    },
+    "pending": {
+      "section": "三、同一段落里的不退和可决定退款",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkFunds.refund",
+        "Lean4Terms.Analysis.Alibaba.QuarkDriveNotice.conflict",
+        "Lean4Terms.Analysis.Alibaba.QuarkDriveMember.orders",
+        "Lean4Terms.Analysis.Alibaba.QuarkStudyMember.paid",
+        "Lean4Terms.Analysis.Alibaba.QuarkNovelMember.novel"
+      ]
+    },
+    "cap": {
+      "section": "四、服务费上限不能用展示价代替",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkFunds.unitOfAccount",
+        "Lean4Terms.Analysis.Alibaba.QuarkDriveMember.evidence"
+      ]
+    }
+  }
+}

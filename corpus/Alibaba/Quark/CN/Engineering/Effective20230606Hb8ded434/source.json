@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-engineering-cn-b8ded4344cea7145",
+  "agreement_id": "alibaba-quark-engineering-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230505145405481/20230505145405481.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230505145405481/20230505145405481.html",
+  "observed_at": "2026-12-20T03:48:36.292093+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-06-06",
+  "last_updated_on": "2023-05-30",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "b8ded4344cea7145e58ea770b036377d24e8ae27c5440fde221e832f38535e08",
+  "normalized_sha256": "c0fd739121f68f6aa6914c308fe4863428117932cd37b7e56d625f9b4b6999d0",
+  "raw_bytes": 46482,
+  "normalized_bytes": 9972,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

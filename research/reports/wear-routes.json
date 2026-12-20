@@ -1,0 +1,41 @@
+{
+  "file": "research/inventory/wear-routes.md",
+  "label": "穿戴服务 · 接驾与支付",
+  "service": "Alibaba · Wearable services",
+  "claim": "接驾定位、支付接口调用和通讯录拨号各有独立条件，关闭对象限定后续处理范围。",
+  "title": "Navigation, Payments and Calls on Smart Glasses",
+  "summary": "Separates handoffs to map, payment and telephone providers from visible device responses.",
+  "keywords": "高德 接驾 眼镜 支付宝 通讯录 语音",
+  "review": "核对各功能的实际接收方、授权状态、支付凭证与通讯录清理结果。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "map": {
+      "section": "一、地图在镜片上，导航由谁提供",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearRoutes.navigation",
+        "Lean4Terms.Analysis.Alibaba.WearNavigation.display"
+      ]
+    },
+    "pickup": {
+      "section": "二、上车以后关了汇合引导",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearRoutes.pickup"
+      ]
+    },
+    "pay": {
+      "section": "三、付款码被识别还差什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearRoutes.scan",
+        "Lean4Terms.Analysis.Alibaba.WearSharing.safety"
+      ]
+    },
+    "calls": {
+      "section": "四、拨号前后怎样清联系人",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearRoutes.dial",
+        "Lean4Terms.Analysis.Alibaba.WearCalls.choose"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-youku-rights-cn-2d429c9d8a926273",
+  "agreement_id": "alibaba-youku-rights-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20261013094052209/20261013094052209.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20261013094052209/20261013094052209.html",
+  "observed_at": "2026-12-20T02:11:04.731848+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2026-10-13",
+  "last_updated_on": null,
+  "date_evidence": "页首列明生效日期。其余日期未单列。",
+  "raw_sha256": "2d429c9d8a9262731ec65fa92f2eb5a5b40d11d74ff9c5d6732ed1a665b8b34e",
+  "normalized_sha256": "00e3a78b55c907fb5d1aac90b8aaad362e66ce7416906bed29a15d97a8ab9b44",
+  "raw_bytes": 27984,
+  "normalized_bytes": 3415,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

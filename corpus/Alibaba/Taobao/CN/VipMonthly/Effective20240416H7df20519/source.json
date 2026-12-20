@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-taobao-vipmonthly-cn-7df20519356633c8",
+  "agreement_id": "alibaba-taobao-vipmonthly-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20240416200804843/20240416200804843.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20240416200804843/20240416200804843.html",
+  "observed_at": "2026-12-20T00:14:12.082492+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2024-04-16",
+  "last_updated_on": null,
+  "date_evidence": "页首列明生效日期。其余日期未单列。",
+  "raw_sha256": "7df20519356633c8e5e63e381de61ad3ab29285e3594d011fec7fc21b4679855",
+  "normalized_sha256": "8c7f3402928de4e10b221a1e1709f526ec4cb235e25ce4f83898c240757ca7da",
+  "raw_bytes": 62622,
+  "normalized_bytes": 16969,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

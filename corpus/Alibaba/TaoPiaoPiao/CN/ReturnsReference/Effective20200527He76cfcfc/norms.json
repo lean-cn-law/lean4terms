@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "三-三-7-d2e4da108a",
+    "id": "ATPQ01",
+    "article": "三.三.7",
+    "modality": "效果",
+    "actor": "用户",
+    "when": "订单确认并付款",
+    "effect": "与合作影院成立购买合同，有开发票需求向实际观影影院索要",
+    "start": 3359,
+    "end": 3599,
+    "span_sha256": "d2e4da108aec77ba9b563cf5f505f3975cd7b9c2cc0c02eade52e11760eea520"
+  }
+]

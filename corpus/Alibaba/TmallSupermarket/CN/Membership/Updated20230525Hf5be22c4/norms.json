@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "二-4-a34a6ecb13",
+    "id": "ATS01",
+    "article": "二.4",
+    "modality": "权力",
+    "actor": "会员",
+    "when": "撤回信息授权",
+    "effect": "可随时联系客服取消，不影响此前基于授权的收集使用",
+    "start": 1541,
+    "end": 1608,
+    "span_sha256": "a34a6ecb1323a7ecf03be18b6e7277072b9e3c2108a33e7f07f00151e6c93f7b"
+  },
+  {
+    "clause": "特别提示-32a708bad9",
+    "id": "ATS02",
+    "article": "特别提示",
+    "modality": "例外",
+    "actor": "天猫超市",
+    "when": "取消本协议下授权",
+    "effect": "保留基于相关法律和履约必要的通知类短信电话邮件",
+    "start": 1608,
+    "end": 1675,
+    "span_sha256": "32a708bad955d83b63676f76db55c472f3bfa12699407781b762ae00baa8c49d"
+  }
+]

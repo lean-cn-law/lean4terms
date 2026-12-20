@@ -1,0 +1,24 @@
+{
+  "version": "alibaba-dingtalk-voiceprint-us-d7ebc6ae1fb270f8",
+  "text_sha256": "f79ae84ab8dfa66f8a7244cefc0b6e0ada5f15da5c140caa016e9db8502c9227",
+  "length": 5282,
+  "binding": "723245e0c6887c966fd4be761e6dbf7c814e46d3a07be1ccdc5ecf787cbf8dfd",
+  "rows": [
+    [0, 32, "chrome", "", 0, "0534c5afcc4195d1feadfcf3483a003b2f8ab9420e472b84c6fbb507fb535f0b"],
+    [32, 109, "title", "", 0, "c92ee6879fc3171cf0433f201d700a91e40ef6b6e5e2072d8ae873b46d0b7ae4"],
+    [109, 141, "paragraph", "", 0, "c89b357a30ba15a3457c58ef9edfad53972ace4c4bfe8245dde15ccaaff00551"],
+    [141, 164, "heading", "1.", 0, "55962c35226e8b9713f6f5db38ffe8d55139ab080336cf7190a430f6a9e047f5"],
+    [164, 906, "number", "1.1", 0, "44861a25826ad6e9223681ef8bf25e72161d38b3a16094473c97274020c75dec"],
+    [906, 1092, "paragraph", "", 0, "511e3e5f52cd058ecb8d4a38718924e704e80e33aa4b687a02e9a2cbf846828a"],
+    [1092, 1753, "number", "1.2", 0, "3306f4fb2296112841138ab478e5c93f4ba673753c9e8ee4575ace7530767c2f"],
+    [1753, 1787, "heading", "2.", 0, "6373ca57916f3b1b89840c81ba6c291cb92efa033c296479e5abf04d8ee69832"],
+    [1787, 2477, "number", "2.1", 0, "d18a4fa4b776ff43b4e5708100e6adfd0a2dfdfa04035e979da5eb61d5c57fff"],
+    [2477, 3031, "number", "2.2", 0, "eaddaafd7ba07a84568ac5142bdfe333d92d58695ef608b969991467e3548681"],
+    [3031, 3540, "number", "2.3", 0, "57f3310de88fc261c19bd29de117cef670a1d274fa98dcd9a470ca24cb54dccf"],
+    [3540, 4096, "number", "2.4", 0, "907b6b94fbeb36bad2a3033cd126e8a1057b448be70f444798ad96f223fa6445"],
+    [4096, 4695, "number", "2.5", 0, "7e1a4e7fbcb7aa015ccb6ea618f07c5baa80e2006a21a04cd2305e225ac3550f"],
+    [4695, 5139, "number", "2.6", 0, "767456dcc1ab273b4cc8a87a16a4bf68ab56e1d6233988a9ce9e7dbec6babf5a"],
+    [5139, 5279, "paragraph", "", 0, "d7637bb55f77abb37b028afbeda79a0e784cb862970363e237817e6c7e0b686f"],
+    [5279, 5282, "chrome", "", 0, "3490bfc74264cd9803ef64604baf6584eaa9a89f495c990c83ab4b500e141de1"]
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "2-85001cbded",
+    "id": "ADFR01",
+    "article": "§2",
+    "modality": "禁止",
+    "actor": "平台",
+    "when": "仅点击评价未选择优化",
+    "effect": "不得用听记内容优化，仅匿名统计",
+    "start": 2518,
+    "end": 2866,
+    "span_sha256": "85001cbdeddfce7e215747821a7bce1ae2e376b80ae09e304df99bcc69325725"
+  }
+]

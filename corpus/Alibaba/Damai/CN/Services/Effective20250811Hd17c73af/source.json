@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-damai-services-cn-d17c73af2a2d2543",
+  "agreement_id": "alibaba-damai-services-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20240408162722609/20240408162722609.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20240408162722609/20240408162722609.html",
+  "observed_at": "2026-12-19T21:38:40.120450+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-08-11",
+  "last_updated_on": "2025-08-04",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "d17c73af2a2d25436501ad9e0fd142635dbae638ad396446f8a75163fec3a449",
+  "normalized_sha256": "1eab81a1c1d2b3bceead22bab1bd12222ba0996443c8dcef2482f73a0dda71be",
+  "raw_bytes": 84400,
+  "normalized_bytes": 25973,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

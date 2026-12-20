@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "3-6-1-82013cd9d9",
+    "id": "AQDL01",
+    "article": "3.6.1",
+    "modality": "效果",
+    "actor": "用户",
+    "when": "注销本产品账号",
+    "effect": "一并注销千问账号，关联产品数据权益内容随之清理",
+    "start": 3476,
+    "end": 3627,
+    "span_sha256": "82013cd9d9173829d50631e77441a935194aad621e64dd990c2ef1d8daeefe9b"
+  },
+  {
+    "clause": "4-1-17-de4c4d8674",
+    "id": "AQDL02",
+    "article": "4.1.17",
+    "modality": "范围",
+    "actor": "用户",
+    "when": "开启环境感知",
+    "effect": "默认开启灵感画集，本地彩照须手动上传才作云端AI分析",
+    "start": 9982,
+    "end": 10124,
+    "span_sha256": "de4c4d8674c76c2758a590f51587dffaa1362ef88a76e3f8398c9a830c46d7c8"
+  }
+]

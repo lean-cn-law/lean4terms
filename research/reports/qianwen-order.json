@@ -1,0 +1,50 @@
+{
+  "file": "research/inventory/qianwen-order.md",
+  "label": "千问 · 代付和订单中断",
+  "service": "Alibaba · Qianwen Agent",
+  "claim": "停止助手当前动作后，已由第三方接收并继续处理的订单仍可能完成。",
+  "title": "Qianwen Scheduled Orders and Emergency Stops",
+  "summary": "Separates authorization to schedule a payment, passwordless limits, interruption, order receipts and provider assistance.",
+  "keywords": "千问 智能体 闪购 代付 中断 订单 定时 免密",
+  "review": "核对授权页面、第三方实际回执、商家退单和争议处理规则。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "payment": {
+      "section": "一、定了任务，谁确认付款",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenOrder.approvals",
+        "Lean4Terms.Analysis.Alibaba.QianwenAgent.blanket"
+      ]
+    },
+    "authority": {
+      "section": "二、概括授权能追认什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenOrder.ratification"
+      ]
+    },
+    "stop": {
+      "section": "三、停下助手与撤回订单有多远",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenOrder.interrupted",
+        "Lean4Terms.Analysis.Alibaba.QianwenAgent.pending"
+      ]
+    },
+    "binding": {
+      "section": "四、解除登录绑定以后",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenOrder.unlinked",
+        "Lean4Terms.Analysis.Alibaba.QianwenPrivacy.orders",
+        "Lean4Terms.Analysis.Alibaba.QianwenAgent.binding"
+      ]
+    },
+    "routes": {
+      "section": "五、外卖数据到了哪里",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QianwenOrder.channels",
+        "Lean4Terms.Analysis.Alibaba.QianwenComponents.mobile",
+        "Lean4Terms.Analysis.Alibaba.QianwenInterfaces.channels"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-tmallglobal-purchase-cn-bdad34f314595776",
+  "agreement_id": "alibaba-tmallglobal-purchase-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/platform_service/20220801095031680/20220801095031680.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/platform_service/20220801095031680/20220801095031680.html",
+  "observed_at": "2026-12-19T21:39:37.560279+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "在本版购买须知正文中未见独立发布、更新或生效日期。未将网址中的编号当作日期。",
+  "raw_sha256": "bdad34f3145957762a89e2cbbf3545d50b3afa908a312bd68425c6cd75483a33",
+  "normalized_sha256": "aed205bbb76929c2765b5ee5eb20738a0e0f923db834c8e703be3d9e7af9b2bf",
+  "raw_bytes": 18348,
+  "normalized_bytes": 2410,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

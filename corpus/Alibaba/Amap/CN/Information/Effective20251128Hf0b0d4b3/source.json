@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-amap-information-cn-f0b0d4b3c09c30bb",
+  "agreement_id": "alibaba-amap-information-cn",
+  "official_url": "https://cache.gaode.com/activity/lowcode/h5/oTmm0mZQ/index.html",
+  "retrieval_url": "https://cache.gaode.com/activity/lowcode/h5/oTmm0mZQ/index.html",
+  "observed_at": "2026-12-20T00:13:50.516232+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-11-28",
+  "last_updated_on": "2025-11-21",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "59105763fbcb2fd00c2d0e21c8e2291b3ff8fa164bb753396309a0f05337a1fa",
+  "normalized_sha256": "a46725995502a4e13650f8f07e69e8145e2eb08682f005792efeb3eaa730b490",
+  "raw_bytes": 4817,
+  "normalized_bytes": 19964,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract",
+  "rendered_sha256": "f0b0d4b3c09c30bb2987f3ed78ea9a9f3016d83c850ad0ff02b3902e7ca953df",
+  "rendered_bytes": 257779,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T00:14:25.519868+08:00。"
+}

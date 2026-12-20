@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-alibabacom-freemembership-cn-3deef6568ee03758",
+  "agreement_id": "alibaba-alibabacom-freemembership-cn",
+  "official_url": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=5394&cId=1298#/rule/detail?ruleId=5394&cId=1298",
+  "retrieval_url": "https://rulechannel.alibaba.com/icbu?type=detail&ruleId=5394&cId=1298#/rule/detail?ruleId=5394&cId=1298",
+  "observed_at": "2026-12-20T06:18:12.408559+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2019-10-09",
+  "last_updated_on": "2019-10-04",
+  "date_evidence": "英文页指向的中文页自列更新及生效时间。标题旁 2017 时间类型未明。历史版本及导航另存，不以该页证明英文现行版内容。其余日期未单列。",
+  "raw_sha256": "0dbf0c3e645dafba5dcbf77e03424a6b221fa8e54a0406c9174f971f70837b52",
+  "normalized_sha256": "3a09a290fd69cb17bc84ca89fc25d41a12d46c10e52e952c25b44fa5b6af0709",
+  "raw_bytes": 258937,
+  "normalized_bytes": 68708,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "scope",
+  "rendered_sha256": "3deef6568ee037587fde9da99e9d81f9b2ca794960f9c7cca29d0d96cee2dc00",
+  "rendered_bytes": 837435,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T06:18:21.144127+08:00。"
+}

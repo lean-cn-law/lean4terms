@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "五-五-1-3e386456f7",
+    "id": "AQT01",
+    "article": "五.五.1",
+    "modality": "义务",
+    "actor": "千问",
+    "when": "用户提交注销申请",
+    "effect": "提交后十五日内处理完成",
+    "start": 12828,
+    "end": 12928,
+    "span_sha256": "3e386456f739a5b9c3f47342e55f3e6c6071ec35e0ed320fdca8c03334c8fe9a"
+  }
+]

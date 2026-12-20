@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-permissions-cn-d6616466f1180c26",
+  "agreement_id": "alibaba-dingtalk-permissions-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_permission_description/20240425103034314/20240425103034314.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_permission_description/20240425103034314/20240425103034314.html",
+  "observed_at": "2026-12-20T08:43:59.828042+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "列2026年4月21日版本，未标该日是否更新、生效或发布。国际站所引英文页也链接此中文页。",
+  "raw_sha256": "d6616466f1180c265570326c5e2409ca804f458a15ea1382f8c033a4d709fd17",
+  "normalized_sha256": "3841be06e193925c73c70514c582012a84069e35de28715ece486a57c47b6db6",
+  "raw_bytes": 227672,
+  "normalized_bytes": 12204,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

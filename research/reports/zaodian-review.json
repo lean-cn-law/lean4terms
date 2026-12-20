@@ -1,0 +1,55 @@
+{
+  "file": "research/inventory/zaodian-review.md",
+  "label": "造点 · 举报与反通知",
+  "service": "Alibaba · Zaodian and Quark complaints",
+  "claim": "同一张图分两处传播时，入口、通知资格、发布者的动作及平台恢复决定需要分别追踪。",
+  "title": "Zaodian Reports and Quark Counter-notices",
+  "summary": "Tests service-specific intake, missing evidence, uploader obligations, counter-notices and alternative readings of a publishing exception.",
+  "keywords": "造点 夸克 网盘 侵权 反通知 禁用 恢复",
+  "review": "核对内容位置、通知版本、转送记录、账号风险及恢复回执。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "entry": {
+      "section": "一、入口决定能否定位对象",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ZaodianReview.intake",
+        "Lean4Terms.Analysis.Alibaba.QuarkComplaint.copies",
+        "Lean4Terms.Analysis.Alibaba.QuarkAI.notice"
+      ]
+    },
+    "valid": {
+      "section": "二、同一份欠缺材料的通知",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ZaodianReview.review",
+        "Lean4Terms.Analysis.Alibaba.QuarkComplaint.routes",
+        "Lean4Terms.Analysis.Alibaba.ZaodianReview.notProven"
+      ]
+    },
+    "appeal": {
+      "section": "三、直接处置、反通知与恢复",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ZaodianReview.appeal",
+        "Lean4Terms.Analysis.Alibaba.QuarkComplaint.counter"
+      ]
+    },
+    "mask": {
+      "section": "四、目的正当就能发布吗",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ZaodianReview.masking",
+        "Lean4Terms.Analysis.Alibaba.ZaodianConduct.exception"
+      ]
+    },
+    "account": {
+      "section": "五、账号风险会扩大处置吗",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ZaodianReview.continuedRisk",
+        "Lean4Terms.Analysis.Alibaba.ZaodianConduct.risk",
+        "Lean4Terms.Analysis.Alibaba.ZaodianTerms.exit"
+      ],
+      "seeAlso": [
+        "quark-closure/version"
+      ]
+    }
+  }
+}

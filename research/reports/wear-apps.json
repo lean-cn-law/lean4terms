@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/wear-apps.md",
+  "label": "穿戴应用 · 关闭和下架",
+  "service": "Alibaba · Wearable apps",
+  "claim": "终端用户关权限、开发者申诉和终止后清理有各自的触发事实与相对义务。",
+  "title": "Wearable Apps, Developer Duties and Removal",
+  "summary": "Pairs user and developer clauses on past records, emergency measures, licensing and retention.",
+  "keywords": "开发者 个人 SDK 应用 下架 申诉 日志",
+  "review": "核对应用所用权限、历史数据接收方、收件记录及日志的法定保留根据。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "rights": {
+      "section": "一、权限关闭后的第一封请求",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearApps.independent",
+        "Lean4Terms.Analysis.Alibaba.WearDeveloper.roles"
+      ]
+    },
+    "notice": {
+      "section": "二、紧急下架时有几种通知",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearApps.notice",
+        "Lean4Terms.Analysis.Alibaba.WearDeveloper.offboarding"
+      ]
+    },
+    "retention": {
+      "section": "三、停用、终止、下架和日志各算一次",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearApps.retained",
+        "Lean4Terms.Analysis.Alibaba.WearDeveloper.termination"
+      ]
+    },
+    "license": {
+      "section": "四、能开发，能否把生成文档用于营销",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearApps.license",
+        "Lean4Terms.Analysis.Alibaba.QwenWear.trade"
+      ]
+    }
+  }
+}

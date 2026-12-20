@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "5-5-3-56d0ae94c3",
+    "id": "ACLP01",
+    "article": "5.5.3",
+    "modality": "义务",
+    "actor": "平台",
+    "when": "用户主动注销",
+    "effect": "依法和监管另规外停止服务并删或匿名化",
+    "start": 12058,
+    "end": 12133,
+    "span_sha256": "56d0ae94c3acbb0b50cc4783c96de5aab217184258a683875b55627f4ef3f0ac"
+  }
+]

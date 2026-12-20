@@ -1,0 +1,46 @@
+{
+  "file": "research/inventory/genie-store.md",
+  "label": "天猫精灵 · 注销与开票",
+  "service": "Alibaba · Tmall Genie store",
+  "claim": "注销等待期与三十日开票期可重叠。保存原订单不保证重新登录、查看或提交申请。",
+  "title": "Tmall Genie Store Invoices after Closure",
+  "summary": "Compares two order clocks, the loss of a filing route, retention and a verified alternative. It also separates payers from recipients and dispatch from payment.",
+  "keywords": "天猫精灵 商城 注销 开票 代付 收件人 退款 异常订单",
+  "review": "核对订单完成与收货时间、售后状态、支付账户、登录能力及替代提交记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "interval": {
+      "section": "一、先核对两只时钟",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieReceipt.twoTests",
+        "Lean4Terms.Analysis.Alibaba.GenieReceipt.interval",
+        "Lean4Terms.Analysis.Alibaba.GenieReceipt.boundaries",
+        "Lean4Terms.Analysis.Alibaba.GenieStorePrivacy.fifteen"
+      ]
+    },
+    "archive": {
+      "section": "二、保存三年解决不了入口问题",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieReceipt.alternative",
+        "Lean4Terms.Analysis.Alibaba.GenieStorePrivacy.archive",
+        "Lean4Terms.Analysis.Alibaba.GenieStore.invoice"
+      ]
+    },
+    "dispatch": {
+      "section": "三、代付、出库和缺货分开判断",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieReceipt.severalPeople",
+        "Lean4Terms.Analysis.Alibaba.GenieStore.contract",
+        "Lean4Terms.Analysis.Alibaba.GenieStorePrivacy.shipping"
+      ]
+    },
+    "charges": {
+      "section": "四、异常订单和退货成本",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.GenieStore.wording",
+        "Lean4Terms.Analysis.Alibaba.GenieStore.returnFees"
+      ]
+    }
+  }
+}

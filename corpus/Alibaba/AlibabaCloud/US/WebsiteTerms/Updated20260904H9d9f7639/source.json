@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacloud-websiteterms-us-9d9f7639c17d3db5",
+  "agreement_id": "alibaba-alibabacloud-websiteterms-us",
+  "official_url": "https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-terms-of-use-alibaba-cloud-international-website-terms-of-use",
+  "retrieval_url": "https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-terms-of-use-alibaba-cloud-international-website-terms-of-use",
+  "observed_at": "2026-12-19T21:41:51.809401+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-09-04",
+  "date_evidence": "页首列明更新日期。其余日期未单列。",
+  "raw_sha256": "9d9f7639c17d3db5a5bc41f94002766dd513f9d32c10d6d7bd13a854139faa2e",
+  "normalized_sha256": "c67a4f05a61f691210b4af36b2a1ae8cedbaeca592f3e4240766c9434d045580",
+  "raw_bytes": 37191,
+  "normalized_bytes": 26566,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

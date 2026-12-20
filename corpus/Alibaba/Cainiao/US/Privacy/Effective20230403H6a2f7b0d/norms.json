@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "Scope-b21c578113",
+    "id": "ACUE01",
+    "article": "Scope",
+    "modality": "范围",
+    "actor": "菜鸟国际",
+    "when": "从大陆和另列地区以外使用门户或服务",
+    "effect": "适用国际政策，另按地区分附录",
+    "start": 1747,
+    "end": 1938,
+    "span_sha256": "b21c578113b65545b981aa1e043506170f8d7d4ff1fd5fbf3a5b08c303260571"
+  },
+  {
+    "clause": "E-e63f81b89a",
+    "id": "ACUE02",
+    "article": "E",
+    "modality": "义务",
+    "actor": "杭州菜鸟供应链",
+    "when": "不再必要或法定保存期届满",
+    "effect": "删除或匿名化，暂不能处理的安全存储并隔离",
+    "start": 10782,
+    "end": 11326,
+    "span_sha256": "e63f81b89a508b19093b2b83aef2136822a4094ff9023ba0f7def06274322be2"
+  },
+  {
+    "clause": "California-1cd4a8e5b2",
+    "id": "ACUE03",
+    "article": "California",
+    "modality": "范围",
+    "actor": "菜鸟",
+    "when": "加州居民且处理适用相应规则",
+    "effect": "附录提供特定说明，不扩张到美国全部用户",
+    "start": 21882,
+    "end": 22252,
+    "span_sha256": "1cd4a8e5b2066efac34dcf15590e409cd23873cd6eb2f37cc221260f2eb99f5e"
+  }
+]

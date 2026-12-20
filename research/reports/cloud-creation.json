@@ -1,0 +1,42 @@
+{
+  "file": "research/inventory/cloud-creation.md",
+  "label": "阿里云国际站 · 成果与许可",
+  "service": "Alibaba · Rights in cloud outputs",
+  "claim": "上传数据、工作簿、模型输出和服务使用权分属不同对象。平台不主张权利、让与已有权益和允许集成的条件不同。",
+  "title": "Sharing Workbooks, Model Outputs and Application Features",
+  "summary": "Quick BI separates data from workbooks. Aidge and Wanxiaozhi address rights the provider actually holds. A Lingma heading and Qoder CN condition point to different products.",
+  "keywords": "阿里云 Quick BI 版权 模型输出 Aidge 万小智 灵码 Qoder",
+  "review": "核实数据和成果边界、实际权利人、请求与交付对象、转授权许可、产品名称和用户身份。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "workbook": {
+      "section": "一、获分享者可以复制数据，制作人仍受工作簿用途限制",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCreation.workbook",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.workbook"
+      ]
+    },
+    "assignment": {
+      "section": "二、平台不主张输出所有权，用户拿到了什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCreation.assignment",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.rights"
+      ]
+    },
+    "integration": {
+      "section": "三、下游客户使用功能和取得服务资格的界线",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCreation.integrate",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.aidge"
+      ]
+    },
+    "name": {
+      "section": "四、标题是灵码，正文点名 Qoder CN",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudCreation.productName",
+        "Lean4Terms.Analysis.Alibaba.CloudInternationalProducts.qoder"
+      ]
+    }
+  }
+}

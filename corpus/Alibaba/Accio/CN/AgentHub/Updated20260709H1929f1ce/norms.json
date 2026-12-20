@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "4-2-4cfc1ef374",
+    "id": "ADXH01",
+    "article": "4.2",
+    "modality": "效果",
+    "actor": "用户",
+    "when": "删除内容或注销",
+    "effect": "许可终止，保留他人合法引用使用、法律保留和技术所需时间三项例外",
+    "start": 2240,
+    "end": 2332,
+    "span_sha256": "4cfc1ef3743a55a1b0cc7ddbd9c15a11094941a8333f9c2585e32e0ea2ded537"
+  }
+]

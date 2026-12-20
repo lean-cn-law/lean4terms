@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "四-五-1-c3b8659ef5",
+    "id": "AKCP01",
+    "article": "四.五.1",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "登录夸克",
+    "effect": "可按所列路径提交账户注销申请",
+    "start": 6903,
+    "end": 6958,
+    "span_sha256": "c3b8659ef57b887e8c3ac244a306c44cdc5816deb519aed69541c46887033c02"
+  }
+]

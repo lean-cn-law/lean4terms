@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacloud-privacy-us-d2435eff4ce954f8",
+  "agreement_id": "alibaba-alibabacloud-privacy-us",
+  "official_url": "https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy",
+  "retrieval_url": "https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy",
+  "observed_at": "2026-12-20T09:42:55.722566+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-08-27",
+  "last_updated_on": "2026-09-04",
+  "date_evidence": "页首更新日期晚于文末 Updates 所列的政策生效日。后者紧随韩国附录，适用范围须结合地区和当时页面另核。保留历史链接表。其余日期未单列。",
+  "raw_sha256": "d2435eff4ce954f880c0e88f46c88feabdb493ae305751421039e284172568f7",
+  "normalized_sha256": "c592f3801ecfb9dac0709f90479ea7b5a1e1b418f76c9a7d258faac08c844cb2",
+  "raw_bytes": 81332,
+  "normalized_bytes": 52683,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

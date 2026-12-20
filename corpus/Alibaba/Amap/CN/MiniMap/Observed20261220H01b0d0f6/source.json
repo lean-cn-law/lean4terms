@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-amap-minimap-cn-01b0d0f6a9903118",
+  "agreement_id": "alibaba-amap-minimap-cn",
+  "official_url": "https://cache.gaode.com/activity/lowcode/h5/4rwgoEfG/index.html",
+  "retrieval_url": "https://cache.gaode.com/activity/lowcode/h5/4rwgoEfG/index.html",
+  "observed_at": "2026-12-20T00:15:24.787446+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "地图小程序服务协议，未见版本日期。",
+  "raw_sha256": "9424f56fe467acdd1449c053cc4d22682be74896fb101bb101d570502dab8834",
+  "normalized_sha256": "4be9cd9c777d89d1ebe047847b0e63261e7e031ae229ae660606c300fadae8b4",
+  "raw_bytes": 4634,
+  "normalized_bytes": 39052,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract",
+  "rendered_sha256": "01b0d0f6a990311849b37ddddafa94590e54aef2d3f9faefff6ca0c059b2f0e4",
+  "rendered_bytes": 122151,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T00:16:07.437647+08:00。"
+}

@@ -1,0 +1,49 @@
+{
+  "file": "research/inventory/uc-web.md",
+  "label": "UC · 英文服务与数据",
+  "service": "Alibaba · UCWeb",
+  "claim": "长期未登录与未使用可分离，笔记限制有特定对象，是否只付过其他项目费用会改变上限解释。",
+  "title": "UCWeb Accounts, Data and Liability Limits",
+  "summary": "For adults actually subject to this English edition, separates sign-in from use, AI notes from chat and payments for other software from the fee in dispute.",
+  "keywords": "UCWeb 美国 UC Mini Turbo 隐私 录音 上限",
+  "review": "先核美国实际版本与功能，再查登录记录、资料种类、付款对象及本地强制规则。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "inactive": {
+      "section": "一、持续浏览仍可能触发删号条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCWebData.signedOut",
+        "Lean4Terms.Analysis.Alibaba.UCWebPrivacy.oldAccount"
+      ]
+    },
+    "privacy": {
+      "section": "二、头像和无痕记录的用途",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCWebData.avatar",
+        "Lean4Terms.Analysis.Alibaba.UCWebData.browserStorage",
+        "Lean4Terms.Analysis.Alibaba.UCGlobal.identity",
+        "Lean4Terms.Analysis.Alibaba.UCWebPrivacy.website",
+        "Lean4Terms.Analysis.Alibaba.UCPrivacy.privateMode"
+      ]
+    },
+    "notes": {
+      "section": "三、笔记录音和聊天输出分开追踪",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCWebData.recording",
+        "Lean4Terms.Analysis.Alibaba.UCPrivacy.training",
+        "Lean4Terms.Analysis.Alibaba.UCWebPrivacy.notes",
+        "Lean4Terms.Analysis.Alibaba.UCGlobal.cloud",
+        "Lean4Terms.Analysis.Alibaba.UCBrowser.prompt"
+      ]
+    },
+    "limits": {
+      "section": "四、付费项目影响哪一个上限",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCWebData.caps",
+        "Lean4Terms.Analysis.Alibaba.UCGlobal.fees",
+        "Lean4Terms.Analysis.Alibaba.UCGlobal.trial"
+      ]
+    }
+  }
+}

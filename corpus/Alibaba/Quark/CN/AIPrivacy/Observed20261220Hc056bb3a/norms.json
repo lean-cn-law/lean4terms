@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "二-9-3-b9b1837c68",
+    "id": "AKS01",
+    "article": "二.9.3",
+    "modality": "可能",
+    "actor": "用户",
+    "when": "自选简历润色",
+    "effect": "部分功能可能由受托技术商提供，可输入描述性内容生成规范表述",
+    "start": 2766,
+    "end": 2871,
+    "span_sha256": "b9b1837c682cbf236e3e8db26a39ade2d29e1ba5a83f42d26335ac8d91dd697f"
+  }
+]

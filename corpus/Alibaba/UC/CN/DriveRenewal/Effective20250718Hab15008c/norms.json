@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "1-4-3-6de1ee2247",
+    "id": "AUR01",
+    "article": "1.4.3",
+    "modality": "效果",
+    "actor": "UC公司",
+    "when": "选择终止前的扣款委托",
+    "effect": "仍有效且依指令在取消完成前所扣费用不退不补",
+    "start": 2983,
+    "end": 3049,
+    "span_sha256": "6de1ee2247df4bea6944576366bc1dac07456d113824f17b10768533fbbdf6cf"
+  }
+]

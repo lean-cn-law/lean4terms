@@ -1,10 +1,12 @@
-import Lean4Terms.Domains.Terms.Vocabulary
+import Lean4Terms.Domains.Terms.VocabularyFacts
+import Lean4Terms.Domains.Terms.VocabularyActions
 
 namespace Lean4Terms.Agreements
 
 inductive Party where
   | user | provider | organization | external | minor | guardian | otherUser
-  | group | authority | userOrThird | anyone | parties
+  | group | authority | userOrThird | anyone | parties | administrator
+  | station | carrier | organizer
   deriving BEq, Repr
 
 inductive Force where
@@ -14,12 +16,161 @@ inductive Force where
 
 inductive Way where
   | direct | allow | authorize | assist | make | copy | publish | distribute | resistSpread | erase
+  | upload | transmit | store | download | share | useSoftware | encourage | instruct | consent
+  | input | post | modify | induce | deploy | scan | shoot | convert | output
   deriving BEq, Repr
 
 inductive Reading where
   | common | separateIdle | jointIdle | posted | uploaded | independentBans | purposeLimited
-  | eitherLicense
-  | reviewFirstOnly | reviewAppliesToBoth
+  | eitherLicense | independentGrounds | publicInterestRequired
+  | permitOnlySpecificUse | permitAlsoExtendsScope
+  | literalPolicy | agreementSelfReference | unlessStopped | unlessObjecting
+  | browseAndBuy | browseOrBuy | safeguardBoth | safeguardConsentOnly
+  | eitherResponseMissing | bothResponsesMissing
+  | reviewFirstOnly | reviewAppliesToBoth | neverUsed
+  | reportSuffices | violationRequired | separateDownload | commonMethod
+  | printedReference | currentParagraph | independentAdmin | triggeredAdmin
+  | rightOnIncrease | conditionalCancellation
+  | fromNextDay | includingCompletion | includeBothEnds
+  | allRefunds | markedRefunds | shipAndHandle | shipOrHandle
+  | lawfulAndNecessary | lawfulOrNecessary
+  | uncheckedExit | remainingInterests | directClearance | followingWaiver
+  | wordDuration | digitDuration
+  | noReplyOrApproval | neitherReplyNorApproval
+  | absenceOfBoth | absenceOfJointUse | literalBan | writtenException
+  | anyLinkedOrder | pendingLinkedOrder | verificationClock | requestClock
+  | cumulativeVenues | overseasCarveout | timelySubmission | missedSubmission
+  | allCustomers | entityWarranties | countRequests | countService
+  | lawAndConsent | lawOrConsent | legalTrigger | managementTrigger
+  | eitherDelay | combinedDelay | allUnproven | ordinaryUnproven
+  | excludePlatformProof | excludeTransaction | distinctShapes | allShapes
+  | thresholdInclusive | thresholdStrict | invoiceAlways | invoiceIfIssued
+  | gapOnly | generalOverride | anyViolation | jointViolation
+  | eitherLock | bothLocks
+  | returnAlways | hostVoids
+  | exactlyThreeIncluded | strictlyEarlier
+  | beforeDispatch | beforeDelivery
+  | consentRequested | consentSecured
+  | visibleOnly | bothMarks
+  | carveOutAll | carveOutDisclaimer
+  | allDownloads | licensedInstall
+  | literalBaidu | storeAccount
+  | paidShortage | uponCancellation
+  | idleDaysNeither | idleDaysJoint
+  | idleMonthsNeither | idleMonthsJoint
+  | noGrant | uncertainGrant
+  | cancelChosen | cancelCompleted
+  | literalAdult | intendedMinor
+  | noThresholdAmount | noExtraSteps
+  | anyPayment | sameSoftware
+  | asAgent | independentExample
+  | anyIdle | neitherActive
+  | fromSixth | rollingWeek
+  | countMany | countExcess
+  | verificationAndOther | verificationOrOther
+  | applicationWaiver | completedWaiver
+  | otherPresent | otherAbsent
+  | onlyImageEdits | anyServerUpload
+  | previousDate | elapsedDay
+  | multiLogin | oneDeviceOneSession
+  | atLeastTwoPhones | moreThanTwoPhones
+  | atLeastThreeDevices | moreThanThreeDevices
+  | requestGrant | impliedGrant
+  | allServiceData | reservedData
+  | contactAsPrinted | complaintByAnalogy
+  | literalRequest | omittedNegation
+  | directReference | limitedUse
+  | postedOnly | followsUpload
+  | purposeSuffices | maskingFirst
+  | bothNeedReport | riskIndependent
+  | positiveBalance | unconfirmedBalance
+  | jointAttribution | eitherAttribution
+  | noticeAsReceived | validNoticeOnly
+  | zeroCap | payingOnly
+  | scopeAuthorization | resultAuthorization
+  | paymentStepOnly | allStepsOfPayment
+  | lastDayStart | termExpiry
+  | feedbackIncludesConversation | feedbackOnly
+  | minimumEither | higherAge
+  | confirmIfRequired | bothIfRequired
+  | currentSwitch | collectionSwitch
+  | firstDefault | resetDefault
+  | closedBands | upperBand | lowerBand
+  | expressUSLiteral | expressUSContext
+  | expiryAlone | noticeOrDemand
+  | originalReceipt | silenceExpiry
+  | sameNumber | crossReference
+  | onePartyLate | bothPartiesLate
+  | anyEnd | continuedNeed
+  | wholesaleAndResale | wholesaleOrResale
+  | bothChecks | eachMissingOnly
+  | courtAll | courtResidual
+  | literalRole | omittedNot
+  | siteOnly | resellerRoute
+  | listedMethods | listedAddresses
+  | wholeSubscription | futureMonths
+  | directInstruction | recurringMandate
+  | noPaymentEver | noRecentPayment
+  | articleEightOnly | crossReferencedContacts
+  | recordingBoth | recordingEither
+  | stopOpportunity | literalOmission
+  | exceptionNeedsSeparate | policyIndependent
+  | neitherChallenge | oneMissingChallenge
+  | agreementOrNecessaryCompliant | complianceAlways
+  | detectedAlone | writtenTrigger
+  | mobileAll | mobilePersonal
+  | allRecordingFiles | cloudRecordingOnly
+  | atTargetThirtyThree | aboveTargetThirtyThree
+  | commitmentOnly | agreementSufficient
+  | customerAgreement | dataSubjectAgreement
+  | allThirdParties | listedSharingExceptions
+  | californiaResidence | residenceAndPresence
+  | modeOnly | brandAlways
+  | noticeOnWeb | advanceOnBoth
+  | allNeedBurden | occupationNeedsBurden
+  | chargeOnAction | chargeOnProven
+  | independentReturn | qualityDetailOnly
+  | rawUseBroad | derivedOnly
+  | notesInventory | dingInventory
+  | imageLiteral | convertedSpeech
+  | consentLimitsAll | consentLimitsHandling
+  | consentAppliesToDelegation | standAloneDelegation
+  | paidBreachOnly | paidUseAlone
+  | automaticRecovery | selectedRecovery
+  | verifiedMember | inviteDefined
+  | headingConsequence | idleDecision
+  | noRawStorage | noOtherPurpose
+  | repeatedExcess | repeatedOrExcess
+  | continuationOnly | impliedLimitedLicense
+  | postCapLiteral | membershipCap
+  | renewBySeventh | renewWithinSeven
+  | cloudTrigger | cloudExercise
+  | arrearsOnly | arrearsTermination
+  | windowOnDebt | windowOnPause
+  | queueAtRecovery | queueAtArrears
+  | gatewayDeemed | gatewayContinued
+  | lossBySubject | lossByBreach
+  | clusterParallel | writtenSwitch
+  | separateAdvisor | planRequired
+  | necessaryTransfer | allSafeguards
+  | trainExpress | trainCarveout
+  | innovationInput | innovationData
+  | spaceNoticePower | spaceNoticeDuty
+  | mirrorCapWhole | mirrorCapWarranty
+  | channelListed | channelTopic
+  | backupPossible | backupExcluded
+  | moreThanOneStream | moreThanTwoStreams
+  | obstructionLast | obstructionAll
+  | senderLiteral | senderContext
+  | voiceRefuseBoth | voicePermit
+  | namedAVDS | websiteInspection
+  | holdOnLapse | holdOnSuspension
+  | allNodeCopies | exceptIncidental
+  | allAgentRegions | residualAgentRegions
+  | titleLingma | namedQoder
+  | certificateFinding | certificateDecision
+  | recordAll | recordLocal
+  | allAutoCalls | intrusiveAutoCalls
   deriving BEq, Repr
 
 /-- A valuation describes one transaction and object, not all users or all works. -/
@@ -167,12 +318,16 @@ def Agreement.checked (a : Agreement) : Bool :=
   !a.clauses.isEmpty && a.clauses.all fun c ↦
     if c.rules.isEmpty then !c.reason.isEmpty else c.reason.isEmpty && c.rules.all Rule.checked
 
-/-- Multiple independent grounds for the same directed action form a disjunction.
+/-- Independent grounds for the selected action form a disjunction. Omitting
+    `toward` asks whether there is any counterpart. Supply it when distinguishing,
+    for example, a report to an authority from a notice to a user.
     A missing rule gives no answer, even when every other rule was inspected. -/
 def Clause.scope (c : Clause) (actor : Party) (force : Force) (act : Action)
-    (s : Evidence) (view : Reading := .common) (way : Way := .direct) : Truth :=
+    (s : Evidence) (view : Reading := .common) (way : Way := .direct)
+    (toward : Option Party := none) : Truth :=
   let rs := c.rules.filter fun r ↦
     r.actor == actor && r.force == force && r.action == act && r.way == way &&
+      (toward.isNone || toward == some r.counterpart) &&
       (r.reading == .common || r.reading == view)
   if rs.isEmpty then .unknown else
     rs.foldl (fun v r ↦ either v (r.gate.eval s)) .no
@@ -196,13 +351,16 @@ def Agreement.unresolved (a : Agreement) (bindings : List Binding) : List (Nat �
     !bindings.any fun b ↦
       b.start == start && b.reference == key && !b.version.isEmpty && b.verifiedScope == .yes
 
-def Clause.preference (c : Clause) (act : Action) (s : Evidence) (binding : Binding) : Truth :=
-  let localScope := c.scope .provider .priority act s
-  let linked := c.rules.any fun r ↦
-    r.force == .priority && r.action == act && r.takesPriority.contains binding.reference
+def Clause.preference (c : Clause) (act : Action) (s : Evidence) (binding : Binding)
+    (view : Reading := .common) (actor : Party := .provider) : Truth :=
+  let localScope := c.scope actor .priority act s view
+  -- Scope and reference must belong to the same operative rule.
+  let linked := c.rules.filter fun r ↦
+    r.actor == actor && r.force == .priority && r.action == act && r.way == .direct &&
+      (r.reading == .common || r.reading == view) && r.takesPriority.contains binding.reference
   if localScope == .no then .no
-  else if !linked || binding.start != c.start || !c.needs.contains binding.reference ||
+  else if linked.isEmpty || binding.start != c.start || !c.needs.contains binding.reference ||
       binding.version.isEmpty || binding.verifiedScope != .yes then .unknown
-  else localScope
+  else linked.foldl (fun v r ↦ either v (r.gate.eval s)) .no
 
 end Lean4Terms.Agreements

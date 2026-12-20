@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-notesservices-cn-3442823baa98bc41",
+  "agreement_id": "alibaba-dingtalk-notesservices-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010200940_84493_3_13_31649.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010200940_84493_3_13_31649.html",
+  "observed_at": "2026-12-20T08:06:38.005703+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2024-07-03",
+  "last_updated_on": "2024-06-26",
+  "date_evidence": "听记规则及 QwenNote 隐私政策所指钉钉服务协议。更新和生效日期与另一入口一致，正文存在差异，按不同官方地址与内容分别核验。其余日期未单列。",
+  "raw_sha256": "3442823baa98bc418b1f745babde2419bf1124bbaefb02538a42476ecbf8ae7f",
+  "normalized_sha256": "3c8c0a4b5c70328969f0cf916b786f643a8de31f4d4c720c37a86e5b4b836ff1",
+  "raw_bytes": 124029,
+  "normalized_bytes": 45422,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

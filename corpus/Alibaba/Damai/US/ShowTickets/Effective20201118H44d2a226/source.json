@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-damai-showtickets-us-44d2a22616b85c04",
+  "agreement_id": "alibaba-damai-showtickets-us",
+  "official_url": "https://help.damai.cn/helpPage.htm?pageId=98",
+  "retrieval_url": "https://help.damai.cn/helpPage.htm?pageId=98",
+  "observed_at": "2026-12-20T02:11:39.001639+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2020-11-18",
+  "last_updated_on": null,
+  "date_evidence": "帮助中心英文订票条款明列生效日。仅对实际采用该文本的美国成年个人用户研究。其余日期未单列。",
+  "raw_sha256": "44d2a22616b85c04713017e5247e9214273a5379dea413c6c223caa0a7cbabf8",
+  "normalized_sha256": "9b1b9b05151bafe1cce345a8f0e8a264e2ad02c53e3947dbd276ba9ce4587066",
+  "raw_bytes": 73010,
+  "normalized_bytes": 19422,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

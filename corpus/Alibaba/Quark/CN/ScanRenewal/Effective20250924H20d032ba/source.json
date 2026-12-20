@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-scanrenewal-cn-20d032bababcbff0",
+  "agreement_id": "alibaba-quark-scanrenewal-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202205071240_53596.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202205071240_53596.html",
+  "observed_at": "2026-12-20T03:48:01.550761+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-09-24",
+  "last_updated_on": null,
+  "date_evidence": "页首列明生效日期。其余日期未单列。",
+  "raw_sha256": "20d032bababcbff0bd715db12ac16f3ddc5361cbfe48d170eac6f78352ea210b",
+  "normalized_sha256": "5193d93a73bd3d85484a0ee4caf6c86e41eef3fed75d615c70d8121402d9cb0a",
+  "raw_bytes": 40038,
+  "normalized_bytes": 9938,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

@@ -136,6 +136,8 @@ def validate(doc, v, profile, spans, text=None):
             require(kind == "heading", vid + " heading")
         if i in profile.get("titles", []):
             require(kind == "title", vid + " title")
+        if i in profile.get("substantive", []):
+            require(kind not in LAYOUT, vid + " substantive clause")
         if text is not None:
             require(digest(text[i:j].encode()) == h, vid + " changed range " + str(i))
         starts.add(i)
@@ -144,6 +146,7 @@ def validate(doc, v, profile, spans, text=None):
     for name in ("heads", "titles", "split"):
         required.update(profile.get(name, []))
     require({int(i) for i in profile.get("review", {})} <= starts, vid + " review location")
+    require(set(profile.get("substantive", [])) <= starts, vid + " substantive location")
     require(prev == length and required <= starts | {length}, vid + " incomplete")
     require(doc["binding"] == binding(profile, doc["rows"], spans), vid + " stale mapping")
     for rid, start, end, sha in spans:

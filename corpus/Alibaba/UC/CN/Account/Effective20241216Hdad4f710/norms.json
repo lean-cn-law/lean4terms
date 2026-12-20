@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "4-6-fb8dda0ada",
+    "id": "AUG01",
+    "article": "4.6",
+    "modality": "权力",
+    "actor": "UC公司",
+    "when": "注册后连续超过180天（六个月）未登录并使用",
+    "effect": "有权冻结或收回，冻结或注销前提示，收回后不能恢复",
+    "start": 2307,
+    "end": 2508,
+    "span_sha256": "fb8dda0ada126df3aca492abba370f6c473c8d0528ad4cc2a3c9f8015dcee8d0"
+  }
+]

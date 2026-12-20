@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "三-5-c6f99ad41a",
+    "id": "AQP01",
+    "article": "三.5",
+    "modality": "义务",
+    "actor": "智能体",
+    "when": "高影响动作",
+    "effect": "原则上只推进到待确认，免密支付授权范围内另有直接支付安排",
+    "start": 3723,
+    "end": 4015,
+    "span_sha256": "c6f99ad41a1ced3612ece0938e4979e8a33f29c75797a1ae050824ccd8b45bdf"
+  },
+  {
+    "clause": "三-6-304e3deb9e",
+    "id": "AQP02",
+    "article": "三.6",
+    "modality": "努力",
+    "actor": "平台",
+    "when": "用户请求中断",
+    "effect": "尽合理努力让中断在数秒内生效，第三方已收并继续处理的请求仍可能完成",
+    "start": 4015,
+    "end": 4146,
+    "span_sha256": "304e3deb9eaee8974748f1b1976b1ae369e7b4cd10d9e21e65b8b95d6101d576"
+  },
+  {
+    "clause": "四-3-21588dd368",
+    "id": "AQP03",
+    "article": "四.3",
+    "modality": "可能",
+    "actor": "智能体",
+    "when": "定时任务涉及不可逆动作且无该任务明确豁免",
+    "effect": "每次执行前仍可能弹出确认",
+    "start": 4615,
+    "end": 4710,
+    "span_sha256": "21588dd36840225f7f798cc5413be7176b88019cbe9641e87e6a0748c7cb47a9"
+  }
+]

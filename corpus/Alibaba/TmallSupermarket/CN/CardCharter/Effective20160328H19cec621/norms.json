@@ -1,0 +1,50 @@
+[
+  {
+    "clause": "5-2-b18067f482",
+    "id": "ATJZ01",
+    "article": "5.2",
+    "modality": "权力",
+    "actor": "天猫供应链",
+    "when": "期满且已绑卡还有余额",
+    "effect": "可为持卡人延期，每卡限一次六个月",
+    "start": 1303,
+    "end": 1369,
+    "span_sha256": "b18067f4829091a9144ca54d1747bd90c8b304b97c8ab2e27d752f24b88a761f"
+  },
+  {
+    "clause": "5-5-9a3a1339be",
+    "id": "ATJZ02",
+    "article": "5.5",
+    "modality": "义务",
+    "actor": "天猫供应链",
+    "when": "使用享淘卡购买并按法规及规则退货",
+    "effect": "退回所用享淘卡对应账户",
+    "start": 1474,
+    "end": 1555,
+    "span_sha256": "9a3a1339be60589d8996053cc28521da102e7687d25de5c6648d28454c91dacc"
+  },
+  {
+    "clause": "6-1-8baa8e82e4",
+    "id": "ATJZ03",
+    "article": "6.1",
+    "modality": "许可",
+    "actor": "购买人",
+    "when": "违反第5.6条未及时补救并符合所列条件",
+    "effect": "可申请退卡",
+    "start": 1762,
+    "end": 1809,
+    "span_sha256": "8baa8e82e4d5b2270bb7ea15eb41c2832b914da142a8b337a1f99a255f0896cc"
+  },
+  {
+    "clause": "9-1-84c9062cd9",
+    "id": "ATJZ04",
+    "article": "9.1",
+    "modality": "顺位",
+    "actor": "双方",
+    "when": "章程未尽事项",
+    "effect": "有另约时遵约，另约能否排除已列要求需解释",
+    "start": 3636,
+    "end": 3689,
+    "span_sha256": "84c9062cd9f7ad814cdb67a550134b27312d65ff3f287daa374ef0058ff1caa7"
+  }
+]

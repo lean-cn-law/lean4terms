@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-uc-driverenewal-cn-ab15008c36fe6574",
+  "agreement_id": "alibaba-uc-driverenewal-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202002251047_51469.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_uc/suit_bu1_uc202002251047_51469.html",
+  "observed_at": "2026-12-20T03:16:43.978836+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2025-07-18",
+  "last_updated_on": "2025-07-11",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "ab15008c36fe6574cb6a9f7820555423551882d80770833592b434e2e1c4934a",
+  "normalized_sha256": "0b0da8c3c442a41359fae9a24fd3d6c093c7389a7cef9b44dd22b6750bd834e9",
+  "raw_bytes": 85596,
+  "normalized_bytes": 10255,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

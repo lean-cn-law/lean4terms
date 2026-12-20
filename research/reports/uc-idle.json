@@ -1,0 +1,46 @@
+{
+  "file": "research/inventory/uc-idle.md",
+  "label": "UC · 闲置与找回",
+  "service": "Alibaba · UC account",
+  "claim": "闲置按天和按历月可有不同起点。通知、冻结、实际收回和记录不可恢复各需证据。",
+  "title": "UC Inactivity, Guest Records and Recovery",
+  "summary": "Compares elapsed days with calendar months and tests which recovery steps require receipt, attributable use or actual reclamation.",
+  "keywords": "UC 账号 冻结 找回 游客 手机号 网盘",
+  "review": "核对最后归属行为、计时口径、提示到达、实际处置和原机资料。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "guest": {
+      "section": "一、清理设备前先辨认记录归属",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCIdle.guestAndShare",
+        "Lean4Terms.Analysis.Alibaba.UCBrowser.guest",
+        "Lean4Terms.Analysis.Alibaba.UCDrive.link"
+      ]
+    },
+    "clocks": {
+      "section": "二、超过 180 天与超过六个月",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCIdle.difference",
+        "Lean4Terms.Analysis.Alibaba.UCIdle.clocks",
+        "Lean4Terms.Analysis.Alibaba.UCAccount.idle"
+      ]
+    },
+    "receipt": {
+      "section": "三、收到提示后还有哪一步",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCIdle.receipt",
+        "Lean4Terms.Analysis.Alibaba.UCIdle.stages",
+        "Lean4Terms.Analysis.Alibaba.UCPrivacy.afterRequest",
+        "Lean4Terms.Analysis.Alibaba.UCAccount.appeal"
+      ]
+    },
+    "phone": {
+      "section": "四、换号前的操作和借号例外",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.UCIdle.phone",
+        "Lean4Terms.Analysis.Alibaba.UCDrive.loss"
+      ]
+    }
+  }
+}

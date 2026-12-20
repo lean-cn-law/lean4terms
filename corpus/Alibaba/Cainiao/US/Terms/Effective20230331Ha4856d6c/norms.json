@@ -1,0 +1,38 @@
+[
+  {
+    "clause": "4-4-25db613410",
+    "id": "ACE01",
+    "article": "4.4",
+    "modality": "权力",
+    "actor": "菜鸟",
+    "when": "未按约认证或连续六个月未登录且没有在办业务",
+    "effect": "可取消账号，取消后相关服务停止且不能再登录",
+    "start": 13842,
+    "end": 14494,
+    "span_sha256": "25db61341049729803403f711c3e78f88f9d2081cc88928e85dc82a79ce3445a"
+  },
+  {
+    "clause": "8-4-d-ee201f730e",
+    "id": "ACE02",
+    "article": "8.4.d",
+    "modality": "权力",
+    "actor": "菜鸟",
+    "when": "依4.4取消账号",
+    "effect": "可通知立即终止协议并请求赔偿损失",
+    "start": 28877,
+    "end": 28967,
+    "span_sha256": "ee201f730ee050bd267ee43bd236082a7779b6725565d1d221d8704dcabeaccb"
+  },
+  {
+    "clause": "5-1-045678cd17",
+    "id": "ACE03",
+    "article": "5.1",
+    "modality": "许可",
+    "actor": "菜鸟",
+    "when": "依约使用服务",
+    "effect": "授给用户受限的不可转让使用许可",
+    "start": 15904,
+    "end": 16696,
+    "span_sha256": "045678cd171334108e6afbec55db1afd9e36fe754d51cd05f161a9d874111159"
+  }
+]

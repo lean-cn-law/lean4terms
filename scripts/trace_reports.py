@@ -47,14 +47,19 @@ def catalog(settings):
     return items
 
 
-def sources(path, files):
-    """Conservative file dependencies for review, distinct from theorem dependencies."""
+def sources(path, files, cache=None):
+    """Keep each import closure separate. Share parsed edges only within a single review."""
     if path in files:
         return
-    content = text(path)
-    files[path] = hashlib.sha256(content.encode()).hexdigest()
-    for module in re.findall(r"^import ((?:Lean4Terms|research)(?:\.\w+)+)$", content, re.M):
-        sources(module.replace(".", "/") + ".lean", files)
+    if cache is None:
+        cache = {}
+    if path not in cache:
+        content = text(path)
+        imports = re.findall(r"^import ((?:Lean4Terms|research)(?:\.\w+)+)$", content, re.M)
+        cache[path] = hashlib.sha256(content.encode()).hexdigest(), imports
+    files[path], imports = cache[path]
+    for module in imports:
+        sources(module.replace(".", "/") + ".lean", files, cache)
 
 
 class Resolver:
@@ -66,6 +71,7 @@ class Resolver:
         self.spans = {}
         self.case_refs = {}
         self.files = {}
+        self.imports = {}
 
         def add(name, module, registry, refs):
             require(name not in self.proofs, name)
@@ -113,14 +119,17 @@ class Resolver:
         if digest is None:
             if alias not in self.clauses:
                 table = {}
-                ns = agreements.namespace(alias)
-                for mod, body in studies.sources(ns+".Agreement").items():
-                    if not mod.startswith(ns+"."):
+                prefix = agreements.namespace(alias).replace(".", "/") + "/"
+                closure = {}
+                sources(prefix + "Agreement.lean", closure, self.imports)
+                for path in closure:
+                    if not path.startswith(prefix):
                         continue
+                    body = text(path)
                     for name, pos, locator, code in re.findall(
                             r'^def (\w+) : Clause :=\s+clause (\d+) "([^"]*)" "([a-f0-9]{16})"', body, re.M):
-                        require(name not in table, mod+"."+name)
-                        table[name] = int(pos), code, locator, mod.replace(".", "/")+".lean"
+                        require(name not in table, path+"."+name)
+                        table[name] = int(pos), code, locator, path
                 self.clauses[alias] = table
             require(unit in self.clauses[alias], alias+"."+unit)
             start, code, locator, translation = self.clauses[alias][unit]
@@ -160,7 +169,7 @@ class Resolver:
         require(re.search(r"^theorem "+re.escape(short)+r"\b", text(module), re.M), name)
         if module not in self.files:
             files = {}
-            sources(module, files)
+            sources(module, files, self.imports)
             self.files[module] = files
         anchors = [self.span(*ref) for ref in refs]
         for a in anchors:

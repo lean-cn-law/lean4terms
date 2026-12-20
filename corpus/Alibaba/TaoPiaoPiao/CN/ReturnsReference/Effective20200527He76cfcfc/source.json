@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-taopiaopiao-returnsreference-cn-e76cfcfc97cf43d7",
+  "agreement_id": "alibaba-taopiaopiao-returnsreference-cn",
+  "official_url": "https://m.taopiaopiao.com/tickets/dianying/pages/alfheim/content.html?id=1531226&displayType=plain&interact=no",
+  "retrieval_url": "https://m.taopiaopiao.com/tickets/dianying/pages/alfheim/content.html?id=1531226&displayType=plain&interact=no",
+  "observed_at": "2026-12-20T02:13:44.047487+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2020-05-27",
+  "last_updated_on": "2020-05-20",
+  "date_evidence": "退改签正文引向的编号1531226入口，按所列更新和生效日定位。不同于网站页脚链接。其余日期未单列。",
+  "raw_sha256": "e19667cc8f5b4c965d86675bc660e5abb706c950b92bb0c5404b498a5b14149b",
+  "normalized_sha256": "510e7b2aad6637b46ed9a0ebdb83e56caa6b509465197448d583ff1b23f0d0d0",
+  "raw_bytes": 4657,
+  "normalized_bytes": 21210,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "e76cfcfc97cf43d7a280aedd49cbb6998a6088715735ff875f28bd8b123b684b",
+  "rendered_bytes": 224094,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T02:13:50.188381+08:00。"
+}

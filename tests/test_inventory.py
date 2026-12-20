@@ -4,7 +4,7 @@ import unittest
 
 from lean4terms import inventory as inv
 from lean4terms.inventory_reader import card
-from lean4terms.partition import Blocks, marker
+from lean4terms.partition import Blocks, marker, ranges
 
 
 class TestInventory(unittest.TestCase):
@@ -71,6 +71,32 @@ class TestInventory(unittest.TestCase):
         self.assertIn("unselected", b["2.2"]["flags"])
         self.assertIn("related_model_pending", b["2.2.3"]["flags"])
         self.assertEqual(b["12.5"]["reading"]["scope"], "mixed")
+
+    def test_title_inside_table_keeps_other_cells(self):
+        parser = Blocks()
+        parser.feed("<table><tr><td>协议</td></tr><tr><td>申请</td><td>有效</td></tr></table>")
+        text = "协议申请有效"
+        profile = {"body": [0, len(text)], "titles": [0]}
+        rows = list(ranges("demo", text, parser.offsets(text), profile))
+        self.assertEqual([(r[0], r[2]) for r in rows], [(0, "title"), (2, "row"), (4, "cell")])
+
+    def test_heading_used_as_operative_text(self):
+        parser = Blocks()
+        parser.feed("<h2>退出</h2><h3>1、收到确认后生效</h3><h3>保留已付款项</h3>")
+        text = "退出 1、收到确认后生效 保留已付款项"
+        start = text.index("保留")
+        profile = {"body": [0, len(text)], "substantive": [3, start]}
+        rows = list(ranges("demo", text, parser.offsets(text), profile))
+        self.assertEqual([r[2] for r in rows], ["heading", "number", "paragraph"])
+        self.assertEqual(rows[1][3], "1、")
+        v = {"id": "demo", "normalized_sha256": inv.digest(text.encode()),
+             "normalized_bytes": len(text.encode())}
+        doc = {"version": v["id"], "text_sha256": v["normalized_sha256"], "length": len(text),
+               "binding": inv.binding(profile, rows, []), "rows": rows}
+        inv.validate(doc, v, profile, [], text)
+        for bad in (0, start + 1, len(text)):
+            with self.assertRaisesRegex(ValueError, "substantive"):
+                inv.validate(doc, v, dict(profile, substantive=[bad]), [])
 
     def test_parser_and_escaping(self):
         parser = Blocks()

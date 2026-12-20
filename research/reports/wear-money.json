@@ -1,0 +1,34 @@
+{
+  "file": "research/inventory/wear-money.md",
+  "label": "个人开发者 · 分成与赔偿",
+  "service": "Alibaba · Developer payments",
+  "claim": "金额分级端点有歧义，扣分成、直扣赔偿和平台责任上限分别适用。",
+  "title": "Developer Payments and Liability Ceilings",
+  "summary": "Checks shared thresholds, deduction powers and a fee-based cap over all nonnegative whole yuan amounts.",
+  "keywords": "开发者 分成 直扣 廉洁 违约金 上限",
+  "review": "确认分级边界、赔偿计算、投诉渠道、实际扣款记录与强制性责任。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "bands": {
+      "section": "一、二十万元落在哪一档",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearMoney.bands",
+        "Lean4Terms.Analysis.Alibaba.WearDeveloper.bands"
+      ]
+    },
+    "offset": {
+      "section": "二、主张赔偿、冻结分成和直接抵扣",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearMoney.offset",
+        "Lean4Terms.Analysis.Alibaba.WearDeveloper.funds"
+      ]
+    },
+    "limit": {
+      "section": "三、四千元约束哪一方",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.WearMoney.actualLoss"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "file": "research/inventory/international-entry.md",
+  "label": "国际站 · 采购身份",
+  "service": "Alibaba · Alibaba.com eligibility",
+  "claim": "个人消费被明确排除。公司自用仍可能不满足英文转售条件，同日两个英文入口另有使用限制差异。",
+  "title": "Who May Buy on Alibaba.com",
+  "summary": "Tests business purpose, end use, resale declarations, and two texts with the same stated date. A missing clause supplies no permission.",
+  "keywords": "国际站 批发 转售 资格 译文 自动化",
+  "review": "复核当次页面、用途确认、译本对应与变更公示。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "role": {
+      "section": "一、自然人和个人用途是两个判断",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalEntry.credentials",
+        "Lean4Terms.Analysis.Alibaba.InternationalFree.individual",
+        "Lean4Terms.Analysis.Alibaba.InternationalTermsCN.professional"
+      ]
+    },
+    "business": {
+      "section": "二、代表公司自用还缺转售目的",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalEntry.ownUse",
+        "Lean4Terms.Analysis.Alibaba.InternationalTerms.endUse",
+        "Lean4Terms.Analysis.Alibaba.InternationalFree.activation"
+      ]
+    },
+    "agents": {
+      "section": "三、两处英文第 3.2 条没有相同的尾项",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalEntry.channel",
+        "Lean4Terms.Analysis.Alibaba.InternationalRules.machine",
+        "Lean4Terms.Analysis.Alibaba.InternationalTermsCN.agent"
+      ]
+    },
+    "change": {
+      "section": "四、译本、变更和消息原文的效力",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.InternationalEntry.versions",
+        "Lean4Terms.Analysis.Alibaba.InternationalFreeCN.change",
+        "Lean4Terms.Analysis.Alibaba.InternationalTerms.translation"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": "alibaba-hema-redemption-cn-a0c05bf47030d05d",
+  "text_sha256": "63c31e37075df360b0bda5a907a435b040ae36a4ce7942cef36ffea5135319d7",
+  "length": 613,
+  "binding": "9fd3334006d7ea55fea3ccad3cca7d6e5c9750130c9c359652e34789ca93d6c0",
+  "rows": [
+    [0, 14, "chrome", "", 0, "6b60db383284c84d339701af8d71699055491735d767a6b1d67c2841e75bf17b"],
+    [14, 28, "title", "", 0, "6b60db383284c84d339701af8d71699055491735d767a6b1d67c2841e75bf17b"],
+    [28, 44, "paragraph", "", 0, "9f5535b9d08d70ffc962bebf97e037f0bec496a94fd98e5bff38bcbf7f1ef1e8"],
+    [44, 85, "paragraph", "", 0, "1f1da42e1df6c0128e9585482c8f21cd69c627b8cfc98fff6ffe54d761f1b4d6"],
+    [85, 91, "heading", "", 0, "c2426ff179dbbdb9cfbcc931d59ec714dee46b429fb0a24006fa991aee9f3eb8"],
+    [91, 272, "item", "", 0, "ba42092e3f21d8745b9c926897bc9d80a998cf8bc760585b12f16e5f69130753"],
+    [272, 320, "item", "", 0, "12253f79b0564affe12912b0deca20e83377087b46f228cfbc310c003ad0dca9"],
+    [320, 499, "item", "", 0, "ed457416380095c7703404d8ed31eb356b751b0c8be35ae851df669368f75c79"],
+    [499, 507, "heading", "", 0, "0fb8ccca0b789dfe50b13e63fe9caae5a47735523a260471d415a1c3a02f8267"],
+    [507, 613, "paragraph", "", 0, "ad4b6d7b72f86755e301fbab07a67aa64ee56a56475e9330b11069e691e12b6f"]
+  ]
+}

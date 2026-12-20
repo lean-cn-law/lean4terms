@@ -1,0 +1,58 @@
+{
+  "file": "research/inventory/quark-works.md",
+  "label": "夸克 · 智能生成与使用许可",
+  "service": "Alibaba · Quark AI uses",
+  "claim": "输出的权利归属、用途、商用同意、训练与开发竞品分别受约束。核验期限和金额需锁定具体文件。",
+  "title": "Using Quark AI Outputs",
+  "summary": "Separates ownership, use, commercial consent and model development, with purpose-specific and liability tests.",
+  "keywords": "夸克 造点 课件 广告 商用 竞品 责任",
+  "review": "核对入口、用途、书面许可对象、实际费用和改版时间。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "rights": {
+      "section": "一、演示文稿能否直接转成广告",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkAIUses.rights",
+        "Lean4Terms.Analysis.Alibaba.QuarkAI.study",
+        "Lean4Terms.Analysis.Alibaba.QuarkTerms.direct"
+      ]
+    },
+    "commercial": {
+      "section": "二、造点同意能否覆盖所有限制",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkAIUses.commercial",
+        "Lean4Terms.Analysis.Alibaba.ZaodianTerms.brand",
+        "Lean4Terms.Analysis.Alibaba.ZaodianTerms.nonpublic"
+      ]
+    },
+    "models": {
+      "section": "三、训练和开发竞品的不同门槛",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkAIUses.permission",
+        "Lean4Terms.Analysis.Alibaba.QuarkAlgorithm.limits"
+      ],
+      "seeAlso": [
+        "quark-training/grant"
+      ]
+    },
+    "purposes": {
+      "section": "四、健康问答与简历润色的目的限制",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkAIUses.reference",
+        "Lean4Terms.Analysis.Alibaba.QuarkAIUses.resume",
+        "Lean4Terms.Analysis.Alibaba.QuarkAIData.resume",
+        "Lean4Terms.Analysis.Alibaba.QuarkTerms.limits",
+        "Lean4Terms.Analysis.Alibaba.QuarkAlgorithm.filter"
+      ]
+    },
+    "change": {
+      "section": "五、改版前的七日和损失上限",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkAIUses.notice",
+        "Lean4Terms.Analysis.Alibaba.QuarkAIUses.amounts",
+        "Lean4Terms.Analysis.Alibaba.ZaodianTerms.change"
+      ]
+    }
+  }
+}

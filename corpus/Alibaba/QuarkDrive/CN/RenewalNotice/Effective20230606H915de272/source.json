@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quarkdrive-renewalnotice-cn-915de2724c7df531",
+  "agreement_id": "alibaba-quarkdrive-renewalnotice-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230516142220841/20230516142220841.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230516142220841/20230516142220841.html",
+  "observed_at": "2026-12-20T03:48:01.830259+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-06-06",
+  "last_updated_on": "2023-05-30",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "915de2724c7df5313f7e1370b21985e125e79c2d9f8b604ea4539889640f06d9",
+  "normalized_sha256": "6d9e5166bc429df463a74456a16a4fcc8c5ead4a76a29455ed0071b7f408629f",
+  "raw_bytes": 32167,
+  "normalized_bytes": 9035,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-amap-privacy-us-c66007c05f6fc013",
+  "agreement_id": "alibaba-amap-privacy-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20241216191938686/20241216191938686.html?lng=en",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20241216191938686/20241216191938686.html?lng=en",
+  "observed_at": "2026-12-20T00:14:11.205448+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-01-02",
+  "last_updated_on": "2025-12-26",
+  "date_evidence": "高德境外基本功能隐私政策英文页，开头单列更新与生效日期。未用隐私政策替代用户服务条款。其余日期未单列。",
+  "raw_sha256": "c66007c05f6fc013bb8f194dca35cc3d0cba089c3b8a968d099187bf59a9e3cb",
+  "normalized_sha256": "53e728e3498c38248e958b62874a6dc2d76945ef9f05e7f7aa73d317981ca729",
+  "raw_bytes": 228606,
+  "normalized_bytes": 60447,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

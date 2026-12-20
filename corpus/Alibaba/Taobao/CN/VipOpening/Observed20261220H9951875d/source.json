@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-taobao-vipopening-cn-9951875d0b414384",
+  "agreement_id": "alibaba-taobao-vipopening-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20230925145954208/20230925145954208.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20230925145954208/20230925145954208.html",
+  "observed_at": "2026-12-20T00:14:36.446028+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "开通指引同时指向年卡与月卡，未单列日期。",
+  "raw_sha256": "9951875d0b41438446c953d6dc583660faff9b6b15dd3665b299bc7b84604f2a",
+  "normalized_sha256": "2d6d6e6626ce5b9b84bea73f1620a745ee3eebf03481edbf5aed8ed90e5752f0",
+  "raw_bytes": 15205,
+  "normalized_bytes": 711,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

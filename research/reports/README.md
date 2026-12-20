@@ -6,7 +6,7 @@
 
 ## 现行报告与复算入口
 
-[字节跳动](../inventory/README.md#字节跳动企业研究)和[百度](../inventory/README.md#百度企业研究)分别列出企业综合报告与专项报告。前者从产品协议追踪授权与救济，后者区分统一账号、产品权益与订单。跨企业专题[平台通知与用户回应机会](../articles/notice-opportunity/report.md)比较通知规则和实际可用时间，具体论点见[章节与定理映射](notice-opportunity.json)。
+[字节跳动](../inventory/README.md#字节跳动企业研究)、[阿里巴巴](../inventory/README.md#阿里巴巴企业研究)和[百度](../inventory/README.md#百度企业研究)分别列出企业综合报告与专项报告。[飞书与千问办公](../inventory/office-channels.md)对照消息连接与会议资料的撤回边界。跨企业专题[平台通知与用户回应机会](../articles/notice-opportunity/report.md)比较通知规则和实际可用时间，具体论点见[章节与定理映射](notice-opportunity.json)。
 
 引用时注明报告标题、章节与 Git 提交。若章节改名，沿下文的论点标识查询。修订文字后复核中英文摘要、证据定位与交叉引用。编辑验收与独立语义复核分别记录。
 

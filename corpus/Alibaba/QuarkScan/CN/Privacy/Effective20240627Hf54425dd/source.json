@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quarkscan-privacy-cn-f54425dd8e8ea2cf",
+  "agreement_id": "alibaba-quarkscan-privacy-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230704104443733/20230704104443733.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230704104443733/20230704104443733.html",
+  "observed_at": "2026-12-20T03:48:01.613029+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2024-06-27",
+  "last_updated_on": "2024-06-20",
+  "date_evidence": "页首列明更新、生效日期。其余日期未单列。",
+  "raw_sha256": "f54425dd8e8ea2cf949e963b47601f2191c7483af10fa62cd92dc6032113915e",
+  "normalized_sha256": "7990c65690d0402fb13e58ecdac43257bb2ace1d636b94edabc22a59e154bb4d",
+  "raw_bytes": 219032,
+  "normalized_bytes": 33054,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

@@ -1,0 +1,32 @@
+{
+  "version": "alibaba-amap-footprint-cn-47013091e28a4b16",
+  "text_sha256": "8c9ddd6589decd82da34704d4f48cbdc1e7437c27cd1696dc223597e417ca3c0",
+  "length": 2358,
+  "binding": "0fcf2b1de1d74704f1b18690356bdeb5f473b01246fd095726f535e7136185c6",
+  "rows": [
+    [0, 33, "chrome", "", 0, "68b89cf0db9ec32abe38af95c958be022c7d1ca2c0a65e33ca5af3442146d174"],
+    [33, 49, "title", "", 0, "0afbd69b71ad6a23d95f3bd695e53b88a14cbc1275db76a3e39117660930ff99"],
+    [49, 66, "date", "", 0, "ee2745536b05c16b22913438a2ca0c326aab04e3a74eec27c212502a2ea3a508"],
+    [66, 83, "date", "", 0, "16d15a5cdb6d094eaedd53b6d05ae3fd0ca817f92fd57c58776aa07ad725f124"],
+    [83, 97, "paragraph", "", 0, "a4c5744186d02a8626eb3a450f415d93a3885bea87258fd156bcdfc0d983b7fd"],
+    [97, 106, "heading", "一、", 0, "3162d3f15524ae321dae9e91e3635dd4d7644503de96f34531f26fae84e6cedb"],
+    [106, 324, "paragraph", "", 0, "295ae895a0cfccf975a6d5581bf4b71157392ed96998d69068bd8da836f4c996"],
+    [324, 523, "paragraph", "", 0, "26b42b61795f1cea792788e4eedeb85f48a8306a60e600dd44accfed02f2750f"],
+    [523, 533, "heading", "二、", 0, "1a953bd7a05a4be8f7e31cfbdbb0b800af57faac58740c55c6c27dbde68b52ce"],
+    [533, 540, "heading", "1、", 0, "2ae74eb51b104913929333cea3bff65a600255e96d67fc7ced6c189e68f99cce"],
+    [540, 692, "paragraph", "", 0, "22ed4a91cfbb646a218d75440166b5ea90a6709e5926a33868875e011c6a1579"],
+    [692, 911, "paragraph", "", 0, "c042dca771f6d4183ea44f638eccc007a38145b7b7141cd022adffe5a6e16231"],
+    [911, 1182, "paragraph", "", 0, "667eae1f9ffe7e70de291d733f6feefed228ef907da7c8f10b4541a2199cab5c"],
+    [1182, 1190, "heading", "2、", 0, "fb62c25826931f461c20f19fa612495ff13deb4931d04a5dbab3fcb523c4643c"],
+    [1190, 1281, "item", "(1)", 0, "3bbf0d906a51d459de3f5c1058d9b19f7f454ca5f304c3056f60ba20b3972b92"],
+    [1281, 1321, "item", "(2)", 0, "592d9f93199ea51dbd8dad5b82f6cf653b79eed4ab084f00f82ac488de88d0a8"],
+    [1321, 1607, "paragraph", "", 0, "f67051dc600afcd43a714ea5f4056f0ccfea6ebd81aa73209bdc8c1e60b2b60b"],
+    [1607, 1857, "paragraph", "", 0, "42cd3efc0b57413488d940cc77b35b04374932eae8394582d8cdab6e9b950373"],
+    [1857, 1869, "heading", "三、", 0, "bf8805675816ce105ce1e8cf766afdd3feba440a2aa20225dda46529655ab9a4"],
+    [1869, 1922, "number", "1、", 0, "f7ad6ae1a41ad5088adaa23c856592539c3dfbce49e344ce44124a37bae60089"],
+    [1922, 1971, "number", "2、", 0, "2ddab0ee7e3d40030062a2d00f404bf910474b38a4fe6320b33bc86f4629c9d3"],
+    [1971, 2023, "number", "3、", 0, "94c4ee78199f597fbce6938295fb63d3a4f3b8b4f9c6f674541f7d9b9740a4a8"],
+    [2023, 2355, "number", "4、", 0, "2dab22d329bad53aa93747e38533a1c5b924168fa0667139879f09bd693b1dad"],
+    [2355, 2358, "chrome", "", 0, "3490bfc74264cd9803ef64604baf6584eaa9a89f495c990c83ab4b500e141de1"]
+  ]
+}

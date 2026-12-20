@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-quark-carbon-cn-ca8cbd4905161d8b",
+  "agreement_id": "alibaba-quark-carbon-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/platform_service/20221223160508258/20221223160508258.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/platform_service/20221223160508258/20221223160508258.html",
+  "observed_at": "2026-12-20T03:48:35.646720+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2023-06-06",
+  "last_updated_on": "2023-05-30",
+  "date_evidence": "提示之后的协议标题列有更新和生效日期。未单列发布日期。其余日期未单列。",
+  "raw_sha256": "ca8cbd4905161d8b281c00e733b0da14cfe6ce7d55efbe07c5b49331685852db",
+  "normalized_sha256": "e98ee0f36059a2b2b49150764db249756564a1a403c4c7bf00447400efe7d099",
+  "raw_bytes": 138127,
+  "normalized_bytes": 21443,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract"
+}

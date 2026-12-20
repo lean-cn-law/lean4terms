@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-qwen-googleconnector-us-0b6f52613b16c0e5",
+  "agreement_id": "alibaba-qwen-googleconnector-us",
+  "official_url": "https://qwen.ai/googleconnector?language=en-US",
+  "retrieval_url": "https://qwen.ai/googleconnector?language=en-US",
+  "observed_at": "2026-12-20T05:15:45.541720+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": "2026-12-17",
+  "date_evidence": "页首 Last Updated 写作 17,Dec,2026，未列明生效或发布日期。其余日期未单列。",
+  "raw_sha256": "6a79e9ed25e8819301817e0bebb8089379f74bc3fcb355358f129a0429922d7c",
+  "normalized_sha256": "409d7c32d7da93231531b95e34c49580eaf6c4f344807409b797cd87de928d3a",
+  "raw_bytes": 88880,
+  "normalized_bytes": 10588,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "0b6f52613b16c0e5217ca7e28564fff89d032b6cdaf8c4c92bb609b9dced2a3c",
+  "rendered_bytes": 301018,
+  "capture_note": "独立无登录浏览器读取同一地址的英文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T05:16:23.993814+08:00。"
+}

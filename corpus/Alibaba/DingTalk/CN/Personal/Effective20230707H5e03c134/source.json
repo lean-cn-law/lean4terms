@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-personal-cn-5e03c134b18541cc",
+  "agreement_id": "alibaba-dingtalk-personal-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230707181137304/20230707181137304.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230707181137304/20230707181137304.html",
+  "observed_at": "2026-12-19T21:38:39.787849+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": "2023-07-07",
+  "effective_on": "2023-07-07",
+  "last_updated_on": null,
+  "date_evidence": "页首列明发布、生效日期。其余日期未单列。",
+  "raw_sha256": "5e03c134b18541cc4106b7029bc5497b677fa378205fcbb0b114b4ef767f54b1",
+  "normalized_sha256": "78b941df6d0412b4ce968f3e5aa37941ba34f0acda50da88a65fe3f7a635fdab",
+  "raw_bytes": 34822,
+  "normalized_bytes": 6343,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

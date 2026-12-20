@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "安全-aa4c96b669",
+    "id": "AQWNF01",
+    "article": "安全",
+    "modality": "目的",
+    "actor": "平台",
+    "when": "提供安全保障",
+    "effect": "预防钓鱼诈骗等风险",
+    "start": 627,
+    "end": 667,
+    "span_sha256": "aa4c96b669160caf7cfd632b8d73e4d81b2c6cfb5d86924158d10886ef301a72"
+  }
+]

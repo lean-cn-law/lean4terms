@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-alibabacom-terms-us-35fa21556969e060",
+  "agreement_id": "alibaba-alibabacom-terms-us",
+  "official_url": "https://cdn.contract.alibaba.com/terms/b_platform_service_agreement/20260629111612931/20260629111612931.html?lng=en",
+  "retrieval_url": "https://cdn.contract.alibaba.com/terms/b_platform_service_agreement/20260629111612931/20260629111612931.html?lng=en",
+  "observed_at": "2026-12-19T21:39:39.754317+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-03-17",
+  "last_updated_on": "2026-03-11",
+  "date_evidence": "Part A 列明更新和生效日。Part B 旧版留在原始捕获中，未混入新版。其余日期未单列。",
+  "raw_sha256": "35fa21556969e060c39df59a918aef5c71326cf8de01f34f1aaf0566dcd692e9",
+  "normalized_sha256": "9fa540a2db8f7f856f7202e897807480e8c1975f50570475c40cb78a1040c4f0",
+  "raw_bytes": 344508,
+  "normalized_bytes": 122901,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "scope_exclusion"
+}

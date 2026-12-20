@@ -1,0 +1,50 @@
+{
+  "file": "research/inventory/youku-abroad.md",
+  "label": "优酷国际版 · 续费与责任",
+  "service": "Alibaba · Youku international subscriptions",
+  "claim": "六十日未用可触发停号权。停止续订、申请注销、放弃余款权益和累计金额限制各有独立条件。",
+  "title": "International Youku Subscriptions, Closure and Liability",
+  "summary": "The US notice provision, a sixty-day inactivity ground and cancellation prerequisites govern different decisions. The study separates renewal authority, refund exceptions and two readings of a dollar ceiling.",
+  "keywords": "优酷 国际版 美国 订阅 责任上限 仲裁 扣款",
+  "review": "核对美国选区、支付渠道、未决交易及申诉、重大违约的依据与当地强制法。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "renew": {
+      "section": "一、六十日未用与取消续费",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuAbroad.stopFirst",
+        "Lean4Terms.Analysis.Alibaba.YoukuGlobal.cancellation",
+        "Lean4Terms.Analysis.Alibaba.YoukuGlobalVip.renewal"
+      ]
+    },
+    "rights": {
+      "section": "二、注销成功、下架与退费不是同一条件",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuAbroad.waiver",
+        "Lean4Terms.Analysis.Alibaba.YoukuGlobalVip.device",
+        "Lean4Terms.Analysis.Alibaba.YoukuGlobalVip.content"
+      ]
+    },
+    "cap": {
+      "section": "三、十美元与购买价究竟约束什么",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuAbroad.bound",
+        "Lean4Terms.Analysis.Alibaba.YoukuAbroad.capReadings",
+        "Lean4Terms.Analysis.Alibaba.YoukuGlobal.cap",
+        "Lean4Terms.Analysis.Alibaba.YoukuGlobal.foreseeable"
+      ]
+    },
+    "forum": {
+      "section": "四、美国更新通知与争议入口",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.YoukuAbroad.notice",
+        "Lean4Terms.Analysis.Alibaba.YoukuAbroad.law",
+        "Lean4Terms.Analysis.Alibaba.YoukuGlobal.operation",
+        "Lean4Terms.Analysis.Alibaba.YoukuGlobalVip.changes",
+        "Lean4Terms.Analysis.Alibaba.YoukuGlobalVip.law",
+        "Lean4Terms.Analysis.Alibaba.YoukuGlobal.forum"
+      ]
+    }
+  }
+}

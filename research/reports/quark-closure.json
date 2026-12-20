@@ -1,0 +1,50 @@
+{
+  "file": "research/inventory/quark-closure.md",
+  "label": "夸克 · 注销锁定期",
+  "service": "Alibaba · Quark account closure",
+  "claim": "七日与十四日两份文本在计入的第八至十四日给出不同路径。申请、撤回和财产清除分别核对。",
+  "title": "Quark Account Closure and Competing Lock Periods",
+  "summary": "Proves the exact difference between two withdrawal windows and tests waiver timing, active charges and log retention.",
+  "keywords": "夸克 造点 注销 撤销 七日 十四日 锁定期 会员 积分",
+  "review": "保留前端实际版本、注销回执与财产处理证据。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "version": {
+      "section": "一、两份文本都有优先句",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkLocks.precedence",
+        "Lean4Terms.Analysis.Alibaba.QuarkTransfer.continuity",
+        "Lean4Terms.Analysis.Alibaba.ZaodianReview.linked",
+        "Lean4Terms.Analysis.Alibaba.ZaodianTerms.exit"
+      ]
+    },
+    "interval": {
+      "section": "二、两个锁定期差在哪几天",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkLocks.interval",
+        "Lean4Terms.Analysis.Alibaba.QuarkLocks.results",
+        "Lean4Terms.Analysis.Alibaba.QuarkClosure.hold",
+        "Lean4Terms.Analysis.Alibaba.QuarkLinkedClosure.complaint"
+      ]
+    },
+    "waiver": {
+      "section": "三、撤回申请是否也能取回会员",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkLocks.waiver",
+        "Lean4Terms.Analysis.Alibaba.QuarkLocks.balance",
+        "Lean4Terms.Analysis.Alibaba.QuarkClosure.applied",
+        "Lean4Terms.Analysis.Alibaba.QuarkLinkedClosure.charge"
+      ]
+    },
+    "effects": {
+      "section": "四、锁定、删除和责任减免",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkLocks.after",
+        "Lean4Terms.Analysis.Alibaba.QuarkLocks.results",
+        "Lean4Terms.Analysis.Alibaba.QuarkClosure.finalOrder",
+        "Lean4Terms.Analysis.Alibaba.QuarkLinkedClosure.completion"
+      ]
+    }
+  }
+}

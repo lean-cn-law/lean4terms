@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "三-4-9631e7f919",
+    "id": "ADAI01",
+    "article": "三.4",
+    "modality": "限制",
+    "actor": "钉钉",
+    "when": "受托处理企业组织控制数据",
+    "effect": "限于组织操作指令和最终用户主动提供的数据以供AI服务",
+    "start": 2489,
+    "end": 2848,
+    "span_sha256": "9631e7f9193b0aaff63add1448775e409de95bbcfa008434e96e10194fe4f31b"
+  }
+]

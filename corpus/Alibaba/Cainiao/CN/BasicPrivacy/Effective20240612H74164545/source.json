@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-cainiao-basicprivacy-cn-74164545a66f6a30",
+  "agreement_id": "alibaba-cainiao-basicprivacy-cn",
+  "official_url": "https://page.cainiao.com/cn/docs/#/protocol/privacypolicy_zh",
+  "retrieval_url": "https://page.cainiao.com/cn/docs/#/protocol/privacypolicy_zh",
+  "observed_at": "2026-12-20T01:16:54.827355+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": "2024-06-12",
+  "last_updated_on": "2024-05-31",
+  "date_evidence": "菜鸟基本功能政策，千牛寄件协议提供该链接，与会员账号条款引用的隐私政策按适用情形联读。另有产品专属政策时须核准。其余日期未单列。",
+  "raw_sha256": "8ce5aae3b0fb8929b96d4200ed595a553d2bb2e2b4b9e2c632cfafff94b6209b",
+  "normalized_sha256": "72dafe4990198af0e2ff6c07dc7885d078f67d7e751e84764ca43774c64b44d9",
+  "raw_bytes": 2906,
+  "normalized_bytes": 40481,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy",
+  "rendered_sha256": "74164545a66f6a30cce85dd337778bd3f4ac4e2f398015d314344982edbb6fce",
+  "rendered_bytes": 208943,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T01:17:04.323080+08:00。"
+}

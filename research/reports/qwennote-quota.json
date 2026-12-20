@@ -1,0 +1,43 @@
+{
+  "file": "research/inventory/qwennote-quota.md",
+  "label": "QwenNote · 额度与计费顺序",
+  "service": "Alibaba · QwenNote balances and acceptable use",
+  "claim": "旗舰额度每日重置，设备赠时独立按月计算。同一任务先扣哪笔，可能改变次日可用总量。",
+  "title": "Daily Transcription Limits and the Order of Charging Gift Minutes",
+  "summary": "Two allocation orders consume equal minutes today and leave different balances after the daily reset. Separate checks cover seat assignment and reasonable-use limits.",
+  "keywords": "QwenNote 旗舰 转写 分钟 会员 额度 赠时 换设备 席位 公平使用",
+  "review": "查赠时有效期、当天跨设备记录、任务是否可拆分、具体扣减顺序和企业订单。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "order": {
+      "section": "一、今天都用六十分钟，明天会差六十分钟",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteQuota.reset",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteMembership.clock"
+      ]
+    },
+    "limit": {
+      "section": "二、正常耗尽和限制任务的条件不同",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteQuota.exhaustion",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteFlagship.limit"
+      ]
+    },
+    "seat": {
+      "section": "三、自己换设备和把账号交给别人",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteQuota.separateSeats",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteFlagship.enterprise"
+      ]
+    },
+    "fair": {
+      "section": "四、有录音同意，还要核对提交方式",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QwenNoteQuota.manual",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteLegal.permission",
+        "Lean4Terms.Analysis.Alibaba.QwenNoteMinutes.speaker"
+      ]
+    }
+  }
+}

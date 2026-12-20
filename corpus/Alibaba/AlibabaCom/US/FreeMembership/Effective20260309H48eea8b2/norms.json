@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "前言-4085af67f1",
+    "id": "AIF01",
+    "article": "前言",
+    "modality": "禁止",
+    "actor": "非商业使用的最终用户",
+    "when": "国际站服务或网站",
+    "effect": "不得访问或使用",
+    "start": 7517,
+    "end": 8343,
+    "span_sha256": "4085af67f1e5f0b5a3336aa1bb0891a2b9d282e3f41c2357ab40bcf4e85ecbb4"
+  }
+]

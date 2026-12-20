@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-services-us-43ed63cf740c361f",
+  "agreement_id": "alibaba-dingtalk-services-us",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010161503_40649.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_dingtalk/suit_bu1_dingtalk202010161503_40649.html",
+  "observed_at": "2026-12-19T21:41:51.123519+08:00",
+  "language": "en",
+  "country_version": "US",
+  "published_on": null,
+  "effective_on": "2026-01-08",
+  "last_updated_on": "2026-01-08",
+  "date_evidence": "首部列明更新和生效日。仅研究非 +86 手机号或邮箱注册并使用的美国英文场景，第18.1条按居住或注册地分流。未单列发布日期。其余日期未单列。",
+  "raw_sha256": "43ed63cf740c361fe6a4097ac18f66200875ecc26ec1551b4a38e776c624be3d",
+  "normalized_sha256": "cb2468d6e074784315818c1c72b5bddcdab58ae479fc99633cf80d021221d222",
+  "raw_bytes": 296524,
+  "normalized_bytes": 70034,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "primary_agreement"
+}

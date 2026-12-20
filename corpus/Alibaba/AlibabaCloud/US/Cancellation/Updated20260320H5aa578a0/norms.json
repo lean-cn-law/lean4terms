@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "2-2-4165b7f453",
+    "id": "ACUC01",
+    "article": "2.2",
+    "modality": "效果",
+    "actor": "平台",
+    "when": "提交申请通过核查",
+    "effect": "自动删除账号",
+    "start": 2794,
+    "end": 3148,
+    "span_sha256": "4165b7f453231b22c156c5f84b64a1cd4707f44106e5318e580c776ed70f52eb"
+  }
+]

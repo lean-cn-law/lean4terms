@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "二-3-1-8670f3e3dc",
+    "id": "AGH01",
+    "article": "二.3.1",
+    "modality": "核验",
+    "actor": "高德",
+    "when": "使用申诉找回账号",
+    "effect": "选择的申诉方式影响资料范围，允许通过认证服务方核实身份及号码",
+    "start": 2175,
+    "end": 2323,
+    "span_sha256": "8670f3e3dc2ee0bc56fd026cf95a852985b6689cdaa5cc35fa463443fb4e60f8"
+  }
+]

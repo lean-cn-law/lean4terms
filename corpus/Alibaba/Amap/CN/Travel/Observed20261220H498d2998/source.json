@@ -1,0 +1,23 @@
+{
+  "id": "alibaba-amap-travel-cn-498d2998f8e360d4",
+  "agreement_id": "alibaba-amap-travel-cn",
+  "official_url": "https://cache.gaode.com/activity/lowcode/h5/hUHfqlVC/index.html",
+  "retrieval_url": "https://cache.gaode.com/activity/lowcode/h5/hUHfqlVC/index.html",
+  "observed_at": "2026-12-20T00:15:24.536077+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "信息服务条款所列机票火车票客车票服务的链接文本，页面未列独立版本日期。",
+  "raw_sha256": "f75166dfdd80c0090381ac1344894a86d1e29064755aa875b4c2d163a0081757",
+  "normalized_sha256": "650e1679d31f9d799ce1473aa9e29c1da580d8b933711d40169012675ff0c27a",
+  "raw_bytes": 4121,
+  "normalized_bytes": 1757,
+  "normalizer": "rendered_htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "contract",
+  "rendered_sha256": "498d2998f8e360d46f58ecde98c6dcca276bb96442a4ae1f9caf28ce4d5a49f2",
+  "rendered_bytes": 11041,
+  "capture_note": "独立无登录浏览器读取同一地址的中文页面。原始响应与渲染文档分别核验。渲染时间 2026-12-20T00:16:05.533608+08:00。"
+}

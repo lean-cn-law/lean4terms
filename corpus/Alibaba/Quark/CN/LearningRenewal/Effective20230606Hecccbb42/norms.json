@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "一-3-5-68ca86bf4c",
+    "id": "AKLR01",
+    "article": "一.3.5",
+    "modality": "效果",
+    "actor": "夸克学习",
+    "when": "选择终止前已有扣款委托",
+    "effect": "指令有效且据此所扣费用不退",
+    "start": 1858,
+    "end": 1915,
+    "span_sha256": "68ca86bf4c68d19de5c330c5ef69c9df6258a12b9cb3da649ccc796cbc8f9941"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "version": "alibaba-taobao-legalstatement-cn-49eebbcc1b586217",
+  "text_sha256": "ac0d98da1d933628dd0e55cbe36db64285b79fdc5bd63de32229323b6c3e32fa",
+  "length": 1313,
+  "binding": "f779697063f55cf512ab2727cf7e3f86dab7d1809736dcf84446d544ecbf160f",
+  "rows": [
+    [0, 5, "chrome", "", 0, "58014e9757037b7c607436ad0cfdac0bf3a1782c68b5a2f1fb7735756b039b84"],
+    [5, 13, "title", "", 0, "011f7463fa30ffc628161295e820f6e0f3a922db23f1a4686acb2fdc448ef78d"],
+    [13, 33, "heading", "", 0, "1eb7ccf68d680eb7f0bca5349e32714c42eb59d0eafe3c00cbdb3f8eb21e0af6"],
+    [33, 38, "heading", "", 0, "4f3bf8092595c9bd5e7959ff4cac73fa5e129a34fd90b3a45e58116e810ced7a"],
+    [38, 279, "paragraph", "", 0, "aa20bb5c1aa4ea65eee6b22a3541527d9e5b3076fe366440ce295135ab45e2f0"],
+    [279, 284, "heading", "", 0, "be73d882557b9a6edd2352a4edd70659cbcf1951ff26bafe6b1965894b7dff61"],
+    [284, 445, "paragraph", "", 0, "fe6997f13bade4b6d94be5b0076a6298f3dfbe079cd14f41c9919dfc8a65fc95"],
+    [445, 450, "heading", "", 0, "14a08dfd5cf05419949b7af802f5e377c6f474ae7e384b607b8acd69e760df9d"],
+    [450, 823, "paragraph", "", 0, "c9eae3de3c61292d521a50e1a6c28f02224350cea125016f9987c7f558dda94d"],
+    [823, 828, "heading", "", 0, "83be56e9b55c285ffb9a2b1147e3a06d9ee49acaa59ccc9c54468b5f30efce77"],
+    [828, 986, "paragraph", "", 0, "dbe03b3739c2431d8a640508a0f2ee64158ecd82f0928250d0b068d5da9f3cfa"],
+    [986, 1119, "paragraph", "", 0, "e8e5e8d7fa006ccdc5192e77e0badd0d9d5c9b6b30922cd88acdfff1852e9751"],
+    [1119, 1126, "heading", "", 0, "625bb5edc9bcae17038fdaacc82c49c2718486e466778d2d2c88b214e8000884"],
+    [1126, 1285, "paragraph", "", 0, "649c57dfb3192c522c7445254136df8ed2560e3d745c4db0d139da085339a0e3"],
+    [1285, 1294, "paragraph", "", 0, "0ea7b3a6eaae38ab4b2d08db6931d1ca749f62a88474f559732c07a8c65ec7d6"],
+    [1294, 1303, "paragraph", "", 0, "ee3db900ff561af005d2bca83d2d312f85c7db6e943263ee158cddf9ec888efd"],
+    [1303, 1313, "paragraph", "", 0, "0286b08c2170d11efddc243e942201ea080d344b232e37b835b41ae8e6abad86"]
+  ]
+}

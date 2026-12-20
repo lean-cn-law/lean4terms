@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "3-2-2-e15fea954c",
+    "id": "AKCF01",
+    "article": "3.2.2",
+    "modality": "许可",
+    "actor": "用户",
+    "when": "初会题库付费内容购买后三年内存至本地或网盘",
+    "effect": "可在本地或网盘永久使用",
+    "start": 1087,
+    "end": 1153,
+    "span_sha256": "e15fea954c0b5f00d30af7e300e60b804f505e32bb7db7c73edff538b30dbd80"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "version": "alibaba-qwenwork-voiceprint-cn-109ec28b850e8c33",
+  "text_sha256": "6e3c0a9740a733b5b2bdde89522d2c69888f4551d09d5ee4ed3ec39b885e9d8f",
+  "length": 1648,
+  "binding": "ca9a21108e8ba5204a9b9f5434e77c0bbab9476009e7dbc41390ac70274e3511",
+  "rows": [
+    [0, 30, "chrome", "", 0, "3624a04859710fdc86a1a9a87967abccc89ae4ccc42a1fe4ef7d07b79f04e58a"],
+    [30, 45, "title", "", 0, "ab1e2219e3c88f8e2b47f376e31c1ccb1638560a7a3bad2bad267aa50ee995ba"],
+    [45, 61, "date", "", 0, "92d795f4270fd99c0ee00fe76cc7c5990921c0b2d125bbfb34ab396b16573a7e"],
+    [61, 70, "heading", "一、", 0, "3162d3f15524ae321dae9e91e3635dd4d7644503de96f34531f26fae84e6cedb"],
+    [70, 390, "number", "1、", 0, "9c8213961ba0639746a3aacc4e751d6db42e1bf2f4af53667f796640fc069d8c"],
+    [390, 562, "number", "2、", 0, "305b9c2f8412a3ffef871db9351c753e46714a92ce9d1320ab76536f03c826f0"],
+    [562, 572, "heading", "二、", 0, "1a953bd7a05a4be8f7e31cfbdbb0b800af57faac58740c55c6c27dbde68b52ce"],
+    [572, 769, "number", "1、", 0, "a4419efdaa329ea4e078816b1999a00ca928d84b982cc2c358b3b0debb24223d"],
+    [769, 979, "number", "2、", 0, "f8e5981b6d6f34a7c197602630157eb26e4fd55a37158dc1897b17cf42a03414"],
+    [979, 1236, "number", "3、", 0, "4be71067c36802f88ddda31bc9d86f06a0f32164b83ceb4b71bea2e82027811b"],
+    [1236, 1347, "number", "4、", 0, "b460413b3c8e3a369bd61bf538fffc5b2f71d708d9f4fe80718bcc18bdc28baa"],
+    [1347, 1487, "number", "5、", 0, "3ff35f247ce4a4a5fb97c2c7df8c29f7e44ae3785d38d872bd3eb37608320150"],
+    [1487, 1605, "number", "6、", 0, "f235d5a4afaf7b19e79fa4068aa6ef97f477929d7f501d0d7d9f7a962c8a90d1"],
+    [1605, 1645, "paragraph", "", 0, "cee7ff3e484fbdd851d9db69b325bafb51c7759cc10dc657ae65b844012a4e94"],
+    [1645, 1648, "chrome", "", 0, "3490bfc74264cd9803ef64604baf6584eaa9a89f495c990c83ab4b500e141de1"]
+  ]
+}

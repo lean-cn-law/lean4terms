@@ -1,0 +1,53 @@
+{
+  "file": "research/inventory/quark-debit.md",
+  "label": "夸克 · 续费时刻",
+  "service": "Alibaba · Quark recurring payments",
+  "claim": "前一日取消可能不足二十四小时。五份续费条款分别核对支付状态、旧指令、重试和一次性会员余期。",
+  "title": "Quark Renewal Cutoffs and Payment Instructions",
+  "summary": "Characterizes the calendar-day discrepancy and compares the effect of cancellation receipts, insufficient funds and price changes.",
+  "keywords": "夸克 续费 小说 学习 网盘 扫描王 代扣 退款",
+  "review": "核对当地到期时刻、签约状态、在途委托、重试和调价记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "calendar": {
+      "section": "一、前一日内还有九小时的差别",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkDebit.dateGap",
+        "Lean4Terms.Analysis.Alibaba.QuarkDebit.overnight",
+        "Lean4Terms.Analysis.Alibaba.QuarkNovelRenew.date"
+      ]
+    },
+    "pending": {
+      "section": "二、点了取消，支付方还没有完成",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkDebit.byReceipt",
+        "Lean4Terms.Analysis.Alibaba.QuarkDebit.overnight",
+        "Lean4Terms.Analysis.Alibaba.QuarkDriveRenew.pending",
+        "Lean4Terms.Analysis.Alibaba.QuarkDriveRenewNotice.pending",
+        "Lean4Terms.Analysis.Alibaba.QuarkScanRenew.pending",
+        "Lean4Terms.Analysis.Alibaba.QuarkStudyRenew.pending",
+        "Lean4Terms.Analysis.Alibaba.QuarkNovelRenew.pending"
+      ],
+      "seeAlso": [
+        "quark-closure/waiver"
+      ]
+    },
+    "retry": {
+      "section": "三、余额不足后还会不会再扣",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkDebit.retry",
+        "Lean4Terms.Analysis.Alibaba.QuarkDriveRenew.retry",
+        "Lean4Terms.Analysis.Alibaba.QuarkDriveRenewNotice.older"
+      ]
+    },
+    "price": {
+      "section": "四、提醒、价格和差错各查哪一刻",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.QuarkDebit.pricing",
+        "Lean4Terms.Analysis.Alibaba.QuarkStudyRenew.remedies",
+        "Lean4Terms.Analysis.Alibaba.QuarkDriveRenew.price"
+      ]
+    }
+  }
+}

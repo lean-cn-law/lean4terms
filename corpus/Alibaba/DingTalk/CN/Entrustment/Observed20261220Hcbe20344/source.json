@@ -1,0 +1,20 @@
+{
+  "id": "alibaba-dingtalk-entrustment-cn-cbe20344ea38c11b",
+  "agreement_id": "alibaba-dingtalk-entrustment-cn",
+  "official_url": "https://terms.alicdn.com/legal-agreement/terms/b_end_product_protocol/20240701114143615/20240701114143615.html",
+  "retrieval_url": "https://terms.alicdn.com/legal-agreement/terms/b_end_product_protocol/20240701114143615/20240701114143615.html",
+  "observed_at": "2026-12-20T07:59:45.692292+08:00",
+  "language": "zh-CN",
+  "country_version": "CN",
+  "published_on": null,
+  "effective_on": null,
+  "last_updated_on": null,
+  "date_evidence": "钉钉主协议和 AI 规则链接的企业组织认证用户委托处理协议。未见独立版本日期，按受托方及员工权利所涉范围对照。",
+  "raw_sha256": "cbe20344ea38c11bb4f9d4a37d5580d6ac7267167174c2fada139a80ba9858b2",
+  "normalized_sha256": "d54c12ffd908700fbf41171f641ec7ccafac645003a3f8341a6e5c2642b8bc4a",
+  "raw_bytes": 112775,
+  "normalized_bytes": 25130,
+  "normalizer": "htmlparser_text_nfc_v1",
+  "redistribution": "private_raw_cache",
+  "source_role": "referenced_policy"
+}

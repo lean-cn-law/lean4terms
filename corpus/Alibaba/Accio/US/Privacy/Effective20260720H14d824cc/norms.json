@@ -1,0 +1,14 @@
+[
+  {
+    "clause": "8-42c2e5ba37",
+    "id": "ADXP01",
+    "article": "8",
+    "modality": "权利",
+    "actor": "用户",
+    "when": "处理依据同意",
+    "effect": "可随时撤回，先前处理和另据其他正当基础的处理不受影响",
+    "start": 16323,
+    "end": 16708,
+    "span_sha256": "42c2e5ba37c6eed7188528242f20697fa290fee65330c71a225090cccce8171c"
+  }
+]

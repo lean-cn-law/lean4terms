@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "1-1-a-05cbf956f6",
+    "id": "AEC01",
+    "article": "1.1(a)",
+    "modality": "范围",
+    "actor": "会员",
+    "when": "来自中国大陆",
+    "effect": "一般与杭州阿里巴巴广告签约，推广服务另列",
+    "start": 563,
+    "end": 689,
+    "span_sha256": "05cbf956f655f55226619f8e46ddb4157e59d1958c9947be8c7f88f20494806b"
+  },
+  {
+    "clause": "8-8-2f6e119a18",
+    "id": "AEC02",
+    "article": "8.8",
+    "modality": "优先",
+    "actor": "双方",
+    "when": "英文与其他语言版冲突",
+    "effect": "以英文为准",
+    "start": 14895,
+    "end": 14932,
+    "span_sha256": "2f6e119a18544c84fae215c7331acdb0a0d0b41fd385146c71c2b8454ba94c0f"
+  }
+]

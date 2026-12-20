@@ -1,0 +1,26 @@
+[
+  {
+    "clause": "5-5-4a383b2d26",
+    "id": "AQW01",
+    "article": "5.5",
+    "modality": "权力",
+    "actor": "公司",
+    "when": "账号注册或创建后长期不登录",
+    "effect": "可回收该账号",
+    "start": 4382,
+    "end": 4447,
+    "span_sha256": "4a383b2d261d016c3893992251fbc49174e8a60b0c8d47b7f822856a2e147adc"
+  },
+  {
+    "clause": "15-1-3-d91ef63cca",
+    "id": "AQW02",
+    "article": "15.1.3",
+    "modality": "义务",
+    "actor": "公司",
+    "when": "需要停运",
+    "effect": "依法处理且依第十四条提前通知",
+    "start": 11452,
+    "end": 11603,
+    "span_sha256": "d91ef63ccaf091732c782958944cce1ca344ed8c527b617eb3341634cd26fff3"
+  }
+]

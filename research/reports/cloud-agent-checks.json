@@ -1,0 +1,47 @@
+{
+  "file": "research/inventory/cloud-agent-checks.md",
+  "label": "阿里云大陆站 · 代理代办",
+  "service": "Alibaba · Cloud agent checkpoints",
+  "claim": "Aidge 把订阅扣费列为须暂停的重要操作。确认代办的指令、确认本次扣款和外部服务接受操作需要分别举证。",
+  "title": "A task instruction, a payment confirmation and a public post",
+  "summary": "Connects the classification of a subscription payment to the pause rule, tests a proposed confirmation record, and separates third-party and publication conditions.",
+  "keywords": "阿里云 Aidge 开析 无影 Agent 订阅 扣费 人工核验 第三方 标识",
+  "review": "核对任务、金额和收款方的一致性，区分第三方的独立限制与生成内容的传播记录。",
+  "form": "focus",
+  "group": "Alibaba",
+  "findings": {
+    "direct": {
+      "section": "一、扣费属于重要操作，发出指令后仍有一步确认",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudAgentChecks.direct",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.verification"
+      ]
+    },
+    "receipt": {
+      "section": "二、怎样避免拿上一次的确认解释下一次扣款",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudAgentChecks.stepReceipt"
+      ]
+    },
+    "human": {
+      "section": "三、人工核验和平台暂停分别由谁负责",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudAgentChecks.human",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.trigger"
+      ]
+    },
+    "outside": {
+      "section": "四、平台确认完毕，第三方仍可能拒绝",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudAgentChecks.outside"
+      ]
+    },
+    "publication": {
+      "section": "五、申请没有显式标识的版本，后来公开仍要提示",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.CloudAgentChecks.publicCopy",
+        "Lean4Terms.Analysis.Alibaba.CloudProducts.generated"
+      ]
+    }
+  }
+}
