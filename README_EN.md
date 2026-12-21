@@ -146,6 +146,8 @@ python scripts/clean_gate.py --require-no-private-cache
 
 ## Research directions and collaboration
 
+The [community law project](https://github.com/lean-cn-law/lean-cn-law) models Chinese statutes, regulations and judicial interpretations. Lean4Terms studies how agreements, platform rules and software licences affect individuals. See [how to link a finding to a provision](docs/sources.md#statute-links) and [how the projects coordinate](docs/agent-research.md#cross-repository).
+
 Browse [companies and agreements](research/inventory/README.md). Compare [editions](research/versions/README.md), study [how agreements interact](research/studies/README.md) or [test a revision](research/repair/README.md). Before adding a company, [check the existing evidence](docs/new-company.md).
 
 [Choose a research task](docs/ROADMAP.md#choose-a-task) · [Claim it in the thread](CONTRIBUTING.md#claim) · [Discuss a new topic](https://github.com/lean-cn-law/lean4terms/discussions) · [Review open PRs](https://github.com/lean-cn-law/lean4terms/pulls)

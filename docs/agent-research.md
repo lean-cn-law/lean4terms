@@ -71,6 +71,20 @@ python scripts/trace_reports.py --impact account-cutoff/queue --json
 
 并行修改前约定基线、各自负责的文件和唯一合并人。共用语义或登记表的修改交给一人整合。整合后重新执行相同的查询，先比较提交和工作树，再逐一核对变化的输入及影响范围。不能把旧的复核意见自动延续到新版本。
 
+<a name="cross-repository"></a>
+
+## 怎样和成文法项目协作
+
+在[主仓](https://github.com/lean-cn-law/lean-cn-law)核查法律、行政法规和司法解释。在 Lean4Terms 核查协议表述、模型前提和个人能否获得救济。以格式条款为例，两边可共用[同一条文位置](sources.md#statute-links)，分别检验解释规则和具体购票记录。适用范围、独立复核、合并与发布由各仓分别记录。
+
+- 在[协作原帖](https://github.com/lean-cn-law/lean4terms/issues/11)说明跨仓问题，两边的改动分别提交。附上双方基线、可复算的输入、区分两种结果的对照以及未核实的事实。法条定位错误反馈到来源仓，协议解释错误回到对应报告。
+- 升级前比对两份 `lean-toolchain`，在原帖说明目标版本和可能受影响的复算命令。两仓各自通过检查后再更新各自的版本。升级工具链不自动移动法源引用。
+- 可交换 [CI 分级检查](maintenance.md#verification)、Action 固定提交和语义变异的检验方法。复用期间算法前，先用同一组起算日、到期端点与未知节假日数据核对结果。保留分歧，明确哪些取决于约定和地区。
+
+默认构建只依赖本仓的 Lean 工具链和已锁定的 Python 依赖。跨仓核对可另用固定提交的本地副本。共享定位不改变协议中权力、义务和未知事实的含义。
+
+Use the [coordination thread](https://github.com/lean-cn-law/lean4terms/issues/11) for questions spanning both projects. Pin the evidence, share reproducible examples and flag toolchain changes in advance. Each project checks its own models and reviews its own changes. The default build stays independent.
+
 ## 在贡献中说明复算依据
 
 草稿 PR 应指明基线提交、报告章节、适用版本和查询命令。写明改变了哪个条件，给出可行见证、相反对照与实际验证结果。使用 Agent 时，区分工具建议与人工确认的判断。只附获准公开的证据和必要摘要。
