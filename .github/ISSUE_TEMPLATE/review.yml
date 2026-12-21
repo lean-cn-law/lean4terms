@@ -12,7 +12,7 @@ body:
     id: target
     attributes:
       label: "条款、报告章节或争议点 / Clause, section or disputed reading"
-      description: "链接到具体段落或论点。校对译文时请标明语言。 Link the passage or claim. Specify the language for translation corrections."
+      description: "链接到具体段落。已有复核材料时请写论点标识和提交或指纹。校对译文请标明语言。 Link the passage. Include the finding and revision or fingerprint if available. Identify the language for translation corrections."
     validations:
       required: true
   - type: textarea

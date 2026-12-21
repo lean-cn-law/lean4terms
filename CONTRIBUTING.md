@@ -91,6 +91,10 @@ The staged-file screen is a convenience. Review every outgoing commit yourself. 
 
 ## Recording an independent opinion
 
+现行报告可直接用[独立复核材料与回复示例](research/review/README.md)。例如 `python research/review/check.py --finding feishu-exit/handover` 会列出飞书交接的版本、原节、正反例和待核条件。只提交条款解释时无须安装 Lean。不要上传本地生成目录。
+
+For current reports, use the [finding review guide](research/review/README.md). Give the section, revision, contrary evidence and one change that would affect the outcome. The Q-number records below apply only to the earlier collection.
+
 复核人须未参与原分析。说明复核日期、公开版本、定位、相反解释、利益关系、工具使用及允许公开转述的范围。项目自查、Agent 输出和自动验收均不能代替独立人审。维护者按[登记说明](docs/maintenance.md)核实身份关系和同意范围。新报告请注明实际章节和提交。以下字段只用于早期读本的复核记录。
 
 Append dated decisions in `research/publications/reviews.json`. Use `editorial` for project checks. Only use `independent` after human verification. Record bilingual `opinion` and `interests` summaries and a `review` object with the original GitHub issue comment `permalink`, the reviewed `inputs` digest, and explicit attestations `human`, `not_author`, `interests_checked`, `source_checked`, `public_consent`. A link alone cannot establish independence. Keep the public summary free of personal details. Record the specific version IDs and the earlier file with its GitHub line range. Check the exact revision the reviewer examined before computing its digest.

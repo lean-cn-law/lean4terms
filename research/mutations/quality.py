@@ -155,17 +155,17 @@ def summarize(targets, docs, findings):
         unknowns=dict(paired("unknowns"), edition_inputs=total("inputs")),
         nonempty=dict(ratio(total("nonempty"), total("conditional")),
                       positive_examples=sum(t["positive"] is not None for t in targets)),
-        independent=ratio(sum(findings[k]["semantic"] == "independent" for k in points), len(points)),
+        independent=ratio(sum(findings[k]["semantic"] in {"retain", "revise"} for k in points), len(points)),
         disputes=ratio(sum(bool(findings[k]["court"]) for k in points), len(points)))
 
 
-def evidence(graph, key):
+def evidence(graph, key, catalog):
     refs = graph["findings"][key]["spans"]
-    # These findings do not carry a legacy Q-number review. Never infer one from a proof.
-    return dict(semantic="unrecorded", court=[r for r in refs if graph["spans"][r].get("kind") == "court"])
+    return dict(catalog.opinion(key),
+                court=[r for r in refs if graph["spans"][r].get("kind") == "court"])
 
 
-def measure(result, rows, graph, docs, commit):
+def measure(result, rows, graph, docs, commit, catalog):
     """Build only after successful checks in this invocation."""
     require(result["status"] == "passed" and rows, "No completed mutation audit")
     reports = unique((r["id"], r) for r in result["targets"])
@@ -189,12 +189,12 @@ def measure(result, rows, graph, docs, commit):
                             profile=report["profile"], counts=dict(Counter(m["status"] for m in tests)),
                             comparisons=sum(m["domain"] for m in tests), ineligible_pairs=len(report["not_applicable"]),
                             **contrasts(row, report))
-    findings = {k: evidence(graph, k) for k in sorted({r["finding"] for r in rows})}
+    findings = {k: evidence(graph, k, catalog) for k in sorted({r["finding"] for r in rows})}
     groups = sorted({d["product"] for d in docs.values()})
     products = {p: summarize([t for t in targets.values() if docs[t["alias"]]["product"] == p],
                              docs, findings) for p in groups}
     inputs = dict(analysis=trace.handoff(graph, findings)["fingerprint"], code=result["inputs"],
-                  toolchain=result["lean_toolchain"], editions=docs, selection=list(targets))
+                  toolchain=result["lean_toolchain"], editions=docs, selection=list(targets), findings=findings)
     return dict(verified_commit=commit, inputs_sha256=digest(inputs), editions=docs,
                 total=summarize(targets.values(), docs, findings), products=products,
                 targets=targets, findings=findings)
@@ -224,7 +224,7 @@ def render(summary):
               f"整份版本涉及 {totals['exceptions']['edition_exclusions']} 个排除条件和 "
               f"{totals['unknowns']['edition_inputs']} 个条件输入位置。后者含排除条件，不含额外的优先范围核验位。"
               "固定对照只问选中规则。对照缺项不表示证明错误或没有做过有限穷举。", "",
-              "独立复核、直接裁判依据只统计本论点有据可查的记录。零条登记不能说明现实中没有争议。", "",
+              "独立复核完成包括维持和建议修订，具体决定见各论点。直接裁判依据只计本论点记录。零条登记不能说明现实中没有争议。", "",
               "## 核验范围", ""]
     for alias, doc in summary["editions"].items():
         lines.append(f"- {doc['product']} · `{alias}` · `{doc['version']}`")
