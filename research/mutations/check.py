@@ -16,6 +16,7 @@ if __name__ == "__main__":
 
 from lean4terms import agreements, analyzers
 from lean4terms.studies import load, require, unique
+from research.mutations import audit
 from research.mutations.experiment import CODES, FEES, LIMITS, TRUTH, evaluate, plan
 from scripts import trace_reports as trace
 
@@ -26,6 +27,9 @@ LABELS = {"M01": "swap", "M02": "negate", "M03": "modality", "M04": "exceptionAt
 VALUES = {"+": ".yes", "-": ".no", "?": ".unknown"}
 FIELDS = {"id", "finding", "proof", "span", "index", "query", "inputs", "seed", "controls", "pin"}
 QUARK = "Lean4Terms.Analysis.Alibaba.QuarkLocks"
+INPUTS = ("targets.json", "check.py", "experiment.py", "Replay.lean",
+          "audit.json", "audit.py", "Profiles.lean", "Retest.lean")
+HELPERS = {"Lean4Terms.Mutations.Profiles." + x for x in ("yesBoth", "bothYes", "noEither")}
 
 
 def identifier(name):
@@ -44,17 +48,18 @@ def sources(rows, graph):
         require(set(row) == FIELDS and re.fullmatch("[a-z]+(-[a-z]+)*", key), "Target fields")
         require(type(row["index"]) is int and row["index"] >= 0, key + ": rule index")
         finding = graph["findings"][row["finding"]]
-        proof = graph["proofs"][name]
         span = graph["spans"][ref]
         require(name in finding["proofs"] and ref in finding["spans"] and "/CN/" in span["folder"],
                 key + ": finding")
         unit = "paragraph_" + str(span["start"])
-        require(any(r["span"] == ref and r["unit"] == unit and r["basis"] == "clause"
-                    for r in proof["evidence"]), key + ": direct evidence")
-        require(proof["module"] == name.rsplit(".", 1)[0].replace(".", "/") + ".lean",
-                key + ": proof module")
+        for lemma in audit.statements(row):
+            proof = graph["proofs"][identifier(lemma)]
+            require(any(r["span"] == ref and r["unit"] == unit and r["basis"] == "clause"
+                        for r in proof["evidence"]), key + ": direct evidence")
+            require(proof["module"] == name.rsplit(".", 1)[0].replace(".", "/") + ".lean",
+                    key + ": proof module")
+            proofs.add(lemma)
         symbols[ref] = identifier(agreements.namespace(span["alias"]) + "." + unit)
-        proofs.add(name)
     return symbols, sorted(proofs)
 
 
@@ -70,14 +75,15 @@ def export(rows, graph, run):
     for name in proofs:
         code += f"#print axioms {name}\nrun_cmd logInfo (traceClaim (← getEnv) `{name}).compress\n"
     raw = run("export", CMD, code)
-    audit = analyzers.audit(raw, set(proofs))
+    dependencies = analyzers.audit(raw, set(proofs))
     data = [json.loads(s, object_pairs_hook=unique) for s in raw.splitlines() if s.startswith("[")]
     clauses = dict(zip(symbols, data[:len(symbols)], strict=True))
     reach = unique(data[len(symbols):])
     require(set(reach) == set(proofs), "Incomplete proof reachability")
     for row in rows:
-        require(symbols[row["span"]] in reach[row["proof"]], row["id"] + ": missing Lean dependency")
-    return imports, symbols, clauses, audit
+        require(all(symbols[row["span"]] in reach[name] for name in audit.statements(row)),
+                row["id"] + ": missing Lean dependency")
+    return imports, symbols, clauses, dependencies
 
 
 def fingerprint(row, span, clause):
@@ -148,7 +154,7 @@ def assertion(symbol, index, change, replay):
     return f"List.map ({fn}) {inputs} = {results}"
 
 
-def certificates(rows, spans, symbols, clauses):
+def certificates(rows, spans, symbols, clauses, notes):
     goals, reports = {}, []
     for row in rows:
         key, ref, index = row["id"], row["span"], row["index"]
@@ -157,29 +163,46 @@ def certificates(rows, spans, symbols, clauses):
         ops = list(plan(rule))
         prefix = "Lean4Terms.Mutations." + key.replace("-", "_")
         symbol = symbols[ref]
-        goals[prefix + "_plan"] = (f"({symbol}.rules[{index}]?).map changes = some "
-                                    + lean_list(map(operation, ops)))
+        goals[prefix + "_plan"] = (f": ({symbol}.rules[{index}]?).map changes = some "
+                                    + lean_list(map(operation, ops)) + " := by decide +kernel")
+        goals[prefix + "_scope"] = audit.profile(row, symbol, rule)
         codes = {ch.code for ch in ops}
         records = []
         for n, op in enumerate(ops):
             record, table = evaluate(row, clause, op)
             name = f"{prefix}_{op.code}_{n}"
-            goals[name] = assertion(symbol, index, op, table)
+            goals[name] = ": " + assertion(symbol, index, op, table) + " := by decide +kernel"
+            if record["status"] == "control":
+                checks = []
+                if op.code != "M10":
+                    for statement in audit.statements(row):
+                        check, goal = audit.retest(row, symbol, statement, op, operation(op), name)
+                        goals[check["theorem"]] = goal
+                        checks.append(check)
+                record["audit"] = audit.diagnose(row, rule, notes[key], op, table, record["witness"], checks)
             records.append(dict(record, theorem=name))
+        require({m["audit"]["key"] for m in records if "audit" in m} == set(notes[key]["controls"]),
+                key + ": review changed control coverage")
         reports.append(dict(id=key, pin=row["pin"], finding=row["finding"], span=ref,
+                            profile=prefix + "_scope",
                             proof=row["proof"], query=row["query"], inputs=row["inputs"], rule=rule,
                             not_applicable=[c for c in CODES if c not in codes], mutations=records))
     return goals, reports
 
 
 def replay_source(imports, goals):
-    source = imports + (HERE / "Replay.lean").read_text(encoding="utf8")
+    source = imports
+    for path in ("Replay.lean", "Retest.lean", "Profiles.lean"):
+        source += re.sub(r"(?m)^import [\w.]+$", "", trace.text("research/mutations/" + path)) + "\n"
     require(not re.search(r"\b(sorry|admit|native_decide|axiom|unsafe|extern)\b", source),
             "Unsupported Lean replay source")
-    source += "\nopen Lean4Terms Lean4Terms.Mutations\nset_option maxHeartbeats 14000000\n"
+    source += "\nopen Lean4Terms Lean4Terms.Agreements Lean4Terms.Mutations Lean4Terms.Mutations.Profiles\n"
+    source += "set_option maxHeartbeats 14000000\n"
     source += "set_option maxRecDepth 16000\n"
+    for name in sorted(HELPERS):
+        source += f"#print axioms {name}\n"
     for name, goal in goals.items():
-        source += f"theorem {identifier(name)} : {goal} := by decide +kernel\n#print axioms {name}\n"
+        source += f"theorem {identifier(name)} {goal}\n#print axioms {name}\n"
     return source
 
 
@@ -201,6 +224,8 @@ def verdict(reports, full):
     codes = Counter(m["code"] for m in records)
     require(records and (not full or set(codes) == set(CODES)), "Missing mutation family")
     counts = Counter(m["status"] for m in records)
+    attributions = Counter(m["audit"]["classification"] for m in records if "audit" in m)
+    require(sum(attributions.values()) == counts["control"], "Unaudited control")
     # A new equivalence needs inspection, even when both evaluators agree.
     unresolved = []
     for row in reports:
@@ -211,7 +236,7 @@ def verdict(reports, full):
                 unresolved.append(m["theorem"])
     return dict(status="failed" if unresolved else "passed", unresolved=unresolved,
                 comparisons=sum(m["domain"] for m in records),
-                counts=counts, by_code=codes)
+                counts=counts, by_code=codes, control_audit=attributions)
 
 
 def main():
@@ -224,8 +249,7 @@ def main():
     result = dict(status="incomplete", steps=[], started_at=now().isoformat(), argv=sys.argv,
                   python=sys.version, lean_toolchain=trace.text("lean-toolchain").strip(),
                   selection=args.target,
-                  inputs={p: sha256((HERE / p).read_bytes()).hexdigest()
-                          for p in ("targets.json", "check.py", "experiment.py", "Replay.lean")})
+                  inputs={p: sha256((HERE / p).read_bytes()).hexdigest() for p in INPUTS})
 
     def save():
         (folder / "execution.json").write_text(
@@ -255,17 +279,25 @@ def main():
 
     save()
     try:
-        rows = select(load(HERE / "targets.json"), args.target)
+        registered = load(HERE / "targets.json")
+        notes = load(HERE / "audit.json")
+        audit.review_notes(notes, registered)
+        rows = select(registered, args.target)
         graph = trace.resolve(trace.catalog(load(ROOT / "web/journal.json")))
         imports, symbols, clauses, result["original_axioms"] = export(rows, graph, run)
-        goals, reports = certificates(rows, graph["spans"], symbols, clauses)
+        goals, reports = certificates(rows, graph["spans"], symbols, clauses, notes)
         result["targets"] = reports
         raw = run("replay", CMD, replay_source(imports, goals))
-        result["replay_axioms"] = analyzers.audit(raw, set(goals))
+        result["replay_axioms"] = analyzers.audit(raw, set(goals) | HELPERS)
         result.update(verdict(reports, not args.target))
+        if result["status"] == "passed":
+            report = audit.render(reports, notes).encode()
+            (folder / "audit.md").write_bytes(report)
+            result["audit_sha256"] = sha256(report).hexdigest()
         print(len(reports), "targets,", sum(result["counts"].values()), "mutations,",
               result["comparisons"], "comparisons,", len(goals), "kernel checks")
         print(dict(result["counts"]), "unresolved", result["unresolved"])
+        print("Additional controls:", dict(result["control_audit"]))
         return int(result["status"] != "passed")
     except Exception as exc:
         result.update(status="timeout" if isinstance(exc, subprocess.TimeoutExpired) else "error",

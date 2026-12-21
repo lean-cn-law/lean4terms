@@ -15,6 +15,7 @@ from lean4terms import agreements, inventory, studies
 from lean4terms.studies import load, require
 from research.articles import check as articles
 from research.law_links import check as law_links
+from research.mutations import check as mutations
 from scripts import journal, trace_reports as trace
 
 # Only these reviewed replay commands are executable. The matrix and netdisk share one.
@@ -115,8 +116,7 @@ def plan(targets):
     mutation_targets = sorted(r["id"] for r in load(ROOT / "research/mutations/targets.json")
                               if r["proof"] in proofs)
     if mutation_targets:
-        inputs.update("research/mutations/" + name for name in
-                      ("check.py", "experiment.py", "Replay.lean", "targets.json"))
+        inputs.update("research/mutations/" + name for name in mutations.INPUTS)
     if law_index.keys() & set(findings):
         inputs.update(("research/law_links/check.py", "research/law_links/schema.json",
                        "research/law_links/registry.json"))

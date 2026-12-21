@@ -2,7 +2,7 @@
 from copy import deepcopy
 import unittest
 
-from research.mutations import check as runner
+from research.mutations import audit, check as runner
 from research.mutations.experiment import Answer, Change, compare, evaluate, plan
 from scripts import research_gate
 
@@ -104,6 +104,73 @@ class Experiments(unittest.TestCase):
             evaluate(row, clause, Change("M01"))
 
 
+class ControlAudit(unittest.TestCase):
+    def setUp(self):
+        self.rows = runner.load(runner.HERE / "targets.json")
+        self.notes = runner.load(runner.HERE / "audit.json")
+
+    def test_one_question_per_target_and_explicit_limits(self):
+        audit.review_notes(self.notes, self.rows)
+        for invalid in ({"controls": ["M05:1", "M05:1"]}, {"verify": " "},
+                        {"conditional": {"M05:1": "+?++"}}, {"inconsistent": {"M07": "?"}},
+                        {"controls": ["M05"]}, {"independent_review": "approved"}):
+            notes = deepcopy(self.notes)
+            notes["qianwen-stop"].update(invalid)
+            with self.assertRaises(ValueError):
+                audit.review_notes(notes, self.rows)
+        with self.assertRaises(ValueError):
+            audit.review_notes(self.notes, self.rows[1:])
+
+    def test_omission_links_a_second_statement_without_relabelling_seed(self):
+        row, clause = sample()
+        row.update(id="feishu-transfer", proof="Lean4Terms.Test.removalProfile")
+        op = Change("M05", 0)
+        record, table = evaluate(row, clause, op)
+        checks = [audit.retest(row, "exampleClause", name, op, runner.operation(op), "test")[0]
+                  for name in audit.statements(row)]
+        self.assertEqual([c["result"] for c in checks], ["preserved", "refuted"])
+        args = (row, clause["rules"][0], self.notes[row["id"]], op, table, record["witness"])
+        self.assertEqual(audit.diagnose(*args, checks)["classification"], "refuted")
+        self.assertEqual(record["status"], "control")
+        for broken in (checks[:1], checks[::-1], [checks[0], dict(checks[1], result="timeout")]):
+            with self.assertRaisesRegex(ValueError, "statement coverage"):
+                audit.diagnose(*args, broken)
+        with self.assertRaisesRegex(ValueError, "Unaudited"):
+            runner.verdict([dict(mutations=[record])], False)
+
+    def test_decision_layer_is_separate_and_cannot_take_a_clause_check(self):
+        row, clause = sample(required=("unbound",))
+        row.update(id="instant-sharing", seed={"+": "+"}, controls={"-": "-", "?": "?"})
+        op = Change("M10", "-")
+        record, table = evaluate(row, clause, op)
+        args = (row, clause["rules"][0], self.notes[row["id"]], op, table, record["witness"])
+        self.assertEqual(audit.diagnose(*args, [])["classification"], "decision")
+        with self.assertRaises(ValueError):
+            audit.diagnose(*args, [dict(proof="irrelevant", result="refuted")])
+
+    def test_missing_record_is_not_an_impossible_sequence(self):
+        row, clause = sample(required=("stop", "sent", "received", "continue"))
+        row.update(id="qianwen-stop", proof="Lean4Terms.Test.interrupted",
+                   seed={"++++": "+"}, controls={"+-++": "-"})
+        rule = clause["rules"][0]
+        op = Change("M05", 1)
+        record, table = evaluate(row, clause, op)
+        checks = [dict(proof=row["proof"], result="preserved")]
+        note = self.notes[row["id"]]
+        result = audit.diagnose(row, rule, note, op, table, record["witness"], checks)
+        self.assertEqual(result["scenario"], "inconsistent")
+        self.assertEqual(result["missing_record"], dict(input="+?++", original="?", mutant="+"))
+        note["inconsistent"]["M05:1"] = "-?++"
+        with self.assertRaisesRegex(ValueError, "one unknown"):
+            audit.diagnose(row, rule, note, op, table, record["witness"], checks)
+
+    def test_generated_goals_reject_non_identifiers(self):
+        with self.assertRaisesRegex(ValueError, "Unsafe fact"):
+            audit.folded(["foo»\n#eval 0"])
+        with self.assertRaisesRegex(ValueError, "Unsafe Lean"):
+            runner.replay_source("import Lean\n", {"Other.x": ": True := by trivial"})
+
+
 class SourceChecks(unittest.TestCase):
     def setUp(self):
         self.rows = runner.load(runner.HERE / "targets.json")
@@ -147,7 +214,7 @@ class SourceChecks(unittest.TestCase):
         scope = research_gate.plan([self.row["proof"]])
         self.assertIn(self.row["id"], scope["mutation_targets"])
         self.assertNotIn("quark-login", scope["mutation_targets"])
-        for name in ("Replay.lean", "check.py", "experiment.py", "targets.json"):
+        for name in runner.INPUTS:
             self.assertIn("research/mutations/" + name, scope["input_sha256"])
         self.assertFalse(research_gate.plan(["baidu-cloud/clock"])["mutation_targets"])
 

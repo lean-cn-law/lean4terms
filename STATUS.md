@@ -12,6 +12,8 @@
 
 [语义变异试验](research/mutations/README.md)选取飞书、淘宝闪购、夸克、大麦和千问的部分条款，检验十类建模错误。可分别查看原定理情景、补充对照和有限域内的等价结果。试验检验哪些输入能区分原模型与变体，不能据此推断平台实际行为。条文解释仍待独立复核。
 
+对其中 88 个需要补充对照的变体，已分开检验条款改写和未决答案改判。50 个条款改写中有 6 个能推翻至少一条所选旧命题，44 个仍满足所选命题。另 38 个只改判未决答案。新增手写条件覆盖各目标的证据取值，逐例说明见[审计方法](research/mutations/README.md#补充对照能说明原证明遗漏了什么)。
+
 ## 现实争议研究稿
 
 [演唱会退票](research/articles/ticket-refund/report.md)考察原购与再购的分界，[上海中原居间协议](research/articles/broker-source/report.md)考察违约金所需的利用证据，[熊猫直播独家合作](research/articles/stream-exit/report.md)考察欠付、解除与竞品直播的时序。均以司法材料所载约定为限，合成对照和修订属于模型研究。未取得完整合同与卷宗，待语义及法律复核。可从[退票示例](README.md#退过哪张票为什么还不够)复算两条交易记录，或在[报告检索](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html)输入“司法案例”。

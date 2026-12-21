@@ -98,11 +98,14 @@ def observeRule (c : Clause) (r : Rule) (mirror : Option Rule) (s : Evidence)
     | _, _ => .none
   ⟨value, other, detail⟩
 
+def changeClause (c : Clause) (i : Nat) (op : Change) : Clause :=
+  { c with rules := c.rules.modify i (fun r => edit r op) }
+
 def experiment (c : Clause) (i : Nat) (op : Change) (inputs : List Truth) :
     Option (Answer × Answer) := do
   let r ← c.rules[i]?
   let next := edit r op
-  let changed := { c with rules := c.rules.set i next }
+  let changed := changeClause c i op
   let mirror := match op with
     | .swap | .negate | .modality => some next
     | _ => none
