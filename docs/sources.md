@@ -23,6 +23,8 @@
 
 ## 如何引用主仓的法条
 
+从[法源登记与复算方法](../research/law_links/README.md)核对两端材料。用 `python research/law_links/check.py --finding ticket-refund/order` 查一项论点，或在报告末尾展开对应章节。登记记录变更时同时核对反证与未知项。
+
 先从一个可复核的问题出发。例如，[演唱会退票](../research/articles/ticket-refund/report.md)的论点 `ticket-refund/order` 需要区分两张原购票与退后再购。[最高人民法院发布的案例四](https://www.court.gov.cn/zixun/xiangqing/467931.html)在裁判结果中明引民法典第 498 条。主仓[合同编第 498 条](https://github.com/lean-cn-law/lean-cn-law/blob/7652d0274a9c4e14a8da6d295b45c03bea25d8bf/corpus/civil_code_contracts.md#L163)可用来核对引用。该案的退款判断还依赖案涉约定和两次购买的时间。
 
 | 核对对象 | 最少保留的信息 |

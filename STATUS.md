@@ -8,6 +8,8 @@
 
 [跨仓协作说明](docs/agent-research.md#cross-repository)和[法条引用规范](docs/sources.md#statute-links)以退票案说明如何从论点核对裁判和法条版本。两个项目独立构建，法条定位与个案判断分开复核。
 
+[法源关联试点](research/law_links/README.md)覆盖演唱会退票、淘宝账号终止、飞书组织退出、百度网盘续费和盒马预付卡。报告末尾按论点列出官方文本、主仓固定版本和待核事实。裁判明引、协议只提法名与研究者提出的候选分别标注，尚无跨仓法律对应证明或独立复核。
+
 ## 现实争议研究稿
 
 [演唱会退票](research/articles/ticket-refund/report.md)考察原购与再购的分界，[上海中原居间协议](research/articles/broker-source/report.md)考察违约金所需的利用证据，[熊猫直播独家合作](research/articles/stream-exit/report.md)考察欠付、解除与竞品直播的时序。均以司法材料所载约定为限，合成对照和修订属于模型研究。未取得完整合同与卷宗，待语义及法律复核。可从[退票示例](README.md#退过哪张票为什么还不够)复算两条交易记录，或在[报告检索](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html)输入“司法案例”。

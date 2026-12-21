@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 from lean4terms import reading, studies
 from lean4terms.site import ROOT, REPO_URL, LOCALES, link, route, h, page, safe_url
 from lean4terms.studies import require
+from research.law_links import check as law_links
 from scripts import company_index, trace_reports
 
 
@@ -134,6 +135,8 @@ class Edition:
         self.settings = settings()
         self.graph = graph if graph is not None else trace_reports.resolve(books)
         self.companies = companies if companies is not None else company_index.build(self.graph)
+        self.laws = law_links.load()
+        self.law_index = law_links.validate(self.laws, self.graph, books)
         self.books = books
         self.lang = lang
         self.zh = lang == "zh-CN"
@@ -150,6 +153,9 @@ class Edition:
         group = self.settings["groups"][r["group"]]
         for slug in r["findings"]:
             record = self.graph["findings"][key+"/"+slug]
+            for row in self.law_index.get(key+"/"+slug, ()):
+                law, n = law_links.identity(row["provision"])
+                references.extend([self.laws["laws"][law]["title"], f"第{n}条", law_links.heading(n)])
             for ref in record["spans"]:
                 span = self.graph["spans"][ref]
                 references.extend([span["article"], span["version"]])
@@ -188,9 +194,14 @@ class Edition:
               </section></article></div>"""
         else:
             original = link(path, route("zh-CN", path))
+            statutes = ""
+            if any(r["id"]+"/"+slug in self.law_index for slug in r.get("findings", {})):
+                statutes = (f'<p><a href="{original}#evidence">Check the mainland Chinese legal sources</a> '
+                            'under each finding (in Chinese). Research questions are marked separately '
+                            'from citations in the source material. Applicability remains open.</p>')
             body = f"""<article class="manuscript digest"><h2>English summary</h2><p>{h(r['summary'])}</p>
               <p>The full analysis, counterexamples and proposed changes are in Chinese.
-              The formal results are conditional. Independent interpretation review remains open.</p>
+              The formal results are conditional. Independent interpretation review remains open.</p>{statutes}
               <a class="read-on" lang="zh-CN" href="{original}">阅读全文与证据 · Read in Chinese →</a>
               <p><a href="../contribute.html#safety">Challenge an assumption</a></p></article>"""
         return page(title, intro+body, self.lang, route(self.lang,path), description=self.t(r["claim"],r["summary"]))
@@ -369,6 +380,27 @@ class Edition:
         return page(title, "".join(body), self.lang, route(self.lang, "evidence/"+company+".html"),
                     description=lead)
 
+    def statute_evidence(self, finding):
+        items = []
+        for row in self.law_index.get(finding, ()):
+            law, number = law_links.identity(row["provision"])
+            meta = self.laws["laws"][law]
+            span = self.graph["spans"][row["span"]]
+            label = {"candidate": "研究候选", "court": "裁判明引", "agreement": "协议明引"}[row["basis"]]
+            if row["cited"] == "instrument":
+                label += "法名，条号为研究定位"
+            paragraph = f'第{row["paragraph"]}款' if row["paragraph"] else ""
+            title = f'{meta["title"]}第{number}条{paragraph}'
+            upstream = safe_url(law_links.permalink(self.laws, row))
+            items.append(f'<li id="law-{h(row["id"])}"><strong>{h(label)}</strong> · '
+                         f'<a href="{safe_url(meta["url"])}">{h(title)}</a>（{h(meta["effective_on"])} 施行）'
+                         f' · <a href="{upstream}">主仓条文标识</a>'
+                         f'<p>{h(span["article"])} · {h(row["question"])}</p><p>{h(row["limits"])}</p></li>')
+        if not items:
+            return ""
+        return ('<p><strong>关联法条 · 中国大陆</strong>　以下定位待独立复核，'
+                '报告中的定理不证明法律适用。</p><ul>' + "".join(items) + '</ul>')
+
     def evidence(self, r):
         if r["form"] == "index":
             return ""
@@ -385,8 +417,9 @@ class Edition:
             items = "".join(f'<li><code>{h(k)}</code>　{h("、".join(dict.fromkeys(v)))}</li>'
                             for k,v in versions.items())
             names = "、".join(h(q.split(".")[-1]) for q in record["proofs"])
+            statutes = self.statute_evidence(r["id"]+"/"+slug)
             parts.append(f'<details><summary>{h(point["section"])}</summary><ul>{items}</ul>'
-                         f'<p>关联定理　<code>{names}</code></p><a href="#claim-{h(slug)}">定位正文</a></details>')
+                         f'<p>关联定理　<code>{names}</code></p>{statutes}<a href="#claim-{h(slug)}">定位正文</a></details>')
         return ('<section class="proof-map" id="evidence"><h2>按论点核对证据</h2>'
                 '<p>展开查看该节所用的版本、条号或文本起点及相关定理。这里只列出已经关联的论证。'
                 '多项局部证明能否合并，仍取决于各自的适用条件。</p>'+''.join(parts)+'</section>')

@@ -14,6 +14,7 @@ sys.path[:0] = [str(ROOT), str(ROOT / "src")]
 from lean4terms import agreements, inventory, studies
 from lean4terms.studies import load, require
 from research.articles import check as articles
+from research.law_links import check as law_links
 from scripts import journal, trace_reports as trace
 
 # Only these reviewed replay commands are executable. The matrix and netdisk share one.
@@ -31,6 +32,7 @@ def lean(module):
 def plan(targets):
     books = trace.catalog(load(ROOT / "web/journal.json"))
     graph = trace.resolve(books)
+    law_index = law_links.validate(law_links.load(), graph, books)
     db = trace.Resolver()
     owners = {lean(row["module"]): k for k, row in agreements.REGISTRY.items()}
     combos = {lean(m): m for m in agreements.COMBINATIONS}
@@ -110,6 +112,9 @@ def plan(targets):
         inputs.update(("research/repair/sources.json", "research/repair/verify.py"))
     inputs.update(reg for f, reg, _ in db.proofs.values() if f in selected)
     inputs.update(handoff["inputs"])
+    if law_index.keys() & set(findings):
+        inputs.update(("research/law_links/check.py", "research/law_links/schema.json",
+                       "research/law_links/registry.json"))
     inputs.update(("uv.lock", "lean-toolchain", "lakefile.toml", "web/journal.json", "research/studies/catalog.json",
                    "scripts/clean_gate.py", "scripts/journal.py", "research/inventory/profiles.json",
                    "src/lean4terms/inventory.py", "src/lean4terms/studies.py", "src/lean4terms/analyzers.py",
