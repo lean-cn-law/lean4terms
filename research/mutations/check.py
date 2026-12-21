@@ -16,7 +16,7 @@ if __name__ == "__main__":
 
 from lean4terms import agreements, analyzers
 from lean4terms.studies import load, require, unique
-from research.mutations import audit
+from research.mutations import audit, quality
 from research.mutations.experiment import CODES, FEES, LIMITS, TRUTH, evaluate, plan
 from scripts import trace_reports as trace
 
@@ -28,7 +28,7 @@ VALUES = {"+": ".yes", "-": ".no", "?": ".unknown"}
 FIELDS = {"id", "finding", "proof", "span", "index", "query", "inputs", "seed", "controls", "pin"}
 QUARK = "Lean4Terms.Analysis.Alibaba.QuarkLocks"
 INPUTS = ("targets.json", "check.py", "experiment.py", "Replay.lean",
-          "audit.json", "audit.py", "Profiles.lean", "Retest.lean")
+          "audit.json", "audit.py", "quality.py", "Profiles.lean", "Retest.lean")
 HELPERS = {"Lean4Terms.Mutations.Profiles." + x for x in ("yesBoth", "bothYes", "noEither")}
 
 
@@ -65,7 +65,9 @@ def sources(rows, graph):
 
 def export(rows, graph, run):
     symbols, proofs = sources(rows, graph)
-    modules = sorted({name.rsplit(".", 1)[0] for name in proofs})
+    aliases = sorted({graph["spans"][ref]["alias"] for ref in symbols})
+    owners = {k: identifier(agreements.REGISTRY[k]["module"]) for k in aliases}
+    modules = sorted({name.rsplit(".", 1)[0] for name in proofs} | set(owners.values()))
     run("build", ["lake", "build", *modules])
     imports = "import Lean\n" + "".join(f"import {m}\n" for m in modules)
     code = imports + agreements.EXPORT + agreements.REACH
@@ -74,8 +76,12 @@ def export(rows, graph, run):
         code += f"#eval IO.println (toJson ({ns}.agreement.version, exportClause {sym})).compress\n"
     for name in proofs:
         code += f"#print axioms {name}\nrun_cmd logInfo (traceClaim (← getEnv) `{name}).compress\n"
+    for key in aliases:
+        code += quality.checks(identifier(agreements.namespace(key)), owners[key])
     raw = run("export", CMD, code)
-    dependencies = analyzers.audit(raw, set(proofs))
+    gate_proofs = {module + "." + name for module in owners.values()
+                   for name in ("everyRuleHasWitness", "everyInputMatters")}
+    dependencies = analyzers.audit(raw, set(proofs) | gate_proofs)
     data = [json.loads(s, object_pairs_hook=unique) for s in raw.splitlines() if s.startswith("[")]
     clauses = dict(zip(symbols, data[:len(symbols)], strict=True))
     reach = unique(data[len(symbols):])
@@ -83,7 +89,9 @@ def export(rows, graph, run):
     for row in rows:
         require(all(symbols[row["span"]] in reach[name] for name in audit.statements(row)),
                 row["id"] + ": missing Lean dependency")
-    return imports, symbols, clauses, dependencies
+    documents = [json.loads(s, object_pairs_hook=unique) for s in raw.splitlines() if s.startswith("{")]
+    editions = quality.editions(aliases, documents, clauses, graph["spans"])
+    return imports, symbols, clauses, dependencies, editions
 
 
 def fingerprint(row, span, clause):
@@ -168,8 +176,11 @@ def certificates(rows, spans, symbols, clauses, notes):
         goals[prefix + "_scope"] = audit.profile(row, symbol, rule)
         codes = {ch.code for ch in ops}
         records = []
+        candidates = {}
         for n, op in enumerate(ops):
             record, table = evaluate(row, clause, op)
+            if op.code == "M10" and op.arg == "+":
+                candidates = quality.candidates(row, table)
             name = f"{prefix}_{op.code}_{n}"
             goals[name] = ": " + assertion(symbol, index, op, table) + " := by decide +kernel"
             if record["status"] == "control":
@@ -184,7 +195,7 @@ def certificates(rows, spans, symbols, clauses, notes):
         require({m["audit"]["key"] for m in records if "audit" in m} == set(notes[key]["controls"]),
                 key + ": review changed control coverage")
         reports.append(dict(id=key, pin=row["pin"], finding=row["finding"], span=ref,
-                            profile=prefix + "_scope",
+                            profile=prefix + "_scope", candidates=candidates,
                             proof=row["proof"], query=row["query"], inputs=row["inputs"], rule=rule,
                             not_applicable=[c for c in CODES if c not in codes], mutations=records))
     return goals, reports
@@ -279,12 +290,13 @@ def main():
 
     save()
     try:
+        commit = quality.revision()
         registered = load(HERE / "targets.json")
         notes = load(HERE / "audit.json")
         audit.review_notes(notes, registered)
         rows = select(registered, args.target)
         graph = trace.resolve(trace.catalog(load(ROOT / "web/journal.json")))
-        imports, symbols, clauses, result["original_axioms"] = export(rows, graph, run)
+        imports, symbols, clauses, result["original_axioms"], editions = export(rows, graph, run)
         goals, reports = certificates(rows, graph["spans"], symbols, clauses, notes)
         result["targets"] = reports
         raw = run("replay", CMD, replay_source(imports, goals))
@@ -294,6 +306,13 @@ def main():
             report = audit.render(reports, notes).encode()
             (folder / "audit.md").write_bytes(report)
             result["audit_sha256"] = sha256(report).hexdigest()
+            require(quality.revision() == commit, "Checkout changed during verification")
+            summary = quality.measure(result, rows, graph, editions, commit)
+            for name, body in (("quality.json", json.dumps(summary, ensure_ascii=False, sort_keys=True,
+                                                           indent=2) + "\n"),
+                               ("quality.md", quality.render(summary))):
+                (folder / name).write_bytes(body.encode())
+                result[name + "_sha256"] = sha256(body.encode()).hexdigest()
         print(len(reports), "targets,", sum(result["counts"].values()), "mutations,",
               result["comparisons"], "comparisons,", len(goals), "kernel checks")
         print(dict(result["counts"]), "unresolved", result["unresolved"])
