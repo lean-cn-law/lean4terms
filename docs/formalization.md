@@ -10,6 +10,7 @@
 | --- | --- |
 | 让整份文本成为可独立导入的对象 | 本页流程，[独立协议登记](../research/inventory/agreements.json) |
 | 证明两份或更多独立协议组合后的性质 | [组合证明](../research/inventory/combinations.json)，明确各自前提及连接条件 |
+| 检查漏掉一个例外或误写权力后，哪些样例能揭示差异 | [语义变异试验](../research/mutations/README.md)，核对原定理情景与补充对照 |
 | 仅对一处争议给出专项模型 | [专项研究](../research/articles/README.md)，一份证据清单和同目录的单个 Lean 文件 |
 | 扩展既有分析器或重放历史研究 | 按[组合研究](../research/studies/README.md)及对应登记维护，保留原始锁和首轮输出 |
 
