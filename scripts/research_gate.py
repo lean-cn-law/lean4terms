@@ -112,6 +112,11 @@ def plan(targets):
         inputs.update(("research/repair/sources.json", "research/repair/verify.py"))
     inputs.update(reg for f, reg, _ in db.proofs.values() if f in selected)
     inputs.update(handoff["inputs"])
+    mutation_targets = sorted(r["id"] for r in load(ROOT / "research/mutations/targets.json")
+                              if r["proof"] in proofs)
+    if mutation_targets:
+        inputs.update("research/mutations/" + name for name in
+                      ("check.py", "experiment.py", "Replay.lean", "targets.json"))
     if law_index.keys() & set(findings):
         inputs.update(("research/law_links/check.py", "research/law_links/schema.json",
                        "research/law_links/registry.json"))
@@ -133,7 +138,8 @@ def plan(targets):
             inputs.update(map(lean, studies.sources(studies.MODELS[adapter]["module"])))
     scope = dict(tier="research", targets=targets, editions=sorted(keys), combinations=sorted(groups),
                  imported_editions=imported, articles=article_ids, proofs=sorted(proofs), findings=findings,
-                 related=handoff["related"], replays=replays, input_sha256=hashes(inputs))
+                 related=handoff["related"], replays=replays, mutation_targets=mutation_targets,
+                 input_sha256=hashes(inputs))
     scope["fingerprint"] = sha256(json.dumps(scope, sort_keys=True).encode()).hexdigest()
     return scope
 
@@ -159,6 +165,10 @@ def verify(scope, folder, log):
         audited.update(log["articles"]["proofs"])
     missing = set(scope["proofs"]) - audited
     require(audited and not missing, "Missing audits: " + str(sorted(missing)))
+    if scope.get("mutation_targets"):
+        args = [arg for target in scope["mutation_targets"] for arg in ("--target", target)]
+        agreements.invoke([sys.executable, "-B", "-X", "utf8", "research/mutations/check.py", *args],
+                          folder=folder, name="mutations", log=log["runs"])
     for script, *args in scope["replays"]:
         agreements.invoke([sys.executable, "-B", "-X", "utf8", "research/articles/" + script, *args],
                           folder=folder, name=script.replace("/", "-"), log=log["runs"])

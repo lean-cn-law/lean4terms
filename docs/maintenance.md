@@ -57,6 +57,8 @@ python scripts/clean_gate.py --research baidu-cloud/clock --research baidu-dumat
 
 `--plan` 只读。多个目标取并集，逐个精确匹配，空范围或未知目标报错。`editions` 列出独立导出核对的协议，`imported_editions` 列出证明导入的协议。专题共用的枚举按完整脚本重放。公开来源登记和报告引用做轻量全局检查。专项记录保存在 `artifacts/runs/research-*/execution.json`，包括目标、输入摘要、证明、实际公理依赖、重放和结果。对照预览和成功记录中的 `fingerprint`，核实目标、依赖和已列入摘要的输入是否相同。
 
+计划中的 `mutation_targets` 列出所选证明涉及的[语义变异试验](../research/mutations/README.md)。专项自动重放这些目标。全量验收和复用跨协议重放的验收均运行全部变异试验。检查 `artifacts/runs/mutations-*/execution.json` 中的输入、区分样例、未决项和公理依赖。
+
 **交付时**，逐项核对最终差异与计划。已有成功记录覆盖相同输入和范围时直接引用，补验新增或变化的部分。明确列出未跑项目。定稿、交付或申请发布均不单独触发全量验收。显式目标不自动检查工作区其余改动，未登记的新研究先完成登记。早期模型、搜索器、冻结试验或网页改动按[各自入口](README.md#reproduce-a-result)补验。共享语义、工具链、验收规则和工作流按影响扩大验证，无法划清影响时做[全量验收](README.md#reproduce-the-public-check)。专项结果不替代私有全文比对、独立人审或发布许可。
 
 ### 按 Git 差异自动分级
