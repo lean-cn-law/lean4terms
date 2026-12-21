@@ -1,8 +1,12 @@
 # Lean4Terms 研究状态
 
-2026-12-20 · [研究报告与证据](research/reports/README.md) · [资料索引](docs/sources.md) · [提交核验](https://github.com/lean-cn-law/lean4terms/actions/workflows/ci.yml) · [网站部署](https://github.com/lean-cn-law/lean4terms/actions/workflows/pages.yml)
+2026-12-21 · [研究报告与证据](research/reports/README.md) · [资料索引](docs/sources.md) · [提交核验](https://github.com/lean-cn-law/lean4terms/actions/workflows/ci.yml) · [网站部署](https://github.com/lean-cn-law/lean4terms/actions/workflows/pages.yml)
 
 [中文项目首页](README.md) · [English](README_EN.md) · [完整复现指南](docs/README.md) · [公开研究方向](docs/ROADMAP.md) · [参与共建](CONTRIBUTING.md) · [项目技能](.agents/skills/README.md)
+
+## 成文法与企业协议
+
+[跨仓协作说明](docs/agent-research.md#cross-repository)和[法条引用规范](docs/sources.md#statute-links)以退票案说明如何从论点核对裁判和法条版本。两个项目独立构建，法条定位与个案判断分开复核。
 
 ## 现实争议研究稿
 

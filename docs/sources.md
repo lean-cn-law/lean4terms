@@ -19,6 +19,23 @@
 | 复核与署名 | [复核记录](../research/publications/reviews.json)按事件追加。[参与资料](../web/review.json)仅维护已有讨论出处与获同意的社区署名。项目维护职责见[治理说明](../GOVERNANCE.md) | 编辑意见、独立意见和失效意见分别展示。GitHub 留言不自动进入页面 |
 | 当次检查与上线 | [STATUS.md](../STATUS.md)概述研究范围与验证边界。核对同一提交的[验证级别与结果](https://github.com/lean-cn-law/lean4terms/actions/workflows/ci.yml)和 [Pages 部署](https://github.com/lean-cn-law/lean4terms/actions/workflows/pages.yml) | 历史报告保留当时口径。执行日志、完整原文、访谈和私密规划不提交 |
 
+<a name="statute-links"></a>
+
+## 如何引用主仓的法条
+
+先从一个可复核的问题出发。例如，[演唱会退票](../research/articles/ticket-refund/report.md)的论点 `ticket-refund/order` 需要区分两张原购票与退后再购。[最高人民法院发布的案例四](https://www.court.gov.cn/zixun/xiangqing/467931.html)在裁判结果中明引民法典第 498 条。主仓[合同编第 498 条](https://github.com/lean-cn-law/lean-cn-law/blob/7652d0274a9c4e14a8da6d295b45c03bea25d8bf/corpus/civil_code_contracts.md#L163)可用来核对引用。该案的退款判断还依赖案涉约定和两次购买的时间。
+
+| 核对对象 | 最少保留的信息 |
+| --- | --- |
+| 本仓依据 | 报告论点、依赖的协议版本与片段，或有出处的法院材料及具体位置。记录问题和足以改变判断的事实 |
+| 官方依据 | 法名、法域、版本、施行时间、条款项、官方出处与核对日。另查案时效力和过渡规定 |
+| 主仓位置 | 仓库、完整提交号、该提交的法律标识和版别、条号与条内路径、文件及校验摘要。以[主仓定位说明](https://github.com/lean-cn-law/lean-cn-law/blob/7652d0274a9c4e14a8da6d295b45c03bea25d8bf/docs/external-identifiers.md)和该版实际数据为准。例中的文本标识是 `civil_code_contracts`，施行日为 2021-01-01，定位到整条。行号只便于阅读 |
+| 关联性质与强度 | 分开记录协议明引、裁判明引和研究者提出的候选。若协议只提法名，细化到条号仍属候选。形式化对应需给出双方模型、假设和可复算证明。独立复核另附针对该版本的公开意见，保留原始关联性质 |
+
+没有已登记的版别或条文位置时，保留缺口。不能从同名法律推定同版，也不能从引用推定法律适用、企业违法或实际退款。协议、裁判材料、条文或引用版本变化后，重新核对两端定位与解释，旧结论留在原版本。合成对照与历史案件分开记录。
+
+Pin both ends of a citation. Record the finding and its evidence, the official text and edition, and the exact upstream revision and provision. Distinguish a citation in the terms or a judgment from a research hypothesis. Record proof and independent review separately. A link alone cannot establish applicability.
+
 ## 如何更新
 
 中文首页为 [README.md](../README.md)，英文首页为 [README_EN.md](../README_EN.md)。两份首页共用生成器，旧中文文件只保留书签导航。首页的版本数来自主目录，模型数来自独立协议登记，规则数按组合研究的规则标识统计。引用定理与论点按报告依赖去重，现行报告数排除证据索引。
