@@ -16,6 +16,8 @@
 
 [八项质量指标](research/mutations/QUALITY.md)分别核算整份取样版本、具体效果、变异、例外、未决输入、前提见证、独立复核与裁判资料。可从待补清单找到单项未决的候选对照。候选对照不计入固定样例，技术通过不计入独立复核。
 
+[独立复核入口](research/review/README.md)可按现行报告论点生成材料。默认从五产品试点开始，按需复算，分别列出技术验证、独立语义复核、法律评估和发布决定。生成材料本身不产生人审意见。
+
 ## 现实争议研究稿
 
 [演唱会退票](research/articles/ticket-refund/report.md)考察原购与再购的分界，[上海中原居间协议](research/articles/broker-source/report.md)考察违约金所需的利用证据，[熊猫直播独家合作](research/articles/stream-exit/report.md)考察欠付、解除与竞品直播的时序。均以司法材料所载约定为限，合成对照和修订属于模型研究。未取得完整合同与卷宗，待语义及法律复核。可从[退票示例](README.md#退过哪张票为什么还不够)复算两条交易记录，或在[报告检索](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html)输入“司法案例”。

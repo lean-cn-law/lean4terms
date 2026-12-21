@@ -117,7 +117,9 @@ def plan(targets):
                               if r["proof"] in proofs)
     if mutation_targets:
         inputs.update("research/mutations/" + name for name in mutations.INPUTS)
-    if law_index.keys() & set(findings):
+        inputs.update(("research/review/material.py", "research/review/records.py",
+                       "research/review/events.json"))
+    if mutation_targets or law_index.keys() & set(findings):
         inputs.update(("research/law_links/check.py", "research/law_links/schema.json",
                        "research/law_links/registry.json"))
     inputs.update(("uv.lock", "lean-toolchain", "lakefile.toml", "web/journal.json", "research/studies/catalog.json",

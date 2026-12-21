@@ -4,6 +4,8 @@
 
 每项发现都要能被质疑。公开论证放在一篇报告的具体章节。证据在上游维护，其他作者可引用同一定理或提出相反解释。报告归属与定理复用是两件事。
 
+每个现行论点都可以[生成独立复核材料](../review/README.md)。不会 Lean 也可以按其中的回复示例核对官方版本、例外和相反解释。
+
 ## 现行报告与复算入口
 
 [字节跳动](../inventory/README.md#字节跳动企业研究)、[阿里巴巴](../inventory/README.md#阿里巴巴企业研究)和[百度](../inventory/README.md#百度企业研究)分别列出企业综合报告与专项报告。[飞书与千问办公](../inventory/office-channels.md)对照消息连接与会议资料的撤回边界。跨企业专题[平台通知与用户回应机会](../articles/notice-opportunity/report.md)比较通知规则和实际可用时间，具体论点见[章节与定理映射](notice-opportunity.json)。

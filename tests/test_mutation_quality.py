@@ -2,7 +2,7 @@
 from copy import deepcopy
 import subprocess
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from research.mutations import quality as q
 
@@ -69,12 +69,16 @@ class Samples(unittest.TestCase):
     def test_only_direct_court_evidence_counts(self):
         graph = dict(findings={"f": dict(spans=["a", "b"], seeAlso=["g"]), "g": dict(spans=["c"])},
                      spans={"a": {}, "b": dict(kind="comparison"), "c": dict(kind="court")})
-        self.assertEqual(q.evidence(graph, "f")["court"], [])
-        self.assertEqual(q.evidence(graph, "g")["court"], ["c"])
+        catalog = Mock()
+        catalog.opinion.return_value = dict(semantic="pending")
+        self.assertEqual(q.evidence(graph, "f", catalog)["court"], [])
+        self.assertEqual(q.evidence(graph, "g", catalog)["court"], ["c"])
 
 
 class Integrity(unittest.TestCase):
     def setUp(self):
+        self.catalog = Mock()
+        self.catalog.opinion.return_value = dict(semantic="pending")
         self.row = dict(id="a", index=0, pin="pin", span="s", finding="f",
                         inputs=["due", "exemption"], seed={"+-": "+", "++": "-"}, controls={"+?": "?"})
         self.graph = dict(spans={"s": dict(alias="FS", version="v", start=10)}, findings={"f": dict(spans=["s"])})
@@ -85,7 +89,7 @@ class Integrity(unittest.TestCase):
 
     @patch.object(q.trace, "handoff", return_value=dict(fingerprint="abc"))
     def test_partial_selection_denominators_and_gaps(self, handoff):
-        summary = q.measure(self.result, [self.row], self.graph, self.docs, None)
+        summary = q.measure(self.result, [self.row], self.graph, self.docs, None, self.catalog)
         totals = summary["total"]
         self.assertEqual(totals["modeled_units"]["numerator"], 2)
         self.assertEqual(totals["profiles"], q.ratio(1, 5))
@@ -95,18 +99,25 @@ class Integrity(unittest.TestCase):
         self.assertIn("due", q.render(summary))
         self.assertIn("未绑定提交", q.render(summary))
         self.assertIsNone(summary["verified_commit"])
-        self.assertEqual(summary, q.measure(self.result, [self.row], self.graph, self.docs, None))
+        self.assertEqual(summary, q.measure(self.result, [self.row], self.graph, self.docs, None, self.catalog))
+
+    @patch.object(q.trace, "handoff", return_value=dict(fingerprint="abc"))
+    def test_current_independent_opinions_count_even_if_revision_is_needed(self, handoff):
+        for opinion in ("retain", "revise", "stale", "dispute", "investigate", "pending"):
+            self.catalog.opinion.return_value = dict(semantic=opinion)
+            data = q.measure(self.result, [self.row], self.graph, self.docs, None, self.catalog)
+            self.assertEqual(data["total"]["independent"]["numerator"], int(opinion in {"retain", "revise"}))
 
     def test_failures_missing_certificates_and_duplicate_effects(self):
         for changes in (dict(status="timeout"), dict(status="failed"), dict(status="incomplete"),
                         dict(replay_axioms={"a+": [], "a-": []}), dict(original_axioms={"w": []}),
                         dict(targets=[]), dict(targets=[example(dict(self.row, pin="stale"))])):
             with self.assertRaises(ValueError):
-                q.measure(dict(self.result, **changes), [self.row], self.graph, self.docs, None)
+                q.measure(dict(self.result, **changes), [self.row], self.graph, self.docs, None, self.catalog)
         second = dict(self.row, id="b")
         self.result["targets"].append(example(second))
         with self.assertRaisesRegex(ValueError, "wrong effect"):
-            q.measure(self.result, [self.row, second], self.graph, self.docs, None)
+            q.measure(self.result, [self.row, second], self.graph, self.docs, None, self.catalog)
 
     @patch.object(q.inventory, "load_all", return_value={"FS": ()})
     @patch.object(q.agreements, "reconcile", return_value=dict(units=1, explanatory=0))

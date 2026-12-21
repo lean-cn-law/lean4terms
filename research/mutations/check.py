@@ -17,6 +17,7 @@ if __name__ == "__main__":
 from lean4terms import agreements, analyzers
 from lean4terms.studies import load, require, unique
 from research.mutations import audit, quality
+from research.review import material
 from research.mutations.experiment import CODES, FEES, LIMITS, TRUTH, evaluate, plan
 from scripts import trace_reports as trace
 
@@ -293,9 +294,10 @@ def main():
         commit = quality.revision()
         registered = load(HERE / "targets.json")
         notes = load(HERE / "audit.json")
-        audit.review_notes(notes, registered)
         rows = select(registered, args.target)
-        graph = trace.resolve(trace.catalog(load(ROOT / "web/journal.json")))
+        books = trace.catalog(load(ROOT / "web/journal.json"))
+        graph = trace.resolve(books)
+        catalog = material.Catalog(books, graph, registered, notes)
         imports, symbols, clauses, result["original_axioms"], editions = export(rows, graph, run)
         goals, reports = certificates(rows, graph["spans"], symbols, clauses, notes)
         result["targets"] = reports
@@ -307,12 +309,13 @@ def main():
             (folder / "audit.md").write_bytes(report)
             result["audit_sha256"] = sha256(report).hexdigest()
             require(quality.revision() == commit, "Checkout changed during verification")
-            summary = quality.measure(result, rows, graph, editions, commit)
+            summary = quality.measure(result, rows, graph, editions, commit, catalog)
             for name, body in (("quality.json", json.dumps(summary, ensure_ascii=False, sort_keys=True,
                                                            indent=2) + "\n"),
                                ("quality.md", quality.render(summary))):
                 (folder / name).write_bytes(body.encode())
                 result[name + "_sha256"] = sha256(body.encode()).hexdigest()
+            print("Verified targets", quality.digest(reports))
         print(len(reports), "targets,", sum(result["counts"].values()), "mutations,",
               result["comparisons"], "comparisons,", len(goals), "kernel checks")
         print(dict(result["counts"]), "unresolved", result["unresolved"])
