@@ -1,0 +1,4 @@
+interface:
+  display_name: "核对法源与引用"
+  short_description: "从协议论点追到法条版本、款项和主仓引用，列出证据缺口"
+  default_prompt: "使用 $lean4terms-law-bridge 核对 ticket-refund/order，分开裁判明引、候选法条与跨法引用，只读，不发布。"

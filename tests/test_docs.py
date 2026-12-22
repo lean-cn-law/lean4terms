@@ -23,7 +23,8 @@ class DocumentTests(unittest.TestCase):
     def test_inline_links(self):
         tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT)
         paths = set(tracked.decode().split("\0")[:-1])
-        for name in sorted(DOCS):
+        skills = {p for p in paths if p.startswith(".agents/skills/") and p.endswith(".md")}
+        for name in sorted(DOCS | skills):
             source = ROOT / name
             text = source.read_text(encoding="utf8")
             text = re.sub(r"(?:```|~~~).*?(?:```|~~~)", "", text, flags=re.S)

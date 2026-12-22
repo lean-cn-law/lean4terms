@@ -67,7 +67,7 @@ Use [scoped verification](maintenance.md#verification) during research and for f
 | `uv run --frozen python research/articles/check.py` | Proofs specific to reports |
 | `uv run --frozen python research/repair/verify.py` | [Revision experiments](../research/repair/README.md) and their original baseline |
 | `uv run --frozen python scripts/publish_site.py --sync-docs` | Refresh the proof excerpt, counts and selected reports in both READMEs |
-| `uv run --frozen python scripts/publish_site.py` | Generate the website in `public/`. Repeat with `--check` for a fresh comparison |
+| `uv run --frozen python scripts/publish_site.py` | Build both editions in `public/`, including a fresh mutation audit and ticket replay. Repeat with `--check` for a fresh comparison |
 
 For authorized local captures, `uv run --frozen lean4terms corpus verify --mode full` covers the two original collections. Append `--full-source` to the studies or repair check for the captures in its scope. See [historical versions](../research/versions/README.md) for PDF extraction. Supplementary links without captures are outside these checks. Keep response bodies and extracted text out of Git.
 

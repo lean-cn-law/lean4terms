@@ -22,9 +22,12 @@ description: 在 Lean4Terms 首次参与、选择企业协议研究任务或协�
 | 当前问题 | 使用哪项技能 | 应取得的结果 |
 | --- | --- | --- |
 | 适用哪个版本，来源变动影响哪里 | [lean4terms-sources](../lean4terms-sources/SKILL.md) | 官方来源、定位和版本差异 |
+| 真实争议的哪一步可以复原 | [lean4terms-case-study](../lean4terms-case-study/SKILL.md) | 案时依据、相反裁判与执行边界 |
+| 条文是直接援引还是研究候选 | [lean4terms-law-bridge](../lean4terms-law-bridge/SKILL.md) | 版本、条款路径、引用方向与缺口 |
 | 这句话是否漏掉例外 | [lean4terms-clause-review](../lean4terms-clause-review/SKILL.md) | 有依据的解释与对照 |
 | 如何把条件和效果写成可检查的模型 | [lean4terms-formalize](../lean4terms-formalize/SKILL.md) | 规则、见证、定理和登记 |
 | 推论能否被推翻，修订保住了什么 | [lean4terms-counterexample](../lean4terms-counterexample/SKILL.md) | 可重放的反例、误报判断或修订比较 |
+| 删去一项条件后，哪些检查会发现 | [lean4terms-mutation](../lean4terms-mutation/SKILL.md) | 初始与补充对照、证明归因及剩余未决项 |
 | 判断应写在哪里，摘要能否支持 | [lean4terms-report](../lean4terms-report/SKILL.md) | 带边界的论证或审稿意见 |
 | 如何审查别人提交的改动 | [lean4terms-pr-review](../lean4terms-pr-review/SKILL.md) | 只读审查，注明阻塞与未核实项 |
 

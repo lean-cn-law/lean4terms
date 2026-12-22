@@ -6,8 +6,8 @@ from urllib.parse import urlsplit
 from lean4terms import reading, studies
 from lean4terms.site import ROOT, REPO_URL, LOCALES, link, route, h, page, safe_url
 from lean4terms.studies import require
-from research.law_links import check as law_links
-from scripts import company_index, trace_reports
+from research.law_links import check as law_links, kernel
+from scripts import checks_page, company_index, trace_reports
 
 
 CASE_STUDIES = ("ticket-refund", "broker-source", "stream-exit")
@@ -70,7 +70,9 @@ class Article:
             body.append(f"<li><b>{h(a)}</b><span>{h(action)} {arrow}</span><b>{h(b)}</b></li>")
         return '<ul class="connections">' + "".join(body) + "</ul>"
 
-    def body(self):
+    def body(self, examples=None):
+        """Insert verified examples after their own heading, including on direct links."""
+        remaining = dict(examples or {})
         toc, body, pending = [], [], ""
         lines = self.record["text"].splitlines()
         while lines:
@@ -84,10 +86,12 @@ class Article:
                 prefix, title = s.split(" ", 1)
                 tag, ident = "h" + str(len(prefix)), pending or slug(title)
                 pending = ""
-                for key, finding in self.record.get("findings", {}).items():
-                    if finding["section"] == title and prefix == "##":
-                        body.append(f'<span class="claim-anchor" id="claim-{h(key)}"></span>')
+                claims = [k for k, finding in self.record.get("findings", {}).items()
+                          if finding["section"] == title and prefix == "##"]
+                for key in claims:
+                    body.append(f'<span class="claim-anchor" id="claim-{h(key)}"></span>')
                 body.append(f'<{tag} id="{h(ident)}">{self.inline(title)}</{tag}>')
+                body.extend(remaining.pop(k) for k in claims if k in remaining)
                 if prefix == "##":
                     toc.append(f'<a href="#{h(ident)}">{h(title)}</a>')
             elif s.startswith("```"):
@@ -120,23 +124,29 @@ class Article:
                 body.append("<blockquote>"+self.inline(s[2:])+"</blockquote>")
             else:
                 body.append("<p>"+self.inline(s)+"</p>")
+        require(not remaining, "Missing finding for example in " + self.record["id"])
         require(not pending and toc, self.record["id"])
         return "".join(toc), "\n".join(body)
 
 
 NAV = [("index", "首页", "Home"),
        ("companies", "企业研究", "Companies"), ("reports", "专题研究", "Topics"),
-       ("method", "研究方法", "Method"), ("contribute", "参与贡献", "Contribute"),
+       ("method", "研究方法", "Method"), ("quality", "质量核对", "Quality"),
+       ("contribute", "参与贡献", "Contribute"),
        ("discoveries", "报告检索", "Search")]
 
 
 class Edition:
-    def __init__(self, books, lang, graph=None, companies=None):
+    def __init__(self, books, lang, graph=None, companies=None, pilot=(), ticket_examples=()):
         self.settings = settings()
         self.graph = graph if graph is not None else trace_reports.resolve(books)
         self.companies = companies if companies is not None else company_index.build(self.graph)
         self.laws = law_links.load()
         self.law_index = law_links.validate(self.laws, self.graph, books)
+        self.snapshot = law_links.load("kernel.json")
+        kernel.validate(self.laws, self.snapshot)
+        self.pilot = pilot
+        self.ticket_examples = ticket_examples
         self.books = books
         self.lang = lang
         self.zh = lang == "zh-CN"
@@ -181,8 +191,12 @@ class Edition:
             status = '<a class="review-link" href="#challenge">研究稿 · 查看复核问题与结论边界 ↓</a>'
         intro = (f'<header class="paper-head"><div class="rubric">{h(kind)}　/　{h(tag)}</div>'
                  f'<h1>{heading}</h1>{status}</header>')
+        example = ""
+        if r["id"] == "ticket-refund" and self.ticket_examples:
+            example = checks_page.ticket_example(self.t, self.ticket_examples)
         if self.zh:
-            toc, article = Article(self.books, r).body()
+            examples = {"pending": example} if example else {}
+            toc, article = Article(self.books, r).body(examples)
             if r["form"] != "index":
                 toc += '<a href="#evidence">按论点核对证据</a>'
             body = f"""<div class="paper-layout"><aside><details open><summary>本文目录</summary><nav>{toc}
@@ -199,7 +213,12 @@ class Edition:
                 statutes = (f'<p><a href="{original}#evidence">Check the mainland Chinese legal sources</a> '
                             'under each finding (in Chinese). Research questions are marked separately '
                             'from citations in the source material. Applicability remains open.</p>')
+            reviews = "".join(f'<li><a href="../quality.html#{h(checks_page.anchor(key))}">'
+                              f'Check {h(key)} →</a></li>'
+                              for key in self.pilot if key.startswith(r["id"] + "/"))
+            pointers = f'<ul>{reviews}</ul>' if reviews else ""
             body = f"""<article class="manuscript digest"><h2>English summary</h2><p>{h(r['summary'])}</p>
+              {example}{pointers}
               <p>The full analysis, counterexamples and proposed changes are in Chinese.
               The formal results are conditional. Independent interpretation review remains open.</p>{statutes}
               <a class="read-on" lang="zh-CN" href="{original}">阅读全文与证据 · Read in Chinese →</a>
@@ -255,7 +274,8 @@ class Edition:
         <p>{s("跨企业专题报告围绕同一个问题，先划定可比的产品、主体与适用条件，再比较各家条款的写法、共同缺口和修订思路。","Comparative studies define a common question and establish which products, parties and conditions can be compared. They examine differences in wording, recurring gaps and possible revisions.")}</p></div></section>
         <section class="report-scope"><div><h2>{s("报告与证据","Reports and evidence")}</h2>
           <p>{s("文献包括法院案例和独立对照，按版本去重。数量不反映实际损失或协议覆盖率。","Cited editions include case records and separate comparisons. Counts do not measure losses or clause coverage.")}</p>
-          <a class="lesson-link" href="discoveries.html">{s("按企业、条号或关键词检索","Search by company, clause or term")} →</a></div>
+          <a class="lesson-link" href="discoveries.html">{s("按企业、条号或关键词检索","Search by company, clause or term")} →</a>
+          <a class="lesson-link" href="quality.html">{s("五产品语义质量与复核","Five-product checks and reviews")} →</a></div>
           <dl>{counts}</dl>
         </section>"""
 
@@ -392,10 +412,12 @@ class Edition:
             paragraph = f'第{row["paragraph"]}款' if row["paragraph"] else ""
             title = f'{meta["title"]}第{number}条{paragraph}'
             upstream = safe_url(law_links.permalink(self.laws, row))
+            citation = kernel.lookup(self.laws, self.snapshot, row, self.graph)
             items.append(f'<li id="law-{h(row["id"])}"><strong>{h(label)}</strong> · '
                          f'<a href="{safe_url(meta["url"])}">{h(title)}</a>（{h(meta["effective_on"])} 施行）'
                          f' · <a href="{upstream}">主仓条文标识</a>'
-                         f'<p>{h(span["article"])} · {h(row["question"])}</p><p>{h(row["limits"])}</p></li>')
+                         f'<p>{h(span["article"])} · {h(row["question"])}</p><p>{h(row["limits"])}</p>'
+                         f'{checks_page.reference_links(citation)}</li>')
         if not items:
             return ""
         return ('<p><strong>关联法条 · 中国大陆</strong>　以下定位待独立复核，'
@@ -417,7 +439,11 @@ class Edition:
             items = "".join(f'<li><code>{h(k)}</code>　{h("、".join(dict.fromkeys(v)))}</li>'
                             for k,v in versions.items())
             names = "、".join(h(q.split(".")[-1]) for q in record["proofs"])
-            statutes = self.statute_evidence(r["id"]+"/"+slug)
+            key = r["id"] + "/" + slug
+            statutes = self.statute_evidence(key)
+            if key in self.pilot:
+                statutes += (f'<p><a href="../quality.html#{h(checks_page.anchor(key))}">'
+                             '查看本论点的语义变异和复核材料 →</a></p>')
             parts.append(f'<details><summary>{h(point["section"])}</summary><ul>{items}</ul>'
                          f'<p>关联定理　<code>{names}</code></p>{statutes}<a href="#claim-{h(slug)}">定位正文</a></details>')
         return ('<section class="proof-map" id="evidence"><h2>按论点核对证据</h2>'
@@ -464,6 +490,8 @@ class Edition:
                           "discoveries":s("报告检索","Search reports")}[kind]
             head = re.sub(r'<title>.*?</title>',f'<title>{page_title} · Lean4Terms</title>',head)
             body = self.directory(kind) + (self.evidence_directory() if kind == "companies" else "") + archive
+        elif name == "contribute.html":
+            body += checks_page.participation(s)
         elif name == "method.html":
             groups = [
                 (s("原文与条款", "Sources"), [
@@ -472,6 +500,8 @@ class Edition:
                     ("sources.html", s("来源与短引", "Source excerpts")),
                     ("china-platforms.html", s("中国大陆平台研究", "Mainland China studies"))]),
                 (s("证明与复算", "Verification"), [
+                    ("quality.html", s("语义质量与复核", "Semantic checks and reviews")),
+                    ("quality.html#citations", s("法源与跨仓定位", "Statutory references and Kernel checks")),
                     ("cases.html", s("早期研究索引", "Early study index")),
                     ("reproduce.html", s("复算方法", "Reproduce results")),
                     ("findings.html", s("登记与复核范围", "Registry and scope"))]),
@@ -507,12 +537,17 @@ def moved(lang, old, target):
     return html.replace('/'+old+'"', '/method.html"').replace('</head>', '<meta name="robots" content="noindex"></head>')
 
 
-def render(pages):
+def render(pages, summary, ticket_examples):
     books = load()
     graph = trace_reports.resolve(books)
     companies = company_index.build(graph)
+    products = checks_page.groups(summary, studies.load(ROOT / "research/mutations/targets.json"))
+    require(ticket_examples, "No ticket replay")
     for lang in LOCALES:
-        ed = Edition(books,lang,graph,companies)
+        ed = Edition(books, lang, graph, companies, summary["findings"], ticket_examples)
+        dest = route(lang, "quality.html")
+        require(dest not in pages, dest)
+        pages[dest] = checks_page.quality_page(ed, summary, products)
         for company in companies:
             dest = route(lang, "evidence/" + company + ".html")
             require(dest not in pages, dest)

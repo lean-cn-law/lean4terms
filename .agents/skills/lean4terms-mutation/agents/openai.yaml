@@ -1,0 +1,4 @@
+interface:
+  display_name: "复核语义变异"
+  short_description: "检验条款条件或例外被改写时，哪些证明与对照能发现差异"
+  default_prompt: "使用 $lean4terms-mutation 核对 damai-gift 的未决条件，重放对照并说明能否从现实中取得对应证据。"

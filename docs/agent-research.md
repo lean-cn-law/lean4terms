@@ -10,6 +10,8 @@
 
 也可以在仓库里调用 [`$lean4terms-start`](../.agents/skills/lean4terms-start/SKILL.md)。如果助手没有读到[项目技能](../.agents/skills/README.md)，直接给它相应文件的路径。请说明允许修改的范围，注明哪些只需草拟或只读审查。
 
+[司法案例](../.agents/skills/lean4terms-case-study/SKILL.md)先核案时约定与相反结果。[法源关联](../.agents/skills/lean4terms-law-bridge/SKILL.md)沿原文区分裁判明引、研究候选和法条间引用。[语义变异](../.agents/skills/lean4terms-mutation/SKILL.md)检查某一条件被改写后哪些证明会失效。可以只做其中一项，按论点和版本交接。
+
 | 方向 | 可直接补充给助手的任务 |
 | --- | --- |
 | 法律与行业复核 | 请列出同一条款的两种合理读法，标明各自依据，用一个虚构情形说明差异，只把需要我判断的关键问题交给我。 |

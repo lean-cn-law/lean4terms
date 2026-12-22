@@ -38,6 +38,12 @@
 
 Pin both ends of a citation. Record the finding and its evidence, the official text and edition, and the exact upstream revision and provision. Distinguish a citation in the terms or a judgment from a research hypothesis. Record proof and independent review separately. A link alone cannot establish applicability.
 
+## 网站复核入口
+
+[中文质量页](https://lean-cn-law.com/lean4terms/zh-CN/quality.html)和[英文质量页](https://lean-cn-law.com/lean4terms/quality.html)共用当次构建中[完整试点的复算](../research/mutations/QUALITY.md)。按产品进入论点，展开单项输入和候选对照，回看原节后按[复核流程](../research/review/README.md)交付。计算分母按版本、目标或去重论点区分。主案匿名的退票专题不会为大麦的变异试点增加裁判依据。
+
+网站另从[固定索引](../research/law_links/kernel.md)展示引用范围，退票示例从[本次逐行重放](../research/articles/ticket-refund/replay.py)选择。构建不取上次运行日志或私有原文，不把技术结果登记为人审。
+
 ## 如何更新
 
 中文首页为 [README.md](../README.md)，英文首页为 [README_EN.md](../README_EN.md)。两份首页共用生成器，旧中文文件只保留书签导航。首页的版本数来自主目录，模型数来自独立协议登记，规则数按组合研究的规则标识统计。引用定理与论点按报告依赖去重，现行报告数排除证据索引。

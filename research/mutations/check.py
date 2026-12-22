@@ -251,16 +251,15 @@ def verdict(reports, full):
                 counts=counts, by_code=codes, control_audit=attributions)
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--target", action="append", help="Registered target ID. Repeat for a union.")
-    args = parser.parse_args()
+def verified_summary(selection=None):
+    """Return this run’s measured data. No prior logs or partial failures supply results."""
+    summary = None
     folder = ROOT / "artifacts/runs" / now().strftime("mutations-%Y%m%dT%H%M%S%fZ")
     folder.mkdir(parents=True)
     print(folder.relative_to(ROOT), flush=True)
     result = dict(status="incomplete", steps=[], started_at=now().isoformat(), argv=sys.argv,
                   python=sys.version, lean_toolchain=trace.text("lean-toolchain").strip(),
-                  selection=args.target,
+                  selection=selection,
                   inputs={p: sha256((HERE / p).read_bytes()).hexdigest() for p in INPUTS})
 
     def save():
@@ -294,7 +293,7 @@ def main():
         commit = quality.revision()
         registered = load(HERE / "targets.json")
         notes = load(HERE / "audit.json")
-        rows = select(registered, args.target)
+        rows = select(registered, selection)
         books = trace.catalog(load(ROOT / "web/journal.json"))
         graph = trace.resolve(books)
         catalog = material.Catalog(books, graph, registered, notes)
@@ -303,7 +302,7 @@ def main():
         result["targets"] = reports
         raw = run("replay", CMD, replay_source(imports, goals))
         result["replay_axioms"] = analyzers.audit(raw, set(goals) | HELPERS)
-        result.update(verdict(reports, not args.target))
+        result.update(verdict(reports, not selection))
         if result["status"] == "passed":
             report = audit.render(reports, notes).encode()
             (folder / "audit.md").write_bytes(report)
@@ -320,7 +319,7 @@ def main():
               result["comparisons"], "comparisons,", len(goals), "kernel checks")
         print(dict(result["counts"]), "unresolved", result["unresolved"])
         print("Additional controls:", dict(result["control_audit"]))
-        return int(result["status"] != "passed")
+        return summary
     except Exception as exc:
         result.update(status="timeout" if isinstance(exc, subprocess.TimeoutExpired) else "error",
                       error=str(exc))
@@ -328,6 +327,13 @@ def main():
     finally:
         result["finished_at"] = now().isoformat()
         save()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--target", action="append", help="Registered target ID. Repeat for a union.")
+    args = parser.parse_args()
+    return int(verified_summary(args.target) is None)
 
 
 if __name__ == "__main__":
