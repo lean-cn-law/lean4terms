@@ -1,5 +1,7 @@
 # Third-party materials
 
+The [optional compatibility experiment](research/law_links/kernel.md) checks a local, pinned [LEAN-CHINA-LAW revision](https://github.com/lean-cn-law/lean-cn-law/tree/81b2a30e9f93dac876d1855bbda7ab7e44b75e4f) under its [Apache-2.0 license](https://github.com/lean-cn-law/lean-cn-law/blob/81b2a30e9f93dac876d1855bbda7ab7e44b75e4f/LICENSE). It publishes independent checks, digests and selected reference coordinates. No upstream program or statutory corpus is bundled.
+
 The [dispute studies](research/disputes/README.md) link to court publications, reporting and event rules. Rights in those materials remain with their respective holders. Only original analysis, locators and verification metadata are included. Court extracts do not establish permission to distribute complete agreements or case files.
 
 Lean4Terms original Python code, Lean models, tests and static site generator use the Apache License 2.0 in `LICENSE`. Original authored reports use CC BY 4.0; see `reports/LICENSE.md`.
