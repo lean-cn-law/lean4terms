@@ -118,7 +118,9 @@ AGENTS.md 和 .agents/skills/lean4terms-start/SKILL.md。
 先给我看结果，公开提交前征得我的同意。
 ```
 
-在仓库中也可以直接调用 [`$lean4terms-start`](.agents/skills/lean4terms-start/SKILL.md)。已有具体问题时，从[项目技能目录](.agents/skills/README.md)选择版本核对、条款复核、形式化、反例与修订、写作或 PR 审查。
+[五产品语义质量与复核](https://lean-cn-law.com/lean4terms/zh-CN/quality.html)列出每项指标的计算范围。展开一个论点即可查原节、待补对照和复核命令。
+
+在仓库中也可以直接调用 [`$lean4terms-start`](.agents/skills/lean4terms-start/SKILL.md)。已有具体问题时，从[项目技能目录](.agents/skills/README.md)选择案例研究、版本与法源核对、条款复核、形式化、反例与修订、语义变异、写作或 PR 审查。
 
 [按专长补充任务](docs/agent-research.md#选择一个起点) · [贡献指南](CONTRIBUTING.md) · [Agent 工作规范](AGENTS.md)
 

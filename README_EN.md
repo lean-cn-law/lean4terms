@@ -113,7 +113,9 @@ personal data and internal notes local. Show me the result and get my
 approval before posting or pushing anything.
 ```
 
-In a checkout, try [`$lean4terms-start`](.agents/skills/lean4terms-start/SKILL.md) or pick a [project skill](.agents/skills/README.md#using-the-skills) for sources, interpretation, formalization, counterexamples and repairs, writing or PR review.
+[Explore semantic checks](https://lean-cn-law.com/lean4terms/quality.html) to inspect the scope of each measure, open the source finding and see which contrasts still need review.
+
+In a checkout, try [`$lean4terms-start`](.agents/skills/lean4terms-start/SKILL.md) or pick a [project skill](.agents/skills/README.md#using-the-skills) for case studies, sources, statutory references, interpretation, formalization, counterexamples and repairs, mutation testing, writing or PR review.
 
 [Choose a task](docs/agent-research.md#choose-a-task) · [Contribution guide](CONTRIBUTING.md) · [Agent instructions](AGENTS.md)
 

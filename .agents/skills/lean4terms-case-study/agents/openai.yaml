@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究司法案例"
+  short_description: "追踪案件记载、相反结果和案时条款，检验合成反例与修订"
+  default_prompt: "使用 $lean4terms-case-study 核对演唱会退票案例，比较相反结果，给出有出处的复核草稿，不代发。"

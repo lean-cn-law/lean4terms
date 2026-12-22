@@ -120,7 +120,8 @@ def compare():
     actual = [line[4:] for line in proc.stdout.decode().splitlines() if line.startswith("ROW ")]
     counts = Counter()
     contrasts = Counter()
-    for sample, line in zip((*histories(), *decisions(), *cash()), actual, strict=True):
+    samples = [*histories(), *decisions(), *cash()]
+    for sample, line in zip(samples, actual, strict=True):
         expected = " ".join(map(show, sample))
         if expected != line:
             raise ValueError((expected, line))
@@ -130,6 +131,7 @@ def compare():
             contrasts["changed_during_wait"] += filing != success
             contrasts["original_blocked_by_once"] += filing and not once
     print("Matched Lean", dict(counts), dict(contrasts))
+    return samples
 
 
 if __name__ == "__main__":

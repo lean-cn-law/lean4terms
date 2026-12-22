@@ -1,5 +1,6 @@
 """Build the Pages edition and check its README projection, outside the frozen packages."""
 import argparse
+from importlib import import_module
 from pathlib import Path
 import re
 import sys
@@ -8,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "src"), str(ROOT / "scripts")]
 from lean4terms import reading, site, studies
 from lean4terms.studies import require
+from research.mutations import check as mutations
 from research.repair import verify
 import research_pages
 from scripts import journal, trace_reports
@@ -169,7 +171,10 @@ def main():
     # Build from the generator in memory. Never take HTML or logs from a previous run.
     results, audit = verify.main([])
     pages = research_pages.render(site.outputs(), entries, counts, results, audit)
-    pages = journal.render(pages)
+    summary = mutations.verified_summary()
+    require(summary is not None, "No verified mutation results")
+    samples = import_module("research.articles.ticket-refund.replay").compare()
+    pages = journal.render(pages, summary, samples)
     publish(pages, ROOT / "public", args.check)
     print("Pages edition", len(pages), "files", counts)
 
