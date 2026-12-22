@@ -1,0 +1,153 @@
+{
+  "anchors": "b4581646a4979fa2a996cc1d39adacb167d2271d6b67003147820bf9742b5fd0",
+  "commit": "81b2a30e9f93dac876d1855bbda7ab7e44b75e4f",
+  "coverage": {
+    "civil_code_contracts#art496": "indexed",
+    "civil_code_contracts#art497": "indexed",
+    "civil_code_contracts#art498": "indexed",
+    "civil_code_contracts#art509": "indexed",
+    "civil_code_contracts#art562": "indexed",
+    "civil_code_contracts#art565": "indexed",
+    "civil_code_contracts#art567": "indexed",
+    "cn_05_052#art24": "no_corpus",
+    "cn_05_052#art31": "no_corpus",
+    "cn_05_052#art34": "no_corpus",
+    "cn_05_064#art13": "no_corpus",
+    "cn_05_064#art19": "no_corpus",
+    "cn_05_064#art21": "no_corpus",
+    "cn_05_064#art23": "no_corpus",
+    "cn_05_064#art47": "no_corpus",
+    "cn_05_064#art6": "no_corpus",
+    "consumer_protection_impl#art10": "indexed",
+    "consumer_protection_impl#art17": "indexed",
+    "consumer_protection_impl#art22": "indexed",
+    "consumer_protection_law#art26": "indexed",
+    "consumer_protection_law#art53": "indexed",
+    "consumer_protection_law#art8": "indexed"
+  },
+  "edges": [
+    {
+      "source": "civil_code_time_effect#art9:1",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "civil_code_contracts#art496",
+      "target_historical": false
+    },
+    {
+      "source": "civil_code_contract_general_interp#art9:1",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "civil_code_contracts#art496:1",
+      "target_historical": false
+    },
+    {
+      "source": "civil_code_contract_general_interp#art10:1",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "civil_code_contracts#art496:2",
+      "target_historical": false
+    },
+    {
+      "source": "civil_code_contract_general_interp#art10:2",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "civil_code_contracts#art496:2",
+      "target_historical": false
+    },
+    {
+      "source": "facial_recognition_rules#art11:1",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "civil_code_contracts#art497",
+      "target_historical": false
+    },
+    {
+      "source": "civil_code_contracts#art497:1",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "civil_code_contracts#art506",
+      "target_historical": false
+    },
+    {
+      "source": "civil_code_time_effect#art10:1",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "civil_code_contracts#art565:2",
+      "target_historical": false
+    },
+    {
+      "source": "civil_code_contract_general_interp#art52:3",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "civil_code_contracts#art567",
+      "target_historical": false
+    },
+    {
+      "source": "consumer_protection_impl#art50:1",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "consumer_protection_impl#art10",
+      "target_historical": false
+    },
+    {
+      "source": "consumer_protection_impl#art50:1",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "consumer_protection_impl#art17",
+      "target_historical": false
+    },
+    {
+      "source": "consumer_protection_impl#art22:3",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "consumer_protection_impl#art21",
+      "target_historical": false
+    },
+    {
+      "source": "consumer_protection_impl#art50:2",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "consumer_protection_impl#art22",
+      "target_historical": false
+    },
+    {
+      "source": "consumer_protection_impl#art17:1",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "consumer_protection_law#art26",
+      "target_historical": false
+    },
+    {
+      "source": "consumer_protection_law#art26:3",
+      "source_historical": false,
+      "status": "resolved",
+      "target": "consumer_protection_law#art26:2",
+      "target_historical": false
+    }
+  ],
+  "files": {
+    "CnLaw/Generated/CivilCommercial/CivilCodeContracts/Part001.lean": "19bad36ad07ca5ff66d8eb971fa12ceabd3a410ba04f6eab499ae460f28f0c14",
+    "CnLaw/Generated/CivilCommercial/ConsumerProtectionImpl.lean": "173c087a588aae94546aa7ae7191b3f9e6e08af613f4a3c924ebfc1af6396a5c",
+    "CnLaw/Generated/CivilCommercial/ConsumerProtectionLaw.lean": "b6f36a3dfbb9db9a2c45daf3b3c305835ba841ab9cbc7feaf76d4d0ab5b9d88c",
+    "CnLaw/Generated/EditionHistory.lean": "3ad13934bbcc3f5c7b4f5e290e6bb1c4f1f054803cb17429a1a864cb5bacea59",
+    "CnLaw/Kernel/Allocation.lean": "84a9037e690279a6f49166eb66c45e88501cd36108443b8a8b96fcea715ced5c",
+    "CnLaw/Kernel/Basic.lean": "666e488b7c743422dacec673b9fd5539bd5e8b9553f745cf34476bea26389df8",
+    "CnLaw/Kernel/Edition.lean": "af9cc79aa69b583987774864cae9e98788d6b21c0d124797b6b6d228f77be8a2",
+    "CnLaw/Kernel/Index.lean": "e6bf6c2877444ff26048e6d8c54b6150ad7f23d7a1b5125f2b41ce7045eef6b3",
+    "CnLaw/Kernel/LawSource.lean": "6fa9e7d7f658d8d0d772736e8590e3df8d69821c02a84a365226d3c8f2bbc11e",
+    "CnLaw/Kernel/TemporalValidity.lean": "6c0c01a048320e5b2d6eece69563fd5021085dbf85722182b430d692d97d2eb7",
+    "CnLaw/Kernel/TextPosition.lean": "8deb476205e80a8b79e55f6f25cf4dba8fd05c81d4f9ad9bac0a944198778d07",
+    "CnLaw/Kernel/TimePeriod.lean": "236a8e2d544775e0c40424653a4b4aee9aa8e14cd2cbfbf09d8a5ffa958725e5",
+    "CnLawNational/S/Economic/S052.lean": "3f65158629341aefb882197bfa4aa14082a3bbc7ad96df37d5861b9c984989ed",
+    "CnLawNational/S/Economic/S064.lean": "296e81ec4c732dc8bbdd5a38493e44e90f9fa3b85f813ece1f8d6cdf15e8d8f2",
+    "CnLawNational/S/Helpers.lean": "a84878724135a04b82695caa8583f1ed88039723a8eda9efeaefea3a645a1e77",
+    "corpus/manifest.json": "e090fc2a8e1fad062ead3283e3f7f34e2b21f1852bdc5614d04ec65aaf9f1679",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "reports/citation_index.json": "47722a5b890448f434df79cf063d1f3e812cab4a07f8420e500f2fb3c7f79b16",
+    "scripts/citation_index.py": "863ad3f22f8fe66b307d408779d6c25eeb9f47fa4669ddd021553c3872afc8da",
+    "scripts/civil_source_specs.json": "13ff84660e1ed5e98e1cf7760cc3d6facf939abae1c3bc92688b43d3d6f78662",
+    "scripts/civil_sources.py": "6c501c9ed6dcbcb8dffe187c50b413b7735a82bbcffb505c27ce1ff1d87cfffc",
+    "scripts/court_sources.py": "0b6ef2b1b942522d28ae1c43c942f7cc071214e976952261a0df16fe70756ec5",
+    "scripts/parsers.py": "62ff3d08ebb00dd79a9a23336c005b12091c13bab43cbc2336f611117e10ba22"
+  }
+}

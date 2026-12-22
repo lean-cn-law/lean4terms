@@ -1,6 +1,6 @@
 # Lean4Terms 研究状态
 
-2026-12-21 · [研究报告与证据](research/reports/README.md) · [资料索引](docs/sources.md) · [提交核验](https://github.com/lean-cn-law/lean4terms/actions/workflows/ci.yml) · [网站部署](https://github.com/lean-cn-law/lean4terms/actions/workflows/pages.yml)
+2026-12-22 · [研究报告与证据](research/reports/README.md) · [资料索引](docs/sources.md) · [提交核验](https://github.com/lean-cn-law/lean4terms/actions/workflows/ci.yml) · [网站部署](https://github.com/lean-cn-law/lean4terms/actions/workflows/pages.yml)
 
 [中文项目首页](README.md) · [English](README_EN.md) · [完整复现指南](docs/README.md) · [公开研究方向](docs/ROADMAP.md) · [参与共建](CONTRIBUTING.md) · [项目技能](.agents/skills/README.md)
 
@@ -9,6 +9,8 @@
 [跨仓协作说明](docs/agent-research.md#cross-repository)和[法条引用规范](docs/sources.md#statute-links)以退票案说明如何从论点核对裁判和法条版本。两个项目独立构建，法条定位与个案判断分开复核。
 
 [法源关联试点](research/law_links/README.md)覆盖演唱会退票、淘宝账号终止、飞书组织退出、百度网盘续费和盒马预付卡。报告末尾按论点列出官方文本、主仓固定版本和待核事实。裁判明引、协议只提法名与研究者提出的候选分别标注，尚无跨仓法律对应证明或独立复核。
+
+[跨仓定位试验](research/law_links/kernel.md)沿论点核对主仓的条款路径和双向引用，另以合成输入检查时限和舍入。全国库中仅有结构的条文保留索引缺口。两仓继续独立构建。
 
 [语义变异试验](research/mutations/README.md)选取飞书、淘宝闪购、夸克、大麦和千问的部分条款，检验十类建模错误。可分别查看原定理情景、补充对照和有限域内的等价结果。试验检验哪些输入能区分原模型与变体，不能据此推断平台实际行为。条文解释仍待独立复核。
 
