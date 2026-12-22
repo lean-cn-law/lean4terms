@@ -72,6 +72,7 @@ def main():
         ("studies", ["uv", "run", "--frozen", "--offline", "python", "research/studies/check.py"]),
         ("mutations", ["uv", "run", "--frozen", "--offline", "python", "research/mutations/check.py"]),
         ("articles", ["uv", "run", "--frozen", "--offline", "python", "research/articles/check.py"]),
+        ("ticket_refund", ["uv", "run", "--frozen", "--offline", "python", "research/articles/ticket-refund/replay.py"]),
         ("analyze", ["uv", "run", "--frozen", "--offline", "lean4terms", "analyze", "--check"]),
         ("report_build", ["uv", "run", "--frozen", "--offline", "lean4terms", "report", "build"]),
         ("report_check", ["uv", "run", "--frozen", "--offline", "lean4terms", "report", "build", "--check"]),

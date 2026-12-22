@@ -1,14 +1,14 @@
 {
   "sources": {},
   "case": {
-    "claim": "购票人要求补退第二张票的剩余价款。",
-    "facts": "同时购买两张，第一张退成，第二张经交涉退八成。",
-    "holding": "法院区分原购与再购，判补第二张余款。",
-    "terms": "购票页票务须知的期限、一次与再购限制，据最高法案例4。",
-    "impact": "本案争议为第二张票款两成。",
-    "assumption": "同人同户同场，完成事件有序，获准与登记同步，不模拟实际支付额。",
-    "rebuttal": "整单限制、起算变化或不同场次可排除逐张办理。",
-    "unknown": "完整页面、平台身份、订单号和交易日志未取得。",
+    "claim": "主案追讨同购第二张的余款。对照案件分别争议无座信息、分档费用和七日无理由退票。",
+    "facts": "方某同时购买两张，第一张退成，第二张经交涉退八成。北京互联网法院案例八与主案高度重合。其他场次和平台均另列。",
+    "holding": "方某案判补余款。北京互联网法院案例七判全退，案例九未支持补退。秦都法院驳回全退请求。跨平台重复购票仅见报道，不作终审认定。",
+    "terms": "案时购票页据各法院节录。万州站须知、大麦订票条款及淘票票服务协议各自独立。",
+    "impact": "方某案争议第二张票款两成。对照案李某追讨1264元未获支持。不同案件不相加。",
+    "assumption": "同人同户同场，单位不复用，首次审核期间仅插入购买，决定串行。金额另依已核实的应退总额和入账回执计算。",
+    "rebuttal": "整单限制、不同起算时钟、跨平台同证重复、项目特约及不可归责于买方的取消都可改变路径。",
+    "unknown": "未取得主案完整合同、案号、审级、执行记录或后台日志。各案的证据缺口见正文。",
     "records": {
       "ticket-refund": {
         "kind": "court",
@@ -59,6 +59,102 @@
             753,
             "第四项 · 整单与再购",
             "5db0597df513c1d0ccab200cfb8b02bfbe490219d6e81f98596fffd8330d3e3b"
+          ],
+          "duplicate": [
+            881,
+            1081,
+            "第五项 · 同证跨平台重复购票及整单取消",
+            "fbf5884a4d5098c9a83d11266399d018209f20d70c9cc77bf794c3d4925a0bdc"
+          ]
+        }
+      },
+      "beijing-ticket": {
+        "kind": "court",
+        "edition": "北京互联网法院在线文旅消费案例七至九（2025）",
+        "url": "https://m.thepaper.cn/baijiahao_30007451",
+        "published_on": "2025-01-23",
+        "effective_on": null,
+        "updated_on": null,
+        "observed_at": "2026-12-22T10:20:56+08:00",
+        "limits": "法院政务号发布的摘要。未列判决全文、案号、审级、生效和执行情况。未见案时页面生效或更新日期。案例八与最高法同购案高度重合，不累计。",
+        "raw_sha256": "67417e9ddafa1b1e5f676d962f5b6199cfdc2fd44507f99d5943b4dd4a1bb4ee",
+        "text_sha256": "1a3624b08899a8bb576f1aa763dfcffa7432d4d9d512e2e598aa2211c1b0862e",
+        "spans": {
+          "seat": [
+            4696,
+            5002,
+            "案例七 · 无座信息与退还全款",
+            "8259384b4d14e2d2d722528e02fc469005b9be97f1a00bc24fb94e8a7d8c09c6"
+          ],
+          "again": [
+            5256,
+            5814,
+            "案例八 · 退票成功后再购",
+            "a39e07df0e86150d76bec185ae196ed26739f28e54b7de21c6bfb855ef6faf69"
+          ],
+          "notice": [
+            6058,
+            6371,
+            "案例九 · 分档提示与扣费争议",
+            "310ab171f431b145a67441ad7e209cf2bbdd0bba786d8a277543b7095f24445b"
+          ]
+        }
+      },
+      "qindu-ticket": {
+        "kind": "court",
+        "edition": "秦都法院演唱会退票案例（2023）",
+        "url": "https://m.thepaper.cn/baijiahao_25476418",
+        "published_on": "2023-11-29",
+        "effective_on": null,
+        "updated_on": null,
+        "observed_at": "2026-12-22T10:17:41+08:00",
+        "limits": "法院政务号文章。未见完整订单、条款生效和更新日期、判决全文、案号、审级、生效与执行情况。",
+        "raw_sha256": "5c67edb95e2478c4b5b6fee7143a325df77415ba18b4752c7b77ad51110436f4",
+        "text_sha256": "ba9ed04999b22e3907e5172bdc332c131d89202fdc526438b35e18ba35e0522f",
+        "spans": {
+          "order": [
+            109,
+            405,
+            "第二段 · 订单提示与七日退货请求",
+            "cd1d3148abb5042ef377773f462fb9d0e60493b7782c4d569492cf70d3a0e099"
+          ],
+          "ruling": [
+            406,
+            722,
+            "第三段 · 适用对象与驳回结果",
+            "b273aef6af27bfabcf009236ed61a8fee6442067eedbc72db7362672a9de742f"
+          ]
+        }
+      },
+      "duplicate-news": {
+        "kind": "comparison",
+        "edition": "澎湃新闻关于跨平台重复购票的一审报道（2026）",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34652030",
+        "published_on": "2026-12-08",
+        "effective_on": null,
+        "updated_on": null,
+        "observed_at": "2026-12-22T10:17:42+08:00",
+        "limits": "记者转述公告、庭审和一审结论，当事人称已上诉。未核裁判文书、审级后续、执行、公告生效与更新日期或原始流水。报道中个别日期先后不合，不据此推算核验耗时。",
+        "raw_sha256": "268c3d42fc832bec25b1b6b9bc6bc4f66cd55a089246013476025fabb2cd6429",
+        "text_sha256": "86a93c53d222e5da41538e26fa6d544813a488350c8e0b1a7816ae129b42b313",
+        "spans": {
+          "purchases": [
+            641,
+            984,
+            "购票人自述 · 两平台支付与出票顺序、取消通知",
+            "514ac6b545f074c431410e8fbab5509ee03986960eba4c45a6c9f7db6fdab6ad"
+          ],
+          "fee": [
+            1015,
+            1137,
+            "报道转述二次开售预售公告第八条及扣费",
+            "c06888bee9b1e1f60b2c771add663bb790f2906bf41099e927cdf3ef7f61bd70"
+          ],
+          "result": [
+            2359,
+            3198,
+            "报道转述争点、一审结果与上诉说法",
+            "d723d5105c169e94658ec2f13cd6f64db18324af867872dd4cf4b07dd24c36c8"
           ]
         }
       }
@@ -110,6 +206,106 @@
     "Ticket.rollingLeak": [
       "ticket-refund@notice",
       "ticket-refund@result"
+    ],
+    "Ticket.rollback": [
+      "ticket-refund@notice",
+      "ticket-refund@result",
+      "beijing-ticket@again"
+    ],
+    "Ticket.serial": [
+      "ticket-refund@notice",
+      "ticket-refund@result",
+      "beijing-ticket@again"
+    ],
+    "Ticket.locked": [
+      "ticket-refund@notice",
+      "ticket-refund@result",
+      "beijing-ticket@again"
+    ],
+    "Ticket.interval": [
+      "ticket-refund@notice",
+      "ticket-refund@result",
+      "beijing-ticket@again"
+    ],
+    "Ticket.queued": [
+      "ticket-refund@notice",
+      "ticket-refund@result",
+      "beijing-ticket@again"
+    ],
+    "Ticket.clocks": [
+      "ticket-refund@notice",
+      "wanzhou@window",
+      "wanzhou@unit"
+    ],
+    "Ticket.slots": [
+      "ticket-refund@notice",
+      "wanzhou@window",
+      "wanzhou@unit"
+    ],
+    "Ticket.ordinaryOnly": [
+      "beijing-ticket@seat",
+      "beijing-ticket@notice",
+      "qindu-ticket@order",
+      "qindu-ticket@ruling",
+      "wanzhou@duplicate",
+      "duplicate-news@purchases",
+      "duplicate-news@result"
+    ],
+    "Ticket.independentReview": [
+      "beijing-ticket@seat",
+      "beijing-ticket@notice",
+      "qindu-ticket@order",
+      "qindu-ticket@ruling",
+      "wanzhou@duplicate",
+      "duplicate-news@purchases",
+      "duplicate-news@result"
+    ],
+    "Ticket.appeal": [
+      "beijing-ticket@seat",
+      "beijing-ticket@notice",
+      "qindu-ticket@order",
+      "qindu-ticket@ruling",
+      "wanzhou@duplicate",
+      "duplicate-news@purchases",
+      "duplicate-news@result"
+    ],
+    "Ticket.noConsumption": [
+      "ticket-refund@notice",
+      "wanzhou@window",
+      "wanzhou@unit",
+      "wanzhou@duplicate",
+      "duplicate-news@purchases",
+      "duplicate-news@result"
+    ],
+    "Ticket.delayedReview": [
+      "ticket-refund@notice",
+      "wanzhou@window",
+      "wanzhou@unit",
+      "wanzhou@duplicate",
+      "duplicate-news@purchases",
+      "duplicate-news@result"
+    ],
+    "Ticket.exactBalance": [
+      "ticket-refund@result",
+      "beijing-ticket@notice"
+    ],
+    "Ticket.paidOnce": [
+      "ticket-refund@result",
+      "beijing-ticket@notice"
+    ],
+    "Ticket.differentBase": [
+      "ticket-refund@result",
+      "wanzhou@window",
+      "duplicate-news@fee"
+    ],
+    "Ticket.rounding": [
+      "ticket-refund@result"
+    ],
+    "Ticket.examples": [
+      "ticket-refund@result",
+      "beijing-ticket@notice",
+      "wanzhou@window",
+      "duplicate-news@fee"
     ]
   }
 }

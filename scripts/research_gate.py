@@ -20,6 +20,7 @@ from scripts import journal, trace_reports as trace
 
 # Only these reviewed replay commands are executable. The matrix and netdisk share one.
 REPLAYS = {
+    "ticket-refund": [("ticket-refund/replay.py",)],
     "baidu": [("baidu/replay.py",)],
     "baidu-dumate": [("baidu-dumate/replay.py",)],
     "baidu-notice": [("baidu-notice/replay.py", "--check"), ("baidu-notice/controls.py",)],

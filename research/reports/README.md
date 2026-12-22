@@ -1,6 +1,6 @@
 # 从报告中的判断回到条款
 
-从[案件调查](../disputes/README.md)进入司法材料专项。企业专项允许用独立案件标识作分组，匿名平台保留匿名。[司法节录](../articles/README.md)在追踪结果中标为 `case`，不计入主目录的企业协议。可用 `python scripts/trace_reports.py --impact ticket-refund@notice` 追溯案时须知。
+从[案件调查](../disputes/README.md)进入司法材料专项。企业专项允许用独立案件标识作分组，匿名平台保留匿名。[司法节录](../articles/README.md)在追踪结果中标为 `case`，不计入主目录的企业协议。[退票专题](../articles/ticket-refund/report.md)跨平台比较，单一场次和报道保留对照身份。可用 `python scripts/trace_reports.py --impact ticket-refund@notice` 追溯案时须知。
 
 每项发现都要能被质疑。公开论证放在一篇报告的具体章节。证据在上游维护，其他作者可引用同一定理或提出相反解释。报告归属与定理复用是两件事。
 

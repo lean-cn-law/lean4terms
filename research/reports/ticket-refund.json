@@ -1,13 +1,13 @@
 {
   "file": "research/articles/ticket-refund/report.md",
-  "label": "票务平台 · 同购与再购",
-  "service": "Ticketing · Repeat purchases",
-  "claim": "同时买的两张票，退掉一张，另一张就算再购吗？仅看退款记录可能把原票当成新票。",
-  "title": "Concert refunds and the timing of repeat purchases",
-  "summary": "A court ordered the remaining 20% of a second ticket refunded. Two histories with identical issue counts and refunded IDs require opposite answers under a repurchase restriction. Freezing the boundary at first settlement preserves earlier units and excludes later ones across arbitrary serialized events. An unrelated concert required whole-order returns. The model assumes verified timing and order rules and does not reconstruct the platform.",
-  "keywords": "方某 票务 退票 48小时 498 预售",
-  "review": "请核对原始购票提示、同单与否、首次退票的生效时点和实际免费窗口。",
-  "form": "focus",
+  "label": "演唱会退票 · 猫眼场次、大麦与淘票票",
+  "service": "Concert refunds · Maoyan event, Damai and Taopiaopiao",
+  "claim": "同购两张退掉一张，另一张算再购吗？从法院案例到三种购票入口，核对退票单位、时间、收款人和应补差额。",
+  "title": "Concert refunds across ticket platforms: which purchase, which clock, how much?",
+  "summary": "An anonymous platform was ordered to refund the final 20% of a second ticket bought at the same time as the first. A separate court summary denied a claim for a further CNY 1,264 after prominent fee notices. The study distinguishes one event on Maoyan from Damai’s rules and Taopiaopiao’s role. It tests whole orders, posted tickets, transfers, cancellations and duplicate claims. In a serialized model, using receipt instead of first approval changes eligibility only for otherwise eligible purchases made while that request was pending. A top-up requires a justified target and confirmed credits. Neither enforcement nor platform implementation was verified.",
+  "keywords": "方某 演唱会 票务 退票 48小时 498 预售 猫眼 万州 大麦 淘票票 重复购票 取消 转赠 整单 签收 手续费 申诉",
+  "review": "请核对案时购票页、整单范围、受理与首次成功的时点、转赠回退、费率基数和到账凭证。案件后续请给公开出处并隐去个人信息。",
+  "form": "topic",
   "group": "ticket-refund",
   "findings": {
     "order": {
@@ -18,11 +18,63 @@
         "Ticket.witnesses"
       ]
     },
+    "disputes": {
+      "section": "写着不退，结果为什么不同",
+      "proofs": [
+        "Ticket.ordinaryOnly",
+        "Ticket.independentReview",
+        "Ticket.appeal"
+      ]
+    },
     "channel": {
       "section": "哪些退票路径实际走不通",
       "proofs": [
         "Ticket.controls",
-        "Ticket.denial"
+        "Ticket.denial",
+        "Ticket.clocks",
+        "Ticket.slots"
+      ]
+    },
+    "routes": {
+      "section": "从哪个入口买票，向谁核对",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.TicketRoutes.seller",
+        "Lean4Terms.Analysis.Alibaba.TicketRoutes.assistance"
+      ],
+      "seeAlso": [
+        "damai-show/sale"
+      ]
+    },
+    "delivery": {
+      "section": "寄出的纸票和转赠的电子票",
+      "proofs": [
+        "Lean4Terms.Analysis.Alibaba.ShowDates.inTransit",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.lossWindow",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.edges",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.overrides",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.preserve",
+        "Lean4Terms.Analysis.Alibaba.ShowDates.replay",
+        "Lean4Terms.Analysis.Alibaba.TicketRoutes.freight",
+        "Lean4Terms.Analysis.Alibaba.TicketRoutes.transfer",
+        "Lean4Terms.Analysis.Alibaba.DamaiShow.gift"
+      ],
+      "seeAlso": [
+        "damai-show/schedule",
+        "damai-show/transit",
+        "damai-show/gift"
+      ]
+    },
+    "balance": {
+      "section": "少退两成和扣费八成差在哪里",
+      "proofs": [
+        "Ticket.exactBalance",
+        "Ticket.paidOnce",
+        "Ticket.differentBase",
+        "Ticket.rounding",
+        "Ticket.examples"
+      ],
+      "seeAlso": [
+        "damai-show/schedule"
       ]
     },
     "freeze": {
@@ -34,6 +86,28 @@
         "Ticket.boundary",
         "Ticket.sound",
         "Ticket.rollingLeak"
+      ]
+    },
+    "pending": {
+      "section": "审核期间又买了一张怎么办",
+      "proofs": [
+        "Ticket.rollback",
+        "Ticket.serial",
+        "Ticket.locked",
+        "Ticket.interval",
+        "Ticket.queued"
+      ]
+    },
+    "review": {
+      "section": "复核跨过截止时间怎么办",
+      "proofs": [
+        "Ticket.noConsumption",
+        "Ticket.delayedReview"
+      ],
+      "seeAlso": [
+        "ticket-refund/disputes",
+        "ticket-refund/pending",
+        "ticket-refund/balance"
       ]
     }
   }
