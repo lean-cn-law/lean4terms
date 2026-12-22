@@ -68,9 +68,9 @@ theorem missingOrder (f : Nat → List Nat → Nat → Bool) :
 | [主目录协议版本](research/studies/catalog.json) | **338** |
 | [独立协议模型](research/inventory/agreements.json) | **278** |
 | [组合研究登记规则](research/studies/README.md) | **907** |
-| [报告引用定理](research/reports/README.md) | **1853** |
+| [报告引用定理](research/reports/README.md) | **1870** |
 | [现行研究报告](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html) | **143** |
-| [报告论点](research/reports/) | **600** |
+| [报告论点](research/reports/) | **606** |
 
 收录版本不代表已建模全文。多篇报告引用同一定理只计一次，证据索引不计入报告数。
 

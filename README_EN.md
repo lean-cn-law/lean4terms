@@ -66,9 +66,9 @@ theorem missingOrder (f : Nat → List Nat → Nat → Bool) :
 | [Catalog editions](research/studies/catalog.json) | **338** |
 | [Standalone models](research/inventory/agreements.json) | **278** |
 | [Rules in cross-agreement studies](research/studies/README.md) | **907** |
-| [Theorems cited by reports](research/reports/README.md) | **1853** |
+| [Theorems cited by reports](research/reports/README.md) | **1870** |
 | [Current reports](https://lean-cn-law.com/lean4terms/discoveries.html) | **143** |
-| [Report claims](research/reports/) | **600** |
+| [Report claims](research/reports/) | **606** |
 
 A model may cover only part of an agreement. We count each cited theorem once and exclude indexes from the report count.
 

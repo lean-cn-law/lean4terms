@@ -22,7 +22,7 @@
 
 ## 现实争议研究稿
 
-[演唱会退票](research/articles/ticket-refund/report.md)考察原购与再购的分界，[上海中原居间协议](research/articles/broker-source/report.md)考察违约金所需的利用证据，[熊猫直播独家合作](research/articles/stream-exit/report.md)考察欠付、解除与竞品直播的时序。均以司法材料所载约定为限，合成对照和修订属于模型研究。未取得完整合同与卷宗，待语义及法律复核。可从[退票示例](README.md#退过哪张票为什么还不够)复算两条交易记录，或在[报告检索](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html)输入“司法案例”。
+[演唱会退票](research/articles/ticket-refund/report.md)对照匿名平台案例、猫眼展示的万州场次、大麦和淘票票，检验原购、审核中加购、整单、转赠与补退差额。跨平台重复购票的新闻报道不作终局认定。[上海中原居间协议](research/articles/broker-source/report.md)考察违约金所需的利用证据，[熊猫直播独家合作](research/articles/stream-exit/report.md)考察欠付、解除与竞品直播的时序。案件结论限于司法材料所载事实，独立场次另核。合成对照和修订属于模型研究。未取得完整合同与卷宗，待语义及法律复核。可从[退票示例](README.md#退过哪张票为什么还不够)复算两条交易记录，或在[报告检索](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html)输入“司法案例”。
 
 [案例调查](research/disputes/README.md)列出相反结果和证据缺口。[既有研究复评](research/disputes/reassessment.md)保留既有结论和历史试验，区分有现实个案的后果与仍待核实的产品机制。
 

@@ -1,7 +1,7 @@
 {
   "groups": {
     "stream-exit": ["熊猫直播", "Panda Live"],
-    "ticket-refund": ["演出票务（平台未具名）", "Ticketing (unnamed platform)"],
+    "ticket-refund": ["演唱会退票", "Concert refunds"],
     "broker-source": ["上海中原", "Shanghai Centaline"],
     "ByteDance": [
       "字节跳动",

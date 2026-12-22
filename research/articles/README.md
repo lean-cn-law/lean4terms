@@ -4,6 +4,8 @@
 
 公开验收检查登记、定理和章节关系，不需要原文。另有获准保存的原始响应时，按别名存为本地忽略目录 `.cache/disputes/别名.html`，运行 `python research/articles/case_evidence.py` 复算。不得将新抓取网页直接认作原版本。此比对只确认本地页面与节录指纹，不验证卷宗或合同全文。
 
+[演唱会退票专题](ticket-refund/report.md)将法院节录与独立场次、新闻报道分列。主案平台匿名，大麦和淘票票的协议证明沿用[大麦专项](../inventory/damai-show.md)，不填入主案。`python research/articles/ticket-refund/replay.py` 对照票号集合与 Lean 的固定边界，逐行重放审核期间购票、整单和时段、争议分流、已收差额和尾数。`python scripts/clean_gate.py --research ticket-refund` 同时检查本专题引用的协议和定理。原始页面可以核对节录，无法替代独立判断。
+
 [剪映素材](commercial-assets/report.md)、[通知与回应机会](notice-opportunity/report.md)和[火山引擎账单](account-cutoff/report.md)均为条件性研究。相邻的 evidence.json 把每份留存版本的指纹、证据位置和自建定理关联起来。资料定位还包括帮助理解上下文的条款。仅讨论评价标准的数学命题可以没有合同前提。
 
 [百度综合报告](baidu/report.md)和[百度网盘专项报告](baidu-netdisk/report.md)同时使用独立协议对象和同目录下的选段模型。来源分层和有限枚举的重放方法见[百度企业研究](../inventory/README.md#百度企业研究)。

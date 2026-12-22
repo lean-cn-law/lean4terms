@@ -48,6 +48,14 @@ class ResearchTests(unittest.TestCase):
         self.assertIn("baidu-cloud/clock", plan["findings"])
         self.assertIn("BO", plan["imported_editions"])
 
+    def test_ticket_replay_and_reused_platform_proofs(self):
+        plan = gate.plan(["ticket-refund"])
+        self.assertIn(["ticket-refund/replay.py"], plan["replays"])
+        self.assertIn("research/articles/ticket-refund/replay.py", plan["input_sha256"])
+        self.assertTrue({"ADE", "ATPP"} <= set(plan["editions"]))
+        self.assertIn("Ticket.interval", plan["proofs"])
+        self.assertIn("Lean4Terms.Analysis.Alibaba.TicketRoutes.transfer", plan["proofs"])
+
     def test_fingerprint_tracks_inputs_and_is_repeatable(self):
         old = gate.plan([PROOF])
         self.assertEqual(old["fingerprint"], gate.plan([PROOF])["fingerprint"])

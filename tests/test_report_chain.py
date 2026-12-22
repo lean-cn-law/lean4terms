@@ -9,7 +9,15 @@ class ChainTests(unittest.TestCase):
     def test_court_record_and_unrelated_event_remain_distinct(self):
         from research.articles.case_evidence import anchors
 
-        self.assertEqual(set(trace.affected(self.graph, "wanzhou")), {"ticket-refund/channel"})
+        self.assertEqual(set(trace.affected(self.graph, "wanzhou")),
+                         {"ticket-refund/channel", "ticket-refund/disputes", "ticket-refund/review",
+                          "ticket-refund/balance"})
+        self.assertEqual(self.books["ticket-refund"]["form"], "topic")
+        self.assertEqual(set(trace.affected(self.graph, "beijing-ticket@again")), {"ticket-refund/pending"})
+        self.assertEqual(self.graph["spans"]["duplicate-news@result"]["kind"], "comparison")
+        self.assertTrue({"ticket-refund/delivery", "damai-show/gift"} <=
+                        set(trace.affected(self.graph, "Lean4Terms.Analysis.Alibaba.TicketRoutes.transfer")))
+        self.assertNotIn("ticket-refund/order", trace.affected(self.graph, "ADE"))
         key = "ticket-refund"
         record = trace.load(trace.ROOT / "research/articles" / key / "evidence.json")
         self.assertEqual(anchors(record, key)["wanzhou@unit"]["kind"], "comparison")
