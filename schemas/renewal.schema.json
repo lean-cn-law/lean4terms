@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Lean4Terms renewal.v1 · synthetic request or replay record",
+  "oneOf": [{"$ref": "#/$defs/request"}, {"$ref": "#/$defs/record"}],
+  "$defs": {
+    "hour": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+    "cycle": {"type": "string", "pattern": "^demo-[0-9]{2,8}$"},
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["edition", "reading", "revision"],
+      "properties": {
+        "edition": {"type": "string", "pattern": "^[a-z0-9-]{1,128}$"},
+        "reading": {"enum": ["per_cycle", "standing_mandate"]},
+        "revision": {"enum": ["original", "one_edit", "both_edits"]}
+      }
+    },
+    "facts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cycle_id", "expires", "scheduled", "cancelled", "displayed"],
+      "properties": {
+        "cycle_id": {"$ref": "#/$defs/cycle"},
+        "expires": {"$ref": "#/$defs/hour"},
+        "scheduled": {"$ref": "#/$defs/hour"},
+        "cancelled": {"$ref": "#/$defs/hour"},
+        "displayed": {"$ref": "#/$defs/hour"}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "cycle_id", "cancelled", "issued_before_cancel"],
+      "properties": {
+        "source": {"const": "synthetic_cycle_log"},
+        "cycle_id": {"$ref": "#/$defs/cycle"},
+        "cancelled": {"$ref": "#/$defs/hour"},
+        "issued_before_cancel": {"type": "boolean"}
+      }
+    },
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "policy", "facts", "proposed_action", "evidence"],
+      "properties": {
+        "schema_version": {"const": "renewal.v1"},
+        "policy": {"$ref": "#/$defs/policy"},
+        "facts": {"$ref": "#/$defs/facts"},
+        "proposed_action": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "retained"],
+          "properties": {
+            "kind": {"const": "report_retention"},
+            "retained": {"type": "boolean"}
+          }
+        },
+        "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidence"}}
+      }
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "retained", "reason"],
+      "properties": {
+        "status": {"enum": ["supported", "contradicted", "needs_evidence", "review"]},
+        "retained": {"type": ["boolean", "null"]},
+        "reason": {"enum": ["prior_instruction", "no_prior_instruction", "first_hour",
+          "completed_only", "missing_prior", "wrong_edition", "different_reading",
+          "inconsistent_receipt", "late_cancellation", "unbound_evidence", "conflicting_evidence"]}
+      },
+      "if": {"properties": {"status": {"enum": ["supported", "contradicted"]}}},
+      "then": {"properties": {"retained": {"type": "boolean"}}},
+      "else": {"properties": {"retained": {"type": "null"}}}
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["request", "basis", "steps", "result", "sha256"],
+      "properties": {
+        "request": {"$ref": "#/$defs/request"},
+        "basis": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["edition", "findings", "proofs", "spans", "research_sha256", "verifier_sha256"],
+          "properties": {
+            "edition": {"type": "string"},
+            "findings": {"$ref": "#/$defs/names"},
+            "proofs": {"$ref": "#/$defs/names"},
+            "spans": {"$ref": "#/$defs/names"},
+            "research_sha256": {"$ref": "#/$defs/sha256"},
+            "verifier_sha256": {"$ref": "#/$defs/sha256"}
+          }
+        },
+        "steps": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": {"enum": ["check_receipt", "validate_log", "lookup_issued_before_cancel", "check_reply", "hold_reply"]}
+        },
+        "result": {"$ref": "#/$defs/result"},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "names": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}}
+  }
+}

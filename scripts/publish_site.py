@@ -7,9 +7,10 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "src"), str(ROOT / "scripts")]
-from lean4terms import reading, site, studies
+from lean4terms import agreements, reading, site, studies
 from lean4terms.studies import require
 from research.mutations import check as mutations
+from research.articles.baidu import replay as baidu
 from research.repair import verify
 import research_pages
 from scripts import journal, trace_reports
@@ -174,7 +175,11 @@ def main():
     summary = mutations.verified_summary()
     require(summary is not None, "No verified mutation results")
     samples = import_module("research.articles.ticket-refund.replay").compare()
-    pages = journal.render(pages, summary, samples)
+    # A cold Pages build has no compiled imports for the Baidu replay.
+    modules = re.findall(r"^import (Lean4Terms(?:\.\w+)+)$", baidu.lean_source(), re.M)
+    require(modules, "Missing Baidu replay imports")
+    agreements.invoke(["lake", "build", *modules], name="Baidu replay dependencies")
+    pages = journal.render(pages, summary, samples, baidu.replay())
     publish(pages, ROOT / "public", args.check)
     print("Pages edition", len(pages), "files", counts)
 

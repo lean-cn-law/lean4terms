@@ -87,6 +87,12 @@ python scripts/trace_reports.py --impact account-cutoff/queue --json
 
 Use the [coordination thread](https://github.com/lean-cn-law/lean4terms/issues/11) for questions spanning both projects. Pin the evidence, share reproducible examples and flag toolchain changes in advance. Each project checks its own models and reviews its own changes. The default build stays independent.
 
+## 为业务 Agent 核对规则
+
+Lean4Terms 在社区中负责企业协议与平台规则研究。工程贡献者可以把一个可能误导用户的答复、能改变它的证据、限定解释下的模型和可重放记录放在一起。先用[自动续费示例](renewal.md)检查一份合成请求，再沿[企业协议跨仓验证原帖](https://github.com/lean-cn-law/lean4terms/issues/23)提交能推翻结果的对照。换版时分别核查答案、理由、依据和旧意见。主仓的[通用复核工作](https://github.com/lean-cn-law/lean-cn-law/issues/2147)可以对照同一组预期，接入与验收须各自记录。
+
+Check a support agent’s proposed reply with the [renewal example](renewal.md#english). Share a counterexample and the facts that changed the answer in the [research thread](https://github.com/lean-cn-law/lean4terms/issues/23). Use synthetic records only.
+
 ## 在贡献中说明复算依据
 
 草稿 PR 应指明基线提交、报告章节、适用版本和查询命令。写明改变了哪个条件，给出可行见证、相反对照与实际验证结果。使用 Agent 时，区分工具建议与人工确认的判断。只附获准公开的证据和必要摘要。

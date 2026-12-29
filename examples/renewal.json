@@ -1,0 +1,17 @@
+{
+  "schema_version": "renewal.v1",
+  "policy": {
+    "edition": "baidu-netdisk-autorenewal-cn-55c70bd230db296b",
+    "reading": "per_cycle",
+    "revision": "original"
+  },
+  "facts": {
+    "cycle_id": "demo-01",
+    "expires": 48,
+    "scheduled": 24,
+    "cancelled": 12,
+    "displayed": 14
+  },
+  "proposed_action": {"kind": "report_retention", "retained": false},
+  "evidence": []
+}

@@ -3,12 +3,16 @@
 Run from the repository root after lake build. No network, no personal records.
 The domains are experimental grids, not estimates of incidence.
 """
+from collections import Counter
 from itertools import product
 from pathlib import Path
 import subprocess
+import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
+sys.path.insert(0, str(ROOT))
+from scripts import renewal_demo as renewal
 
 
 def incidents():
@@ -36,6 +40,38 @@ def times():
         a = on_time and issue < cancel
         b = on_time and 24 < cancel
         yield int(a), int(a or b), int(b)
+
+
+def agent_groups():
+    """Keep only timely histories. Group by what the agent can actually observe."""
+    groups = {}
+    for (issue, cancel), row in zip(product(range(25), range(49)), times(), strict=True):
+        if cancel <= 24:
+            for revision, retained in zip(renewal.REVISIONS, row, strict=True):
+                for prior in (None, issue < cancel):
+                    groups.setdefault((revision, cancel, prior), Counter())[bool(retained)] += 1
+    return groups
+
+
+def agent_answers(groups):
+    # 0 = needs evidence, 1 = not retained, 2 = retained.
+    for revision, cancel, prior in product(renewal.REVISIONS, range(25), (None, False, True)):
+        if cancel == 0 and prior is True:
+            continue  # No such valid history in the nonnegative domain.
+        outcomes = groups[revision, cancel, prior]
+        expected = next(iter(outcomes)) if len(outcomes) == 1 else None
+        actual, _ = renewal.assess(revision, cancel, prior)
+        if actual is not expected:
+            raise ValueError(("agent", revision, cancel, prior, outcomes, actual))
+        yield (0 if expected is None else 1 + int(expected),)
+
+
+def metrics(groups, revision, with_log):
+    rows = [counts for (rev, _, prior), counts in groups.items()
+            if rev == revision and (prior is not None) == with_log]
+    return dict(total=sum(c.total() for c in rows), retained=sum(c[True] for c in rows),
+                uncertain=sum(c.total() for c in rows if len(c) > 1),
+                forced_errors=sum(min(c[False], c[True]) for c in rows))
 
 
 def lean_source():
@@ -93,6 +129,16 @@ def transaction (tech twice unavailable supplied verified autoPay : Truth) : Evi
         let e := decide (c.debit < c.cancel)
         let t := decide (c.cancel + 24 ≤ c.due)
         IO.println (flag (t && i) ++ flag (t && (i || e)) ++ flag (t && e))
+
+#eval show IO Unit from do
+  for r in [Revision.original, .oneEdit, .bothEdits] do
+    for cancel in List.range 25 do
+      for prior in [none, some false, some true] do
+        unless cancel == 0 && prior == some true do
+          match assess r cancel prior with
+          | none => IO.println "0"
+          | some false => IO.println "1"
+          | some true => IO.println "2"
 """
 
 
@@ -104,7 +150,9 @@ def replay():
         raise RuntimeError("\n".join([line for line in lines if not line.isdigit()][:30]))
     actual = iter(line for line in lines if line.isdigit())
     groups = [list(search()) for search in (incidents, payments, times)]
-    for group, rows in zip(("incidents", "payments", "times"), groups, strict=True):
+    observations = agent_groups()
+    for group, rows in zip(("incidents", "payments", "times", "agent"),
+                           [*groups, list(agent_answers(observations))], strict=True):
         for i, row in enumerate(rows):
             expected = "".join(map(str, row))
             observed = next(actual, None)
@@ -118,6 +166,10 @@ def replay():
     print("Two positive refund signals", sum(r[2] == 2 for r in charges))
     print("After reservation", sum(r[3:] == (2, 2) for r in charges))
     print("Instruction overlap, one edit, both edits", *(sum(col) for col in zip(*cycles)))
+    for revision in renewal.REVISIONS:
+        for with_log in (False, True):
+            print(revision, "with_log", with_log, metrics(observations, revision, with_log))
+    return observations
 
 
 if __name__ == "__main__":

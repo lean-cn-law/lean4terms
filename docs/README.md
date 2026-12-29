@@ -4,6 +4,7 @@
 
 | 我想做什么 | 从哪里开始 |
 | --- | --- |
+| 检查 Agent 拟作的答复 | [自动续费离线示例](renewal.md) → [合成请求](../examples/renewal.json) → [请求与重放记录](../schemas/renewal.schema.json) |
 | 从案件查到证明 | [双向案例调查](../research/disputes/README.md) → [退票案原稿](../research/articles/ticket-refund/report.md) → [证据及解释](../research/articles/ticket-refund/evidence.json) → [Lean 证明](../research/articles/ticket-refund/Ticket.lean) |
 | 找到能参与的专题 | [方向与任务](ROADMAP.md) → [认领和交接](../CONTRIBUTING.md#claim) → [专题 PR](../CONTRIBUTING.md#topic-pr) |
 | 读懂报告中的一个判断 | [报告目录](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html) → [研究方法](research-method.md) → [章节与证据](../research/reports/README.md) |

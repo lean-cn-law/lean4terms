@@ -149,6 +149,49 @@ theorem twoEditsWork (c : Cycle) :
   unfold cumulative
   grind
 
+-- An agent checks a proposed reply about one instruction, never a payment.
+-- The two edits are hypothetical. Each clause can independently preserve it.
+inductive Revision where
+  | original | oneEdit | bothEdits
+
+def retained : Revision → Cycle → Prop
+  | .original => entrusted
+  | .oneEdit => cumulative
+  | .bothEdits => executed
+
+-- None is a request for evidence. At hour zero no earlier hour is possible
+-- in this model. The caller checks timeliness and the identity of the cycle.
+def assess (r : Revision) (cancel : Nat) (prior : Option Bool) : Option Bool :=
+  match r with
+  | .bothEdits => some false
+  | _ => if cancel = 0 then some false else prior
+
+theorem answerSound (r : Revision) (c : Cycle) (ht : timely c)
+    (prior : Option Bool) (valid : prior = none ∨ prior = some (decide (c.instructed < c.cancel)))
+    (b : Bool) (answer : assess r c.cancel prior = some b) :
+    b = true ↔ retained r c := by
+  have done := (completedOnly c).1 ht
+  cases r <;> simp only [assess, retained, oneEditInsufficient] at answer ⊢
+  · unfold entrusted
+    split at answer <;> grind
+  · unfold entrusted
+    split at answer <;> grind
+  · simp_all
+
+-- Every unanswered receipt actually admits opposite outcomes. Preserve
+-- the display time as well as the cancellation, debit and expiry times.
+theorem evidenceNeeded (r : Revision) (c : Cycle) (ht : timely c)
+    (missing : assess r c.cancel none = none) :
+    ∃ a b : Cycle, receipt a = receipt c ∧ receipt b = receipt c ∧
+      timely a ∧ timely b ∧ retained r a ∧ ¬ retained r b := by
+  let a := { c with instructed := 0, order := Nat.zero_le _ }
+  let b := { c with instructed := c.debit, order := Nat.le_refl _ }
+  refine ⟨a, b, rfl, rfl, ht, ht, ?_⟩
+  have := c.lead
+  unfold timely at ht
+  cases r <;> simp [assess, retained, oneEditInsufficient] at missing ⊢ <;>
+    unfold entrusted <;> simp only [a, b] <;> omega
+
 /-- If a generic reference in the membership agreement binds the renewal
     terms, the second edge is available. A missing edge is not a reverse one. -/
 def yiyanCycle (conflict genericBinding : Lean4Terms.Truth) :=
