@@ -10,6 +10,7 @@ sys.path[:0] = [str(ROOT), str(ROOT / "src"), str(ROOT / "scripts")]
 from lean4terms import reading, site, studies
 from lean4terms.studies import require
 from research.mutations import check as mutations
+from research.articles.baidu import replay as baidu
 from research.repair import verify
 import research_pages
 from scripts import journal, trace_reports
@@ -174,7 +175,7 @@ def main():
     summary = mutations.verified_summary()
     require(summary is not None, "No verified mutation results")
     samples = import_module("research.articles.ticket-refund.replay").compare()
-    pages = journal.render(pages, summary, samples)
+    pages = journal.render(pages, summary, samples, baidu.replay())
     publish(pages, ROOT / "public", args.check)
     print("Pages edition", len(pages), "files", counts)
 

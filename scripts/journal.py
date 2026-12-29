@@ -7,7 +7,7 @@ from lean4terms import reading, studies
 from lean4terms.site import ROOT, REPO_URL, LOCALES, link, route, h, page, safe_url
 from lean4terms.studies import require
 from research.law_links import check as law_links, kernel
-from scripts import checks_page, company_index, trace_reports
+from scripts import checks_page, company_index, renewal_page, trace_reports
 
 
 CASE_STUDIES = ("ticket-refund", "broker-source", "stream-exit")
@@ -194,8 +194,14 @@ class Edition:
         example = ""
         if r["id"] == "ticket-refund" and self.ticket_examples:
             example = checks_page.ticket_example(self.t, self.ticket_examples)
+        if r["id"] == "baidu-netdisk":
+            example = ('<p><a class="lesson-link" href="../renewal.html">' +
+                       self.t("五分钟体验 · 核对客服 Agent 的退订答复", "Check an agent’s reply in five minutes") +
+                       " →</a></p>")
         if self.zh:
-            examples = {"pending": example} if example else {}
+            examples = {}
+            if example:
+                examples["instruction" if r["id"] == "baidu-netdisk" else "pending"] = example
             toc, article = Article(self.books, r).body(examples)
             if r["form"] != "index":
                 toc += '<a href="#evidence">按论点核对证据</a>'
@@ -254,7 +260,9 @@ class Edition:
           <div class="opening-actions" id="join">
           <a class="primary-read" href="discoveries.html">{s("浏览研究报告","Browse studies")} →</a>
           <a class="lesson-link" href="method.html">{s("研究方法","Our method")} →</a>
-          <a class="lesson-link" href="contribute.html">{s("参与贡献","Contribute")} →</a></div></div>
+          <a class="lesson-link" href="contribute.html">{s("参与贡献","Contribute")} →</a></div>
+          <a class="renew-entry" href="renewal.html"><small>{s("工程师 · 五分钟体验","For developers · Five-minute demo")}</small>
+          {s("退订后扣款指令还在吗？核对客服 Agent 的答复","Check an agent’s reply after cancellation")} →</a></div>
           <section class="case-list" aria-labelledby="case-title">
           <h2 id="case-title">{s("司法案例 · 研究稿","Court cases · Research drafts")}</h2>
           <ol>{cases}</ol></section></section>
@@ -537,14 +545,18 @@ def moved(lang, old, target):
     return html.replace('/'+old+'"', '/method.html"').replace('</head>', '<meta name="robots" content="noindex"></head>')
 
 
-def render(pages, summary, ticket_examples):
+def render(pages, summary, ticket_examples, renewal_groups):
     books = load()
     graph = trace_reports.resolve(books)
     companies = company_index.build(graph)
     products = checks_page.groups(summary, studies.load(ROOT / "research/mutations/targets.json"))
     require(ticket_examples, "No ticket replay")
+    samples = renewal_page.examples(graph, renewal_groups)
     for lang in LOCALES:
         ed = Edition(books, lang, graph, companies, summary["findings"], ticket_examples)
+        dest = route(lang, "renewal.html")
+        require(dest not in pages, dest)
+        pages[dest] = renewal_page.render(ed, samples, renewal_groups)
         dest = route(lang, "quality.html")
         require(dest not in pages, dest)
         pages[dest] = checks_page.quality_page(ed, summary, products)

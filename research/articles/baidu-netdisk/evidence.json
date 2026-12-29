@@ -136,6 +136,20 @@
       "BJ05",
       "BJ06"
     ],
+    "BaiduSettlement.answerSound": [
+      "BR03",
+      "BR09",
+      "BR10",
+      "BJ05",
+      "BJ06"
+    ],
+    "BaiduSettlement.evidenceNeeded": [
+      "BR03",
+      "BR09",
+      "BR10",
+      "BJ05",
+      "BJ06"
+    ],
     "BaiduSettlement.bindingMatters": [
       "BV01",
       "BR02",

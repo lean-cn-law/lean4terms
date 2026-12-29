@@ -130,6 +130,8 @@ def plan(targets):
                    "research/articles/check.py", "research/articles/case_evidence.py",
                    "research/studies/check.py"))
     inputs.update("research/articles/" + cmd[0] for cmd in replays)
+    if "baidu" in article_ids:
+        inputs.update(("scripts/renewal_demo.py", "schemas/renewal.schema.json", "examples/renewal.json"))
     if "baidu-notice" in article_ids:
         inputs.add("research/articles/baidu-notice/search.md")
     for k, files in by_edition.items():

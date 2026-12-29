@@ -87,6 +87,8 @@
         "Lean4Terms.Analysis.Baidu.YiyanSettlement.completionDifference",
         "BaiduSettlement.oneEditInsufficient",
         "BaiduSettlement.twoEditsWork",
+        "BaiduSettlement.answerSound",
+        "BaiduSettlement.evidenceNeeded",
         "BaiduSettlement.bindingMatters",
         "BaiduSettlement.noticeComparison"
       ]

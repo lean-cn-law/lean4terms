@@ -15,6 +15,22 @@
 
 Lean4Terms 研究企业协议和平台规则如何影响个人与企业的财产和救济。我们从真实争议入手，核对当时的约定，用 Lean 4 检验哪些事实足以改变结果，再测试改写会不会误伤另一方。
 
+在 LEAN-CHINA-LAW 社区，主仓研究成文法，本仓提供企业协议中的具体问题和反例。工程师可以把 Agent 的候选答复追溯到协议版本、事实和证明，在规则或证据变化时重新核对。[两仓如何协作](docs/agent-research.md#cross-repository)
+
+## 五分钟体验 · 检查客服 Agent 的答复
+
+用户按时退订，客服准备说“这笔扣款指令不再保留”。只看退订回执，能这样答吗？在仓库根目录用 Python 3.12 和 uv 运行。
+
+```sh
+uv sync --frozen
+uv run --frozen --offline python scripts/renewal_demo.py
+uv run --frozen --offline python -m scripts.renewal_page
+```
+
+打开最后一条命令生成的 `artifacts/runs/renewal-demo/zh-CN.html`。从“只有回执”切换到“取消前已委托”，看同一句答复如何从缺证变成与模型矛盾。示例使用合成数据和固定步骤，无需模型密钥、Lean 构建或真实账户。它只检查候选答复，无法确定实际扣款或退款权利。
+
+[修改输入并重放](docs/renewal.md) · [示例请求](examples/renewal.json) · [接入格式](schemas/renewal.schema.json) · [贡献一个反例](https://github.com/lean-cn-law/lean4terms/issues/23)
+
 ## 从现实争议开始
 
 | 研究稿 | 法院如何处理 | 模型多回答了什么 |
@@ -68,7 +84,7 @@ theorem missingOrder (f : Nat → List Nat → Nat → Bool) :
 | [主目录协议版本](research/studies/catalog.json) | **338** |
 | [独立协议模型](research/inventory/agreements.json) | **278** |
 | [组合研究登记规则](research/studies/README.md) | **907** |
-| [报告引用定理](research/reports/README.md) | **1870** |
+| [报告引用定理](research/reports/README.md) | **1872** |
 | [现行研究报告](https://lean-cn-law.com/lean4terms/zh-CN/discoveries.html) | **143** |
 | [报告论点](research/reports/) | **606** |
 

@@ -235,3 +235,64 @@ main h1,main h2,main h3{text-wrap:balance;line-height:1.36}
  .ticket-answers dl[class]{display:grid;break-inside:avoid}
  .ticket-answers dl:before{content:attr(aria-label);grid-column:1/-1;font-weight:700}
 }
+
+/* Renewal study. Verdict text and replay records are rendered together. */
+.renew-entry{display:block;margin-top:1.6rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--gold);font-weight:650}
+.renew-entry small{display:block;color:var(--muted);font-size:.84rem;font-weight:500}
+.renew-brand{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:1020px;margin:auto;padding:1rem 0;border-bottom:1px solid var(--line)}
+.renew-brand strong{font:700 1.4rem Georgia,serif}
+.renew-brand small{color:var(--muted);text-align:right}
+.renew-proofs{padding:.9rem 0;margin-top:1.6rem;border-block:1px solid var(--line)}
+.renew-proofs summary{font-weight:650;color:var(--accent);cursor:pointer}
+.renew-proofs pre{max-height:28rem;overflow:auto}
+.renew{max-width:1020px;margin:0 auto;padding:clamp(2rem,4vw,3.5rem) 0 4rem}
+.renew [hidden]{display:none}
+.renew h1{font-size:clamp(1.8rem,3.6vw,3rem);margin:.45rem 0 .6rem}
+.renew h2{font-size:clamp(1.32rem,2vw,1.7rem);margin:.6rem 0}
+.renew :is(header,.renew-grid,.renew-guide) p{max-width:55em;color:var(--muted)}
+.renew-clock{display:grid;grid-template-columns:repeat(4,1fr);margin:1.7rem 0 2rem;border-top:1px solid var(--gold)}
+.renew-clock div{position:relative;padding:.85rem 0 0}
+.renew-clock div:before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.renew-clock dt{color:var(--muted);font-size:.9rem}
+.renew-clock dd{font:1.45rem Georgia,serif;margin:.3rem 0 0}
+.renew-work{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:4%;margin:0 0 2rem}
+.renew-work :is(form,fieldset,.renew-output){min-width:0}
+.renew-work fieldset{border:0;padding:0;margin:0 0 1.25rem}
+.renew-work legend{font-weight:650;padding:0;margin-bottom:.6rem}
+.renew-work fieldset div{display:flex;gap:.45rem;flex-wrap:wrap}
+.renew-work label{position:relative;cursor:pointer}
+.renew-work input{position:absolute;width:1px;height:1px;opacity:0}
+.renew-work label span{display:block;padding:.55rem .82rem;border:1px solid var(--line);font-size:.91rem;border-radius:3px}
+.renew-work label:hover span{border-color:var(--accent)}
+.renew-work input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.renew-work input:checked+span{background:var(--wash);border-color:var(--accent);box-shadow:inset 0 -3px var(--accent);font-weight:650}
+.renew-verdict{background:#103d39;color:#f6f3e9;padding:1.5rem 1.75rem}
+.renew-verdict[data-status="contradicted"]{background:#672d26}
+.renew-verdict[data-status="review"]{background:#3f415b}
+.renew-verdict[data-status="supported"]{background:#145438}
+.renew-verdict code{font-size:.89rem;color:#f4ca85}
+.renew-verdict p{margin-bottom:1.25rem}
+.renew-steps{color:#f0ebdf;font-size:.9rem;border-top:1px solid #ffffff55;padding-top:.85rem}
+.renew-output summary{cursor:pointer;color:var(--accent);font-size:.92rem;padding:.95rem 0}
+.renew pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;background:var(--wash);color:var(--ink);font-size:.85rem}
+.renew-output pre{max-height:24rem;overflow:auto}
+.renew-output>span{font-size:.85rem;color:var(--muted);display:block;margin-top:.65rem}
+.renew-grid,.renew-guide{border-top:1px solid var(--line);margin:2rem 0 0;padding-top:1.25rem}
+.renew-grid table{border-collapse:collapse;width:100%;font-size:.94rem;font-variant-numeric:tabular-nums;overflow-wrap:normal}
+.renew-grid :is(th,td){padding:.8rem;text-align:right;border-bottom:1px solid var(--line)}
+.renew-grid th{background:var(--wash);font-weight:600}
+.renew-grid th:first-child{text-align:left}
+.renew-grid table+p{font-size:.9rem;margin-top:1rem}
+@media(max-width:800px){
+ .renew-work{display:block}
+ .renew-clock dt{font-size:.79rem}
+ .renew-grid :is(th,td){padding:.6rem .25rem;font-size:.8rem}
+ .renew-clock dd{font-size:1.2rem}
+ .renew-work label span{min-height:44px}
+}
+@media(max-width:480px){
+ .renew-clock{grid-template-columns:1fr 1fr;row-gap:1rem;border:0;margin:1.5rem 0}
+ .renew-clock div{border-top:1px solid var(--gold)}
+ .renew-verdict{padding:1.1rem}
+}
+@media print{.renew-output button{display:none}}

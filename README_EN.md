@@ -15,6 +15,22 @@
 
 Lean4Terms studies how enterprise agreements and platform rules affect money and access to remedies. We start with a dispute, recover the terms in force and use Lean 4 to test which facts change the result and how a revision affects both parties.
 
+Within LEAN-CHINA-LAW, the main project studies statutory law and Lean4Terms contributes cases and counterexamples from enterprise agreements. Engineers can trace an agent’s proposed reply to the terms, facts and proofs, then check it again when evidence or rules change. [How the projects work together](docs/agent-research.md#cross-repository)
+
+## Five-minute demo · Check a support agent’s reply
+
+A customer cancels on time. Can the agent say the payment instruction no longer applies? From the repository root, use Python 3.12 and uv.
+
+```sh
+uv sync --frozen
+uv run --frozen --offline python scripts/renewal_demo.py --lang en
+uv run --frozen --offline python -m scripts.renewal_page
+```
+
+Open the generated `artifacts/runs/renewal-demo/en.html`. Switch from “Receipt only” to “Issued earlier” to see why the reply goes from unsupported to contradicted. The scripted demo uses synthetic data and needs no API key, Lean build or live account. It checks a proposed reply only. Actual charges and refund rights remain open.
+
+[Change the input and replay](docs/renewal.md#english) · [Sample request](examples/renewal.json) · [JSON contract](schemas/renewal.schema.json) · [Contribute a counterexample](https://github.com/lean-cn-law/lean4terms/issues/23)
+
 ## Start with a dispute
 
 | Study | Court outcome | What the model adds |
@@ -66,7 +82,7 @@ theorem missingOrder (f : Nat → List Nat → Nat → Bool) :
 | [Catalog editions](research/studies/catalog.json) | **338** |
 | [Standalone models](research/inventory/agreements.json) | **278** |
 | [Rules in cross-agreement studies](research/studies/README.md) | **907** |
-| [Theorems cited by reports](research/reports/README.md) | **1870** |
+| [Theorems cited by reports](research/reports/README.md) | **1872** |
 | [Current reports](https://lean-cn-law.com/lean4terms/discoveries.html) | **143** |
 | [Report claims](research/reports/) | **606** |
 
