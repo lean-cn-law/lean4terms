@@ -82,7 +82,7 @@ theorem missingOrder (f : Nat → List Nat → Nat → Bool) :
 | [Catalog editions](research/studies/catalog.json) | **338** |
 | [Standalone models](research/inventory/agreements.json) | **278** |
 | [Rules in cross-agreement studies](research/studies/README.md) | **907** |
-| [Theorems cited by reports](research/reports/README.md) | **1872** |
+| [Theorems cited by reports](research/reports/README.md) | **1875** |
 | [Current reports](https://lean-cn-law.com/lean4terms/discoveries.html) | **143** |
 | [Report claims](research/reports/) | **606** |
 

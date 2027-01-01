@@ -207,6 +207,19 @@
       "ticket-refund@notice",
       "ticket-refund@result"
     ],
+    "Ticket.jointAnswers": [
+      "ticket-refund@notice",
+      "ticket-refund@result"
+    ],
+    "Ticket.sameAnswers": [
+      "ticket-refund@notice",
+      "ticket-refund@result"
+    ],
+    "Ticket.jointHistory": [
+      "ticket-refund@notice",
+      "ticket-refund@result",
+      "beijing-ticket@again"
+    ],
     "Ticket.rollback": [
       "ticket-refund@notice",
       "ticket-refund@result",

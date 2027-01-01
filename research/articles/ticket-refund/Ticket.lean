@@ -210,6 +210,58 @@ theorem interval (old i n j : Nat) (live : Bool) (hi : i < old) :
     omega
   · omega
 
+/-- A single cutoff applies to all live queries. Ticket zero was the only refund. -/
+def joint (k : Nat) (gate : Nat → Bool) (i : Nat) := gate i && decide (i < k)
+
+/-- Every consistent pair of counts has a serialized witness, including purchases
+during the first review and purchases after payment. -/
+theorem jointHistory (mode : Boundary) (filed paid n : Nat)
+    (hf : 0 < filed) (hp : filed ≤ paid) (hn : paid ≤ n) :
+    let k := match mode with | .filing => filed | .success => paid
+    let t := buy (resolve mode (buy empty filed) 0 true (paid - filed) true) (n - paid)
+    Reach t ∧ t = ⟨n, some k, [0]⟩ := by
+  refine ⟨.issue (serial (.issue .start filed) mode 0 _ true true) _, ?_⟩
+  cases mode <;> simp [resolve, buy, settle, limit, cohort, eligible, empty, hf,
+    Nat.add_sub_of_le hp, Nat.add_sub_of_le hn]
+
+/-- Exactly the joint answers compatible with the issued count, a single refund
+and any additional bounds on the observed cutoff. No per-query choice of history. -/
+theorem jointAnswers (n lo hi : Nat) (gate answer : Nat → Bool) :
+    (∃ s, Reach s ∧ s.issued = n ∧ s.paid = [0] ∧ lo ≤ limit s ∧ limit s ≤ hi ∧
+      ∀ i, 0 < i → i < n → cohort s i (gate i) = answer i) ↔
+    ∃ k, 0 < k ∧ k ≤ n ∧ lo ≤ k ∧ k ≤ hi ∧
+      ∀ i, 0 < i → i < n → joint k gate i = answer i := by
+  constructor
+  · rintro ⟨s, hs, rfl, paid, lower, upper, answers⟩
+    have valid := sound hs
+    refine ⟨limit s, valid.2.2 0 (by simp [paid]), valid.1, lower, upper, ?_⟩
+    intro i pos lt
+    simpa [cohort, eligible, joint, paid, lt, Nat.ne_of_gt pos] using answers i pos lt
+  · rintro ⟨k, pos, le, lower, upper, answers⟩
+    have witness := jointHistory .success k k n pos (Nat.le_refl _) le
+    have reach : Reach ⟨n, some k, [0]⟩ := witness.2 ▸ witness.1
+    refine ⟨_, reach, rfl, rfl, lower, upper, ?_⟩
+    intro i live lt
+    rw [← answers i live lt]
+    simp [cohort, eligible, limit, joint, lt, Nat.ne_of_gt live]
+    rfl
+
+/-- Two boundaries are indistinguishable exactly when no ticket between them
+passes its own gate. With all gates open, every distinct cutoff changes the vector. -/
+theorem sameAnswers (n a b : Nat) (gate : Nat → Bool)
+    (ha : 0 < a) (hab : a ≤ b) (hb : b ≤ n) :
+    (∀ i, 0 < i → i < n → joint a gate i = joint b gate i) ↔
+    ∀ i, a ≤ i → i < b → gate i = false := by
+  constructor
+  · intro eq i left right
+    simpa [joint, Nat.not_lt.mpr left, right] using (eq i (by omega) (by omega)).symm
+  · intro closed i _ _
+    by_cases left : i < a
+    · simp [joint, left, Nat.lt_of_lt_of_le left hab]
+    by_cases right : i < b
+    · simp [joint, closed i (by omega) right]
+    simp [joint, left, right]
+
 theorem queued :
     let s := buy empty 2
     let fail := resolve .filing s 0 true 1 false
