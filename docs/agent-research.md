@@ -93,6 +93,10 @@ Lean4Terms 在社区中负责企业协议与平台规则研究。工程贡献者
 
 Check a support agent’s proposed reply with the [renewal example](renewal.md#english). Share a counterexample and the facts that changed the answer in the [research thread](https://github.com/lean-cn-law/lean4terms/issues/23). Use synthetic records only.
 
+[接入说明](agent.md)和[独立调用示例](../examples/agent_client.py)展示如何核对退票的整组答复、撤证后重算，以及如何提交自己程序的评测输出。新增专题先固定一组可能推翻主张的历史和独立预期，记录适配时间、补证负担与剩余误判。可复现的失败也值得提交。
+
+Use the [integration guide](agent.md#english) to evaluate another checker on the same inputs. Report setup time, review effort and failures separately.
+
 ## 在贡献中说明复算依据
 
 草稿 PR 应指明基线提交、报告章节、适用版本和查询命令。写明改变了哪个条件，给出可行见证、相反对照与实际验证结果。使用 Agent 时，区分工具建议与人工确认的判断。只附获准公开的证据和必要摘要。

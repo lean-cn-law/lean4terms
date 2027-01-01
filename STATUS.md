@@ -1,10 +1,12 @@
 # Lean4Terms 研究状态
 
-2026-12-29 · [研究报告与证据](research/reports/README.md) · [资料索引](docs/sources.md) · [提交核验](https://github.com/lean-cn-law/lean4terms/actions/workflows/ci.yml) · [网站部署](https://github.com/lean-cn-law/lean4terms/actions/workflows/pages.yml)
+2027-01-01 · [研究报告与证据](research/reports/README.md) · [资料索引](docs/sources.md) · [提交核验](https://github.com/lean-cn-law/lean4terms/actions/workflows/ci.yml) · [网站部署](https://github.com/lean-cn-law/lean4terms/actions/workflows/pages.yml)
 
 [中文项目首页](README.md) · [English](README_EN.md) · [完整复现指南](docs/README.md) · [公开研究方向](docs/ROADMAP.md) · [参与共建](CONTRIBUTING.md) · [项目技能](.agents/skills/README.md)
 
-## 自动续费与客服答复
+## 退票与续费的答复核对
+
+[演唱会退票专题](research/articles/ticket-refund/report.md)补充了多张票按同一账本查询时的联合资格。按拟议规则，能否同时给出一组答案取决于首次退款的划界时点和每张票的自身条件。[离线接口](docs/agent.md)用两类合成请求检验答复、补证和旧回执重放。公开样例用于回归，独立语义复核、真实平台执行与接入成本仍待核实。
 
 [离线示例](docs/renewal.md)从退订回执检查一句客服答复，按需核对同一期指令，并比较两处条款的修订。输入与结果可导出重放。[网盘研究第六节](research/articles/baidu-netdisk/report.md)说明明确答复的前提和需要补证的反例。合成试验仅限按时取消、逐笔委托和指定执行时刻，不预测实际扣款，不决定退款或法律责任。解释待独立复核。
 

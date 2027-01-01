@@ -31,6 +31,19 @@ uv run --frozen --offline python -m scripts.renewal_page
 
 [修改输入并重放](docs/renewal.md) · [示例请求](examples/renewal.json) · [接入格式](schemas/renewal.schema.json) · [贡献一个反例](https://github.com/lean-cn-law/lean4terms/issues/23)
 
+### 把核对接入自己的 Agent
+
+同一账本上，1号票不能申请，后买的2号票却可以。只退过0号、其余两张都合格、按首次退款成功划界时，这句答复能成立吗？用同一套离线接口对照两个场景。
+
+```sh
+uv run --frozen --offline lean4terms-agent check examples/renewal.json
+uv run --frozen --offline lean4terms-agent check examples/ticket.json
+```
+
+续费需要补证。退票返回三组可能答案，没有一组支持上述答复。把1号票自身条件改为不满足，再看哪些答案可行。两种划界都是研究拟议方案。
+
+[Python 接入与评测](docs/agent.md) · [独立调用示例](examples/agent_client.py) · [退票输入](examples/ticket.json) · [核对回执](schemas/agent.schema.json)
+
 ## 从现实争议开始
 
 | 研究稿 | 法院如何处理 | 模型多回答了什么 |

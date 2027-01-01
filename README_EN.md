@@ -31,6 +31,19 @@ Open the generated `artifacts/runs/renewal-demo/en.html`. Switch from “Receipt
 
 [Change the input and replay](docs/renewal.md#english) · [Sample request](examples/renewal.json) · [JSON contract](schemas/renewal.schema.json) · [Contribute a counterexample](https://github.com/lean-cn-law/lean4terms/issues/23)
 
+### Check replies in your own agent
+
+Only ticket 0 has been refunded. Can ticket 1 be ineligible while the later ticket 2 qualifies? Assume both meet their individual conditions and the proposed rule freezes the group at first approval. Try both examples through one offline interface.
+
+```sh
+uv run --frozen --offline lean4terms-agent check examples/renewal.json
+uv run --frozen --offline lean4terms-agent check examples/ticket.json
+```
+
+The renewal needs evidence. The ticket check finds three feasible vectors, none supporting the proposed reply. Close the first ticket’s individual gate and try again. Both cutoff rules are research proposals.
+
+[Python integration and evaluation](docs/agent.md#english) · [Client example](examples/agent_client.py) · [Ticket request](examples/ticket.json) · [Receipt schema](schemas/agent.schema.json)
+
 ## Start with a dispute
 
 | Study | Court outcome | What the model adds |

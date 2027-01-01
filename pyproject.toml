@@ -10,9 +10,20 @@ dependencies = ["z3-solver==4.15.4.0", "jsonschema==4.25.1"]
 
 [project.scripts]
 lean4terms = "lean4terms.cli:main"
+lean4terms-agent = "lean4terms_agent.__main__:main"
 
 [tool.hatch.build.targets.sdist]
-include = ["/src/lean4terms"]
+include = [
+  "/src/lean4terms", "/src/lean4terms_agent",
+  "/scripts/renewal_demo.py", "/schemas/renewal.schema.json",
+  "/schemas/ticket.schema.json", "/schemas/agent.schema.json",
+]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/lean4terms"]
+packages = ["src/lean4terms", "src/lean4terms_agent"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"scripts/renewal_demo.py" = "lean4terms_agent/resources/renewal_demo.py"
+"schemas/renewal.schema.json" = "lean4terms_agent/resources/renewal.schema.json"
+"schemas/ticket.schema.json" = "lean4terms_agent/resources/ticket.schema.json"
+"schemas/agent.schema.json" = "lean4terms_agent/resources/agent.schema.json"

@@ -1,0 +1,364 @@
+{
+  "renewal.v1": {
+    "anchors": {
+      "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2494-2551": {
+        "article": "6.3",
+        "end": 2551,
+        "path": "corpus/Baidu/Netdisk/CN/AutoRenewal/Observed20261215H55c70bd2",
+        "sha256": "b98a0b1c5977159cb3aa04bd1eeefc93497a827ea96dc7ce892182850e7c8646",
+        "start": 2494,
+        "url": "https://pan.baidu.com/disk/autoduty",
+        "version": "baidu-netdisk-autorenewal-cn-55c70bd230db296b"
+      },
+      "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2564-2727": {
+        "article": "7.1–7.3",
+        "end": 2727,
+        "path": "corpus/Baidu/Netdisk/CN/AutoRenewal/Observed20261215H55c70bd2",
+        "sha256": "9f5087716bdd6d596a4f794f116818dcc8e666a758894d3709f10c51e76cc3ea",
+        "start": 2564,
+        "url": "https://pan.baidu.com/disk/autoduty",
+        "version": "baidu-netdisk-autorenewal-cn-55c70bd230db296b"
+      },
+      "baidu-netdisk-autorenewal-cn-55c70bd230db296b@985-1145": {
+        "article": "3.1",
+        "end": 1145,
+        "path": "corpus/Baidu/Netdisk/CN/AutoRenewal/Observed20261215H55c70bd2",
+        "sha256": "fad1a7e80ea95c7ff92821c7a07aa061d18781a6dc30827a17f1558c281c0359",
+        "start": 985,
+        "url": "https://pan.baidu.com/disk/autoduty",
+        "version": "baidu-netdisk-autorenewal-cn-55c70bd230db296b"
+      },
+      "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2554-2775": {
+        "article": "6.1–6.3",
+        "end": 2775,
+        "path": "corpus/Baidu/Yiyan/CN/AutoRenewal/Observed20261215Hdc60502f",
+        "sha256": "ea5193a44aee4e892ebda1370b734523828905b35c59432ce34107883c97b686",
+        "start": 2554,
+        "url": "https://yiyanapp.baidu.com/talk/payprivacy/vipauto",
+        "version": "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1"
+      },
+      "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2951-3046": {
+        "article": "7.3",
+        "end": 3046,
+        "path": "corpus/Baidu/Yiyan/CN/AutoRenewal/Observed20261215Hdc60502f",
+        "sha256": "272f62747e89c3e2847e23f2198aa3ef8d3b21a3b40a3f0aff9e051c53aaf666",
+        "start": 2951,
+        "url": "https://yiyanapp.baidu.com/talk/payprivacy/vipauto",
+        "version": "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1"
+      }
+    },
+    "basis": {
+      "context_spans": [
+        "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2554-2775",
+        "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2951-3046"
+      ],
+      "edition": "baidu-netdisk-autorenewal-cn-55c70bd230db296b",
+      "findings": [
+        "baidu-netdisk/instruction",
+        "baidu-netdisk/survival"
+      ],
+      "proofs": [
+        "BaiduSettlement.receiptInsufficient",
+        "BaiduSettlement.sufficientBit",
+        "BaiduSettlement.oneEditInsufficient",
+        "BaiduSettlement.twoEditsWork",
+        "BaiduSettlement.answerSound",
+        "BaiduSettlement.evidenceNeeded"
+      ],
+      "research_sha256": "af4b44ce89afad5f06632358c3bcca675ba81f4a48e3f8d6c184463a6ff78d96",
+      "spans": [
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@985-1145",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2494-2551",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2564-2727"
+      ]
+    },
+    "inputs": {
+      "Lean4Terms/Analysis/Baidu/Priority.lean": "2c3bbb7d5ebed080d5e5d2c9bce4c288521405405719927436f1e6de2f7452c5",
+      "Lean4Terms/Analysis/Baidu/Renewal.lean": "e8c90b945260b1da178b28cb52ad6d7bdf08aaa9b8b19d54418d9720f0674575",
+      "Lean4Terms/Analysis/Baidu/YiyanMembership.lean": "bc382c8215f2ed9d6acca22e4069a7b2de2cbe0a4ea60f5898e566097861f810",
+      "Lean4Terms/Analysis/Baidu/YiyanRenewal.lean": "bc0f5c649a075dee9a14750dd14d6886e859ce13d74e7d1de9d078ac0df3ebf3",
+      "Lean4Terms/Analysis/Baidu/YiyanSettlement.lean": "c1fae0b418d930deaf1ecdc8e8c36636cec13ae2c4ec8d639ca9caf1f31bcb7d",
+      "Lean4Terms/Corporations/Baidu/Netdisk/CN/AutoRenewal/Observed20261215H55c70bd2/Agreement.lean": "b76ec790ddb49540f2ca9422b93b3f7b5fa0281477dd6efaef87df74b022f444",
+      "Lean4Terms/Corporations/Baidu/Netdisk/CN/Membership/Observed20261215H8a9eb672/Agreement.lean": "1c332d63e222ecdebc4e114b5f585e11628bc601af07fe16ec0e4c4d4747e4bc",
+      "Lean4Terms/Corporations/Baidu/Yiyan/CN/AutoRenewal/Observed20261215Hdc60502f/Agreement.lean": "72b7bd84cb5ea0de013115dfbb0069002c25cf70a299005bd596210e411587af",
+      "Lean4Terms/Corporations/Baidu/Yiyan/CN/Membership/Observed20261215H6b765c33/Agreement.lean": "eb5ba75ba707b7d7693a737a5a2eceb7997245a8321dd99a9e8ff65827948c68",
+      "Lean4Terms/Domains/Terms/Agreement.lean": "45042c1530591c389196eed6e8d27e0680986d03078e9c463c008b4fefbf194f",
+      "Lean4Terms/Domains/Terms/Vocabulary.lean": "79d1c274c14b5e17d3597468f678d14ca5c8a3dad7d04d5c2da2dbe444073c56",
+      "Lean4Terms/Domains/Terms/VocabularyActions.lean": "28e5281da0ce5c334cc802d8c6532856782987e390401eb9b3e4962e7d6f92af",
+      "Lean4Terms/Domains/Terms/VocabularyFacts.lean": "de41ad2af4dd4f6fe800c1e9975fed5dd55cd2c9c8c4c083e8d3f644116e4692",
+      "Lean4Terms/Foundations/Semantics.lean": "b807a7a266b3852300a0a013dd13cdf5779ac37763df567f66f751b540443dec",
+      "corpus/Baidu/Netdisk/CN/AutoRenewal/Observed20261215H55c70bd2/norms.json": "e893d04df2729bf89777061fb4bf33e6de1d355831d91d8395d9a134b8eb9cb5",
+      "corpus/Baidu/Netdisk/CN/AutoRenewal/Observed20261215H55c70bd2/outline.json": "801dcd06bbdbf6558759ce5abdc4f2e995af6326d555cb5721351c887c0b7abb",
+      "corpus/Baidu/Netdisk/CN/AutoRenewal/Observed20261215H55c70bd2/reading.json": "cc277294c81361756f9a9ef7815c19e8fc4bef53eb7471c5a2d6313691687e7e",
+      "corpus/Baidu/Netdisk/CN/AutoRenewal/Observed20261215H55c70bd2/source.json": "f75a29139c116d6abd5d0ddc0813e0dd69a4a837e4f8cad83e3356c383e4b074",
+      "corpus/Baidu/Netdisk/CN/Membership/Observed20261215H8a9eb672/norms.json": "5dbd8a9babafb275613c30495d4045b0f600ad9e4b9f0eef9543cda96d681adb",
+      "corpus/Baidu/Netdisk/CN/Membership/Observed20261215H8a9eb672/outline.json": "2fb2f87e96456dbef24f6820717cf166f85ff9e4a66e8405d5de822a501b59f3",
+      "corpus/Baidu/Netdisk/CN/Membership/Observed20261215H8a9eb672/reading.json": "ed2d619115af9373f95fc648da3200ec57825794b031a08a92113b966fad711e",
+      "corpus/Baidu/Netdisk/CN/Membership/Observed20261215H8a9eb672/source.json": "d1c0bfe47b14f78c02f21f057adb047ebfa4d84ad9b257a46b1202f122bbf734",
+      "corpus/Baidu/Yiyan/CN/AutoRenewal/Observed20261215Hdc60502f/norms.json": "15cef604cacde06d787b6b1d50bf53a0372adddadacbd7ec617a3829cfe2ed20",
+      "corpus/Baidu/Yiyan/CN/AutoRenewal/Observed20261215Hdc60502f/outline.json": "f73ad336788ad6f405bb22813c5fd5560754025dd9ddc1a61a2f66e76524ee08",
+      "corpus/Baidu/Yiyan/CN/AutoRenewal/Observed20261215Hdc60502f/reading.json": "994fdf7b0e34ed2f25f3cb406c89769f12f3487eefb36494b0917e4818fe50e3",
+      "corpus/Baidu/Yiyan/CN/AutoRenewal/Observed20261215Hdc60502f/source.json": "c8427f54d36f8c00e53ce9650054461dbe1ef31d43429fc8bcf841642d71c7b6",
+      "corpus/Baidu/Yiyan/CN/Membership/Observed20261215H6b765c33/norms.json": "a6725c5133f870852dd1cc65235c5cc2efea9172c45ce323ddbc9575d01c52d9",
+      "corpus/Baidu/Yiyan/CN/Membership/Observed20261215H6b765c33/outline.json": "cb8ba3e147958b1783b650063f5c5f11753e516f328f267dbf0da7f83fae811a",
+      "corpus/Baidu/Yiyan/CN/Membership/Observed20261215H6b765c33/reading.json": "b12c73616e1f8b56dffdcb0cb6455ebfae4dd4d0d98de0956d66a65a0ac4f53a",
+      "corpus/Baidu/Yiyan/CN/Membership/Observed20261215H6b765c33/source.json": "32359f3aedf2281553863b5a22c73afe4da874c32aa8f246bd50ab68de9cd84d",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "research/articles/baidu-netdisk/Settlement.lean": "5ec31e0f369f16d5e7a3024c236700d58e3012478a3e60bf14c6753542c236a0",
+      "research/articles/baidu-netdisk/evidence.json": "33748f0ee3942ad3e397bf0dfd61277d6274f5a62509e919ee8e0b8020c2a6ee",
+      "research/articles/baidu-netdisk/report.md": "af26834a421735889d6b6e831b89279d51a14373b4e92060da9ec93368a1cbe4",
+      "research/inventory/agreements.json": "86f593e3fb7e6d4b3a2cef9981f9c610df3661e9f85a3b316c50bdaf5f0514e3",
+      "research/inventory/combinations.json": "ee3412518fec574857cab6ad6b6698be65d5c818dd3a930d0d82c7cca0addeba",
+      "research/reports/baidu-netdisk.json": "9525c87676a9c8b39bfc9df843ca13ea4e23657ffbcdec89471a714a036e289d",
+      "research/studies/catalog.json": "872406b37591a275f1d20bc3651426432b1333201418b01526d82e566b52d9cf"
+    },
+    "legacy_verifier_sha256": "931628a24e521b3fa7c8a3da0841a6f8285145c050f9851c50b8746055c128f6",
+    "modules": {
+      "research/articles/baidu-netdisk/Settlement.lean": [
+        "BaiduSettlement.receiptInsufficient",
+        "BaiduSettlement.sufficientBit",
+        "BaiduSettlement.oneEditInsufficient",
+        "BaiduSettlement.twoEditsWork",
+        "BaiduSettlement.answerSound",
+        "BaiduSettlement.evidenceNeeded"
+      ]
+    },
+    "proof_spans": {
+      "BaiduSettlement.answerSound": [
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2494-2551",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2564-2727",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@985-1145",
+        "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2554-2775",
+        "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2951-3046"
+      ],
+      "BaiduSettlement.evidenceNeeded": [
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2494-2551",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2564-2727",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@985-1145",
+        "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2554-2775",
+        "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2951-3046"
+      ],
+      "BaiduSettlement.oneEditInsufficient": [
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2494-2551",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2564-2727",
+        "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2554-2775",
+        "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2951-3046"
+      ],
+      "BaiduSettlement.receiptInsufficient": [
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2494-2551",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@985-1145"
+      ],
+      "BaiduSettlement.sufficientBit": [
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2494-2551",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@985-1145"
+      ],
+      "BaiduSettlement.twoEditsWork": [
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2494-2551",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@2564-2727",
+        "baidu-netdisk-autorenewal-cn-55c70bd230db296b@985-1145",
+        "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2554-2775",
+        "baidu-yiyan-autorenewal-cn-dc60502f5b41a3a1@2951-3046"
+      ]
+    },
+    "sections": {
+      "baidu-netdisk/instruction": {
+        "report": "research/articles/baidu-netdisk/report.md",
+        "section": "三、退订生效与既有扣款指令的存续",
+        "url": "zh-CN/studies/baidu-netdisk.html#claim-instruction"
+      },
+      "baidu-netdisk/survival": {
+        "report": "research/articles/baidu-netdisk/report.md",
+        "section": "六、指令保留条款的比较与修订检验",
+        "url": "zh-CN/studies/baidu-netdisk.html#claim-survival"
+      }
+    }
+  },
+  "ticket.v1": {
+    "anchors": {
+      "beijing-ticket@again": {
+        "article": "案例八 · 退票成功后再购",
+        "end": 5814,
+        "path": "research/articles/ticket-refund",
+        "sha256": "a39e07df0e86150d76bec185ae196ed26739f28e54b7de21c6bfb855ef6faf69",
+        "start": 5256,
+        "url": "https://m.thepaper.cn/baijiahao_30007451",
+        "version": "北京互联网法院在线文旅消费案例七至九（2025）"
+      },
+      "ticket-refund@notice": {
+        "article": "基本案情第一段 · 票务须知",
+        "end": 3314,
+        "path": "research/articles/ticket-refund",
+        "sha256": "c401bdbb8372dff8c9a10b3353639de20199beae3dc3fbf5a8769dbda88573d4",
+        "start": 3209,
+        "url": "https://www.court.gov.cn/zixun/xiangqing/467931.html",
+        "version": "最高法网络消费民事典型案例4（2025）"
+      },
+      "ticket-refund@result": {
+        "article": "基本案情第二段至裁判结果",
+        "end": 3839,
+        "path": "research/articles/ticket-refund",
+        "sha256": "1e3e5b1f9bb3efe1effe90c8415623572bcf1650fe6cc1bd433d33dea7f55b59",
+        "start": 3315,
+        "url": "https://www.court.gov.cn/zixun/xiangqing/467931.html",
+        "version": "最高法网络消费民事典型案例4（2025）"
+      }
+    },
+    "basis": {
+      "context_spans": [
+        "beijing-ticket@again"
+      ],
+      "edition": "最高法网络消费民事典型案例4（2025）",
+      "findings": [
+        "ticket-refund/order",
+        "ticket-refund/freeze",
+        "ticket-refund/pending"
+      ],
+      "proofs": [
+        "Ticket.boundary",
+        "Ticket.first",
+        "Ticket.frozen",
+        "Ticket.independent",
+        "Ticket.interval",
+        "Ticket.jointAnswers",
+        "Ticket.jointHistory",
+        "Ticket.locked",
+        "Ticket.missingOrder",
+        "Ticket.queued",
+        "Ticket.rollback",
+        "Ticket.rollingLeak",
+        "Ticket.sameAnswers",
+        "Ticket.serial",
+        "Ticket.sound",
+        "Ticket.twoPaths",
+        "Ticket.witnesses"
+      ],
+      "research_sha256": "5ae07772cacdb032b4d71c6565c930170f0b8a6c9006706fc370f9bb2c470799",
+      "spans": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ]
+    },
+    "inputs": {
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "research/articles/ticket-refund/Ticket.lean": "0a08a6c519c0fefd4407d5b9bb774c76f5fa0cfa813c667cc863adf44496aaa8",
+      "research/articles/ticket-refund/evidence.json": "f6c2171ec84e85166b88ed21e3270a26ff302cd16ed4318b58eeedde3e99fbec",
+      "research/articles/ticket-refund/report.md": "e5342f781b5ab0f18bc40372a560edbd30adb79cfa4f0f77bdb5e535c8167a72",
+      "research/reports/ticket-refund.json": "d4eeaf398708660243f549f2c87bed1f6b5df21dea167d3be310a347da9cc752",
+      "research/studies/catalog.json": "872406b37591a275f1d20bc3651426432b1333201418b01526d82e566b52d9cf"
+    },
+    "modules": {
+      "research/articles/ticket-refund/Ticket.lean": [
+        "Ticket.boundary",
+        "Ticket.first",
+        "Ticket.frozen",
+        "Ticket.independent",
+        "Ticket.interval",
+        "Ticket.jointAnswers",
+        "Ticket.jointHistory",
+        "Ticket.locked",
+        "Ticket.missingOrder",
+        "Ticket.queued",
+        "Ticket.rollback",
+        "Ticket.rollingLeak",
+        "Ticket.sameAnswers",
+        "Ticket.serial",
+        "Ticket.sound",
+        "Ticket.twoPaths",
+        "Ticket.witnesses"
+      ]
+    },
+    "proof_spans": {
+      "Ticket.boundary": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.first": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.frozen": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.independent": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.interval": [
+        "beijing-ticket@again",
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.jointAnswers": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.jointHistory": [
+        "beijing-ticket@again",
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.locked": [
+        "beijing-ticket@again",
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.missingOrder": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.queued": [
+        "beijing-ticket@again",
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.rollback": [
+        "beijing-ticket@again",
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.rollingLeak": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.sameAnswers": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.serial": [
+        "beijing-ticket@again",
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.sound": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.twoPaths": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ],
+      "Ticket.witnesses": [
+        "ticket-refund@notice",
+        "ticket-refund@result"
+      ]
+    },
+    "sections": {
+      "ticket-refund/freeze": {
+        "report": "research/articles/ticket-refund/report.md",
+        "section": "固定首次退款的范围有什么作用",
+        "url": "zh-CN/studies/ticket-refund.html#claim-freeze"
+      },
+      "ticket-refund/order": {
+        "report": "research/articles/ticket-refund/report.md",
+        "section": "第二张票买在什么时候",
+        "url": "zh-CN/studies/ticket-refund.html#claim-order"
+      },
+      "ticket-refund/pending": {
+        "report": "research/articles/ticket-refund/report.md",
+        "section": "审核期间又买了一张怎么办",
+        "url": "zh-CN/studies/ticket-refund.html#claim-pending"
+      }
+    }
+  }
+}

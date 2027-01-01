@@ -50,6 +50,11 @@ class ResearchTests(unittest.TestCase):
 
     def test_ticket_replay_and_reused_platform_proofs(self):
         plan = gate.plan(["ticket-refund"])
+        self.assertEqual(plan["agent_adapters"], ["ticket"])
+        self.assertIn("src/lean4terms_agent/catalog.json", plan["input_sha256"])
+        self.assertIn("schemas/ticket.schema.json", plan["input_sha256"])
+        self.assertIn("Ticket.jointAnswers", plan["proofs"])
+        self.assertNotIn("schemas/renewal.schema.json", plan["input_sha256"])
         self.assertIn(["ticket-refund/replay.py"], plan["replays"])
         self.assertIn("research/articles/ticket-refund/replay.py", plan["input_sha256"])
         self.assertTrue({"ADE", "ATPP"} <= set(plan["editions"]))
