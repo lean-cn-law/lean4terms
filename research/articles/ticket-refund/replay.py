@@ -33,6 +33,23 @@ def histories():
                live and j in filing, live and j in success, live and not settled and j in success)
 
 
+def joint_histories(max_issued=6):
+    """Use actual sets of tickets at filing, success and observation, not a cutoff test."""
+    for n in range(2, max_issued + 1):
+        for filed in range(1, n + 1):
+            for paid in range(filed, n + 1):
+                present = set(range(filed)) - {0}
+                arrived = set(range(filed, paid))
+                for mask in range(2 ** (n - 1)):
+                    live = {i for i in range(1, n) if mask & (1 << (i - 1))}
+
+                    def bits(members):
+                        return "".join(show(i in members) for i in range(1, n))
+
+                    yield ("joint", n, filed, paid, bits(live), bits(live & present),
+                           bits(live & (present | arrived)))
+
+
 def decisions():
     for minute, whole, service in product(MINUTES, OPTIONS, OPTIONS):
         slot = "verify"
@@ -89,6 +106,21 @@ private def cases3 : List (Option Bool) := [none, some false, some true]
                 row ["queue", toString old, toString i, toString n, yes g, yes ok, toString j, yes live,
                      yes (a.paid.contains i), yes (cohort a j live), yes (cohort b j live),
                      yes (once b j live)]
+  for n in [2:7] do
+    let ids := (List.range (n-1)).map Nat.succ
+    for filed in [1:n+1] do
+      for paid in [filed:n+1] do
+        let state := fun mode ↦
+          buy (resolve mode (buy empty filed) 0 true (paid-filed) true) (n-paid)
+        for mask in [0:2^(n-1)] do
+          let gate := fun i : Nat ↦ mask.testBit (i-1)
+          let bits := fun f : Nat → Bool ↦ String.join (ids.map fun i ↦ yes (f i))
+          let live := fun mode i ↦ cohort (state mode) i (gate i)
+          if bits (live .filing) != bits (joint filed gate) ||
+              bits (live .success) != bits (joint paid gate) then
+            throw (IO.userError "joint answers disagree with the ledger")
+          row ["joint", toString n, toString filed, toString paid, bits gate,
+               bits (live .filing), bits (live .success)]
   for t in [none, some 0, some 1482, some 2879, some 2880, some 2922, some 17279, some 17280] do
     for w in cases3 do
       for s in cases3 do
@@ -120,7 +152,7 @@ def compare():
     actual = [line[4:] for line in proc.stdout.decode().splitlines() if line.startswith("ROW ")]
     counts = Counter()
     contrasts = Counter()
-    samples = [*histories(), *decisions(), *cash()]
+    samples = [*histories(), *joint_histories(), *decisions(), *cash()]
     for sample, line in zip(samples, actual, strict=True):
         expected = " ".join(map(show, sample))
         if expected != line:

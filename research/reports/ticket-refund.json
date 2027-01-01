@@ -85,7 +85,9 @@
         "Ticket.frozen",
         "Ticket.boundary",
         "Ticket.sound",
-        "Ticket.rollingLeak"
+        "Ticket.rollingLeak",
+        "Ticket.jointAnswers",
+        "Ticket.sameAnswers"
       ]
     },
     "pending": {
@@ -95,6 +97,7 @@
         "Ticket.serial",
         "Ticket.locked",
         "Ticket.interval",
+        "Ticket.jointHistory",
         "Ticket.queued"
       ]
     },
