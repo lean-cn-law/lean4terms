@@ -8,8 +8,12 @@ from lean4terms import publications, studies
 
 class StudyGraphTests(unittest.TestCase):
     def test_command_name(self):
-        names = {e.name for e in distribution("lean4terms").entry_points if e.group == "console_scripts"}
-        self.assertEqual(names, {"lean4terms"})
+        commands = [(e.name, e.value) for e in distribution("lean4terms").entry_points
+                    if e.group == "console_scripts"]
+        self.assertCountEqual(commands, [
+            ("lean4terms", "lean4terms.cli:main"),
+            ("lean4terms-agent", "lean4terms_agent.__main__:main"),
+        ])
 
     def test_version_and_norm_resolve_without_reader(self):
         ref = "ByteDance/Volcengine/CN/CancellationFAQ"
