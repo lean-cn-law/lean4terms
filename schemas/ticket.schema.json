@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ticket.v1 · one synthetic sale, serial decisions, only ticket 0 refunded",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "policy", "facts", "proposed_action", "evidence"],
+  "properties": {
+    "schema_version": {"const": "ticket.v1"},
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["edition", "unit", "boundary"],
+      "properties": {
+        "edition": {"type": "string", "enum": ["最高法网络消费民事典型案例4（2025）", "unknown"]},
+        "unit": {"enum": ["ticket", "whole_order"]},
+        "boundary": {"enum": ["filing", "success"]}
+      }
+    },
+    "facts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ledger_id", "issued", "refunded", "gates"],
+      "properties": {
+        "ledger_id": {"$ref": "#/$defs/ledger"},
+        "issued": {"type": "integer", "minimum": 2, "maximum": 32},
+        "refunded": {"type": "integer", "const": 0},
+        "gates": {"$ref": "#/$defs/vector", "description": "Known per-ticket conditions in purchase order, tickets 1 to issued minus 1."}
+      }
+    },
+    "proposed_action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "eligible"],
+      "properties": {
+        "kind": {"const": "report_eligibility"},
+        "eligible": {"$ref": "#/$defs/vector"}
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source", "ledger_id", "issued", "at", "count"],
+        "properties": {
+          "source": {"const": "synthetic_sale_log"},
+          "ledger_id": {"$ref": "#/$defs/ledger"},
+          "issued": {"type": "integer", "minimum": 2, "maximum": 32},
+          "at": {"enum": ["filing", "success"]},
+          "count": {"type": "integer", "minimum": 1, "maximum": 32}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "ledger": {"type": "string", "pattern": "^demo-[0-9]{2,8}$"},
+    "vector": {"type": "array", "minItems": 1, "maxItems": 31, "items": {"type": "boolean"}}
+  }
+}

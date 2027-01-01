@@ -11,7 +11,7 @@ import sys
 DOCS = {
     "README.md", "README_EN.md", "README.zh-CN.md", "CONTRIBUTING.md",
     "STATUS.md", "docs/sources.md", "docs/README.md", "docs/agent-research.md", "docs/new-company.md",
-    "docs/formalization.md", "docs/report-writing.md", "docs/research-method.md",
+    "docs/formalization.md", "docs/report-writing.md", "docs/research-method.md", "docs/agent.md",
 }
 SITE = {
     "web/style.css", "web/journal.css", "web/journal.js", "web/longform.css", "web/progress.css",

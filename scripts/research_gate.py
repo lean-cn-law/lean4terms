@@ -16,7 +16,7 @@ from lean4terms.studies import load, require
 from research.articles import check as articles
 from research.law_links import check as law_links
 from research.mutations import check as mutations
-from scripts import journal, trace_reports as trace
+from scripts import agent_catalog, journal, trace_reports as trace
 
 # Only these reviewed replay commands are executable. The matrix and netdisk share one.
 REPLAYS = {
@@ -132,6 +132,19 @@ def plan(targets):
     inputs.update("research/articles/" + cmd[0] for cmd in replays)
     if "baidu" in article_ids:
         inputs.update(("scripts/renewal_demo.py", "schemas/renewal.schema.json", "examples/renewal.json"))
+    adapters = [name for topic, name in (("baidu-netdisk", "renewal"), ("ticket-refund", "ticket"))
+                if topic in article_ids]
+    if adapters:
+        expected = agent_catalog.build(graph)
+        stored = load(agent_catalog.PATH)
+        inputs.update(("scripts/agent_catalog.py", "scripts/agent_eval.py",
+                       "schemas/agent.schema.json", "src/lean4terms_agent/catalog.json"))
+        inputs.update(p.relative_to(ROOT).as_posix() for p in (ROOT / "src/lean4terms_agent").glob("*.py"))
+        for name in adapters:
+            key = name + ".v1"
+            require(stored[key] == expected[key], "Stale index. Review python -m scripts.agent_catalog --write")
+            inputs.update(expected[key]["inputs"])
+            inputs.update((f"schemas/{name}.schema.json", f"examples/{name}.json"))
     if "baidu-notice" in article_ids:
         inputs.add("research/articles/baidu-notice/search.md")
     for k, files in by_edition.items():
@@ -143,7 +156,7 @@ def plan(targets):
             inputs.update(map(lean, studies.sources(studies.MODELS[adapter]["module"])))
     scope = dict(tier="research", targets=targets, editions=sorted(keys), combinations=sorted(groups),
                  imported_editions=imported, articles=article_ids, proofs=sorted(proofs), findings=findings,
-                 related=handoff["related"], replays=replays, mutation_targets=mutation_targets,
+                 related=handoff["related"], replays=replays, agent_adapters=adapters, mutation_targets=mutation_targets,
                  input_sha256=hashes(inputs))
     scope["fingerprint"] = sha256(json.dumps(scope, sort_keys=True).encode()).hexdigest()
     return scope
@@ -177,6 +190,10 @@ def verify(scope, folder, log):
     for script, *args in scope["replays"]:
         agreements.invoke([sys.executable, "-B", "-X", "utf8", "research/articles/" + script, *args],
                           folder=folder, name=script.replace("/", "-"), log=log["runs"])
+    for adapter in scope.get("agent_adapters", []):
+        agreements.invoke([sys.executable, "-B", "-X", "utf8", "-m", "scripts.agent_eval",
+                           "--adapter", adapter, "--max-issued", "4"],
+                          folder=folder, name="agent-" + adapter, log=log["runs"])
     require(hashes(scope["input_sha256"]) == scope["input_sha256"], "Research inputs changed during verification")
 
 

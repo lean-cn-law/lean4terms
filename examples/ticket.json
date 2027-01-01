@@ -1,0 +1,11 @@
+{
+  "schema_version": "ticket.v1",
+  "policy": {
+    "edition": "最高法网络消费民事典型案例4（2025）",
+    "unit": "ticket",
+    "boundary": "success"
+  },
+  "facts": {"ledger_id": "demo-01", "issued": 3, "refunded": 0, "gates": [true, true]},
+  "proposed_action": {"kind": "report_eligibility", "eligible": [false, true]},
+  "evidence": []
+}
